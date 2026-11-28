@@ -14,7 +14,7 @@ the Episode 8 (Tidewater Lives) research of 28 Nov 2026.
 | `audit_ep8.py` | Read-only preflight audit. Run it against the live database before the apply run (step 1 below). |
 | `apply_ep8_davis_corrections_package.py` | The apply script. Backup-first, single transaction, idempotent, stop-on-surprise. |
 | `unassigned_evidence_register.json` | Shipped empty of detachments; the apply run rewrites it after commit with the real detached row ids. |
-| `test_ep8_harness.py` | Simulation harness (11 tests) against a full-scale mock. Must be green before any live run. |
+| `harness_ep8.py` | Simulation harness (11 tests) against a full-scale mock. Must be green before any live run. |
 | `BUILD_REPORT.md` | Added after the live run, per the batch-package pattern. |
 
 ## What the package does

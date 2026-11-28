@@ -32,7 +32,7 @@ the clean run must leave them ('unknown', '[]') and
 at the live detach id (28818); fresh_pkg re-arms it to the
 mock's DETACH_ID, exactly as the PC armed it from the audit.
 
-Usage: python3 test_ep8_harness.py
+Usage: python3 harness_ep8.py
 Exit code 0 only when every test passes.
 """
 import json
