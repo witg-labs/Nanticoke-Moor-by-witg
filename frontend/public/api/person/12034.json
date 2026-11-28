@@ -1,0 +1,86 @@
+{
+  "person": {
+    "person_id": 12034,
+    "name": "Eunice Carmean (b. 1805)",
+    "first_name": "Eunice",
+    "middle_name": "",
+    "maiden_name": "Carmean",
+    "married_last_name": "Harmon",
+    "evidence_level": 1,
+    "source_page": "Harmon Family Lineage post (GMike Harmon, 2026-11-28)",
+    "birth_info": "1805",
+    "death_info": "",
+    "notes": "[Created by Harmon lineage package 2026-11-28.] Known from GMike Harmon's compiled lineage post only. Not the Eunice Carmean of profile 11119 (b. 1897). The Warren Wright page text quoted on Ephraim's profile names a Nicey Wright as an Ephraim Harmon's wife; whether that is this Ephraim, and how it sits with this marriage, is unresolved.",
+    "dataset_source": "gmike_harmon_lineage",
+    "birth_date": "1805",
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28374,
+      "person_id": 12034,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Eunice Carmean (b. 1805)",
+      "citations": [
+        {
+          "citation_id": 37871,
+          "fact_id": 28374,
+          "source_id": 2729,
+          "evidence_text": "Ephraim Harmon was one of their children and he was born in 1804. He married Eunice (Carmean) Harman who was born in 1805.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    },
+    {
+      "fact_id": 28375,
+      "person_id": 12034,
+      "fact_type": "Birth",
+      "date_string": "1805",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37872,
+          "fact_id": 28375,
+          "source_id": 2729,
+          "evidence_text": "Ephraim Harmon was one of their children and he was born in 1804. He married Eunice (Carmean) Harman who was born in 1805.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Harmon married Eunice (Carmean) Harman, born in 1805.",
+      "certainty": "confirmed",
+      "rel_id": 5808,
+      "rel_name": "Ephraim Charles Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed among the children of Ephraim Harmon and Eunice (Carmean) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 5921,
+      "rel_name": "Isaac W. Harmon"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12034,
+    "name": "Eunice Carmean (b. 1805)",
+    "children": []
+  }
+}

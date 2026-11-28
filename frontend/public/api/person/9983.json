@@ -264,6 +264,14 @@
       "certainty": "confirmed",
       "rel_id": 10258,
       "rel_name": "David Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Harmon (b. 1804) is listed among the children of Emmanuel L. Harman and Rachel Ann (Johnson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 5808,
+      "rel_name": "Ephraim Charles Harmon"
     }
   ],
   "photos": [],

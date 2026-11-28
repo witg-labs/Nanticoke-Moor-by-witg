@@ -226,7 +226,18 @@
                   {
                     "id": 9982,
                     "name": "Robert Emanuel Harmon",
-                    "children": []
+                    "children": [
+                      {
+                        "id": 10546,
+                        "name": "Edward I Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 11663,
+                        "name": "Agnes Jackson",
+                        "children": []
+                      }
+                    ]
                   },
                   {
                     "id": 9983,
@@ -270,7 +281,18 @@
                   {
                     "id": 9982,
                     "name": "Robert Emanuel Harmon",
-                    "children": []
+                    "children": [
+                      {
+                        "id": 10546,
+                        "name": "Edward I Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 11663,
+                        "name": "Agnes Jackson",
+                        "children": []
+                      }
+                    ]
                   },
                   {
                     "id": 9983,

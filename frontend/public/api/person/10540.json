@@ -221,6 +221,14 @@
       "certainty": "confirmed",
       "rel_id": 8862,
       "rel_name": "William Harmon"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "St. George's Church register, 1772 (via Wright, Vital Records of Kent and Sussex Counties, pp. 95, 101, and Heinegg Record #45): 'Shepherd son of Job and Comfort _____ b. 15 Apr 177(2)'.",
+      "certainty": "confirmed",
+      "rel_id": 12033,
+      "rel_name": "Comfort Harmon"
     }
   ],
   "photos": [],

@@ -1,6 +1,6 @@
 {
   "surname": "Thomas",
-  "individual_count": 70,
+  "individual_count": 72,
   "photo_count": 23,
   "category_counts": {
     "documents": 3,
@@ -1020,6 +1020,18 @@
       "photo_count": 0
     },
     {
+      "person_id": 12025,
+      "name": "Thomas Carney",
+      "first_name": "Thomas",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Carney",
+      "birth_info": "",
+      "death_info": "1857",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Thomas Carney of Little Creek Hundred, Kent County, Delaware. His will (18 Dec 1856, proved 18 Sep 1857) names his wife Sarah and ten children. His executor son Gustavus's probate account distributes to his widow Sarah and nine children as heirs.",
+      "photo_count": 0
+    },
+    {
       "person_id": 7530,
       "name": "Thomas Carter",
       "first_name": "Thomas",
@@ -1041,6 +1053,18 @@
       "birth_info": "1 Oct 1986",
       "death_info": "1 Sep 2003 (aged 16)",
       "notes": "Ingested from CuffLeonard&Margaret&TheodoreG.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/185641754/cuff-thomas",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12030,
+      "name": "Thomas Miller",
+      "first_name": "Thomas",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Miller",
+      "birth_info": "abt 1845",
+      "death_info": "",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Thomas Miller, age 5 in his parents' 1850 Duck Creek household. No later record has been tied to him yet.",
       "photo_count": 0
     },
     {

@@ -142,7 +142,24 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Will of Thomas Carney (1856) names Cornelia among his daughters; his probate account lists Cornelia Ann Carney with a 1/9 of 2/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 12025,
+      "rel_name": "Thomas Carney"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Sarah Carney is the wife named in Thomas Carney's will and the widow of his probate account, in which Cornelia Ann is listed among the heirs.",
+      "certainty": "confirmed",
+      "rel_id": 2205,
+      "rel_name": "Sarah Carney"
+    }
+  ],
   "photos": [],
   "obituaries": [],
   "audit_flags": [
@@ -160,6 +177,17 @@
   "ancestry": {
     "id": 2210,
     "name": "Cornelia Ann Carney",
-    "children": []
+    "children": [
+      {
+        "id": 12025,
+        "name": "Thomas Carney",
+        "children": []
+      },
+      {
+        "id": 2205,
+        "name": "Sarah Carney",
+        "children": []
+      }
+    ]
   }
 }
