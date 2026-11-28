@@ -256,26 +256,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 1693,
-      "photo_id": 1527,
-      "category": "people",
-      "title_or_caption": "Miller_Enoch_And_Phoebe_Carney.jpg",
-      "subject_names": "Enoch & Phoebe Carney Miller",
-      "married_surname": "Miller",
-      "approximate_year": "1850",
-      "local_image_path": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

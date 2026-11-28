@@ -16204,5 +16204,47 @@
     "title": "Delaware, World War II Draft Registration Cards, 1940-1945: Harry Edward Davis, born 22 Aug 1916 Millsboro, registered 16 Oct 1940 at Seaford, Delaware (FamilySearch)",
     "url": "",
     "dataset": "familysearch"
+  },
+  {
+    "source_id": 2722,
+    "title": "Kent County, Delaware, Wills 1849-1860: Will of Thomas Carney (18 Dec 1856, proved 18 Sep 1857)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95D-KHL9",
+    "dataset": "lynncjackson"
+  },
+  {
+    "source_id": 2723,
+    "title": "Kent County, Delaware, Deeds 1845-1846: Debrix Miller heirs to Spruance (13 Jul 1846)",
+    "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37X-9HHX",
+    "dataset": "lynncjackson"
+  },
+  {
+    "source_id": 2724,
+    "title": "Michigan Deaths and Burials: Pheobe Richardson (d. 14 Mar 1911, Edmore, Montcalm County)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FHGZ-2YK",
+    "dataset": "familysearch"
+  },
+  {
+    "source_id": 2725,
+    "title": "Michigan Marriages index: Phebe Miller to John H. Richardson (16 Jun 1896, Montcalm County)",
+    "url": "https://www.familysearch.org/search/record/results?q.spouseGivenName=John%20H.&q.spouseSurname=Richardson&q.givenName=Phebe",
+    "dataset": "familysearch"
+  },
+  {
+    "source_id": 2726,
+    "title": "Find a Grave: Enoch D. Miller (1820-1893), Carson City Cemetery, Montcalm County, Michigan",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVK2-5RY5",
+    "dataset": "findagrave"
+  },
+  {
+    "source_id": 2727,
+    "title": "Michigan Deaths: Ella Meacham (d. 25 Feb 1917, Ronald, Ionia County)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FHW1-K92",
+    "dataset": "familysearch"
+  },
+  {
+    "source_id": 2728,
+    "title": "Find a Grave: Ella Frances Miller Meacham (1867-1917), Carson City Cemetery",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QVGY-1BNP",
+    "dataset": "findagrave"
   }
 ]

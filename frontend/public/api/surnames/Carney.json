@@ -1,6 +1,6 @@
 {
   "surname": "Carney",
-  "individual_count": 104,
+  "individual_count": 106,
   "photo_count": 154,
   "category_counts": {
     "documents": 7,
@@ -1672,8 +1672,8 @@
       "approximate_year": "1850",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 1693,
-      "person_name": "Phoebe Carney"
+      "person_id": 12028,
+      "person_name": "Phoebe A. Carney Miller"
     },
     {
       "photo_id": 1531,
@@ -2384,7 +2384,7 @@
       "married_last_name": "Carney",
       "birth_info": "27 Feb. 1888",
       "death_info": "30 Dec 1893",
-      "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/298186788/eliza-carney",
+      "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/298186788/eliza-carney\n[Carney-Miller package 2026-11-28] Linked by the Carney-Miller package of 2026-11-28 as a child of Thomas and Sarah Carney on the probate account's heir list. This profile layers more than one Eliza: an Eliza Carney aged 40, a cook born in Pennsylvania, appears in the 1860 census (fact 15804), while the 1888 to 1893 dates come from a child's Find a Grave memorial. A split review is queued; no facts were moved by this package.",
       "photo_count": 0
     },
     {
@@ -2540,7 +2540,7 @@
       "married_last_name": "Carney",
       "birth_info": null,
       "death_info": null,
-      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
+      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Identified by the Carney-Miller package of 2026-11-28 as the son and executor of Thomas Carney (will proved 1857); he is now linked as a child of Thomas Carney and Sarah Carney (2205). His Birth fact dated 1880 is enrichment boilerplate that quotes no matching life and is left in place for the bulk accuracy program.",
       "photo_count": 0
     },
     {
@@ -2720,7 +2720,7 @@
       "married_last_name": "Carney",
       "birth_info": null,
       "death_info": "1839",
-      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
+      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Linked by the Carney-Miller package of 2026-11-28 as a child of Thomas and Sarah Carney on the probate account's heir list. Two conflicts are flagged, not resolved: Levi is not named among the children in Thomas's will, and this profile's 1839 death date sits against the account's statement that the heirs were all alive at the distribution.",
       "photo_count": 0
     },
     {
@@ -3012,6 +3012,18 @@
       "photo_count": 2
     },
     {
+      "person_id": 12028,
+      "name": "Phoebe A. Carney Miller",
+      "first_name": "Phoebe",
+      "middle_name": "A.",
+      "maiden_name": "Carney",
+      "married_last_name": "Miller",
+      "birth_info": "14 May 1823",
+      "death_info": "14 Mar 1911",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Phoebe A. Carney, called Libby, daughter of Thomas Carney of Little Creek Hundred (named as his daughter Phebe in his 1856 will; her 1911 Michigan death record names her father Thomas Carrey; her 1896 marriage index names father Thomas Kerney and mother Sarah Hughs). Wife of Enoch D. Miller; after his death she married John H. Richardson (16 Jun 1896) and died as Pheobe Richardson at Edmore, Michigan, 14 Mar 1911. Her mother's maiden name Hughes rests on that 1896 index entry, whose stated birth year (1834) conflicts with 1823; it is recorded here as supported but conflicted. The Phoebe Carney of profile 1693 (1850-1892) is a different woman.",
+      "photo_count": 1
+    },
+    {
       "person_id": 1693,
       "name": "Phoebe Carney",
       "first_name": "Phoebe",
@@ -3021,7 +3033,7 @@
       "birth_info": "7 May 1850",
       "death_info": "8 Sep 1892 (aged 42)",
       "notes": "Nanticoke / Moor community member in Cheswold, DE | Verified via FindAGrave: https://www.findagrave.com/memorial/112106996/phoebe-carney",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7959,
@@ -3116,7 +3128,7 @@
       "married_last_name": "Carney",
       "birth_info": null,
       "death_info": "11 November, 1905",
-      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
+      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Linked by the Carney-Miller package of 2026-11-28 as a child of Thomas and Sarah Carney on the probate account's heir list, where she is Sally; the will names a daughter Sarah, and Sally is the period nickname for Sarah, so the two are treated as the same daughter, flagged as probable. Her document mentions of a Sally Carney who married Harvey Morgan (born 1879) may belong to a later Sally and are not relied on here.",
       "photo_count": 1
     },
     {
@@ -3140,7 +3152,7 @@
       "married_last_name": "Carney",
       "birth_info": null,
       "death_info": "Apr. 9, 1887",
-      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
+      "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Identified by the Carney-Miller package of 2026-11-28 as the wife of Thomas Carney named in his 1856 will and the widow of his probate account; she is now linked as his spouse. Her maiden name Hughes rests on her daughter Phoebe's 1896 Michigan marriage index entry, which is conflicted on Phoebe's birth year; it is recorded in that note and not entered as her maiden name here.",
       "photo_count": 2
     },
     {
@@ -3202,6 +3214,18 @@
       "death_info": "7 Oct 1989 (aged 74\u201375)",
       "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/39612942/thelma-carney",
       "photo_count": 1
+    },
+    {
+      "person_id": 12025,
+      "name": "Thomas Carney",
+      "first_name": "Thomas",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Carney",
+      "birth_info": "",
+      "death_info": "1857",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Thomas Carney of Little Creek Hundred, Kent County, Delaware. His will (18 Dec 1856, proved 18 Sep 1857) names his wife Sarah and ten children. His executor son Gustavus's probate account distributes to his widow Sarah and nine children as heirs.",
+      "photo_count": 0
     },
     {
       "person_id": 2270,

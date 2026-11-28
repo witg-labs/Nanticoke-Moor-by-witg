@@ -1437,7 +1437,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 1
+    "connections_count": 2
   },
   {
     "id": 175,
@@ -1455,7 +1455,7 @@
     "primary_photo": "assets/archive_media/people/Miller_Debrix_Stone_1.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 1
+    "connections_count": 0
   },
   {
     "id": 178,
@@ -7607,8 +7607,8 @@
     "birth_place": "7 May 1850",
     "death_place": "8 Sep 1892 (aged 42)",
     "dataset": "smithsonian_nmai_speck",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -9591,7 +9591,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 2
   },
   {
     "id": 2205,
@@ -9609,7 +9609,7 @@
     "primary_photo": "assets/archive_media/people/Carney_Carolyn_And_Sammons_Sarah_Eunice_Ridgeway_2000.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 7
   },
   {
     "id": 2206,
@@ -9645,7 +9645,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 2
   },
   {
     "id": 2208,
@@ -9659,8 +9659,8 @@
     "birth_place": "4 Aug 1924",
     "death_place": "30 Mar 1954 (aged 29)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -9681,7 +9681,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 2
   },
   {
     "id": 2211,
@@ -9699,7 +9699,7 @@
     "primary_photo": "assets/archive_media/people/Carney_Mike_And_Sally_Mosley.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 2
   },
   {
     "id": 2212,
@@ -9709,7 +9709,7 @@
     "death": "30 Dec 1893",
     "birth_year": 1888,
     "death_year": 1893,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "27 Feb. 1888",
     "death_place": "30 Dec 1893",
     "dataset": "mitsawokett_delaware",
@@ -9717,7 +9717,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 2
   },
   {
     "id": 2217,
@@ -17716,18 +17716,18 @@
     "name": "John Clark",
     "surname": "Clark",
     "birth": "",
-    "death": "1918",
+    "death": "1834",
     "birth_year": null,
-    "death_year": 1918,
+    "death_year": 1834,
     "state": "Delaware",
     "birth_place": "",
-    "death_place": "1918",
-    "dataset": "mitsawokett_delaware",
+    "death_place": "1834",
+    "dataset": "davis_family_gedcom",
     "has_photo": false,
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 9
+    "connections_count": 4
   },
   {
     "id": 3593,
@@ -34545,19 +34545,19 @@
     "id": 6459,
     "name": "Elizabeth Miller Parrish",
     "surname": "Parrish",
-    "birth": "",
+    "birth": "abt 1849",
     "death": "",
-    "birth_year": null,
+    "birth_year": 1849,
     "death_year": null,
     "state": "Delaware",
-    "birth_place": "",
+    "birth_place": "abt 1849",
     "death_place": "",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
     "primary_photo": "assets/archive_media/people/Parrish_Elizabeth_Miller_2.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 2
   },
   {
     "id": 6461,
@@ -44151,7 +44151,7 @@
     "primary_photo": "assets/archive_media/people/Clark_Lulu_Rae_Carey_1.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 21
+    "connections_count": 20
   },
   {
     "id": 8195,
@@ -44169,7 +44169,7 @@
     "primary_photo": "assets/archive_media/documents/1930_Carlisie_Clark_121401508.json",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 4
   },
   {
     "id": 8196,
@@ -44187,7 +44187,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 4
   },
   {
     "id": 8197,
@@ -44349,7 +44349,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 2
   },
   {
     "id": 8208,
@@ -44403,7 +44403,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 2
   },
   {
     "id": 8211,
@@ -68524,5 +68524,131 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
+  },
+  {
+    "id": 12025,
+    "name": "Thomas Carney",
+    "surname": "Carney",
+    "birth": "",
+    "death": "1857",
+    "birth_year": null,
+    "death_year": 1857,
+    "state": "Delaware",
+    "birth_place": "",
+    "death_place": "1857",
+    "dataset": "familysearch",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 7
+  },
+  {
+    "id": 12026,
+    "name": "Debrix Miller (died before 1845)",
+    "surname": "Unknown",
+    "birth": "",
+    "death": "bef 1845",
+    "birth_year": null,
+    "death_year": 1845,
+    "state": "Delaware",
+    "birth_place": "",
+    "death_place": "bef 1845",
+    "dataset": "familysearch",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12027,
+    "name": "Enoch D. Miller",
+    "surname": "Miller",
+    "birth": "abt 1821",
+    "death": "14 Oct 1893",
+    "birth_year": 1821,
+    "death_year": 1893,
+    "state": "Delaware",
+    "birth_place": "abt 1821",
+    "death_place": "14 Oct 1893",
+    "dataset": "familysearch",
+    "has_photo": true,
+    "primary_photo": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 7
+  },
+  {
+    "id": 12028,
+    "name": "Phoebe A. Carney Miller",
+    "surname": "Miller",
+    "birth": "14 May 1823",
+    "death": "14 Mar 1911",
+    "birth_year": 1823,
+    "death_year": 1911,
+    "state": "Delaware",
+    "birth_place": "14 May 1823",
+    "death_place": "14 Mar 1911",
+    "dataset": "familysearch",
+    "has_photo": true,
+    "primary_photo": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 7
+  },
+  {
+    "id": 12029,
+    "name": "Delorix Miller",
+    "surname": "Miller",
+    "birth": "abt 1843",
+    "death": "",
+    "birth_year": 1843,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "abt 1843",
+    "death_place": "",
+    "dataset": "familysearch",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12030,
+    "name": "Thomas Miller",
+    "surname": "Miller",
+    "birth": "abt 1845",
+    "death": "",
+    "birth_year": 1845,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "abt 1845",
+    "death_place": "",
+    "dataset": "familysearch",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12031,
+    "name": "Ella Frances Miller",
+    "surname": "Miller",
+    "birth": "6 May 1867",
+    "death": "25 Feb 1917",
+    "birth_year": 1867,
+    "death_year": 1917,
+    "state": "Delaware",
+    "birth_place": "6 May 1867",
+    "death_place": "25 Feb 1917",
+    "dataset": "familysearch",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
   }
 ]
