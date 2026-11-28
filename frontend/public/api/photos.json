@@ -51077,7 +51077,7 @@
     "title_or_caption": "Davis_Ethel_Gwendolyn.jpg",
     "subject_names": "Ethel Gwendolyn Davis",
     "married_surname": "Davis",
-    "approximate_year": "1916",
+    "approximate_year": "unknown",
     "local_image_path": "assets/archive_media/people/Davis_Ethel_Gwendolyn.jpg",
     "source_url": "",
     "dataset_source": "mitsawokett",
@@ -51089,7 +51089,7 @@
     "face_context": "primary_subject",
     "routing_target": "photos",
     "transcription": null,
-    "dates_mentioned": "[\"1916\"]",
+    "dates_mentioned": "[]",
     "flag_for_human_review": 0
   },
   {

@@ -13371,14 +13371,6 @@
       "certainty": "census_confirmed"
     },
     {
-      "from": 8192,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
       "from": 8195,
       "to": 3591,
       "label": "child_of",

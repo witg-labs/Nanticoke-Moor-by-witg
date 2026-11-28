@@ -209,14 +209,6 @@
       "role": "child",
       "evidence_text": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
       "certainty": "census_confirmed",
-      "rel_id": 8192,
-      "rel_name": "Ethel Gwendolyn Clark"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed",
       "rel_id": 8195,
       "rel_name": "Carlisie Clark"
     },

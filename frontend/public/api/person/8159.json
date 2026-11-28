@@ -8,13 +8,13 @@
     "married_last_name": "Davis",
     "evidence_level": 3,
     "source_page": "Davis Family Tree.ged",
-    "birth_info": "1916",
-    "death_info": "1999 (aged 82\u201383)",
-    "notes": "Buried at Harmony Cemetery, Millsboro, Sussex County, Delaware. Verified via FindAGrave Memorial 36969032. Son of Morris Davis and Hester A. Morris Davis.",
+    "birth_info": "22 Aug 1916",
+    "death_info": "31 Jan 1999 (aged 82)",
+    "notes": "Buried at Harmony Cemetery, Millsboro, Sussex County, Delaware. Verified via FindAGrave Memorial 36969032. Son of Morris Davis and Hester A. Morris Davis.\n\n[Episode 8 research 2026-11-28] Dates corrected by this package. The former Death fact date '1 Feb 1932' came from the GEDCOM layer and is disproven: he married in 1938, his daughter Sheila was born in 1939, he registered for the draft in 1940 and served in the US Army in World War II, and his VA gravesite record and Social Security file both give 31 Jan 1999. His birth is 22 Aug 1916 (Social Security file, VA record, draft card). His parentage is record-confirmed: his Social Security file names Morris Davis and Hester Morris, and the 1920 census places him in his widowed mother Hester's household. The FindAGrave memorial number in the earlier notes (36969032) could not be verified in Nov 2026; the VA gravesite record is the burial source of record.",
     "dataset_source": "davis_family_gedcom",
-    "birth_date": "1916",
+    "birth_date": "22 Aug 1916",
     "birth_place": null,
-    "death_date": "1999 (aged 82\u201383)",
+    "death_date": "31 Jan 1999 (aged 82)",
     "death_place": null
   },
   "facts": [
@@ -41,7 +41,7 @@
       "fact_id": 7595,
       "person_id": 8159,
       "fact_type": "Birth",
-      "date_string": "unknown",
+      "date_string": "22 Aug 1916 Millsboro, Sussex, Delaware, USA",
       "place_string": null,
       "value_string": null,
       "citations": [
@@ -62,6 +62,33 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
+        },
+        {
+          "citation_id": 37823,
+          "fact_id": 7595,
+          "source_id": 2716,
+          "evidence_text": "NUMIDENT: Harry Edward Davis, born 22 August 1916, Millsboro, Delaware; parents Morris Davis and Hester Morris; application January 1937; died 31 January 1999.",
+          "source_title": "Social Security NUMIDENT record for Harry Edward Davis, born 22 Aug 1916 Millsboro, Delaware; parents Morris Davis and Hester Morris (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:6K9F-Y7Y3",
+          "source_dataset": "social_security_administration"
+        },
+        {
+          "citation_id": 37824,
+          "fact_id": 7595,
+          "source_id": 2717,
+          "evidence_text": "VA gravesite record: 'Davis, Harry E: b. 8/22/1916, d. 1/31/1999, Burial: HARMONY CEMETERY, MILLSBORO, DE 19966, US ARMY, PVT, WORLD WAR II.'",
+          "source_title": "U.S. Department of Veterans Affairs gravesite record for Harry E. Davis (b. 22 Aug 1916, d. 31 Jan 1999, Harmony Cemetery, Millsboro; US Army, Private, World War II), as transcribed in Veterans Buried in Delaware Cemeteries (Interment.net)",
+          "source_url": "https://www.interment.net/united-states/delaware/veterans-burials/records.php?page=69",
+          "source_dataset": "cemetery_survey"
+        },
+        {
+          "citation_id": 37825,
+          "fact_id": 7595,
+          "source_id": 2721,
+          "evidence_text": "Draft registration card, 16 Oct 1940, Seaford, Delaware: Harry Edward Davis, born 22 Aug 1916, Millsboro; employer Dupont Co; nearest relative Ethel Davis.",
+          "source_title": "Delaware, World War II Draft Registration Cards, 1940-1945: Harry Edward Davis, born 22 Aug 1916 Millsboro, registered 16 Oct 1940 at Seaford, Delaware (FamilySearch)",
+          "source_url": "",
+          "source_dataset": "familysearch"
         }
       ]
     },
@@ -69,7 +96,7 @@
       "fact_id": 7596,
       "person_id": 8159,
       "fact_type": "Death",
-      "date_string": "1 Feb 1932",
+      "date_string": "31 Jan 1999",
       "place_string": null,
       "value_string": null,
       "citations": [
@@ -90,6 +117,24 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
+        },
+        {
+          "citation_id": 37826,
+          "fact_id": 7596,
+          "source_id": 2716,
+          "evidence_text": "NUMIDENT: Harry Edward Davis, born 22 August 1916, Millsboro, Delaware; parents Morris Davis and Hester Morris; application January 1937; died 31 January 1999.",
+          "source_title": "Social Security NUMIDENT record for Harry Edward Davis, born 22 Aug 1916 Millsboro, Delaware; parents Morris Davis and Hester Morris (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:6K9F-Y7Y3",
+          "source_dataset": "social_security_administration"
+        },
+        {
+          "citation_id": 37827,
+          "fact_id": 7596,
+          "source_id": 2717,
+          "evidence_text": "VA gravesite record: 'Davis, Harry E: b. 8/22/1916, d. 1/31/1999, Burial: HARMONY CEMETERY, MILLSBORO, DE 19966, US ARMY, PVT, WORLD WAR II.'",
+          "source_title": "U.S. Department of Veterans Affairs gravesite record for Harry E. Davis (b. 22 Aug 1916, d. 31 Jan 1999, Harmony Cemetery, Millsboro; US Army, Private, World War II), as transcribed in Veterans Buried in Delaware Cemeteries (Interment.net)",
+          "source_url": "https://www.interment.net/united-states/delaware/veterans-burials/records.php?page=69",
+          "source_dataset": "cemetery_survey"
         }
       ]
     },
@@ -97,9 +142,9 @@
       "fact_id": 24332,
       "person_id": 8159,
       "fact_type": "Burial",
-      "date_string": "1999 (aged 82\u201383)",
-      "place_string": "Delmarva",
-      "value_string": "Interred in historical Delmarva cemetery",
+      "date_string": "1999",
+      "place_string": "Harmony Cemetery, Millsboro, Sussex, Delaware, USA",
+      "value_string": "Buried at Harmony Cemetery, Millsboro, Delaware. US Army, Private, World War II (VA gravesite record).",
       "citations": [
         {
           "citation_id": 30136,
@@ -108,6 +153,15 @@
           "evidence_text": "Delmarva Afro-Indigenous Cemetery Survey & Gravestone Inscription Archive; Memorial entry for Harry Edward Davis.",
           "source_title": "Delmarva Afro-Indigenous Cemetery Survey & Gravestone Inscription Archive",
           "source_url": "https://www.findagrave.com/",
+          "source_dataset": "cemetery_survey"
+        },
+        {
+          "citation_id": 37828,
+          "fact_id": 24332,
+          "source_id": 2717,
+          "evidence_text": "VA gravesite record: 'Davis, Harry E: b. 8/22/1916, d. 1/31/1999, Burial: HARMONY CEMETERY, MILLSBORO, DE 19966, US ARMY, PVT, WORLD WAR II.'",
+          "source_title": "U.S. Department of Veterans Affairs gravesite record for Harry E. Davis (b. 22 Aug 1916, d. 31 Jan 1999, Harmony Cemetery, Millsboro; US Army, Private, World War II), as transcribed in Veterans Buried in Delaware Cemeteries (Interment.net)",
+          "source_url": "https://www.interment.net/united-states/delaware/veterans-burials/records.php?page=69",
           "source_dataset": "cemetery_survey"
         }
       ]
@@ -175,6 +229,44 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
+        }
+      ]
+    },
+    {
+      "fact_id": 28337,
+      "person_id": 8159,
+      "fact_type": "Census",
+      "date_string": "1920",
+      "place_string": "Sussex County, Delaware, USA",
+      "value_string": "1920 Census (ED 198, household 353): household of his brother Stephen Davis, head, 25; their widowed mother Hester Davis, 44; Charles 20, Elsie 16, William 14, George 11, Hershel 6; Harry Davis, 4 years 2 months (indexed age; his birth record gives 22 Aug 1916).",
+      "citations": [
+        {
+          "citation_id": 37831,
+          "fact_id": 28337,
+          "source_id": 2718,
+          "evidence_text": "1920 Census, ED 198, Sussex County, Delaware, household 353, sheet 16B: Stephen Davis head; Hester Davis, widowed, mother of the head; Harry Davis among the siblings.",
+          "source_title": "1920 United States Census, Sussex County, Delaware, ED 198, household 353: household of Stephen Davis, with his widowed mother Hester Davis and siblings including Harry Davis (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:MDWR-3S5",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28338,
+      "person_id": 8159,
+      "fact_type": "Census",
+      "date_string": "21 Apr 1950",
+      "place_string": "Sussex County, Delaware, USA",
+      "value_string": "1950 Census (ED 3-59, household 304): Harry E Davis, head, 33, manager of a store, 65 hours a week, own business; Ethel G Davis, wife, 30; Sheila K Davis, daughter, 11.",
+      "citations": [
+        {
+          "citation_id": 37832,
+          "fact_id": 28338,
+          "source_id": 2719,
+          "evidence_text": "1950 Census household of Harry E. Davis, ED 3-59, Sussex County, Delaware, enumerated 21 Apr 1950: wife Ethel G Davis, daughter Sheila K Davis.",
+          "source_title": "1950 United States Census, Sussex County, Delaware, ED 3-59, household 304: Harry E. Davis, wife Ethel G. Davis, daughter Sheila K. Davis (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:6XLW-JNL5",
+          "source_dataset": "Delaware Federal Census"
         }
       ]
     }
