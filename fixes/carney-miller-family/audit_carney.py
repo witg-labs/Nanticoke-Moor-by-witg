@@ -10,7 +10,8 @@ import sys
 
 DB = "preservation_output/genealogy_preservation.db"
 
-TARGETS = [1693, 2208, 6459, 2204, 2205, 2207, 2210, 2211, 2212, 2270, 175]
+TARGETS = [1693, 2208, 6459, 2204, 2205, 2207, 2210, 2211, 2212, 2270,
+           175, 174]
 
 
 def main():
@@ -36,7 +37,8 @@ def main():
 
     print("\n=== NAME SEARCHES (collision + cluster check) ===")
     for pat in ("%Carney%", "%Debrix%", "%Enoch%", "%Phebe%", "%Phoebe%",
-                "%Delorix%", "%Spruance%"):
+                "%Delorix%", "%Spruance%", "Thomas Miller",
+                "Ella%Miller", "Sarah Concilor", "Sarah Miller"):
         rows = cur.execute(
             "SELECT person_id, name, birth_info, death_info, source_page "
             "FROM persons WHERE name LIKE ? ORDER BY person_id",
@@ -49,13 +51,14 @@ def main():
                           (pid,)).fetchone()
         print(dict(row) if row else "NOT FOUND")
         print("-- facts + citations --")
-        for f in cur.execute(
-                "SELECT * FROM facts WHERE person_id=? ORDER BY fact_id",
-                (pid,)):
+        facts = cur.execute(
+            "SELECT * FROM facts WHERE person_id=? ORDER BY fact_id",
+            (pid,)).fetchall()
+        for f in facts:
             print(dict(f))
             for c in cur.execute(
                     "SELECT * FROM citations WHERE fact_id=? "
-                    "ORDER BY citation_id", (f["fact_id"],)):
+                    "ORDER BY citation_id", (f["fact_id"],)).fetchall():
                 print("   cit", dict(c))
         print("-- relationships (both directions) --")
         for r in cur.execute(
