@@ -1,1 +1,145 @@
-{"detached_facts":[],"detached_from_person":3591,"detached_photos":[],"detached_relationships":[],"moved_facts":[],"moved_relationships":[],"package":"john-clark-3591-untangle","run_date":"2026-11-28"}
+{
+  "detached_facts": [
+    {
+      "citations": [
+        {
+          "citation_id": 21979,
+          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for John Clark.",
+          "fact_id": 19493,
+          "source_id": 1270
+        }
+      ],
+      "disposition": "register",
+      "fact": {
+        "date_string": null,
+        "fact_id": 19493,
+        "fact_type": "Marriage",
+        "person_id": 3591,
+        "place_id": null,
+        "place_string": "Delaware",
+        "value_string": "Marriage record documented for John Clark"
+      },
+      "reason": "Detached from profile 3591 to the register: boilerplate marriage assertion generated for the merged profile. John Wesley Clark Jr's marriage to Lulu Rae Clark is recorded on his own profile (8193), fact 24389."
+    },
+    {
+      "citations": [
+        {
+          "citation_id": 14022,
+          "evidence_text": "...Hundred Geo Wright ...left the place 1795 Tax List for Broadkill Hundred, Sussex Co., DE Miers Clark.............5 John Clark..............5 Lot Clark...............1 Joseph Clark............1 John Hand...............2 Thomas Hand...",
+          "fact_id": 15220,
+          "source_id": 836
+        }
+      ],
+      "disposition": "register",
+      "fact": {
+        "date_string": null,
+        "fact_id": 15220,
+        "fact_type": "Document Mention",
+        "person_id": 3591,
+        "place_id": 2,
+        "place_string": "Delmarva Peninsula",
+        "value_string": "Documented in primary record: Tax Lists"
+      },
+      "reason": "Detached from profile 3591 to the register: name-match mention that cannot be this man. The 1795 Broadkill Hundred tax list names an adult householder when he was a child (born in the 1780s), and the citation quotes no text tying the mention to the son of Levin Clark."
+    },
+    {
+      "citations": [
+        {
+          "citation_id": 14057,
+          "evidence_text": "...Wm. Prettiman..........................1 1682 Titheables Robert Burton..........................1 John Clark.............................1 Tho: Clarke.............................1 Jos: Clarke............................1 Jno....",
+          "fact_id": 15255,
+          "source_id": 837
+        }
+      ],
+      "disposition": "register",
+      "fact": {
+        "date_string": null,
+        "fact_id": 15255,
+        "fact_type": "Document Mention",
+        "person_id": 3591,
+        "place_id": 2,
+        "place_string": "Delmarva Peninsula",
+        "value_string": "Documented in primary record: Tax Lists"
+      },
+      "reason": "Detached from profile 3591 to the register: name-match mention that cannot be this man. The 1682 titheables list predates his 1780s birth by a century, and the citation quotes no text tying the mention to the son of Levin Clark."
+    }
+  ],
+  "detached_from_person": 3591,
+  "detached_photos": [],
+  "detached_relationships": [
+    {
+      "certainty": "census_confirmed",
+      "disposition": "register",
+      "evidence_text": "Confirmed in 1930 US Federal Census household (Milton, Sussex, Delaware, USA)",
+      "id": 28817,
+      "person_a_id": 3591,
+      "person_b_id": 8194,
+      "reason": "Spouse link removed from profile 3591: the marriage to Lulu Rae Carey and the 1930 census household belong to John Wesley Clark Jr (8193, 1894-1964). Profile 3591 is the John Clark of the Revolutionary-era Sussex County Clark family (d. 1834); the link was an enrichment attachment onto the wrong John Clark.",
+      "relationship_type": "spouse"
+    },
+    {
+      "certainty": "census_confirmed",
+      "disposition": "register",
+      "evidence_text": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
+      "id": 28819,
+      "person_a_id": 8195,
+      "person_b_id": 3591,
+      "reason": "Parent link removed from profile 3591: the father of Carlisie Clark in the 1930 census household and in the family tree is John Wesley Clark Jr (8193, 1894-1964). Profile 3591 is the John Clark of the Revolutionary-era Sussex County Clark family (d. 1834); the link was an enrichment attachment onto the wrong John Clark.",
+      "relationship_type": "child_of"
+    },
+    {
+      "certainty": "census_confirmed",
+      "disposition": "register",
+      "evidence_text": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
+      "id": 28820,
+      "person_a_id": 8210,
+      "person_b_id": 3591,
+      "reason": "Parent link removed from profile 3591: the father of Millie Clark in the 1930 census household and in the family tree is John Wesley Clark Jr (8193, 1894-1964). Profile 3591 is the John Clark of the Revolutionary-era Sussex County Clark family (d. 1834); the link was an enrichment attachment onto the wrong John Clark.",
+      "relationship_type": "child_of"
+    },
+    {
+      "certainty": "census_confirmed",
+      "disposition": "register",
+      "evidence_text": "Confirmed in 1930 US Federal Census as Son of household head (Milton, Sussex, Delaware, USA)",
+      "id": 28821,
+      "person_a_id": 8196,
+      "person_b_id": 3591,
+      "reason": "Parent link removed from profile 3591: the father of Wilfred Clark in the 1930 census household and in the family tree is John Wesley Clark Jr (8193, 1894-1964). Profile 3591 is the John Clark of the Revolutionary-era Sussex County Clark family (d. 1834); the link was an enrichment attachment onto the wrong John Clark.",
+      "relationship_type": "child_of"
+    },
+    {
+      "certainty": "census_confirmed",
+      "disposition": "register",
+      "evidence_text": "Confirmed in 1930 US Federal Census as Son of household head (Milton, Sussex, Delaware, USA)",
+      "id": 28822,
+      "person_a_id": 8207,
+      "person_b_id": 3591,
+      "reason": "Parent link removed from profile 3591: the father of Arlie Benjamin Clark in the 1930 census household and in the family tree is John Wesley Clark Jr (8193, 1894-1964). Profile 3591 is the John Clark of the Revolutionary-era Sussex County Clark family (d. 1834); the link was an enrichment attachment onto the wrong John Clark.",
+      "relationship_type": "child_of"
+    }
+  ],
+  "moved_facts": [
+    {
+      "disposition": "moved",
+      "fact": {
+        "date_string": "1930",
+        "fact_id": 16058,
+        "fact_type": "Census",
+        "person_id": 3591,
+        "place_id": 59,
+        "place_string": "Milton, Sussex County, Delaware",
+        "value_string": "1930 US Federal Census: Head, age 37. Household: John Clark (Head, age 37), Lulu Clark (Wife, age 35), Ethel Clark (Daughter, age 12), Carlisie Clark (Daughter, age 11), Millie Clark (Daughter, age 10), Wilfred Clark (Son, age 9), Arlie Clark (Son, age 4)"
+      },
+      "from_person_id": 3591,
+      "reason": "Fact 16058 records the 1930 census household of John Wesley Clark Jr (8193); moved from profile 3591, to which the enrichment had attached it. Citation 14868 (the real 1930 citation) stays live; citations 21977 and 21978 are boilerplate naming other censuses (1850 and 1910) and are marked SUPERSEDED in place.",
+      "superseded_citation_ids": [
+        21977,
+        21978
+      ],
+      "to_person_id": 8193
+    }
+  ],
+  "moved_relationships": [],
+  "package": "john-clark-3591-untangle",
+  "run_date": "2026-11-28"
+}

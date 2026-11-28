@@ -17716,18 +17716,18 @@
     "name": "John Clark",
     "surname": "Clark",
     "birth": "",
-    "death": "1918",
+    "death": "1834",
     "birth_year": null,
-    "death_year": 1918,
+    "death_year": 1834,
     "state": "Delaware",
     "birth_place": "",
-    "death_place": "1918",
-    "dataset": "mitsawokett_delaware",
+    "death_place": "1834",
+    "dataset": "davis_family_gedcom",
     "has_photo": false,
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 10
+    "connections_count": 4
   },
   {
     "id": 3593,
@@ -43761,13 +43761,13 @@
     "id": 8159,
     "name": "Harry Edward Davis",
     "surname": "Davis",
-    "birth": "1916",
-    "death": "1999 (aged 82\u201383)",
+    "birth": "22 Aug 1916",
+    "death": "31 Jan 1999 (aged 82)",
     "birth_year": 1916,
     "death_year": 1999,
     "state": "Delaware",
-    "birth_place": "1916",
-    "death_place": "1999 (aged 82\u201383)",
+    "birth_place": "22 Aug 1916",
+    "death_place": "31 Jan 1999 (aged 82)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
     "primary_photo": "assets/archive_media/people/Davis_Harry_E.jpg",
@@ -44115,7 +44115,7 @@
     "primary_photo": "assets/archive_media/people/Davis_Ethel_Gwendolyn.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 8
+    "connections_count": 7
   },
   {
     "id": 8193,
@@ -44151,7 +44151,7 @@
     "primary_photo": "assets/archive_media/people/Clark_Lulu_Rae_Carey_1.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 21
+    "connections_count": 20
   },
   {
     "id": 8195,
@@ -44169,7 +44169,7 @@
     "primary_photo": "assets/archive_media/documents/1930_Carlisie_Clark_121401508.json",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 4
   },
   {
     "id": 8196,
@@ -44187,7 +44187,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 4
   },
   {
     "id": 8197,
@@ -44349,7 +44349,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 2
   },
   {
     "id": 8208,
@@ -44403,7 +44403,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 2
   },
   {
     "id": 8211,
@@ -48111,7 +48111,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 13
+    "connections_count": 12
   },
   {
     "id": 8861,
@@ -53097,7 +53097,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 4
+    "connections_count": 0
   },
   {
     "id": 9929,
@@ -53151,7 +53151,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 23
+    "connections_count": 21
   },
   {
     "id": 9932,
@@ -68488,5 +68488,41 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
+  },
+  {
+    "id": 12023,
+    "name": "Lydia J. Harmon",
+    "surname": "Harmon",
+    "birth": "30 Jul 1848",
+    "death": "28 Oct 1927 (aged 79)",
+    "birth_year": 1848,
+    "death_year": 1927,
+    "state": "Delaware",
+    "birth_place": "30 Jul 1848",
+    "death_place": "28 Oct 1927 (aged 79)",
+    "dataset": "davis_family_gedcom",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 1
+  },
+  {
+    "id": 12024,
+    "name": "Geraldine Jackson (1925-1985)",
+    "surname": "1925-1985",
+    "birth": "8 Aug 1925",
+    "death": "22 Jul 1985 (aged 59)",
+    "birth_year": 1925,
+    "death_year": 1985,
+    "state": "Delaware",
+    "birth_place": "8 Aug 1925",
+    "death_place": "22 Jul 1985 (aged 59)",
+    "dataset": "davis_family_gedcom",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 0
   }
 ]

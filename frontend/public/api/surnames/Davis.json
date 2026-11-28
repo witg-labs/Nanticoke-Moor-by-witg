@@ -3677,6 +3677,19 @@
       "person_name": null
     },
     {
+      "photo_id": 611,
+      "category": "people",
+      "normalized_filename": "Davis_Ethel_Gwendolyn.jpg",
+      "local_image_path": "assets/archive_media/people/Davis_Ethel_Gwendolyn.jpg",
+      "title_or_caption": "Davis_Ethel_Gwendolyn.jpg",
+      "subject_names": "Ethel Gwendolyn Davis",
+      "approximate_year": "unknown",
+      "document_type": "portrait",
+      "transcription": null,
+      "person_id": 8192,
+      "person_name": "Ethel Gwendolyn Clark"
+    },
+    {
       "photo_id": 637,
       "category": "people",
       "normalized_filename": "Davis_Naomi_Greenage.jpg",
@@ -4351,19 +4364,6 @@
       "transcription": null,
       "person_id": 4997,
       "person_name": "William Henry Davis"
-    },
-    {
-      "photo_id": 611,
-      "category": "people",
-      "normalized_filename": "Davis_Ethel_Gwendolyn.jpg",
-      "local_image_path": "assets/archive_media/people/Davis_Ethel_Gwendolyn.jpg",
-      "title_or_caption": "Davis_Ethel_Gwendolyn.jpg",
-      "subject_names": "Ethel Gwendolyn Davis",
-      "approximate_year": "1916",
-      "document_type": "portrait",
-      "transcription": null,
-      "person_id": 8192,
-      "person_name": "Ethel Gwendolyn Clark"
     },
     {
       "photo_id": 617,
@@ -5400,9 +5400,9 @@
       "middle_name": "Edward",
       "maiden_name": "",
       "married_last_name": "Davis",
-      "birth_info": "1916",
-      "death_info": "1999 (aged 82\u201383)",
-      "notes": "Buried at Harmony Cemetery, Millsboro, Sussex County, Delaware. Verified via FindAGrave Memorial 36969032. Son of Morris Davis and Hester A. Morris Davis.",
+      "birth_info": "22 Aug 1916",
+      "death_info": "31 Jan 1999 (aged 82)",
+      "notes": "Buried at Harmony Cemetery, Millsboro, Sussex County, Delaware. Verified via FindAGrave Memorial 36969032. Son of Morris Davis and Hester A. Morris Davis.\n\n[Episode 8 research 2026-11-28] Dates corrected by this package. The former Death fact date '1 Feb 1932' came from the GEDCOM layer and is disproven: he married in 1938, his daughter Sheila was born in 1939, he registered for the draft in 1940 and served in the US Army in World War II, and his VA gravesite record and Social Security file both give 31 Jan 1999. His birth is 22 Aug 1916 (Social Security file, VA record, draft card). His parentage is record-confirmed: his Social Security file names Morris Davis and Hester Morris, and the 1920 census places him in his widowed mother Hester's household. The FindAGrave memorial number in the earlier notes (36969032) could not be verified in Nov 2026; the VA gravesite record is the burial source of record.",
       "photo_count": 13
     },
     {

@@ -2044,7 +2044,7 @@
       "id": 3591,
       "label": "John Clark",
       "group": "Clark",
-      "source_page": "CareyCharlesE&DellaRidgeway.htm"
+      "source_page": "Davis Family Tree.ged"
     },
     {
       "id": 3594,
@@ -13360,54 +13360,6 @@
       "label": "child_of",
       "type": "child_of",
       "evidence": "Confirmed in 1920 US Federal Census as Son of household head (Representative District 8, Sussex, Delaware)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 3591,
-      "to": 8194,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Confirmed in 1930 US Federal Census household (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8192,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8195,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8210,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8196,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Son of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8207,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Son of household head (Milton, Sussex, Delaware, USA)",
       "certainty": "census_confirmed"
     },
     {

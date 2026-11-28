@@ -322,14 +322,6 @@
       "certainty": "census_confirmed",
       "rel_id": 10191,
       "rel_name": "John W Clark III"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Confirmed in 1930 US Federal Census household (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed",
-      "rel_id": 3591,
-      "rel_name": "John Clark"
     }
   ],
   "photos": [
