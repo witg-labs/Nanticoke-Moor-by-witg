@@ -319,12 +319,6 @@
       "source_page": "concl-e1.htm"
     },
     {
-      "id": 175,
-      "label": "Debrix Miller",
-      "group": "Miller",
-      "source_page": "concl-e1.htm"
-    },
-    {
       "id": 178,
       "label": "Bayman Williams",
       "group": "Williams",
@@ -1603,6 +1597,42 @@
       "source_page": "probate_sussex.htm"
     },
     {
+      "id": 2204,
+      "label": "Gustavus Carney",
+      "group": "Carney",
+      "source_page": "probate_sussex.htm"
+    },
+    {
+      "id": 2205,
+      "label": "Sarah Carney",
+      "group": "Carney",
+      "source_page": "probate_sussex.htm"
+    },
+    {
+      "id": 2207,
+      "label": "Levi Carney",
+      "group": "Carney",
+      "source_page": "probate_sussex.htm"
+    },
+    {
+      "id": 2210,
+      "label": "Cornelia Ann Carney",
+      "group": "Carney",
+      "source_page": "probate_sussex.htm"
+    },
+    {
+      "id": 2211,
+      "label": "Sally Carney",
+      "group": "Carney",
+      "source_page": "probate_sussex.htm"
+    },
+    {
+      "id": 2212,
+      "label": "Eliza Carney",
+      "group": "Carney",
+      "source_page": "probate_sussex.htm"
+    },
+    {
       "id": 2225,
       "label": "William Ruth",
       "group": "Ruth",
@@ -2044,7 +2074,7 @@
       "id": 3591,
       "label": "John Clark",
       "group": "Clark",
-      "source_page": "CareyCharlesE&DellaRidgeway.htm"
+      "source_page": "Davis Family Tree.ged"
     },
     {
       "id": 3594,
@@ -3833,6 +3863,12 @@
       "label": "Roy Morris",
       "group": "Morris",
       "source_page": "MorrisRoy.htm"
+    },
+    {
+      "id": 6459,
+      "label": "Elizabeth Miller Parrish",
+      "group": "Parrish",
+      "source_page": "MillerEnoch&PhoebeCarney.htm"
     },
     {
       "id": 6461,
@@ -7163,42 +7199,6 @@
       "label": "Howdie Thompson Jr",
       "group": "Thompson",
       "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9560,
-      "label": "Helen Thompson",
-      "group": "Thompson",
-      "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9561,
-      "label": "John S Thompson",
-      "group": "Thompson",
-      "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9562,
-      "label": "Paul L. Thompson Sr",
-      "group": "Thompson",
-      "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9563,
-      "label": "Temperance Jackson",
-      "group": "Jackson",
-      "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9564,
-      "label": "Robert Jackson",
-      "group": "Jackson",
-      "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9565,
-      "label": "Rachel Ann Jackson",
-      "group": "Jackson",
-      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -7328,14 +7328,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "Stanley Coker married Ida May Mosley",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 174,
-      "to": 175,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Sarah Concilor who married Debrix Miller(died before 1845)",
       "certainty": "confirmed"
     },
     {
@@ -8708,22 +8700,6 @@
     },
     {
       "from": 9148,
-      "to": 9149,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9565,
-      "to": 9520,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9565,
       "to": 9149,
       "label": "child_of",
       "type": "child_of",
@@ -10555,22 +10531,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 9562,
-      "to": 9097,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9562,
-      "to": 8147,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
       "from": 8170,
       "to": 9097,
       "label": "child_of",
@@ -10596,38 +10556,6 @@
     },
     {
       "from": 8171,
-      "to": 8147,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9561,
-      "to": 9097,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9561,
-      "to": 8147,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9560,
-      "to": 9097,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9560,
       "to": 8147,
       "label": "child_of",
       "type": "child_of",
@@ -12019,38 +11947,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 6480,
-      "to": 9564,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "GEDCOM Family @F440@ marriage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9563,
-      "to": 9564,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9563,
-      "to": 6480,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9520,
-      "to": 9564,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
       "from": 9520,
       "to": 6480,
       "label": "child_of",
@@ -13360,46 +13256,6 @@
       "label": "child_of",
       "type": "child_of",
       "evidence": "Confirmed in 1920 US Federal Census as Son of household head (Representative District 8, Sussex, Delaware)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 3591,
-      "to": 8194,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Confirmed in 1930 US Federal Census household (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8195,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8210,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8196,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Son of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed"
-    },
-    {
-      "from": 8207,
-      "to": 3591,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Confirmed in 1930 US Federal Census as Son of household head (Milton, Sussex, Delaware, USA)",
       "certainty": "census_confirmed"
     },
     {
@@ -21819,14 +21675,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 9520,
-      "to": 9565,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
       "from": 9491,
       "to": 2609,
       "label": "spouse",
@@ -23019,38 +22867,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 9564,
-      "to": 6480,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Davis Family Tree GEDCOM family marriage record",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9564,
-      "to": 9563,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9564,
-      "to": 9520,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 6480,
-      "to": 9563,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
       "from": 6480,
       "to": 9520,
       "label": "parent_of",
@@ -23656,6 +23472,46 @@
       "label": "child_of",
       "type": "child_of",
       "evidence": "Maurice Allen Mosley's own 1952 Delaware marriage certificate (File No. 2382) names his father as Hersel Davis and his mother as Myrtle Davis.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 2204,
+      "to": 2205,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Sarah Carney is the wife named in Thomas Carney's will and the widow of his probate account, in which Gustavus is the accountant.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 2207,
+      "to": 2205,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Sarah Carney is the widow of the probate account in which Levi Carney is listed among the children as heirs at law.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 2210,
+      "to": 2205,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Sarah Carney is the wife named in Thomas Carney's will and the widow of his probate account, in which Cornelia Ann is listed among the heirs.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 2211,
+      "to": 2205,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Sarah Carney is the widow of the probate account in which Sally Carney is listed among the children as heirs at law.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 2212,
+      "to": 2205,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Sarah Carney is the widow of the probate account in which Eliza Carney is listed among the children as heirs at law.",
       "certainty": "confirmed"
     }
   ]

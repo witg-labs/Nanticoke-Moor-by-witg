@@ -1,0 +1,152 @@
+{
+  "person": {
+    "person_id": 12026,
+    "name": "Debrix Miller (died before 1845)",
+    "first_name": "Debrix",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Miller",
+    "evidence_level": 3,
+    "source_page": "concl-e1.htm",
+    "birth_info": "",
+    "death_info": "bef 1845",
+    "notes": "[Created by Carney-Miller package 2026-11-28, split from profile 175.] Debrix Miller of Duck Creek Hundred, Kent County, Delaware, died intestate before 1845 leaving widow Sarah (Sarah Concilor, profile 174) and six children: Rachel, Josiah, Elijah, Enoch, Robert, and Maria (deceased, wife of Benjamin Hughes). Established by the 1846 heirs deed and the Concilor probate text. Profile 175 is a later Debrix Miller (1879-1902), a different man.",
+    "dataset_source": "familysearch",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": "bef 1845",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 14463,
+      "person_id": 12026,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Orphans Court",
+      "citations": [
+        {
+          "citation_id": 13265,
+          "fact_id": 14463,
+          "source_id": 651,
+          "evidence_text": "...That the said Sarah the aforesaid third child of the intestate aforesaid is living and is the widow of a certain Debrix Miller, and is unmarried. That the said Elizabeth the aforesaid fourth child of the intestate aforesaid intermarried with a...",
+          "source_title": "Record: oc-c1.htm",
+          "source_url": "oc-c1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 14560,
+      "person_id": 12026,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Probate",
+      "citations": [
+        {
+          "citation_id": 13362,
+          "fact_id": 14560,
+          "source_id": 658,
+          "evidence_text": "...That the said Sarah the aforesaid third child of the intestate aforesaid is living and is the widow of a certain Debrix Miller, and is unmarried. That the said Elizabeth the aforesaid fourth child of the intestate aforesaid intermarried with a...",
+          "source_title": "Record: Probate.htm",
+          "source_url": "probate_sussex.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28342,
+      "person_id": 12026,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Debrix Miller",
+      "citations": [
+        {
+          "citation_id": 37836,
+          "fact_id": 28342,
+          "source_id": 29,
+          "evidence_text": "...Sarah Concilor who married Debrix Miller (died before 1845) Children: Josiah Miller Elijah Miller Rachel Miller, married Benjamin Greenage Enoch Miller Robert Miller Maria Miller, married Benjamin Hughes...",
+          "source_title": "Record: concl-e1.htm",
+          "source_url": "concl-e1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28343,
+      "person_id": 12026,
+      "fact_type": "Death",
+      "date_string": "bef 1845",
+      "place_string": "Duck Creek Hundred, Kent County, Delaware",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37837,
+          "fact_id": 28343,
+          "source_id": 29,
+          "evidence_text": "Debrix Miller (died before 1845), per the Concilor family record.",
+          "source_title": "Record: concl-e1.htm",
+          "source_url": "concl-e1.htm",
+          "source_dataset": "lynncjackson"
+        },
+        {
+          "citation_id": 37838,
+          "fact_id": 28343,
+          "source_id": 2723,
+          "evidence_text": "Deed of 13 Jul 1846 recites that Debrix Miller, late of Duck Creek Hundred, died intestate leaving widow Sarah and six children, and that his heirs convey their shares in land he bought 8 Jun 1840.",
+          "source_title": "Kent County, Delaware, Deeds 1845-1846: Debrix Miller heirs to Spruance (13 Jul 1846)",
+          "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37X-9HHX",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28344,
+      "person_id": 12026,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Debrix Miller heirs deed, 1846",
+      "citations": [
+        {
+          "citation_id": 37839,
+          "fact_id": 28344,
+          "source_id": 2723,
+          "evidence_text": "Grantors Benjamin Comegys and Rachel his wife, Josiah Miller and Lydia his wife, Elijah Miller, Enoch Miller and Phebe his wife, and Robert Miller and Mary his wife, five of the six children and heirs at law of Debrix Miller late of Duck Creek Hundred, convey to Pusey Spruance and Enoch Spruance, 13 Jul 1846.",
+          "source_title": "Kent County, Delaware, Deeds 1845-1846: Debrix Miller heirs to Spruance (13 Jul 1846)",
+          "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C37X-9HHX",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Sarah Concilor who married Debrix Miller(died before 1845)",
+      "certainty": "confirmed",
+      "rel_id": 174,
+      "rel_name": "Sarah Concilor"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Deed of 13 Jul 1846: Enoch Miller is one of the six children and heirs at law of Debrix Miller, late of Duck Creek Hundred.",
+      "certainty": "confirmed",
+      "rel_id": 12027,
+      "rel_name": "Enoch D. Miller"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12026,
+    "name": "Debrix Miller (died before 1845)",
+    "children": []
+  }
+}

@@ -10,7 +10,7 @@
     "source_page": "probate_sussex.htm",
     "birth_info": null,
     "death_info": "11 November, 1905",
-    "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
+    "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Linked by the Carney-Miller package of 2026-11-28 as a child of Thomas and Sarah Carney on the probate account's heir list, where she is Sally; the will names a daughter Sarah, and Sally is the period nickname for Sarah, so the two are treated as the same daughter, flagged as probable. Her document mentions of a Sally Carney who married Harvey Morgan (born 1879) may belong to a later Sally and are not relied on here.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": null,
     "birth_place": null,
@@ -198,7 +198,24 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Thomas Carney's probate account lists Sally Carney among the nine children as heirs at law with a 1/9 of 2/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 12025,
+      "rel_name": "Thomas Carney"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Sarah Carney is the widow of the probate account in which Sally Carney is listed among the children as heirs at law.",
+      "certainty": "confirmed",
+      "rel_id": 2205,
+      "rel_name": "Sarah Carney"
+    }
+  ],
   "photos": [
     {
       "person_id": 2211,
@@ -245,6 +262,17 @@
   "ancestry": {
     "id": 2211,
     "name": "Sally Carney",
-    "children": []
+    "children": [
+      {
+        "id": 12025,
+        "name": "Thomas Carney",
+        "children": []
+      },
+      {
+        "id": 2205,
+        "name": "Sarah Carney",
+        "children": []
+      }
+    ]
   }
 }
