@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "14 September 1913 Delaware",
     "death_info": "23 Aug 2000 Millsboro, Sussex, Delaware, USA",
-    "notes": "",
+    "notes": "[Horace Wright package 2026-11-29] Father link added: Horace E. Wright (b. 17 Nov 1892, d. 1994), whose profile was created by the Horace Wright package, per the Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295), which name her as the daughter of Horace E. Wright and Arabella B. Morris. Her existing link to her mother (profile 9963) is unchanged. Compiled-source level, not primary-record proof; settling records: Horace E. Wright's 1994 Delaware death certificate and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris.",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "14 September 1913 Delaware",
     "birth_place": null,
@@ -232,6 +232,14 @@
       "certainty": "confirmed",
       "rel_id": 12019,
       "rel_name": "William Edward Jackson Sr"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295): Agnes Beatrice Wright is listed as the daughter of Horace E. Wright and Arabella B. Morris. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 12048,
+      "rel_name": "Horace E. Wright"
     }
   ],
   "photos": [],

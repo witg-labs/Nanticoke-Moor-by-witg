@@ -176,6 +176,14 @@
       "certainty": "confirmed",
       "rel_id": 9964,
       "rel_name": "Agnes Beatrice Wright"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 1273; Nicholas Wright PAF, gen. 4, entry 295): Horace E. Wright married Arabella B. Morris on 26 Feb 1913. Profile 9963 is Arabella, stored under her married name 'Arabella B. Wright'; her profile is not altered by this package. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 12048,
+      "rel_name": "Horace E. Wright"
     }
   ],
   "photos": [],

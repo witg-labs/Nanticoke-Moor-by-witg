@@ -161,6 +161,13 @@
     "description": "Documented spouse kinship connection between Eloise Harmon and Clarence Jackson"
   },
   {
+    "family_a": "Morris",
+    "family_b": "Wright",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 13,
+    "description": "Documented spouse kinship connection between George Harvey Morris and Agnes V Wright"
+  },
+  {
     "family_a": "Hanzer",
     "family_b": "Morris",
     "tie_type": "Marriage & Kinship Link",
@@ -173,13 +180,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 13,
     "description": "Documented spouse kinship connection between Jemima Harmon and Nathaniel Nathan Norwood"
-  },
-  {
-    "family_a": "Morris",
-    "family_b": "Wright",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 12,
-    "description": "Documented spouse kinship connection between George Harvey Morris and Agnes V Wright"
   },
   {
     "family_a": "Harmon",

@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "Sept 1871 Delaware",
     "death_info": "aft 1918 Delaware",
-    "notes": "",
+    "notes": "[Horace Wright package 2026-11-29] Identified as the Harvey Morris of the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295), husband of Agnes V. Wright (10538) and father of Horace E. Wright, who carried his mother's surname; Horace's profile and his child link to this profile were added on that statement by the Horace Wright package. Flagged, not proven to the primary-record standard. Settling record: Horace E. Wright's 1994 Delaware death certificate.",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "Sept 1871 Delaware",
     "birth_place": null,
@@ -165,6 +165,14 @@
       "certainty": "confirmed",
       "rel_id": 8683,
       "rel_name": "Josiah Joseph Morris"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295): Horace E. Wright is listed as the son of Harvey Morris and Agnes V. Wright. Profile 8712 'George Harvey Morris', Agnes V. Wright's stored spouse, is identified as that Harvey Morris; the identification is flagged, not proven to the primary-record standard. Compiled-source level.",
+      "certainty": "confirmed",
+      "rel_id": 12048,
+      "rel_name": "Horace E. Wright"
     }
   ],
   "photos": [],
