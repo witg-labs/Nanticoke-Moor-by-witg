@@ -27,7 +27,7 @@ run will run.
  7. single-spouse-row variant (reverse row only)
  8. audit_3591.py smoke test against the mock
 
-Usage: python3 test_3591_harness.py
+Usage: python3 harness_3591.py
 Exit code 0 only when every test passes.
 """
 import json
@@ -347,13 +347,70 @@ def build_mock(db_path, *, spouse_mode="pair",
     con.close()
 
 
-def fresh_pkg(tmp, spec_mutator=None):
+def rearm_pkg_copy(pkg_spec_path, db):
+    """Re-arm the temp spec copy with the mock DB's actual row ids."""
+    data = json.loads(pkg_spec_path.read_text(encoding="utf-8"))
+    target = data["target_person"]["person_id"]
+    con = sqlite3.connect(db)
+    try:
+        for rem in data["relationship_removals"]:
+            allowed = rem["allowed_types"]
+            placeholders = ",".join("?" for _ in allowed)
+            rows = con.execute(
+                f"SELECT id FROM relationships "
+                f"WHERE ((person_a_id = ? AND person_b_id = ?) "
+                f"   OR  (person_a_id = ? AND person_b_id = ?)) "
+                f"  AND relationship_type IN ({placeholders}) "
+                f"ORDER BY id",
+                (target, rem["other_id"], rem["other_id"], target, *allowed),
+            ).fetchall()
+            ids = [r[0] for r in rows]
+            if not ids:
+                raise RuntimeError(
+                    f"rearm: removal {rem['key']} matched 0 mock rows")
+            rem["expected_ids"] = ids
+
+        for det in data["fact_detaches"]:
+            cand = [
+                r[0] for r in con.execute(
+                    "SELECT fact_id FROM facts "
+                    "WHERE person_id = ? AND fact_type = ? ORDER BY fact_id",
+                    (target, det["fact_type"]),
+                ).fetchall()
+            ]
+            if len(cand) > 1 and det.get("citation_ids"):
+                want_cits = sorted(det["citation_ids"])
+                cand = [
+                    fid for fid in cand
+                    if sorted(
+                        r[0] for r in con.execute(
+                            "SELECT citation_id FROM citations "
+                            "WHERE fact_id = ?",
+                            (fid,),
+                        ).fetchall()
+                    ) == want_cits
+                ]
+            if len(cand) != 1:
+                raise RuntimeError(
+                    f"rearm: detached fact {det['fact_id']} "
+                    f"({det['fact_type']}) matched {len(cand)} mock rows: "
+                    f"{cand}")
+            det["fact_id"] = cand[0]
+    finally:
+        con.close()
+    pkg_spec_path.write_text(
+        json.dumps(data, indent=2, sort_keys=True), encoding="utf-8")
+
+
+def fresh_pkg(tmp, db=None, spec_mutator=None):
     pkg = Path(tmp) / "pkg"
     pkg.mkdir(parents=True)
     for name in (APPLY, AUDIT, SPEC_FILE, REGISTER_FILE):
         shutil.copy2(HERE / name, pkg / name)
+    p = pkg / SPEC_FILE
+    if db is not None:
+        rearm_pkg_copy(p, db)
     if spec_mutator:
-        p = pkg / SPEC_FILE
         data = json.loads(p.read_text(encoding="utf-8"))
         spec_mutator(data)
         p.write_text(json.dumps(data, indent=2, sort_keys=True),
@@ -391,9 +448,10 @@ def check(test, label, ok, detail=""):
 
 
 def scenario(tmp, **mock_kw):
-    pkg = fresh_pkg(tmp)
+    Path(tmp).mkdir(parents=True, exist_ok=True)
     db = Path(tmp) / "mock.db"
     build_mock(db, **mock_kw)
+    pkg = fresh_pkg(tmp, db=db)
     return pkg, db
 
 
@@ -565,9 +623,7 @@ def test7_single_spouse_reverse(tmp):
 
 def test8_audit_smoke(tmp):
     t = "8 audit_3591.py smoke test"
-    pkg = fresh_pkg(tmp)
-    db = Path(tmp) / "mock.db"
-    build_mock(db)
+    pkg, db = scenario(tmp)
     r = run_script(pkg, AUDIT, db)
     check(t, "exit 0", r.returncode == 0, r.stdout + r.stderr)
     check(t, "prints the Ep8 dependency line (0 rows)",
