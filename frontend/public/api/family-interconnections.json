@@ -36,17 +36,17 @@
   },
   {
     "family_a": "Harmon",
+    "family_b": "Johnson",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 26,
+    "description": "Documented spouse kinship connection between William Howard Johnson and Eliza Ann Harmon"
+  },
+  {
+    "family_a": "Harmon",
     "family_b": "Miller",
     "tie_type": "Marriage & Kinship Link",
     "count": 26,
     "description": "Documented spouse kinship connection between Christina Miller and Isaac Willis Harmon"
-  },
-  {
-    "family_a": "Harmon",
-    "family_b": "Johnson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 25,
-    "description": "Documented spouse kinship connection between William Howard Johnson and Eliza Ann Harmon"
   },
   {
     "family_a": "Jackson",
@@ -154,6 +154,13 @@
     "description": "Documented spouse kinship connection between Stephen Wright and Priscilla Miller"
   },
   {
+    "family_a": "Harmon",
+    "family_b": "Jackson",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 13,
+    "description": "Documented spouse kinship connection between Eloise Harmon and Clarence Jackson"
+  },
+  {
     "family_a": "Hanzer",
     "family_b": "Morris",
     "tie_type": "Marriage & Kinship Link",
@@ -166,13 +173,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 13,
     "description": "Documented spouse kinship connection between Jemima Harmon and Nathaniel Nathan Norwood"
-  },
-  {
-    "family_a": "Harmon",
-    "family_b": "Jackson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 12,
-    "description": "Documented spouse kinship connection between Eloise Harmon and Clarence Jackson"
   },
   {
     "family_a": "Morris",
