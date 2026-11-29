@@ -1,0 +1,269 @@
+{
+ "package": "bulk-batch1",
+ "date": "2026-11-29",
+ "detached_facts": [
+  {
+   "fact": {
+    "fact_id": 11700,
+    "person_id": 135,
+    "fact_type": "Marriage",
+    "date_string": "30 October 1967",
+    "place_string": null,
+    "value_string": "married Burt Schroeder   Hopewell died on 30 October 1967",
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 15410,
+     "fact_id": 11700,
+     "source_id": 941,
+     "evidence_text": "Memorial assertion: Donald Coker documented in FindAGrave Memorial #230929181."
+    },
+    {
+     "citation_id": 16647,
+     "fact_id": 11700,
+     "source_id": 1270,
+     "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Donald Coker."
+    }
+   ],
+   "reason": "Section 3 combined ruling: Marriage fact whose value text is a Carter/Hopewell page snippet ('married Burt Schroeder   Hopewell died on 30 October 1967'). It fits neither Donald Coker lifespan; its citations (15410, a Find a Grave memorial assertion, and 16647, vital-records boilerplate) quote neither life."
+  },
+  {
+   "fact": {
+    "fact_id": 12112,
+    "person_id": 4906,
+    "fact_type": "Marriage",
+    "date_string": "18 January, 1922",
+    "place_string": "Cheswold, Kent County, Delaware",
+    "value_string": "married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922",
+    "place_id": 50
+   },
+   "citations": [
+    {
+     "citation_id": 15822,
+     "fact_id": 12112,
+     "source_id": 1128,
+     "evidence_text": "Memorial assertion: Donald Marvin Durham documented in FindAGrave Memorial #114195347."
+    },
+    {
+     "citation_id": 24344,
+     "fact_id": 12112,
+     "source_id": 1270,
+     "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Donald Marvin Durham."
+    }
+   ],
+   "reason": "Section 1 ruling for 4906: Marriage fact whose value text quotes a snippet about 'Elmira' dying in Cheswold on 18 January 1922. The 1933 man was unborn in 1922 and the 1914 man was about 8; its citations (15822, Find a Grave assertion; 24344, vital-records boilerplate) quote neither life."
+  },
+  {
+   "fact": {
+    "fact_id": 960,
+    "person_id": 7356,
+    "fact_type": "Birth",
+    "date_string": "1880",
+    "place_string": null,
+    "value_string": null,
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 960,
+     "fact_id": 960,
+     "source_id": 569,
+     "evidence_text": "...1914 ) Rebecca Cott Ridgeway ( 1843 - 1913 ) Araminta Sisco (11/ 1814 - 10/1/ 1902 ) Levin Sockum & Eunice Ridgeway : Frederick Seeney & Hester Dean Seeney Sarah Sockum Elwood Wright : married to Caroline Jackson Lydia Ann Wright : (2/2/ 1848 - 5/3/..."
+    },
+    {
+     "citation_id": 28946,
+     "fact_id": 960,
+     "source_id": 1270,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Frederick Seeney, born 2 Mar 1972."
+    }
+   ],
+   "reason": "Section 1 ruling for 7356: the 1880 birth belongs to the duplicated child pair (d. 13 Jan 1889 aged 8-9) who cannot be Hester Dean's husband. Citation 960 quotes the adult couple's photo caption and names no date; citation 28946 is mismatched vital-records boilerplate stating the 1972 man's birth. Neither evidences a birth date for the husband."
+  },
+  {
+   "fact": {
+    "fact_id": 961,
+    "person_id": 7356,
+    "fact_type": "Death",
+    "date_string": "13 Jan 1889 (aged 8\u20139)",
+    "place_string": null,
+    "value_string": null,
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 961,
+     "fact_id": 961,
+     "source_id": 569,
+     "evidence_text": "...1914 ) Rebecca Cott Ridgeway ( 1843 - 1913 ) Araminta Sisco (11/ 1814 - 10/1/ 1902 ) Levin Sockum & Eunice Ridgeway : Frederick Seeney & Hester Dean Seeney Sarah Sockum Elwood Wright : married to Caroline Jackson Lydia Ann Wright : (2/2/ 1848 - 5/3/..."
+    },
+    {
+     "citation_id": 28947,
+     "fact_id": 961,
+     "source_id": 1270,
+     "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Frederick Seeney, deceased 9 May 2006 (aged 34)."
+    }
+   ],
+   "reason": "Section 1 ruling for 7356: the 13 Jan 1889 death belongs to the same child pair. Citation 961 quotes the adult couple's photo caption; citation 28947 is mismatched vital-records boilerplate stating the 1972 man's 2006 death."
+  },
+  {
+   "fact": {
+    "fact_id": 6812,
+    "person_id": 7356,
+    "fact_type": "Birth",
+    "date_string": "1880",
+    "place_string": null,
+    "value_string": null,
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 6806,
+     "fact_id": 6812,
+     "source_id": 566,
+     "evidence_text": null
+    }
+   ],
+   "reason": "Section 1 ruling for 7356: duplicated 1880 birth from the SeeneyFrederick&HesterFamily page (source 566), citation 6806 carries no quoted evidence; part of the child pair detached with facts 960/961."
+  },
+  {
+   "fact": {
+    "fact_id": 6813,
+    "person_id": 7356,
+    "fact_type": "Death",
+    "date_string": "13 Jan 1889 (aged 8\u20139)",
+    "place_string": null,
+    "value_string": null,
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 6807,
+     "fact_id": 6813,
+     "source_id": 566,
+     "evidence_text": null
+    }
+   ],
+   "reason": "Section 1 ruling for 7356: duplicated 13 Jan 1889 death from the SeeneyFrederick&HesterFamily page (source 566), citation 6807 carries no quoted evidence; part of the child pair detached with facts 960/961."
+  }
+ ],
+ "detached_relationships": [
+  {
+   "relationship": {
+    "id": 28888,
+    "person_a_id": 135,
+    "person_b_id": 11873,
+    "relationship_type": "spouse",
+    "evidence_text": "Documented Marriage: Donald Coker married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
+    "certainty": "confirmed"
+   },
+   "reason": "Section 3 combined ruling: spouse link to Burt Schroeder (11873) generated from the same 30 October 1967 Carter/Hopewell snippet as fact 11700; fits neither Donald Coker."
+  },
+  {
+   "relationship": {
+    "id": 28889,
+    "person_a_id": 11873,
+    "person_b_id": 135,
+    "relationship_type": "spouse",
+    "evidence_text": "Documented Marriage: Donald Coker married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
+    "certainty": "confirmed"
+   },
+   "reason": "Section 3 combined ruling: reciprocal of row 28888, detached with it."
+  },
+  {
+   "relationship": {
+    "id": 29168,
+    "person_a_id": 4906,
+    "person_b_id": 2372,
+    "relationship_type": "spouse",
+    "evidence_text": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
+    "certainty": "confirmed"
+   },
+   "reason": "Section 1 ruling for 4906: spouse link to Sarah V. Durham (2372) resting on the same 1922 'Elmira' snippet as fact 12112; fits neither Donald Marvin Durham."
+  },
+  {
+   "relationship": {
+    "id": 29169,
+    "person_a_id": 2372,
+    "person_b_id": 4906,
+    "relationship_type": "spouse",
+    "evidence_text": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
+    "certainty": "confirmed"
+   },
+   "reason": "Section 1 ruling for 4906: reciprocal of row 29168, detached with it."
+  }
+ ],
+ "detached_photos": [
+  {
+   "person_photo_row": {
+    "id": 208065,
+    "person_id": 2470,
+    "photo_id": 3171,
+    "confidence_score": 1.0,
+    "is_primary": 0
+   },
+   "unified_photo_catalog_row": {
+    "photo_id": 3171,
+    "category": "documents",
+    "normalized_filename": "Wright_Mary_C_Simmons_1943_Phila_DeathCertificate.jpg",
+    "original_filename": "mitsawokett_Wright_Mary_C_Simmons-DC-1943_Phila.jpg",
+    "local_image_path": "assets/archive_media/documents/Wright_Mary_C_Simmons_1943_Phila_DeathCertificate.jpg",
+    "sha256_hash": "8bb2a92e16f7a547ac076968374172d1af59fef158d90266f9712b38a25e1204",
+    "file_size_bytes": 1119675,
+    "mime_type": "image/jpeg",
+    "subject_names": "Mary C Simmons 1943 Phila DeathCertificate Wright",
+    "surname": "Wright",
+    "given_names": "Mary C Simmons 1943 Phila DeathCertificate",
+    "approximate_year": "1930",
+    "document_type": "death_certificate",
+    "dataset_source": "mitsawokett",
+    "source_url": "",
+    "duplicate_cluster_id": null,
+    "is_primary_copy": 1,
+    "created_at": "2026-09-02 22:11:52",
+    "canonical_photo_id": 3171,
+    "dedup_type": "canonical",
+    "asset_type": "document",
+    "subtype": "historical_document",
+    "confidence_score": 0.782037037037037,
+    "contains_face": 0,
+    "face_context": "none",
+    "routing_target": "documents",
+    "transcription": "VS-5H-250M\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENTOFHEALTH\nPrimary\nBUREAU OF VITAL STATISTICS\nDist. No\nCERTIFICATEOFDEATH\nRegistered No\nMPNOeo\n115\nLPLACEOFDEATH\n2.USUAL RESDENCE OF DECEASED\naCounty..A.a...\na State\n.CNO\n(b) County\n(b) City or borough or township\nc) Name of hospital or institution\nc City or town\n.L.1..2\nOnR\n0..2\n...\n(If outside city or town limits, write RURAL)\n(If not in hospital or institution write street number or location)\n(d Street No.\ny",
+    "dates_mentioned": "[\"1930\"]",
+    "flag_for_human_review": 0,
+    "primary_person_id": 2470,
+    "primary_person_name": "Mary C. Simmons Wright"
+   },
+   "photo_catalog_row": {
+    "photo_id": 3171,
+    "title_or_caption": "Wright_Mary_C_Simmons_1943_Phila_DeathCertificate.jpg",
+    "subject_names": "Mary C Simmons 1943 Phila DeathCertificate Wright",
+    "maiden_name": null,
+    "married_surname": "Wright",
+    "location": null,
+    "approximate_year": "1930",
+    "local_image_path": "assets/archive_media/documents/Wright_Mary_C_Simmons_1943_Phila_DeathCertificate.jpg",
+    "source_url": "",
+    "dataset_source": "mitsawokett",
+    "media_type": "documents",
+    "transcript": "VS-5H-250M\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENTOFHEALTH\nPrimary\nBUREAU OF VITAL STATISTICS\nDist. No\nCERTIFICATEOFDEATH\nRegistered No\nMPNOeo\n115\nLPLACEOFDEATH\n2.USUAL RESDENCE OF DECEASED\naCounty..A.a...\na State\n.CNO\n(b) County\n(b) City or borough or township\nc) Name of hospital or institution\nc City or town\n.L.1..2\nOnR\n0..2\n...\n(If outside city or town limits, write RURAL)\n(If not in hospital or institution write street number or location)\n(d Street No.\ny",
+    "document_type": "death_certificate",
+    "extracted_entities": null,
+    "transcription_confidence": 0.782037037037037,
+    "asset_type": "document",
+    "subtype": "historical_document",
+    "confidence_score": 1.0,
+    "contains_face": 0,
+    "face_context": "none",
+    "routing_target": "documents",
+    "dates_mentioned": null,
+    "flag_for_human_review": 0,
+    "primary_person_id": 2470,
+    "primary_person_name": "Mary C. Simmons Wright"
+   },
+   "reason": "Section 1 ruling for 2470: photo 3171 is a 1943 Philadelphia death certificate for a Mary C. Simmons Wright; it fits neither the 1792-1888 woman (d. 1888) nor the 1950-2000 woman. Detached from profile 2470 (person_photos row deleted; both catalog rows recorded in the register). A third woman, or a misfiled document, until identified.",
+   "catalog_primary_cleared": true
+  }
+ ]
+}

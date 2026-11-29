@@ -7199,6 +7199,18 @@
       "label": "Mary Priscilla Jackson-Jack Ridgeway",
       "group": "Ridgeway",
       "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9559,
+      "label": "Howdie Thompson Jr",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9560,
+      "label": "Helen Thompson",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -10555,6 +10567,22 @@
       "certainty": "confirmed"
     },
     {
+      "from": 9560,
+      "to": 9097,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9560,
+      "to": 8147,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
       "from": 8257,
       "to": 9097,
       "label": "child_of",
@@ -12837,6 +12865,14 @@
     {
       "from": 8913,
       "to": 8912,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9559,
+      "to": 8184,
       "label": "child_of",
       "type": "child_of",
       "evidence": "GEDCOM Family tree linkage",
