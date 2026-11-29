@@ -1,0 +1,174 @@
+[
+ {
+  "fact": {
+   "fact_id": 17147,
+   "person_id": 766,
+   "fact_type": "Birth",
+   "date_string": "1880",
+   "place_string": "Delaware",
+   "value_string": "Born 1880",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18141,
+    "fact_id": 17147,
+    "source_id": 1270,
+    "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Clinton Harmon, born 1880."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Isaac Clinton Harmon (1916-1992)."
+ },
+ {
+  "fact": {
+   "fact_id": 17148,
+   "person_id": 766,
+   "fact_type": "Census",
+   "date_string": "1880",
+   "place_string": "Delaware / Delmarva Peninsula",
+   "value_string": "Enumerated in 1880 US Federal Census",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18142,
+    "fact_id": 17148,
+    "source_id": 856,
+    "evidence_text": "1880 United States Federal Census Schedule; Population schedule enumeration record for Clinton Harmon in Delmarva."
+   },
+   {
+    "citation_id": 18143,
+    "fact_id": 17148,
+    "source_id": 862,
+    "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Clinton Harmon in Delmarva."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Isaac Clinton Harmon (1916-1992)."
+ },
+ {
+  "fact": {
+   "fact_id": 17149,
+   "person_id": 766,
+   "fact_type": "Social Security Application",
+   "date_string": "1880",
+   "place_string": "United States",
+   "value_string": "Social Security Account Application (Form SS-5) on file for Clinton Harmon",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18144,
+    "fact_id": 17149,
+    "source_id": 1281,
+    "evidence_text": "Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Clinton Harmon."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Isaac Clinton Harmon (1916-1992)."
+ },
+ {
+  "fact": {
+   "fact_id": 17150,
+   "person_id": 766,
+   "fact_type": "Marriage",
+   "date_string": null,
+   "place_string": "Delaware",
+   "value_string": "Marriage record documented for Clinton Harmon",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18145,
+    "fact_id": 17150,
+    "source_id": 1270,
+    "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Clinton Harmon."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Isaac Clinton Harmon (1916-1992)."
+ },
+ {
+  "fact": {
+   "fact_id": 17151,
+   "person_id": 767,
+   "fact_type": "Birth",
+   "date_string": "1880",
+   "place_string": "Delaware",
+   "value_string": "Born 1880",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18146,
+    "fact_id": 17151,
+    "source_id": 1270,
+    "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Patience Galloway, born 1880."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Patience Galloway."
+ },
+ {
+  "fact": {
+   "fact_id": 17152,
+   "person_id": 767,
+   "fact_type": "Census",
+   "date_string": "1880",
+   "place_string": "Delaware / Delmarva Peninsula",
+   "value_string": "Enumerated in 1880 US Federal Census",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18147,
+    "fact_id": 17152,
+    "source_id": 856,
+    "evidence_text": "1880 United States Federal Census Schedule; Population schedule enumeration record for Patience Galloway in Delmarva."
+   },
+   {
+    "citation_id": 18148,
+    "fact_id": 17152,
+    "source_id": 862,
+    "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Patience Galloway in Delmarva."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Patience Galloway."
+ },
+ {
+  "fact": {
+   "fact_id": 17153,
+   "person_id": 767,
+   "fact_type": "Social Security Application",
+   "date_string": "1880",
+   "place_string": "United States",
+   "value_string": "Social Security Account Application (Form SS-5) on file for Patience Galloway",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18149,
+    "fact_id": 17153,
+    "source_id": 1281,
+    "evidence_text": "Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Patience Galloway."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Patience Galloway."
+ },
+ {
+  "fact": {
+   "fact_id": 17154,
+   "person_id": 767,
+   "fact_type": "Marriage",
+   "date_string": null,
+   "place_string": "Delaware",
+   "value_string": "Marriage record documented for Patience Galloway",
+   "place_id": null
+  },
+  "citations": [
+   {
+    "citation_id": 18150,
+    "fact_id": 17154,
+    "source_id": 1270,
+    "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Patience Galloway."
+   }
+  ],
+  "reason": "Enrichment boilerplate attached by name match; its citations quote no life matching Patience Galloway."
+ }
+]
