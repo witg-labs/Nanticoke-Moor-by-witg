@@ -310,6 +310,14 @@
       "certainty": "confirmed",
       "rel_id": 8861,
       "rel_name": "Eunice Hester Miller"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): William Harman married Jane Harman in 1666.",
+      "certainty": "confirmed",
+      "rel_id": 12032,
+      "rel_name": "Jane Harmon (Wife of William)"
     }
   ],
   "photos": [

@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "15 Nov 1918 Milton, Sussex, Delaware, USA",
     "death_info": "25 Feb 1997 Beebe Medical Center, Lewes, Sussex, Delaware, USA",
-    "notes": "",
+    "notes": "[Episode 8 research 2026-11-28] Marriage date 8 Apr 1938 and burial at Harmony United Methodist Church Cemetery are from her funeral program (Harmony United Methodist Church, Millsboro; program text preserved in the Mitsawokett obituaries collection, contributed by Henrietta Carey Johnson). The program records that she worked for the Steins at Stuart-Kingston's in Rehoboth for about 15 years; was a dedicated member of Harmony United Methodist Church (Young Adults, Women's Society, United Methodist Women, Sunday School, Vacation Bible School, Methodist Youth Fellowship, committees, church dining hall, former conference delegate); was a member of the Nanticoke Indian Association; and that she and Harry reared four girls besides their daughter Sheila: Diana, Daliene (known as Chippy), Jodie and Jessie. Her Social Security file names her parents as John Clarke and Lula Carey; her Delaware birth record names John W. Clark and Lulu Carey. The former child link to John Clark (3591) was removed by this package: no record names him as her father, and a man who died in 1918 cannot be the father of her siblings born in the 1920s; whether profile 3591 is a different man or a duplicate of John Wesley Clark Jr (8193) remains open.",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "15 Nov 1918 Milton, Sussex, Delaware, USA",
     "birth_place": null,
@@ -153,9 +153,9 @@
       "fact_id": 24387,
       "person_id": 8192,
       "fact_type": "Marriage",
-      "date_string": null,
-      "place_string": "Delaware",
-      "value_string": "Marriage record documented for Ethel Gwendolyn Clark",
+      "date_string": "8 Apr 1938",
+      "place_string": "",
+      "value_string": "Married Harry Edward Davis on 8 Apr 1938 (date from her funeral program). No marriage record for them was found in the Delaware Marriage Records, 1913-1954, in the searches of 28 Nov 2026; a New Jersey Bride Index entry for 1938 exists and the place of marriage is unproven.",
       "citations": [
         {
           "citation_id": 30249,
@@ -165,6 +165,62 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
+        },
+        {
+          "citation_id": 37821,
+          "fact_id": 24387,
+          "source_id": 2714,
+          "evidence_text": "Church program: 'On April 8, 1938, she married Harry, who was her true companion for the next 58 years.'",
+          "source_title": "Funeral program of Ethel Gwendolyn Clark Davis, Harmony United Methodist Church, Millsboro, Delaware (1997); text preserved in the Mitsawokett obituaries collection, contributed by Henrietta Carey Johnson, 19 May 2001",
+          "source_url": "https://nativeamericansofdelawarestate.com/Obituaries/obit-davis.htm",
+          "source_dataset": "mitsawokett_obits"
+        },
+        {
+          "citation_id": 37822,
+          "fact_id": 24387,
+          "source_id": 2720,
+          "evidence_text": "Bride index entry, 1938, New Jersey: Harry Davis and Ethel Clark; index only, no date, ages, parents, officiant or witnesses shown.",
+          "source_title": "New Jersey, Bride Index, 1930-1938: entry for Ethel Clark, bride, and Harry Davis, 1938 (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:QP4Z-5Q6J",
+          "source_dataset": "familysearch"
+        }
+      ]
+    },
+    {
+      "fact_id": 28335,
+      "person_id": 8192,
+      "fact_type": "Burial",
+      "date_string": "1997",
+      "place_string": "Harmony United Methodist Church Cemetery, Millsboro, Sussex, Delaware, USA",
+      "value_string": "Interred at Harmony United Methodist Church Cemetery, Millsboro, following her funeral at Harmony United Methodist Church (funeral program).",
+      "citations": [
+        {
+          "citation_id": 37829,
+          "fact_id": 28335,
+          "source_id": 2714,
+          "evidence_text": "Church program: 'Interment Harmony United Methodist Church Cemetery Millsboro, DE Route 24 Millsboro, DE 19966.'",
+          "source_title": "Funeral program of Ethel Gwendolyn Clark Davis, Harmony United Methodist Church, Millsboro, Delaware (1997); text preserved in the Mitsawokett obituaries collection, contributed by Henrietta Carey Johnson, 19 May 2001",
+          "source_url": "https://nativeamericansofdelawarestate.com/Obituaries/obit-davis.htm",
+          "source_dataset": "mitsawokett_obits"
+        }
+      ]
+    },
+    {
+      "fact_id": 28336,
+      "person_id": 8192,
+      "fact_type": "Census",
+      "date_string": "21 Apr 1950",
+      "place_string": "Sussex County, Delaware, USA",
+      "value_string": "1950 Census (ED 3-59, household 304): Harry E Davis, head, 33, manager of a store, 65 hours a week, own business; Ethel G Davis, wife, 30; Sheila K Davis, daughter, 11.",
+      "citations": [
+        {
+          "citation_id": 37830,
+          "fact_id": 28336,
+          "source_id": 2719,
+          "evidence_text": "1950 Census household of Harry E. Davis, ED 3-59, Sussex County, Delaware, enumerated 21 Apr 1950: wife Ethel G Davis, daughter Sheila K Davis.",
+          "source_title": "1950 United States Census, Sussex County, Delaware, ED 3-59, household 304: Harry E. Davis, wife Ethel G. Davis, daughter Sheila K. Davis (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:6XLW-JNL5",
+          "source_dataset": "Delaware Federal Census"
         }
       ]
     }
@@ -201,14 +257,6 @@
       "certainty": "census_confirmed",
       "rel_id": 8194,
       "rel_name": "Lulu Rae Clark"
-    },
-    {
-      "relationship_type": "child_of",
-      "role": "parent",
-      "evidence_text": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
-      "certainty": "census_confirmed",
-      "rel_id": 3591,
-      "rel_name": "John Clark"
     }
   ],
   "photos": [
@@ -219,7 +267,7 @@
       "title_or_caption": "Davis_Ethel_Gwendolyn.jpg",
       "subject_names": "Ethel Gwendolyn Davis",
       "married_surname": "Davis",
-      "approximate_year": "1916",
+      "approximate_year": "unknown",
       "local_image_path": "assets/archive_media/people/Davis_Ethel_Gwendolyn.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",

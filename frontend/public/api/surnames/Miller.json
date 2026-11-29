@@ -1,6 +1,6 @@
 {
   "surname": "Miller",
-  "individual_count": 48,
+  "individual_count": 54,
   "photo_count": 63,
   "category_counts": {
     "documents": 13,
@@ -736,8 +736,8 @@
       "approximate_year": "1850",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 1693,
-      "person_name": "Phoebe Carney"
+      "person_id": 12028,
+      "person_name": "Phoebe A. Carney Miller"
     },
     {
       "photo_id": 1531,
@@ -937,8 +937,32 @@
       "married_last_name": "Miller",
       "birth_info": "15 Apr 1879",
       "death_info": "27 Feb 1902 (aged 22)",
-      "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/53946747/debrix-miller",
+      "notes": "| Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/53946747/debrix-miller\n[Carney-Miller package 2026-11-28] The Debrix Miller who died before 1845, husband of Sarah Concilor and father of Enoch Miller, was split to his own profile by the Carney-Miller package of 2026-11-28; the two Orphans Court and Probate mentions of Sarah as his widow moved with him. This profile keeps the Debrix Miller of 1879 to 1902.",
       "photo_count": 3
+    },
+    {
+      "person_id": 12026,
+      "name": "Debrix Miller (died before 1845)",
+      "first_name": "Debrix",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Miller",
+      "birth_info": "",
+      "death_info": "bef 1845",
+      "notes": "[Created by Carney-Miller package 2026-11-28, split from profile 175.] Debrix Miller of Duck Creek Hundred, Kent County, Delaware, died intestate before 1845 leaving widow Sarah (Sarah Concilor, profile 174) and six children: Rachel, Josiah, Elijah, Enoch, Robert, and Maria (deceased, wife of Benjamin Hughes). Established by the 1846 heirs deed and the Concilor probate text. Profile 175 is a later Debrix Miller (1879-1902), a different man.",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12029,
+      "name": "Delorix Miller",
+      "first_name": "Delorix",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Miller",
+      "birth_info": "abt 1843",
+      "death_info": "",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Delorix Miller, age 7 in his parents' 1850 Duck Creek household. A Debrix Miller of Bloomer Township, Michigan, served in the 4th Michigan Infantry in the Civil War and filed a pension from Michigan in 1871; that the soldier is this Delorix is consistent (name, age, township) but is NOT proven, and is not asserted here.",
+      "photo_count": 0
     },
     {
       "person_id": 4790,
@@ -995,10 +1019,22 @@
       "middle_name": "Miller",
       "maiden_name": "",
       "married_last_name": "Parrish",
-      "birth_info": null,
+      "birth_info": "abt 1849",
       "death_info": null,
-      "notes": "Ingested from MillerEnoch&PhoebeCarney.htm | FindAGrave: no match",
+      "notes": "Ingested from MillerEnoch&PhoebeCarney.htm | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Rebuilt by the Carney-Miller package of 2026-11-28: linked as the daughter of Enoch D. Miller and Phoebe A. Carney Miller on the 1850 Duck Creek census household (Elizabeth, age 1), and her four enrichment boilerplate facts (Birth 1880, Census, Social Security Application, Marriage) were detached to the unassigned evidence register because their citations quote no life matching hers.",
       "photo_count": 1
+    },
+    {
+      "person_id": 12031,
+      "name": "Ella Frances Miller",
+      "first_name": "Ella",
+      "middle_name": "Frances",
+      "maiden_name": "Miller",
+      "married_last_name": "Meacham",
+      "birth_info": "6 May 1867",
+      "death_info": "25 Feb 1917",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Ella Frances Miller, in her parents' 1880 Bloomer Township household as Ella F., 15. She married a Meacham and died as Ella Meacham in Ionia County, Michigan, in 1917. Her death record names her father only as Miller and no mother; her place in this family rests on the 1880 household. Her Find a Grave birth date (6 May 1867) conflicts with the age 15 read in 1880 (born about 1865); both are kept visible.",
+      "photo_count": 0
     },
     {
       "person_id": 4334,
@@ -1013,6 +1049,18 @@
       "photo_count": 0
     },
     {
+      "person_id": 12027,
+      "name": "Enoch D. Miller",
+      "first_name": "Enoch",
+      "middle_name": "D.",
+      "maiden_name": "",
+      "married_last_name": "Miller",
+      "birth_info": "abt 1821",
+      "death_info": "14 Oct 1893",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Enoch D. Miller, son of Debrix Miller of Duck Creek Hundred (1846 heirs deed, where he appears with Phebe his wife). Born Delaware about 1821; in Duck Creek Hundred in 1850 with wife Phebe and children Delorix, Thomas, and Elizabeth; later of Bloomer Township, Montcalm County, Michigan; died 14 Oct 1893. The Enoch Miller of profile 2208 (1924-1954) is a different, later man.",
+      "photo_count": 1
+    },
+    {
       "person_id": 2208,
       "name": "Enoch Miller",
       "first_name": "Enoch",
@@ -1021,8 +1069,8 @@
       "married_last_name": "Miller",
       "birth_info": "4 Aug 1924",
       "death_info": "30 Mar 1954 (aged 29)",
-      "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/161050789/enoch-miller",
-      "photo_count": 1
+      "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/161050789/enoch-miller\n[Carney-Miller package 2026-11-28] The probate account text quoted on this profile's Name, Birth, and Death facts, and the Concilor document mention (fact 12958), describe the earlier Enoch Miller (about 1821 to 1893), husband of Phoebe Carney, who now has his own profile from the Carney-Miller package of 2026-11-28. This profile's own dates (born 4 Aug 1924, died 30 Mar 1954) stand as recorded.",
+      "photo_count": 0
     },
     {
       "person_id": 2742,
@@ -1241,6 +1289,18 @@
       "photo_count": 1
     },
     {
+      "person_id": 12028,
+      "name": "Phoebe A. Carney Miller",
+      "first_name": "Phoebe",
+      "middle_name": "A.",
+      "maiden_name": "Carney",
+      "married_last_name": "Miller",
+      "birth_info": "14 May 1823",
+      "death_info": "14 Mar 1911",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Phoebe A. Carney, called Libby, daughter of Thomas Carney of Little Creek Hundred (named as his daughter Phebe in his 1856 will; her 1911 Michigan death record names her father Thomas Carrey; her 1896 marriage index names father Thomas Kerney and mother Sarah Hughs). Wife of Enoch D. Miller; after his death she married John H. Richardson (16 Jun 1896) and died as Pheobe Richardson at Edmore, Michigan, 14 Mar 1911. Her mother's maiden name Hughes rests on that 1896 index entry, whose stated birth year (1834) conflicts with 1823; it is recorded here as supported but conflicted. The Phoebe Carney of profile 1693 (1850-1892) is a different woman.",
+      "photo_count": 1
+    },
+    {
       "person_id": 2661,
       "name": "Priscilla Durham Coward Miller",
       "first_name": "Priscilla",
@@ -1394,6 +1454,18 @@
       "birth_info": "unknown",
       "death_info": "28 Feb 1920",
       "notes": "Mentioned in obituary | Verified via FindAGrave: https://www.findagrave.com/memorial/20954794/r-stacey",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12030,
+      "name": "Thomas Miller",
+      "first_name": "Thomas",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Miller",
+      "birth_info": "abt 1845",
+      "death_info": "",
+      "notes": "[Created by Carney-Miller package 2026-11-28.] Thomas Miller, age 5 in his parents' 1850 Duck Creek household. No later record has been tied to him yet.",
       "photo_count": 0
     },
     {
