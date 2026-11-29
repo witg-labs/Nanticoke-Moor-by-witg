@@ -1,0 +1,182 @@
+{
+  "person": {
+    "person_id": 12043,
+    "name": "Hannah Durham (wife of Elijah Concilor)",
+    "first_name": "Hannah",
+    "middle_name": "",
+    "maiden_name": "Durham",
+    "married_last_name": "Concilor",
+    "evidence_level": 1,
+    "source_page": "concl-e1.htm",
+    "birth_info": "unknown",
+    "death_info": "unknown",
+    "notes": "[Created by split package 2026-11-29 from profile 337.] Hannah Durham, daughter of John Durham, who married Elijah Concilor sometime before 1788. Split off profile 337 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): profile 337 layered this woman with a Hannah Durham who died 6 Sep 1941 (burial and 1880/1940 census trail), who keeps profile 337. This profile takes the facts whose citations quote her own life: the durhm-j1.htm Name and Birth facts (538, 539) and the Document Mentions from concl-e1.htm, concl-j1.htm, concl-w1.htm, hewes-e1.htm and sisco.htm (12953, 13002, 13011, 13700, 15063), which name her as John Durham's daughter, Elijah Concilor's wife, and Jeremiah Concilor's mother, plus the spouse link to Elijah Concilor, re-pointed from 337. No birth or death date is documented for her on any citation; she was married by 1788. A third Hannah Durham (Jeremiah Concilor's daughter, who married Perry Cork) is documented in the Joel Petition material formerly on 337; her facts and the Perry Cork link were detached to this package's unassigned-evidence register, not attached here.",
+    "dataset_source": "lynncjackson",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 538,
+      "person_id": 12043,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Hannah Durham",
+      "citations": [
+        {
+          "citation_id": 538,
+          "fact_id": 538,
+          "source_id": 53,
+          "evidence_text": "...) Sarah Durham married John Sisco Letitia Durham married Thomas Lacount Elizabeth Durham married to Thomas Concilor Hannah Durham married to Elijah Concilor By 13 May, 1788 when Letters of Administration were granted, John Durham was dead. He had...",
+          "source_title": "Record: durhm-j1.htm",
+          "source_url": "durhm-j1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 539,
+      "person_id": 12043,
+      "fact_type": "Birth",
+      "date_string": "unknown",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 539,
+          "fact_id": 539,
+          "source_id": 53,
+          "evidence_text": "...) Sarah Durham married John Sisco Letitia Durham married Thomas Lacount Elizabeth Durham married to Thomas Concilor Hannah Durham married to Elijah Concilor By 13 May, 1788 when Letters of Administration were granted, John Durham was dead. He had...",
+          "source_title": "Record: durhm-j1.htm",
+          "source_url": "durhm-j1.htm",
+          "source_dataset": "lynncjackson"
+        },
+        {
+          "citation_id": 17085,
+          "fact_id": 539,
+          "source_id": 1270,
+          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Hannah Durham, born unknown.",
+          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
+          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
+          "source_dataset": "delaware_vital_records"
+        }
+      ]
+    },
+    {
+      "fact_id": 12953,
+      "person_id": 12043,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Concilor",
+      "citations": [
+        {
+          "citation_id": 11755,
+          "fact_id": 12953,
+          "source_id": 29,
+          "evidence_text": "...have a rough idea of the location of Elijah's lands. We also know that Elijah was married to John Durham's daughter, Hannah Durham sometime before 1788 because he is mentioned in the papers filed on John's estate in 1788 . On April 9, 1788 John...",
+          "source_title": "Record: concl-e1.htm",
+          "source_url": "concl-e1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 13002,
+      "person_id": 12043,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Jeremiah Concilor",
+      "citations": [
+        {
+          "citation_id": 11804,
+          "fact_id": 13002,
+          "source_id": 31,
+          "evidence_text": "...Document \u2022 concl-j1.htm Jeremiah Concilor was born in Kent County DE. He was the son of Elijah Concilor and his wife, Hannah Durham, daughter of John Durham . Jeremiah first appeared in the 1798 Little Creek Hundred taxables as a minor although he...",
+          "source_title": "Record: concl-j1.htm",
+          "source_url": "concl-j1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 13011,
+      "person_id": 12043,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Concilor",
+      "citations": [
+        {
+          "citation_id": 11813,
+          "fact_id": 13011,
+          "source_id": 32,
+          "evidence_text": "...William and Mary Concilor: Elijah Concilor appeared in the Duck Creek Hundred taxables for 1783 and 1788 . He married Hannah Durham, daughter of John Durham . John Concilor appeared in the Murderkill Hundred taxables for 1782 and 1790 . Thomas...",
+          "source_title": "Record: concl-w1.htm",
+          "source_url": "concl-w1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 13700,
+      "person_id": 12043,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Hewes",
+      "citations": [
+        {
+          "citation_id": 12502,
+          "fact_id": 13700,
+          "source_id": 642,
+          "evidence_text": "...) Sarah Durham married John Sisco Letitia Durham married Thomas Lacount Elizabeth Durham married to Thomas Concilor Hannah Durham married to Elijah Concilor In 1754 John Durham purchased land in Little Creek Hundred, his wife is named in the...",
+          "source_title": "Record: hewes-e1.htm",
+          "source_url": "hewes-e1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 15063,
+      "person_id": 12043,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Sisco",
+      "citations": [
+        {
+          "citation_id": 13865,
+          "fact_id": 15063,
+          "source_id": 110,
+          "evidence_text": "...estate of Jeremiah Concilor in 1811 . It is possible they were brothers. Jeremiah was the son of Elijah Concilor and Hannah Durham. Hannah was yet another sibling of Sarah Durham Sisco but their relationship to Benjamin and William is not yet known....",
+          "source_title": "Record: sisco.htm",
+          "source_url": "sisco.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Hannah Durham married to Elijah Concilor",
+      "certainty": "confirmed",
+      "rel_id": 183,
+      "rel_name": "Elijah Concilor"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12043,
+    "name": "Hannah Durham (wife of Elijah Concilor)",
+    "children": []
+  }
+}

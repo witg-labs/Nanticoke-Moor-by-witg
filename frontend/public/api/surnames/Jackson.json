@@ -1,6 +1,6 @@
 {
   "surname": "Jackson",
-  "individual_count": 119,
+  "individual_count": 120,
   "photo_count": 101,
   "category_counts": {
     "documents": 5,
@@ -2568,10 +2568,22 @@
       "middle_name": "B.",
       "maiden_name": "",
       "married_last_name": "Jackson",
+      "birth_info": "15 Feb 1842",
+      "death_info": "29 Dec 1915",
+      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3).",
+      "photo_count": 1
+    },
+    {
+      "person_id": 12044,
+      "name": "Robert B. Jackson (1883-1886)",
+      "first_name": "Robert",
+      "middle_name": "B.",
+      "maiden_name": "",
+      "married_last_name": "Jackson",
       "birth_info": "Nov 1883",
       "death_info": "23 Aug 1886 (aged 2)",
-      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson",
-      "photo_count": 1
+      "notes": "[Created by split package 2026-11-29 from profile 409.] An infant Robert B. Jackson, b. Nov 1883, d. 23 Aug 1886 (aged 2). Split off profile 409 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): his Birth, Death and Burial facts (659, 660, 16662) sat on the profile of the adult Robert B. Jackson (b. 15 Feb 1842, m. Lydia Ann Wright), whose census ages, spouse and child links the profile also carries. A child who died aged 2 in 1886 cannot hold those relationships. Flagged unproven: his facts rest on vital-records boilerplate and on jacksnja.htm citations that quote his father's family text, not him; no citation on this profile quotes his own life beyond the dates themselves.",
+      "photo_count": 0
     },
     {
       "person_id": 9564,

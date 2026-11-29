@@ -1,0 +1,106 @@
+{
+  "person": {
+    "person_id": 12045,
+    "name": "Patience Wright (died 1897)",
+    "first_name": "Patience",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Wright",
+    "evidence_level": 1,
+    "source_page": "HarmonIsaacW&SarahSockum.htm",
+    "birth_info": "unknown",
+    "death_info": "30 Sep 1897",
+    "notes": "[Created by split package 2026-11-29 from profile 6307.] Patience Wright, d. 30 Sep 1897, from the Harmon page (HarmonIsaacW&SarahSockum.htm). Split off profile 6307 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28, TENTATIVE line): profile 6307 carried two death dates 39 years apart, hers and the 4 Dec 1858 death of the Johnson-page Patience Wright (b. 1793), who keeps profile 6307. This profile takes the Harmon-page Name, Birth and Death facts (5217, 5218, 5219). Flagged unproven: no citation on those facts quotes evidence for her; the vital-records citations on her Birth and Death facts state the other woman's dates and are marked SUPERSEDED by this package. TENTATIVE ruling: if the Harmon page's Patience proves on inspection to be a mention of the 1858 woman with an erroneous date, this profile's fact set is the set the ruling's fallback sends to the register instead.",
+    "dataset_source": "mitsawokett_delaware",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": "30 Sep 1897",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 5217,
+      "person_id": 12045,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Patience Wright.",
+      "citations": [
+        {
+          "citation_id": 5211,
+          "fact_id": 5217,
+          "source_id": 360,
+          "evidence_text": null,
+          "source_title": "Record: HarmonIsaacW&SarahSockum.htm",
+          "source_url": "HarmonIsaacW&SarahSockum.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 5218,
+      "person_id": 12045,
+      "fact_type": "Birth",
+      "date_string": "unknown",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 5212,
+          "fact_id": 5218,
+          "source_id": 360,
+          "evidence_text": null,
+          "source_title": "Record: HarmonIsaacW&SarahSockum.htm",
+          "source_url": "HarmonIsaacW&SarahSockum.htm",
+          "source_dataset": "mitsawokett_delaware"
+        },
+        {
+          "citation_id": 26765,
+          "fact_id": 5218,
+          "source_id": 1271,
+          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Patience Wright, born 1793. [Marked SUPERSEDED by bulk-batch2 package 2026-11-29: the vital-records text states 'born 1793', the birth year of the Patience Wright (d. 1858) who kept profile 6307. This profile's birth is unknown.]",
+          "source_title": "Colonial Delmarva Church and Civil Vital Register (Pre-1860)",
+          "source_url": "https://archives.delaware.gov/historical-records/",
+          "source_dataset": "colonial_vital_records"
+        }
+      ]
+    },
+    {
+      "fact_id": 5219,
+      "person_id": 12045,
+      "fact_type": "Death",
+      "date_string": "30 Sep 1897",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 5213,
+          "fact_id": 5219,
+          "source_id": 360,
+          "evidence_text": null,
+          "source_title": "Record: HarmonIsaacW&SarahSockum.htm",
+          "source_url": "HarmonIsaacW&SarahSockum.htm",
+          "source_dataset": "mitsawokett_delaware"
+        },
+        {
+          "citation_id": 26766,
+          "fact_id": 5219,
+          "source_id": 1270,
+          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Patience Wright, deceased 4 Dec 1858 (aged 64\u201365). [Marked SUPERSEDED by bulk-batch2 package 2026-11-29: the vital-records text states a death on 4 Dec 1858, which belongs to the Patience Wright who kept profile 6307; it does not evidence this profile's death on 30 Sep 1897.]",
+          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
+          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
+          "source_dataset": "delaware_vital_records"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12045,
+    "name": "Patience Wright (died 1897)",
+    "children": []
+  }
+}
