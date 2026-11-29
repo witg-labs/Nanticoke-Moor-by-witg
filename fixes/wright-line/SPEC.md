@@ -66,6 +66,12 @@ and **Emily C. Johnson (6 Nov 1845 – 12 May 1921)** of Millsboro.
    zero relationships), NOT David W. Wright: **fenced out,
    untouched**, and the apply carries a hard gate that 493 still
    has zero relationships after the run. David is CREATED.
+   **Name qualifier (added 2026-11-29 after the first live run
+   aborted on the collision):** because persons.name is UNIQUE and
+   497 already holds the plain name, the created profile is named
+   **"David W. Wright (1846-1913)"**, per the archive's qualifier
+   precedent. The harness mock now seeds 497 with the plain name so
+   the collision gate is exercised.
 2. **Emily = 7941** "Emily C. Johnson Wright" (source_page
    WrightDavid.htm; her 1870 census fact, age 24, fits b. ~1846).
    Her facts are NOT touched. Her conflicts (stored death

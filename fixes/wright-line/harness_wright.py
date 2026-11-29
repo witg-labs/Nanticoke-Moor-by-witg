@@ -63,6 +63,7 @@ def build_mock(db):
     # real name is unknown (that is the Horace follow-up question);
     # the package never gates on it, so a seed label stands in.
     targets = {493: "David Wright Emily Johnson",
+               497: "David W. Wright",
                766: "Isaac Clinton Harmon",
                790: "Ephraim Lincoln Harmon",
                7941: "Emily C. Johnson Wright",
@@ -223,7 +224,7 @@ def main():
 
     hit = cur.execute("SELECT person_id, birth_info, death_info,"
                       " dataset_source, evidence_level, notes FROM"
-                      " persons WHERE name='David W. Wright'").fetchone()
+                      " persons WHERE name='David W. Wright (1846-1913)'").fetchone()
     check(bool(hit), "David W. Wright created")
     david = hit[0] if hit else -1
     check(hit and hit[1] == "25 May 1846" and hit[2] == "30 Oct 1913",

@@ -88,7 +88,7 @@ def main():
     # the package marker in its created notes, the package has run.
     done = cur.execute(
         "SELECT COUNT(*) FROM persons WHERE name=? AND notes LIKE ?",
-        ("David W. Wright", "%Wright line package%")).fetchone()[0]
+        ("David W. Wright (1846-1913)", "%Wright line package%")).fetchone()[0]
     if done:
         print("ALREADY APPLIED (marker present); nothing to do.")
         return
