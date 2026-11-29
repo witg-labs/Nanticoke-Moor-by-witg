@@ -1,6 +1,6 @@
 {
   "surname": "Wright",
-  "individual_count": 114,
+  "individual_count": 115,
   "photo_count": 89,
   "category_counts": {
     "documents": 9,
@@ -60,7 +60,7 @@
       "approximate_year": "1930",
       "document_type": "death_certificate",
       "transcription": "VS-5H-250M\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENTOFHEALTH\nPrimary\nBUREAU OF VITAL STATISTICS\nDist. No\nCERTIFICATEOFDEATH\nRegistered No\nMPNOeo\n115\nLPLACEOFDEATH\n2.USUAL RESDENCE OF DECEASED\naCounty..A.a...\na State\n.CNO\n(b) County\n(b) City or borough or township\nc) Name of hospital or institution\nc City or town\n.L.1..2\nOnR\n0..2\n...\n(If outside city or town limits, write RURAL)\n(If not in hospital or institution write street number or location)\n(d Street No.\ny",
-      "person_id": 2470,
+      "person_id": null,
       "person_name": "Mary C. Simmons Wright"
     },
     {
@@ -2139,8 +2139,20 @@
       "married_last_name": "Wright",
       "birth_info": "1792",
       "death_info": "1888 (aged 95\u201396)",
-      "notes": "Ingested from preserved Apprentice%20Indentures%20-%20Warren%20Wright%20family%201843.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/20477075/mary-wright | Ingested from Carter_Lynn_Family.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/20477075/mary-wright",
-      "photo_count": 3
+      "notes": "Ingested from preserved Apprentice%20Indentures%20-%20Warren%20Wright%20family%201843.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/20477075/mary-wright | Ingested from Carter_Lynn_Family.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/20477075/mary-wright\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the Mary Wright of the Wright Brothers Ontario page (b. 12 Feb 1950, d. 21 Apr 2000) was split off to her own profile, 'Mary Wright', taking facts 7343, 7344, 7345. This profile keeps Mary C. Simmons Wright (b. 1792, d. 1888), her marriage and burial facts, and the child_of links to William M Wright (8603) and Winnie Ann Wright (8941), which rest on GEDCOM linkage alone and cannot be assigned between the two women from the evidence on either profile. Photo 3171, a 1943 Philadelphia death certificate that fits neither woman, was detached to the package's unassigned-evidence register. Her Name/Birth/Death facts remain triplicated across two source pages; that deduplication is a separate matter from this split.]",
+      "photo_count": 2
+    },
+    {
+      "person_id": 12038,
+      "name": "Mary Wright",
+      "first_name": "Mary",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Wright",
+      "birth_info": "12 Feb 1950",
+      "death_info": "21 Apr 2000 (aged 50)",
+      "notes": "[Created by split package 2026-11-29 from profile 2470.] Mary Wright, b. 12 Feb 1950, d. 21 Apr 2000 (aged 50). Split off profile 2470 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28). Her Name, Birth and Death facts (7343, 7344, 7345) come from the Wright Brothers Ontario page (source 610) with no quoted evidence on any citation; nothing ties her to Mary C. Simmons Wright (1792-1888) beyond the shared name. The 'Simmons' maiden name and the middle initial belong to the earlier woman's identity and are not carried here. Flagged unproven.",
+      "photo_count": 0
     },
     {
       "person_id": 9960,

@@ -1,6 +1,6 @@
 {
   "surname": "Seeney",
-  "individual_count": 32,
+  "individual_count": 33,
   "photo_count": 21,
   "category_counts": {
     "documents": 2,
@@ -396,14 +396,26 @@
     {
       "person_id": 7356,
       "name": "Frederick Seeney",
-      "first_name": "Front:",
-      "middle_name": "Frederick",
+      "first_name": "Frederick",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Seeney",
+      "birth_info": "unknown",
+      "death_info": "unknown",
+      "notes": "Ingested from ReedThomas&MaryMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/17845315/brian-lee | Verified via FindAGrave: https://www.findagrave.com/memorial/270319060/frederick-seeney\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the Frederick Seeney born 2 Mar 1972, died 9 May 2006 was split off to his own profile, 'Frederick Seeney (1972-2006)', taking facts 6763, 6764, 6765, 23656, 23657, 23658. This profile keeps Frederick H. Seeney, husband of Hester Dean (spouse row 28852), the Document Mentions describing the Forest Grove founder, and photo 2260. His own birth and death dates are not documented on this profile and the person row now reads 'unknown' for both: the duplicated 1880 birth / 1889 death fact pairs (960, 961, 6812, 6813) describe a child who died aged 8-9 and cannot be the husband, and were detached to the package's unassigned-evidence register. The 'spouse' rows 30994/30995 to Harold Seeney (7357) were reviewed under the same ruling as a likely relationship-type error (the evidence text is a family-group-record enumeration, not a marriage) and are left in place, flagged here, pending a separate ruling.]",
+      "photo_count": 1
+    },
+    {
+      "person_id": 12040,
+      "name": "Frederick Seeney (1972-2006)",
+      "first_name": "Frederick",
+      "middle_name": "",
       "maiden_name": "",
       "married_last_name": "Seeney",
       "birth_info": "2 Mar 1972",
       "death_info": "9 May 2006 (aged 34)",
-      "notes": "Ingested from ReedThomas&MaryMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/17845315/brian-lee | Verified via FindAGrave: https://www.findagrave.com/memorial/270319060/frederick-seeney",
-      "photo_count": 1
+      "notes": "[Created by split package 2026-11-29 from profile 7356.] Frederick Seeney, b. 2 Mar 1972, d. 9 May 2006 (aged 34). Split off profile 7356 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28). His Name, Birth and Death facts (6763, 6764, 6765) come from the ReedThomas&MaryMosley page (source 563) with no quoted evidence; his burial fact cites Find a Grave #17845315, whose memorial slug reads 'brian-lee' and needs verification before it is relied on (profile 7356's notes also reference memorial #270319060, slug 'frederick-seeney'). He is not Frederick H. Seeney, husband of Hester Dean. Flagged unproven.",
+      "photo_count": 0
     },
     {
       "person_id": 7357,

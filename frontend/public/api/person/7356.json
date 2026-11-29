@@ -2,19 +2,19 @@
   "person": {
     "person_id": 7356,
     "name": "Frederick Seeney",
-    "first_name": "Front:",
-    "middle_name": "Frederick",
+    "first_name": "Frederick",
+    "middle_name": "",
     "maiden_name": "",
     "married_last_name": "Seeney",
     "evidence_level": 3,
     "source_page": "ReedThomas&MaryMosley.htm",
-    "birth_info": "2 Mar 1972",
-    "death_info": "9 May 2006 (aged 34)",
-    "notes": "Ingested from ReedThomas&MaryMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/17845315/brian-lee | Verified via FindAGrave: https://www.findagrave.com/memorial/270319060/frederick-seeney",
+    "birth_info": "unknown",
+    "death_info": "unknown",
+    "notes": "Ingested from ReedThomas&MaryMosley.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/17845315/brian-lee | Verified via FindAGrave: https://www.findagrave.com/memorial/270319060/frederick-seeney\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the Frederick Seeney born 2 Mar 1972, died 9 May 2006 was split off to his own profile, 'Frederick Seeney (1972-2006)', taking facts 6763, 6764, 6765, 23656, 23657, 23658. This profile keeps Frederick H. Seeney, husband of Hester Dean (spouse row 28852), the Document Mentions describing the Forest Grove founder, and photo 2260. His own birth and death dates are not documented on this profile and the person row now reads 'unknown' for both: the duplicated 1880 birth / 1889 death fact pairs (960, 961, 6812, 6813) describe a child who died aged 8-9 and cannot be the husband, and were detached to the package's unassigned-evidence register. The 'spouse' rows 30994/30995 to Harold Seeney (7357) were reviewed under the same ruling as a likely relationship-type error (the evidence text is a family-group-record enumeration, not a marriage) and are left in place, flagged here, pending a separate ruling.]",
     "dataset_source": "mitsawokett_delaware",
-    "birth_date": "2 Mar 1972",
+    "birth_date": null,
     "birth_place": null,
-    "death_date": "9 May 2006 (aged 34)",
+    "death_date": null,
     "death_place": null
   },
   "facts": [
@@ -38,119 +38,6 @@
       ]
     },
     {
-      "fact_id": 960,
-      "person_id": 7356,
-      "fact_type": "Birth",
-      "date_string": "1880",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 960,
-          "fact_id": 960,
-          "source_id": 569,
-          "evidence_text": "...1914 ) Rebecca Cott Ridgeway ( 1843 - 1913 ) Araminta Sisco (11/ 1814 - 10/1/ 1902 ) Levin Sockum & Eunice Ridgeway : Frederick Seeney & Hester Dean Seeney Sarah Sockum Elwood Wright : married to Caroline Jackson Lydia Ann Wright : (2/2/ 1848 - 5/3/...",
-          "source_title": "Record: photo.htm",
-          "source_url": "photo.htm",
-          "source_dataset": "mitsawokett_delaware"
-        },
-        {
-          "citation_id": 28946,
-          "fact_id": 960,
-          "source_id": 1270,
-          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Frederick Seeney, born 2 Mar 1972.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 961,
-      "person_id": 7356,
-      "fact_type": "Death",
-      "date_string": "13 Jan 1889 (aged 8\u20139)",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 961,
-          "fact_id": 961,
-          "source_id": 569,
-          "evidence_text": "...1914 ) Rebecca Cott Ridgeway ( 1843 - 1913 ) Araminta Sisco (11/ 1814 - 10/1/ 1902 ) Levin Sockum & Eunice Ridgeway : Frederick Seeney & Hester Dean Seeney Sarah Sockum Elwood Wright : married to Caroline Jackson Lydia Ann Wright : (2/2/ 1848 - 5/3/...",
-          "source_title": "Record: photo.htm",
-          "source_url": "photo.htm",
-          "source_dataset": "mitsawokett_delaware"
-        },
-        {
-          "citation_id": 28947,
-          "fact_id": 961,
-          "source_id": 1270,
-          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Frederick Seeney, deceased 9 May 2006 (aged 34).",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 6763,
-      "person_id": 7356,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "Front: Frederick Seeney",
-      "citations": [
-        {
-          "citation_id": 6757,
-          "fact_id": 6763,
-          "source_id": 563,
-          "evidence_text": null,
-          "source_title": "Record: ReedThomas&MaryMosley.htm",
-          "source_url": "ReedThomas&MaryMosley.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 6764,
-      "person_id": 7356,
-      "fact_type": "Birth",
-      "date_string": "2 Mar 1972",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 6758,
-          "fact_id": 6764,
-          "source_id": 563,
-          "evidence_text": null,
-          "source_title": "Record: ReedThomas&MaryMosley.htm",
-          "source_url": "ReedThomas&MaryMosley.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 6765,
-      "person_id": 7356,
-      "fact_type": "Death",
-      "date_string": "9 May 2006 (aged 34)",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 6759,
-          "fact_id": 6765,
-          "source_id": 563,
-          "evidence_text": null,
-          "source_title": "Record: ReedThomas&MaryMosley.htm",
-          "source_url": "ReedThomas&MaryMosley.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
       "fact_id": 6811,
       "person_id": 7356,
       "fact_type": "Name",
@@ -161,44 +48,6 @@
         {
           "citation_id": 6805,
           "fact_id": 6811,
-          "source_id": 566,
-          "evidence_text": null,
-          "source_title": "Record: SeeneyFrederick&HesterFamily.htm",
-          "source_url": "SeeneyFrederick&HesterFamily.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 6812,
-      "person_id": 7356,
-      "fact_type": "Birth",
-      "date_string": "1880",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 6806,
-          "fact_id": 6812,
-          "source_id": 566,
-          "evidence_text": null,
-          "source_title": "Record: SeeneyFrederick&HesterFamily.htm",
-          "source_url": "SeeneyFrederick&HesterFamily.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 6813,
-      "person_id": 7356,
-      "fact_type": "Death",
-      "date_string": "13 Jan 1889 (aged 8\u20139)",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 6807,
-          "fact_id": 6813,
           "source_id": 566,
           "evidence_text": null,
           "source_title": "Record: SeeneyFrederick&HesterFamily.htm",
@@ -261,63 +110,6 @@
           "source_title": "Record: morgan-c.htm",
           "source_url": "morgan-c.htm",
           "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 23656,
-      "person_id": 7356,
-      "fact_type": "Burial",
-      "date_string": "9 May 2006 (aged 34)",
-      "place_string": "Delmarva",
-      "value_string": "Interred in Delmarva cemetery (Find a Grave #17845315)",
-      "citations": [
-        {
-          "citation_id": 28948,
-          "fact_id": 23656,
-          "source_id": 2219,
-          "evidence_text": "Gravestone photographic survey and memorial record for Frederick Seeney (Find a Grave Memorial #17845315).",
-          "source_title": "Record: FindAGrave Memorial 17845315",
-          "source_url": "https://www.findagrave.com/memorial/17845315",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
-      "fact_id": 23657,
-      "person_id": 7356,
-      "fact_type": "Social Security Application",
-      "date_string": "1972",
-      "place_string": "United States",
-      "value_string": "Social Security Account Application (Form SS-5) on file for Frederick Seeney",
-      "citations": [
-        {
-          "citation_id": 28949,
-          "fact_id": 23657,
-          "source_id": 1281,
-          "evidence_text": "Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Frederick Seeney.",
-          "source_title": "Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT)",
-          "source_url": "https://www.archives.gov/research/genealogy/social-security",
-          "source_dataset": "social_security_administration"
-        }
-      ]
-    },
-    {
-      "fact_id": 23658,
-      "person_id": 7356,
-      "fact_type": "Marriage",
-      "date_string": null,
-      "place_string": "Delaware",
-      "value_string": "Marriage record documented for Frederick Seeney",
-      "citations": [
-        {
-          "citation_id": 28950,
-          "fact_id": 23658,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Frederick Seeney.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
         }
       ]
     }

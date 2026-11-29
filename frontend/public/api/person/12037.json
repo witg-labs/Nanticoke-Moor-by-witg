@@ -1,0 +1,88 @@
+{
+  "person": {
+    "person_id": 12037,
+    "name": "Donald Coker (1950-2021)",
+    "first_name": "Donald",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Coker",
+    "evidence_level": 1,
+    "source_page": "CheswoldSchool.htm",
+    "birth_info": "16 Apr 1950",
+    "death_info": "25 Mar 2021 (aged 70)",
+    "notes": "[Created by split package 2026-11-29 from profile 135.] Donald Coker, b. 16 Apr 1950, d. 25 Mar 2021 (aged 70). Split off profile 135 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): profile 135 layers two complete lifespans, and this man's Name, Birth and Death facts (3314, 3315, 3316) come from the Cheswold School page (source 222) with no quoted evidence on any citation. He is not the Donald Coker (1924-2015) who married Harriett Morgan. Flagged unproven: no citation on this profile quotes text naming him beyond the source page itself.",
+    "dataset_source": "mitsawokett_delaware",
+    "birth_date": "16 Apr 1950",
+    "birth_place": null,
+    "death_date": "25 Mar 2021 (aged 70)",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 3314,
+      "person_id": 12037,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "row: Donald Coker",
+      "citations": [
+        {
+          "citation_id": 3308,
+          "fact_id": 3314,
+          "source_id": 222,
+          "evidence_text": null,
+          "source_title": "Record: CheswoldSchool.htm",
+          "source_url": "CheswoldSchool.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 3315,
+      "person_id": 12037,
+      "fact_type": "Birth",
+      "date_string": "16 Apr 1950",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 3309,
+          "fact_id": 3315,
+          "source_id": 222,
+          "evidence_text": null,
+          "source_title": "Record: CheswoldSchool.htm",
+          "source_url": "CheswoldSchool.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 3316,
+      "person_id": 12037,
+      "fact_type": "Death",
+      "date_string": "25 Mar 2021 (aged 70)",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 3310,
+          "fact_id": 3316,
+          "source_id": 222,
+          "evidence_text": null,
+          "source_title": "Record: CheswoldSchool.htm",
+          "source_url": "CheswoldSchool.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12037,
+    "name": "Donald Coker (1950-2021)",
+    "children": []
+  }
+}
