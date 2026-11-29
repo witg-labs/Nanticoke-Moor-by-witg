@@ -516,14 +516,6 @@
     {
       "relationship_type": "spouse_of",
       "role": "spouse",
-      "evidence_text": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
-      "certainty": "confirmed",
-      "rel_id": 4906,
-      "rel_name": "Donald Marvin Durham"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
       "evidence_text": "Documented Marriage: Mary Elizabeth Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
       "certainty": "confirmed",
       "rel_id": 5007,

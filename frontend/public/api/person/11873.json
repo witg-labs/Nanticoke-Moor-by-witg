@@ -123,14 +123,6 @@
     {
       "relationship_type": "spouse_of",
       "role": "spouse",
-      "evidence_text": "Documented Marriage: Donald Coker married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
-      "certainty": "confirmed",
-      "rel_id": 135,
-      "rel_name": "Donald Coker"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
       "evidence_text": "Documented Marriage: Hopewell Umphrey Carter SR married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
       "certainty": "confirmed",
       "rel_id": 572,

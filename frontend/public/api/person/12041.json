@@ -1,0 +1,117 @@
+{
+  "person": {
+    "person_id": 12041,
+    "name": "Obediah Cott (1831-1848)",
+    "first_name": "Obediah",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Cott",
+    "evidence_level": 1,
+    "source_page": "bible-c1.htm",
+    "birth_info": "5 Jan 1831",
+    "death_info": "25 Jul 1848",
+    "notes": "[Created by split package 2026-11-29 from profile 14.] Obediah Cott, b. 5 Jan 1831, d. 25 Jul 1848, son of John Wesley Cott and Sallie Cott. Split off profile 14 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): the family Bible record names two same-name sons, and this boy's death (fact 15961) quotes the Bible directly, 'Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848'. His birth date rests on the Document Mention fact 13075 moved with him, whose citation (cott.htm, source 36) lists him among the children of John D. Cott and Sarah Ann Dean as 'Obediah Cott (b. Jan. 5, 1831 in DE - d. July 25, 1848 in DE)'. The child_of link to John Wesley Cott (12) moved with him. A later brother given a dead sibling's name (the 1845-1915 Obediah on profile 14) is the ordinary explanation for the two lives. Flagged unproven beyond the quoted Bible and family-page text.",
+    "dataset_source": "lynncjackson",
+    "birth_date": "5 Jan 1831",
+    "birth_place": null,
+    "death_date": "25 Jul 1848",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 11237,
+      "person_id": 12041,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Obediah Cott the",
+      "citations": [
+        {
+          "citation_id": 10830,
+          "fact_id": 11237,
+          "source_id": 1,
+          "evidence_text": "...in the year of our Lord eighteen hundred & fifty four Sallie A. Cott died June the 5th eighteen hundred & sixty seven Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848 Hevarin Cott the son of John & Sallie Cott died May the (20th or...",
+          "source_title": "Record: bible-c1.htm",
+          "source_url": "bible-c1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 13075,
+      "person_id": 12041,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: John D. Cott",
+      "citations": [
+        {
+          "citation_id": 11877,
+          "fact_id": 13075,
+          "source_id": 36,
+          "evidence_text": "...D. Cott and Sarah Ann Dean were : Catherine Cott (b. February 8, 1828 in DE) Martin Cott (b. September 13, 1830 in DE) Obediah Cott (b. Jan. 5, 1831 in DE - d. July 25, 1848 in DE) Levina (?) Cott (b. March 13, 1833 in DE) there is a marriage record...",
+          "source_title": "Record: cott.htm",
+          "source_url": "cott.htm",
+          "source_dataset": "lynncjackson"
+        },
+        {
+          "citation_id": 16281,
+          "fact_id": 13075,
+          "source_id": 1282,
+          "evidence_text": "Delmarva Afro-Indigenous Family Bible Records Collection; Primary family register entry for Obediah Cott.",
+          "source_title": "Harmony Methodist Episcopal Church Parish Register & Minutes (Millsboro, Sussex County)",
+          "source_url": "https://archives.delaware.gov/",
+          "source_dataset": "church_records"
+        }
+      ]
+    },
+    {
+      "fact_id": 15961,
+      "person_id": 12041,
+      "fact_type": "Death",
+      "date_string": "July 25,  1848",
+      "place_string": null,
+      "value_string": "Died July 25,  1848",
+      "citations": [
+        {
+          "citation_id": 14771,
+          "fact_id": 15961,
+          "source_id": null,
+          "evidence_text": "Documented in bible-c1.htm: A. Cott died June the 5th eighteen hundred & sixty seven \n Obediah Cott the son of John Cott & Sallie Cott died July 25, \n1848\n \n Hevarin Cott the son of John & Sallie Cott died May the (20th or 23r",
+          "source_title": null,
+          "source_url": null,
+          "source_dataset": null
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848",
+      "certainty": "confirmed",
+      "rel_id": 12,
+      "rel_name": "John Wesley Cott"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12041,
+    "name": "Obediah Cott (1831-1848)",
+    "children": [
+      {
+        "id": 12,
+        "name": "John Wesley Cott",
+        "children": []
+      },
+      {
+        "id": 12,
+        "name": "John Wesley Cott",
+        "children": []
+      }
+    ]
+  }
+}

@@ -25,12 +25,6 @@
       "source_page": "bible-c1.htm"
     },
     {
-      "id": 14,
-      "label": "Obediah Cott",
-      "group": "Cott",
-      "source_page": "bible-c1.htm"
-    },
-    {
       "id": 17,
       "label": "Martha A. Harmon",
       "group": "Harmon",
@@ -2883,12 +2877,6 @@
     {
       "id": 4902,
       "label": "Iona Phillena Ikey Durham",
-      "group": "Durham",
-      "source_page": "DurhamDonald.htm"
-    },
-    {
-      "id": 4906,
-      "label": "Donald Marvin Durham",
       "group": "Durham",
       "source_page": "DurhamDonald.htm"
     },
@@ -7199,6 +7187,18 @@
       "label": "Mary Priscilla Jackson-Jack Ridgeway",
       "group": "Ridgeway",
       "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9559,
+      "label": "Howdie Thompson Jr",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9560,
+      "label": "Helen Thompson",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -7216,14 +7216,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "John Wesley Cott and Sarah Cott were married January 28 A.D. 1862",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 14,
-      "to": 12,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848",
       "certainty": "confirmed"
     },
     {
@@ -10563,6 +10555,22 @@
       "certainty": "confirmed"
     },
     {
+      "from": 9560,
+      "to": 9097,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9560,
+      "to": 8147,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
       "from": 8257,
       "to": 9097,
       "label": "child_of",
@@ -12851,6 +12859,14 @@
       "certainty": "confirmed"
     },
     {
+      "from": 9559,
+      "to": 8184,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
       "from": 8915,
       "to": 8783,
       "label": "child_of",
@@ -14443,22 +14459,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 4906,
-      "to": 2372,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 2372,
-      "to": 4906,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
-      "certainty": "confirmed"
-    },
-    {
       "from": 4945,
       "to": 571,
       "label": "spouse",
@@ -15352,14 +15352,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "Documented Marriage: William Nelson Wright married Mary Elizabeth (married Mary Elizabeth Clark on October 28, 1896)",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 12,
-      "to": 14,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Bible Register: Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848",
       "certainty": "confirmed"
     },
     {

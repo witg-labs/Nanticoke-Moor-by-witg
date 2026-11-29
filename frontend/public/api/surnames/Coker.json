@@ -1,6 +1,6 @@
 {
   "surname": "Coker",
-  "individual_count": 67,
+  "individual_count": 68,
   "photo_count": 73,
   "category_counts": {
     "documents": 1,
@@ -1211,8 +1211,20 @@
       "married_last_name": "Coker",
       "birth_info": "24 May 1924",
       "death_info": "15 Jul 2015 (aged 91)",
-      "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/230929181/donald-coker",
+      "notes": "| Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/230929181/donald-coker\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the second Donald Coker on this profile (b. 16 Apr 1950, d. 25 Mar 2021, from the Cheswold School page, source 222, no quoted evidence) was split off to his own profile, 'Donald Coker (1950-2021)', taking facts 3314, 3315, 3316. This profile keeps the Donald Coker who married Harriett Morgan (b. 24 May 1924, d. 15 Jul 2015), both photos (480, 482), the burial (Find a Grave #230929181) and the SS-5 fact. The 1967 'Burt Schroeder' marriage fact 11700 and spouse rows 28888/28889 fit neither man (the quoted text is a Carter/Hopewell page snippet) and were detached to the package's unassigned-evidence register under the Section 3 combined ruling.]",
       "photo_count": 2
+    },
+    {
+      "person_id": 12037,
+      "name": "Donald Coker (1950-2021)",
+      "first_name": "Donald",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Coker",
+      "birth_info": "16 Apr 1950",
+      "death_info": "25 Mar 2021 (aged 70)",
+      "notes": "[Created by split package 2026-11-29 from profile 135.] Donald Coker, b. 16 Apr 1950, d. 25 Mar 2021 (aged 70). Split off profile 135 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): profile 135 layers two complete lifespans, and this man's Name, Birth and Death facts (3314, 3315, 3316) come from the Cheswold School page (source 222) with no quoted evidence on any citation. He is not the Donald Coker (1924-2015) who married Harriett Morgan. Flagged unproven: no citation on this profile quotes text naming him beyond the source page itself.",
+      "photo_count": 0
     },
     {
       "person_id": 137,
