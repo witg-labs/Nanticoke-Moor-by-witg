@@ -1,0 +1,193 @@
+{
+  "person": {
+    "person_id": 12048,
+    "name": "Horace E. Wright",
+    "first_name": "Horace",
+    "middle_name": "E.",
+    "maiden_name": "",
+    "married_last_name": "Wright",
+    "evidence_level": 1,
+    "source_page": "WrightDavid.htm",
+    "birth_info": "17 Nov 1892",
+    "death_info": "1994",
+    "notes": "[Created by Horace Wright package 2026-11-29.] Horace E. Wright (17 Nov 1892 - 1994) of Millsboro, son of Agnes V. Wright (10538) and George Harvey Morris (8712), per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126). He carried his mother's surname: his father is the compilation's Harvey Morris, stored in the archive as George Harvey Morris, Agnes V. Wright's husband. He married Arabella B. Morris on 26 Feb 1913; her archive profile is 9963, stored under her married name 'Arabella B. Wright' (her name correction is fenced for a separate ruling, and this package does not alter her profile). Their daughter is Agnes Beatrice Wright (9964). Compiled-source level: Mitsawokett is a secondary compiled source, never a terminal citation, and this profile is not yet proven to the primary-record standard. Settling records: his 1994 Delaware death certificate (which should name his parents) and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris.",
+    "dataset_source": "mitsawokett_compilation",
+    "birth_date": "17 Nov 1892",
+    "birth_place": null,
+    "death_date": "1994",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28391,
+      "person_id": 12048,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Horace E. Wright",
+      "citations": [
+        {
+          "citation_id": 37888,
+          "fact_id": 28391,
+          "source_id": 611,
+          "evidence_text": "Mitsawokett family page WrightDavid.htm (compiled genealogy): Horace E. Wright (17 Nov 1892 - 1994), son of Harvey Morris and Agnes V. Wright, husband of Arabella B. Morris, father of Agnes Beatrice Wright.",
+          "source_title": "Record: WrightDavid.htm",
+          "source_url": "WrightDavid.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 28392,
+      "person_id": 12048,
+      "fact_type": "Birth",
+      "date_string": "17 Nov 1892",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37889,
+          "fact_id": 28392,
+          "source_id": 611,
+          "evidence_text": "Mitsawokett compiled genealogy (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126): Horace E. Wright born 17 Nov 1892, Millsboro, Sussex County, Delaware.",
+          "source_title": "Record: WrightDavid.htm",
+          "source_url": "WrightDavid.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 28393,
+      "person_id": 12048,
+      "fact_type": "Death",
+      "date_string": "1994",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37890,
+          "fact_id": 28393,
+          "source_id": 611,
+          "evidence_text": "Mitsawokett compiled genealogy (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295): Horace E. Wright died 1994, buried Harmony UMC Cemetery.",
+          "source_title": "Record: WrightDavid.htm",
+          "source_url": "WrightDavid.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126): Horace E. Wright is listed as the son of Harvey Morris and Agnes V. Wright; he carried his mother's surname. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 10538,
+      "rel_name": "Agnes V Wright"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295): Horace E. Wright is listed as the son of Harvey Morris and Agnes V. Wright. Profile 8712 'George Harvey Morris', Agnes V. Wright's stored spouse, is identified as that Harvey Morris; the identification is flagged, not proven to the primary-record standard. Compiled-source level.",
+      "certainty": "confirmed",
+      "rel_id": 8712,
+      "rel_name": "George Harvey Morris"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 1273; Nicholas Wright PAF, gen. 4, entry 295): Horace E. Wright married Arabella B. Morris on 26 Feb 1913. Profile 9963 is Arabella, stored under her married name 'Arabella B. Wright'; her profile is not altered by this package. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 9963,
+      "rel_name": "Arabella B. Wright"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295): Agnes Beatrice Wright is listed as the daughter of Horace E. Wright and Arabella B. Morris. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 9964,
+      "rel_name": "Agnes Beatrice Wright"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12048,
+    "name": "Horace E. Wright",
+    "children": [
+      {
+        "id": 10538,
+        "name": "Agnes V Wright",
+        "children": [
+          {
+            "id": 12042,
+            "name": "David W. Wright (1846-1913)",
+            "children": []
+          },
+          {
+            "id": 7941,
+            "name": "Emily C. Johnson Wright",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 8712,
+        "name": "George Harvey Morris",
+        "children": [
+          {
+            "id": 8683,
+            "name": "Josiah Joseph Morris",
+            "children": [
+              {
+                "id": 8617,
+                "name": "Negro Morris Thomas",
+                "children": []
+              },
+              {
+                "id": 8910,
+                "name": "Leticia Morris",
+                "children": [
+                  {
+                    "id": 8616,
+                    "name": "Stephen Wright",
+                    "children": [
+                      {
+                        "id": 8687,
+                        "name": "Benjamin Wright",
+                        "children": []
+                      },
+                      {
+                        "id": 8687,
+                        "name": "Benjamin Wright",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 8684,
+                    "name": "Priscilla Miller",
+                    "children": [
+                      {
+                        "id": 9188,
+                        "name": "Ebenezer Miller",
+                        "children": []
+                      },
+                      {
+                        "id": 9188,
+                        "name": "Ebenezer Miller",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -9,13 +9,13 @@
     "evidence_level": 3,
     "source_page": "morgan-m.htm",
     "birth_info": null,
-    "death_info": "7 November, 1929 (the Children's Seashore House in Atlantic City on \t\t7 November, 1929)",
-    "notes": "Linked to morganl2.htm | FindAGrave: no match",
+    "death_info": "unknown",
+    "notes": "Linked to morganl2.htm | FindAGrave: no match\nBulk batch3: Death facts 11776 ('7 November, 1929', his son Leomond Jr's death) and 12513 ('1949') detached to the unassigned-evidence register, and the spouse rows to Mary Jane Norwood Jackson (752) detached to the register (that marriage is Leomond Jr's, to Mary Jane Norwood). Person-row death reset to unknown; his 1976 death is attested only in mention text and is not entered as a fact. [Bulk batch3 package 2026-11-29]",
     "dataset_source": "lynncjackson",
     "birth_date": null,
     "birth_place": null,
-    "death_date": "7 November, 1929",
-    "death_place": "the Children's Seashore House in Atlantic City on \t\t7 November, 1929"
+    "death_date": null,
+    "death_place": null
   },
   "facts": [
     {
@@ -50,53 +50,6 @@
           "fact_id": 11455,
           "source_id": 88,
           "evidence_text": "...whose family was from Maryland (possibly related to the mixed blood Kent Co. Carter family). Elva died in 1949 . He then married Alberta HARMON from Millsboro, DE. He and Alberta spent most summers at Alberta's cottage along the Indian...",
-          "source_title": "Record: morganl2.htm",
-          "source_url": "morganl2.htm",
-          "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 11776,
-      "person_id": 510,
-      "fact_type": "Death",
-      "date_string": "7 November, 1929",
-      "place_string": "Atlantic City, Atlantic County, New Jersey",
-      "value_string": "died at the Children's Seashore House in Atlantic City on \t\t7 November, 1929",
-      "citations": [
-        {
-          "citation_id": 15486,
-          "fact_id": 11776,
-          "source_id": 85,
-          "evidence_text": "...After the death of her mother in 1929 she was sent to live with her uncle Leomond Morgan and she continued to live with him after her father and sisters moved back to Delaware. In 1948 , she married E...",
-          "source_title": "Record: morgan-m.htm",
-          "source_url": "morgan-m.htm",
-          "source_dataset": "lynncjackson"
-        },
-        {
-          "citation_id": 17654,
-          "fact_id": 11776,
-          "source_id": 1270,
-          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Leomond Morgan, deceased 7 November, 1929 (the Children's Seashore House in Atlantic City on \t\t7 November, 1929).",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 12513,
-      "person_id": 510,
-      "fact_type": "Death",
-      "date_string": "1949",
-      "place_string": null,
-      "value_string": "died in 1949",
-      "citations": [
-        {
-          "citation_id": 16220,
-          "fact_id": 12513,
-          "source_id": 88,
-          "evidence_text": "...ssibly related to the mixed blood Kent Co. Carter family). Elva died in 1949 . He then married Alberta HARMON from Millsboro, DE. He and Alberta spent most summers at Alberta's cottage along the Indian Riv...",
           "source_title": "Record: morganl2.htm",
           "source_url": "morganl2.htm",
           "source_dataset": "lynncjackson"
@@ -246,16 +199,7 @@
       ]
     }
   ],
-  "relationships": [
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": ". He then married Mary Jane Norwood Jackson (widow of Isreal Jackson).",
-      "certainty": "confirmed",
-      "rel_id": 752,
-      "rel_name": "Mary Jane Norwood Jackson"
-    }
-  ],
+  "relationships": [],
   "photos": [],
   "obituaries": [],
   "audit_flags": [

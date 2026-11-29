@@ -10,7 +10,7 @@
     "source_page": "carty-w2.htm",
     "birth_info": "1807",
     "death_info": "22 Mar 1841 (aged 33\u201334)",
-    "notes": "Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/17853026/sarah-carter | Merged duplicate #3899: Ingested from CarterHopewellUmphrey.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259463030/sarah-carter",
+    "notes": "Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/17853026/sarah-carter | Merged duplicate #3899: Ingested from CarterHopewellUmphrey.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259463030/sarah-carter\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), Sarah Catherine Ridgeway Carter (b. 1807, d. 9 Feb 1867) was split off to her own profile, taking facts 3200, 3201, 3202 and photo 376. This profile keeps the Sarah Carter who died 22 Mar 1841, with her burial (Find a Grave #17853026), the carty-w2.htm facts, and photo 3051. The spouse link to Hall Thomas is unassigned between the two women and is left in place. The 1967 'Burt Schroeder' Marriage facts 11687 and 12014 and the Burt Schroeder spouse link fit neither woman; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3).\nBulk batch3: Marriage facts 11687/12014 ('married Burt Schroeder Hopewell died on 30 October 1967') and the spouse rows to Burt Schroeder (11873) detached to the unassigned-evidence register. The sentence is Hopewell Umphrey Carter's death line from carty-h3.htm, not a marriage of this Sarah Carter. Armed on this profile after the Batch 2 split. [Bulk batch3 package 2026-11-29]",
     "dataset_source": "lynncjackson",
     "birth_date": "1807",
     "birth_place": null,
@@ -94,110 +94,6 @@
       ]
     },
     {
-      "fact_id": 3200,
-      "person_id": 75,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "Sarah Catherine Ridgeway Carter",
-      "citations": [
-        {
-          "citation_id": 3194,
-          "fact_id": 3200,
-          "source_id": 219,
-          "evidence_text": null,
-          "source_title": "Record: CarterHopewellUmphrey.htm",
-          "source_url": "CarterHopewellUmphrey.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 3201,
-      "person_id": 75,
-      "fact_type": "Birth",
-      "date_string": "1807",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 3195,
-          "fact_id": 3201,
-          "source_id": 219,
-          "evidence_text": null,
-          "source_title": "Record: CarterHopewellUmphrey.htm",
-          "source_url": "CarterHopewellUmphrey.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 3202,
-      "person_id": 75,
-      "fact_type": "Death",
-      "date_string": "9 Feb 1867 (aged 59\u201360)",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 3196,
-          "fact_id": 3202,
-          "source_id": 219,
-          "evidence_text": null,
-          "source_title": "Record: CarterHopewellUmphrey.htm",
-          "source_url": "CarterHopewellUmphrey.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 11687,
-      "person_id": 75,
-      "fact_type": "Marriage",
-      "date_string": "30 October 1967",
-      "place_string": null,
-      "value_string": "married Burt Schroeder   Hopewell died on 30 October 1967",
-      "citations": [
-        {
-          "citation_id": 15397,
-          "fact_id": 11687,
-          "source_id": 929,
-          "evidence_text": "Memorial assertion: Sarah Carter documented in FindAGrave Memorial #17853026.",
-          "source_title": "Record: FindAGrave Memorial 17853026",
-          "source_url": "https://www.findagrave.com/memorial/17853026/sarah-carter",
-          "source_dataset": "findagrave"
-        },
-        {
-          "citation_id": 16472,
-          "fact_id": 11687,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Sarah Carter.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 12014,
-      "person_id": 75,
-      "fact_type": "Marriage",
-      "date_string": "30 October 1967",
-      "place_string": null,
-      "value_string": "married Burt Schroeder   Hopewell died on 30 October 1967",
-      "citations": [
-        {
-          "citation_id": 15724,
-          "fact_id": 12014,
-          "source_id": 929,
-          "evidence_text": "Memorial assertion: Sarah Carter documented in FindAGrave Memorial #17853026.",
-          "source_title": "Record: FindAGrave Memorial 17853026",
-          "source_url": "https://www.findagrave.com/memorial/17853026/sarah-carter",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
       "fact_id": 12604,
       "person_id": 75,
       "fact_type": "Document Mention",
@@ -272,35 +168,9 @@
       "certainty": "confirmed",
       "rel_id": 76,
       "rel_name": "Hall Thomas"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: Sarah Carter married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
-      "certainty": "confirmed",
-      "rel_id": 11873,
-      "rel_name": "Burt Schroeder"
     }
   ],
   "photos": [
-    {
-      "person_id": 75,
-      "photo_id": 376,
-      "category": "people",
-      "title_or_caption": "Carter_Sarah_Catherine_Ridgeway.jpg",
-      "subject_names": "Sarah Catherine Ridgeway Carter",
-      "married_surname": "Carter",
-      "approximate_year": "1857",
-      "local_image_path": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
     {
       "person_id": 75,
       "photo_id": 3051,

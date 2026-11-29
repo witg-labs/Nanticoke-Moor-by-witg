@@ -10,7 +10,7 @@
     "source_page": "jacksnr2.htm",
     "birth_info": "12 Jun 1813",
     "death_info": "10 Sep 1870 (aged 57)",
-    "notes": "Linked to jacksnw1.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46502258/wesley-jackson",
+    "notes": "Linked to jacksnw1.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46502258/wesley-jackson\nBulk batch3: Birth fact 11747 and Death facts 11748/11749 (the FindAGrave memorial #46502258 layer, a Wesley Jackson of 1842-1915) detached to the unassigned-evidence register. Their citations quote neither this profile's 1813-1870 life nor the 1842-1915 life, so they stay in the register pending a sourced match. [Bulk batch3 package 2026-11-29]",
     "dataset_source": "lynncjackson",
     "birth_date": "12 Jun 1813",
     "birth_place": null,
@@ -90,63 +90,6 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 11747,
-      "person_id": 416,
-      "fact_type": "Birth",
-      "date_string": "15 February, 1842",
-      "place_string": "Northwest Fork Hundred, Sussex County, Delaware",
-      "value_string": "was born on 15 February, 1842 in Northwest Fork Hundred, Sussex Co.",
-      "citations": [
-        {
-          "citation_id": 15457,
-          "fact_id": 11747,
-          "source_id": 985,
-          "evidence_text": "Memorial assertion: Wesley Jackson documented in FindAGrave Memorial #46502258.",
-          "source_title": "Record: FindAGrave Memorial 46502258",
-          "source_url": "https://www.findagrave.com/memorial/46502258/wesley-jackson",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
-      "fact_id": 11748,
-      "person_id": 416,
-      "fact_type": "Death",
-      "date_string": "29 December, 1915",
-      "place_string": null,
-      "value_string": "died on 29 December, 1915",
-      "citations": [
-        {
-          "citation_id": 15458,
-          "fact_id": 11748,
-          "source_id": 985,
-          "evidence_text": "Memorial assertion: Wesley Jackson documented in FindAGrave Memorial #46502258.",
-          "source_title": "Record: FindAGrave Memorial 46502258",
-          "source_url": "https://www.findagrave.com/memorial/46502258/wesley-jackson",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
-      "fact_id": 11749,
-      "person_id": 416,
-      "fact_type": "Death",
-      "date_string": "29 December, 1915",
-      "place_string": null,
-      "value_string": "died on 29 December, 1915",
-      "citations": [
-        {
-          "citation_id": 15459,
-          "fact_id": 11749,
-          "source_id": 985,
-          "evidence_text": "Memorial assertion: Wesley Jackson documented in FindAGrave Memorial #46502258.",
-          "source_title": "Record: FindAGrave Memorial 46502258",
-          "source_url": "https://www.findagrave.com/memorial/46502258/wesley-jackson",
-          "source_dataset": "findagrave"
         }
       ]
     },

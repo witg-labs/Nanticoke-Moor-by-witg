@@ -1,0 +1,107 @@
+{
+  "person": {
+    "person_id": 12046,
+    "name": "Sarah Catherine Ridgeway Carter",
+    "first_name": "Sarah",
+    "middle_name": "Catherine",
+    "maiden_name": "Ridgeway",
+    "married_last_name": "Carter",
+    "evidence_level": 1,
+    "source_page": "CarterHopewellUmphrey.htm",
+    "birth_info": "1807",
+    "death_info": "9 Feb 1867 (aged 59\u201360)",
+    "notes": "[Created by split package 2026-11-29 from profile 75.] Sarah Catherine Ridgeway Carter, b. 1807, d. 9 Feb 1867 (aged 59\u201360). Split off profile 75 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): profile 75 layered her with a Sarah Carter who died 22 Mar 1841, who keeps profile 75. The two women share a birth year but their deaths are 26 years apart, and the photograph of this woman (photo 376, dated about 1857, moved with her) excludes the 1841 death. This profile takes the CarterHopewellUmphrey.htm Name, Birth and Death facts (3200, 3201, 3202). Flagged unproven: those facts carry no citations at all; the Ridgeway maiden name and the 1867 death rest on the source page and the photograph alone.",
+    "dataset_source": "mitsawokett_delaware",
+    "birth_date": "1807",
+    "birth_place": null,
+    "death_date": "9 Feb 1867 (aged 59\u201360)",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 3200,
+      "person_id": 12046,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Sarah Catherine Ridgeway Carter",
+      "citations": [
+        {
+          "citation_id": 3194,
+          "fact_id": 3200,
+          "source_id": 219,
+          "evidence_text": null,
+          "source_title": "Record: CarterHopewellUmphrey.htm",
+          "source_url": "CarterHopewellUmphrey.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 3201,
+      "person_id": 12046,
+      "fact_type": "Birth",
+      "date_string": "1807",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 3195,
+          "fact_id": 3201,
+          "source_id": 219,
+          "evidence_text": null,
+          "source_title": "Record: CarterHopewellUmphrey.htm",
+          "source_url": "CarterHopewellUmphrey.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 3202,
+      "person_id": 12046,
+      "fact_type": "Death",
+      "date_string": "9 Feb 1867 (aged 59\u201360)",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 3196,
+          "fact_id": 3202,
+          "source_id": 219,
+          "evidence_text": null,
+          "source_title": "Record: CarterHopewellUmphrey.htm",
+          "source_url": "CarterHopewellUmphrey.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [
+    {
+      "person_id": 12046,
+      "photo_id": 376,
+      "category": "people",
+      "title_or_caption": "Carter_Sarah_Catherine_Ridgeway.jpg",
+      "subject_names": "Sarah Catherine Ridgeway Carter",
+      "married_surname": "Carter",
+      "approximate_year": "1857",
+      "local_image_path": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
+      "source_url": "",
+      "dataset_source": "mitsawokett",
+      "document_type": "portrait",
+      "asset_type": "photograph",
+      "subtype": "historical_portrait",
+      "contains_face": 1,
+      "face_context": "primary_subject",
+      "routing_target": "photos"
+    }
+  ],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12046,
+    "name": "Sarah Catherine Ridgeway Carter",
+    "children": []
+  }
+}

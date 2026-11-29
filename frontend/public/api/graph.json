@@ -505,12 +505,6 @@
       "source_page": "durhm-j1.htm"
     },
     {
-      "id": 337,
-      "label": "Hannah Durham",
-      "group": "Durham",
-      "source_page": "durhm-j1.htm"
-    },
-    {
       "id": 340,
       "label": "Helen Carney",
       "group": "Carney",
@@ -841,12 +835,6 @@
       "source_page": "morgan-j.htm"
     },
     {
-      "id": 510,
-      "label": "Leomond Morgan",
-      "group": "Morgan",
-      "source_page": "morgan-m.htm"
-    },
-    {
       "id": 514,
       "label": "Marion Durham",
       "group": "Durham",
@@ -1031,12 +1019,6 @@
       "label": "Louise Wright",
       "group": "Wright",
       "source_page": "wright-d.htm"
-    },
-    {
-      "id": 752,
-      "label": "Mary Jane Norwood Jackson",
-      "group": "Jackson",
-      "source_page": "wright-e.htm"
     },
     {
       "id": 754,
@@ -7211,6 +7193,12 @@
       "label": "Helen Thompson",
       "group": "Thompson",
       "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9561,
+      "label": "John S Thompson",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -7412,14 +7400,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "Elizabeth Durham married to Thomas Concilor",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 183,
-      "to": 337,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Hannah Durham married to Elijah Concilor",
       "certainty": "confirmed"
     },
     {
@@ -10567,6 +10547,22 @@
       "certainty": "confirmed"
     },
     {
+      "from": 9561,
+      "to": 9097,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9561,
+      "to": 8147,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
       "from": 9560,
       "to": 9097,
       "label": "child_of",
@@ -13159,22 +13155,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 752,
-      "to": 510,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": ". He then married Mary Jane Norwood Jackson (widow of Isreal Jackson).",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 186,
-      "to": 337,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "daughter Hannah married Perry Cork.",
-      "certainty": "confirmed"
-    },
-    {
       "from": 8335,
       "to": 9519,
       "label": "child_of",
@@ -15436,14 +15416,6 @@
       "label": "parent_of",
       "type": "parent_of",
       "evidence": "Family Bible Register: John Wesley the son of John Cott and Sarah his wife was born May the 27 A.D. 1838. Died Aug. 23, 1920",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 337,
-      "to": 183,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Family Bible Register Marriage: Hannah Durham married to Elijah Concilor",
       "certainty": "confirmed"
     },
     {

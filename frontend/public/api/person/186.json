@@ -168,14 +168,6 @@
       "certainty": "confirmed",
       "rel_id": 185,
       "rel_name": "Hannah Concilor"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "daughter Hannah married Perry Cork.",
-      "certainty": "confirmed",
-      "rel_id": 337,
-      "rel_name": "Hannah Durham"
     }
   ],
   "photos": [

@@ -403,16 +403,7 @@
       ]
     }
   ],
-  "relationships": [
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": ". He then married Mary Jane Norwood Jackson (widow of Isreal Jackson).",
-      "certainty": "confirmed",
-      "rel_id": 510,
-      "rel_name": "Leomond Morgan"
-    }
-  ],
+  "relationships": [],
   "photos": [
     {
       "person_id": 752,

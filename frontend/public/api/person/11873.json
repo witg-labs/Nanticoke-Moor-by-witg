@@ -107,14 +107,6 @@
     {
       "relationship_type": "spouse_of",
       "role": "spouse",
-      "evidence_text": "Documented Marriage: Sarah Carter married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
-      "certainty": "confirmed",
-      "rel_id": 75,
-      "rel_name": "Sarah Carter"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
       "evidence_text": "Documented Marriage: Lethia Harriett Coker married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
       "certainty": "confirmed",
       "rel_id": 132,

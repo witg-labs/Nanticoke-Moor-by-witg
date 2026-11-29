@@ -10,7 +10,7 @@
     "source_page": "carter.htm",
     "birth_info": "1857",
     "death_info": "19 Feb 1867 (aged 9\u201310)",
-    "notes": "Linked to carty-j.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/107163291/james-mccarty | Merged from duplicate #2073: Ingested from preserved MainMenu.html record | FindAGrave: no match",
+    "notes": "Linked to carty-j.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/107163291/james-mccarty | Merged from duplicate #2073: Ingested from preserved MainMenu.html record | FindAGrave: no match\nBulk batch3: Death fact 11878 ('1917') detached to the unassigned-evidence register; this boy died 19 Feb 1867 (fact 51). The layering of facts 49-51 is fenced for a separate review. [Bulk batch3 package 2026-11-29]",
     "dataset_source": "lynncjackson",
     "birth_date": "1857",
     "birth_place": null,
@@ -128,25 +128,6 @@
           "source_title": "Record: IdentifiedIndians.htm",
           "source_url": "IdentifiedIndians.htm",
           "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 11878,
-      "person_id": 31,
-      "fact_type": "Death",
-      "date_string": "1917",
-      "place_string": null,
-      "value_string": "died  1917",
-      "citations": [
-        {
-          "citation_id": 15588,
-          "fact_id": 11878,
-          "source_id": 1035,
-          "evidence_text": "Memorial assertion: James McCarty documented in FindAGrave Memorial #107163291.",
-          "source_title": "Record: FindAGrave Memorial 107163291",
-          "source_url": "https://www.findagrave.com/memorial/107163291/james-mccarty",
-          "source_dataset": "findagrave"
         }
       ]
     },

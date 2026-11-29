@@ -161,6 +161,13 @@
     "description": "Documented spouse kinship connection between Eloise Harmon and Clarence Jackson"
   },
   {
+    "family_a": "Morris",
+    "family_b": "Wright",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 13,
+    "description": "Documented spouse kinship connection between George Harvey Morris and Agnes V Wright"
+  },
+  {
     "family_a": "Hanzer",
     "family_b": "Morris",
     "tie_type": "Marriage & Kinship Link",
@@ -173,13 +180,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 13,
     "description": "Documented spouse kinship connection between Jemima Harmon and Nathaniel Nathan Norwood"
-  },
-  {
-    "family_a": "Morris",
-    "family_b": "Wright",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 12,
-    "description": "Documented spouse kinship connection between George Harvey Morris and Agnes V Wright"
   },
   {
     "family_a": "Harmon",
@@ -250,13 +250,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 10,
     "description": "Documented spouse kinship connection between Jeremiah M Thompson Jr and Martha E. Pierce"
-  },
-  {
-    "family_a": "Carter",
-    "family_b": "Schroeder",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 10,
-    "description": "Documented spouse kinship connection between Hopewell Umphrey Carter and Burt Schroeder"
   },
   {
     "family_a": "Both",
@@ -334,6 +327,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 8,
     "description": "Documented child_of kinship connection between Jacob Hanzer and William Hansor Handsor"
+  },
+  {
+    "family_a": "Carter",
+    "family_b": "Schroeder",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 8,
+    "description": "Documented spouse kinship connection between Hopewell Umphrey Carter and Burt Schroeder"
   },
   {
     "family_a": "Clifton",
@@ -840,13 +840,6 @@
     "description": "Documented spouse kinship connection between Letitia Durham and Lacount Thomas"
   },
   {
-    "family_a": "Concilor",
-    "family_b": "Durham",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented spouse kinship connection between Elijah Concilor and Hannah Durham"
-  },
-  {
     "family_a": "Jackson",
     "family_b": "Johnson",
     "tie_type": "Marriage & Kinship Link",
@@ -1048,5 +1041,12 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented spouse kinship connection between Rebecca Jackson and Wilbert Cuff"
+  },
+  {
+    "family_a": "Sisco",
+    "family_b": "Songo",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between James Songo and Araminta Sisco"
   }
 ]

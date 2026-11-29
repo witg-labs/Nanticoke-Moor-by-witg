@@ -341,7 +341,7 @@
       "married_last_name": "Cork",
       "birth_info": "January 4,  1837",
       "death_info": "1840",
-      "notes": "Linked to munce-j1.htm | FindAGrave: no match",
+      "notes": "Linked to munce-j1.htm | FindAGrave: no match\nBulk batch3: Death fact 15967 ('August 23, 1904', from munce-j1.htm) moved here from her father Peregrine Cork's profile 286, where it was machine-attached. Her existing Death fact 11791 ('1840') conflicts with it and is left in place pending its own ruling. [Bulk batch3 package 2026-11-29]",
       "photo_count": 0
     },
     {
@@ -413,7 +413,7 @@
       "married_last_name": "Cork",
       "birth_info": "abt 1782",
       "death_info": "unknown",
-      "notes": "",
+      "notes": "Bulk batch3: Birth fact 15966 and Death fact 15967 state his daughter Hester Annie Cork's dates (born 4 Jan 1837, died 23 Aug 1904, per munce-j1.htm). Fact 15966 went to the register (it duplicates fact 15955 already on Hester's profile 576); fact 15967 was moved to profile 576. Birth fact 11723's value_string, which carried Hester's birth sentence, was cleared. [Bulk batch3 package 2026-11-29]",
       "photo_count": 0
     },
     {

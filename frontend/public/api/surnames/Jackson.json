@@ -1,6 +1,6 @@
 {
   "surname": "Jackson",
-  "individual_count": 119,
+  "individual_count": 120,
   "photo_count": 101,
   "category_counts": {
     "documents": 5,
@@ -1718,7 +1718,7 @@
       "married_last_name": "Jackson",
       "birth_info": "unknown",
       "death_info": "14 December, 1992 (Philadelphia on 14 December, 1992)",
-      "notes": "Linked to jacksonf.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/259704597/francis-jackson | Merged duplicate #471: Linked to jacksonf.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259704597/francis-jackson",
+      "notes": "Linked to jacksonf.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/259704597/francis-jackson | Merged duplicate #471: Linked to jacksonf.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/259704597/francis-jackson\nBulk batch3: Death facts 11695 ('14 December, 1992') and 11762 ('13 July, 1981') flagged as superseded candidates. Both rest only on FindAGrave memorial #259704597 boilerplate that quotes no date; the 1992 date stays on the person row pending a direct read of that memorial. [Bulk batch3 package 2026-11-29]",
       "photo_count": 2
     },
     {
@@ -2568,10 +2568,22 @@
       "middle_name": "B.",
       "maiden_name": "",
       "married_last_name": "Jackson",
+      "birth_info": "15 Feb 1842",
+      "death_info": "29 Dec 1915",
+      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3).",
+      "photo_count": 1
+    },
+    {
+      "person_id": 12044,
+      "name": "Robert B. Jackson (1883-1886)",
+      "first_name": "Robert",
+      "middle_name": "B.",
+      "maiden_name": "",
+      "married_last_name": "Jackson",
       "birth_info": "Nov 1883",
       "death_info": "23 Aug 1886 (aged 2)",
-      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson",
-      "photo_count": 1
+      "notes": "[Created by split package 2026-11-29 from profile 409.] An infant Robert B. Jackson, b. Nov 1883, d. 23 Aug 1886 (aged 2). Split off profile 409 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): his Birth, Death and Burial facts (659, 660, 16662) sat on the profile of the adult Robert B. Jackson (b. 15 Feb 1842, m. Lydia Ann Wright), whose census ages, spouse and child links the profile also carries. A child who died aged 2 in 1886 cannot hold those relationships. Flagged unproven: his facts rest on vital-records boilerplate and on jacksnja.htm citations that quote his father's family text, not him; no citation on this profile quotes his own life beyond the dates themselves.",
+      "photo_count": 0
     },
     {
       "person_id": 9564,
@@ -2702,7 +2714,7 @@
       "married_last_name": "Jackson",
       "birth_info": "12 Jun 1813",
       "death_info": "10 Sep 1870 (aged 57)",
-      "notes": "Linked to jacksnw1.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46502258/wesley-jackson",
+      "notes": "Linked to jacksnw1.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/46502258/wesley-jackson\nBulk batch3: Birth fact 11747 and Death facts 11748/11749 (the FindAGrave memorial #46502258 layer, a Wesley Jackson of 1842-1915) detached to the unassigned-evidence register. Their citations quote neither this profile's 1813-1870 life nor the 1842-1915 life, so they stay in the register pending a sourced match. [Bulk batch3 package 2026-11-29]",
       "photo_count": 0
     },
     {

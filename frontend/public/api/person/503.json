@@ -10,7 +10,7 @@
     "source_page": "morgan-e.htm",
     "birth_info": "14 Feb 1881",
     "death_info": "22 Mar 1969 (aged 88)",
-    "notes": "Linked to sisco-a.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/14214198/harley-wymore",
+    "notes": "Linked to sisco-a.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/14214198/harley-wymore\nBulk batch3: Birth fact 11770 (6 Sep 1894, Cheswold) detached to the unassigned-evidence register: it is her son Edward Morgan's birth (morgan-e.htm), and no clean profile for Edward (1894-1976) exists to receive it (profile 315 is the 1739-1816 Edward Morgan carrying the younger man's mentions). The FindAGrave memorial #14214198 (Harley Wymore) citations were removed from fact 11770 and from Burial fact 16836 to the register. Her full split is fenced for a separate review; her spouse rows, and the memorial number still appearing in fact 16836's value and in the pre-existing note text, are untouched. [Bulk batch3 package 2026-11-29]",
     "dataset_source": "lynncjackson",
     "birth_date": "14 Feb 1881",
     "birth_place": null,
@@ -90,25 +90,6 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 11770,
-      "person_id": 503,
-      "fact_type": "Birth",
-      "date_string": "6 September, 1894",
-      "place_string": "Cheswold, Kent County, Delaware",
-      "value_string": "was born in Cheswold DE \ton 6 September, 1894 .",
-      "citations": [
-        {
-          "citation_id": 15480,
-          "fact_id": 11770,
-          "source_id": 1005,
-          "evidence_text": "Memorial assertion: Araminta Sisco documented in FindAGrave Memorial #14214198.",
-          "source_title": "Record: FindAGrave Memorial 14214198",
-          "source_url": "https://www.findagrave.com/memorial/14214198/harley-wymore",
-          "source_dataset": "findagrave"
         }
       ]
     },
@@ -271,17 +252,7 @@
       "date_string": "22 Mar 1969 (aged 88)",
       "place_string": "Delmarva",
       "value_string": "Interred in Delmarva cemetery (Find a Grave #14214198)",
-      "citations": [
-        {
-          "citation_id": 17623,
-          "fact_id": 16836,
-          "source_id": 1005,
-          "evidence_text": "Gravestone photographic survey and memorial record for Araminta Sisco (Find a Grave Memorial #14214198).",
-          "source_title": "Record: FindAGrave Memorial 14214198",
-          "source_url": "https://www.findagrave.com/memorial/14214198/harley-wymore",
-          "source_dataset": "findagrave"
-        }
-      ]
+      "citations": []
     },
     {
       "fact_id": 16837,

@@ -10,7 +10,7 @@
     "source_page": "probate_sussex.htm",
     "birth_info": "1892",
     "death_info": "1972 (aged 79\u201380)",
-    "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/228775740/john-hodge",
+    "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/228775740/john-hodge\nBulk batch3: Birth fact 1699 ('1892') and Death fact 1700 ('1972') flagged as superseded candidates. The 1842 Kent County probate deponent cannot be the 1892-1972 man, whose dates rest on generated vital-record boilerplate and FindAGrave memorial #228775740 (fact 11896 gives his birth as 1820). Whether a second John B. Hodge profile is warranted is fenced for a separate review. [Bulk batch3 package 2026-11-29]",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "1892",
     "birth_place": null,
