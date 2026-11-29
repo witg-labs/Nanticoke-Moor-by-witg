@@ -1,0 +1,124 @@
+{
+  "person": {
+    "person_id": 12036,
+    "name": "Elizabeth Patience Harmon",
+    "first_name": "Elizabeth",
+    "middle_name": "Patience",
+    "maiden_name": "Wright",
+    "married_last_name": "Harmon",
+    "evidence_level": 1,
+    "source_page": "Harmon Family Lineage post (GMike Harmon, 2026-11-28)",
+    "birth_info": "29 May 1895",
+    "death_info": "16 Mar 1996",
+    "notes": "[Created by Harmon lineage package 2026-11-28.] Wife of Ephraim Lincoln Harmon and mother of Isaac Clinton Harmon. Her husband's obituary (Mitsawokett obituaries page) names his widow as E. Patience Harmon and his sons as Clinton and Ephraim L. Harmon Jr. Not the Elizabeth Patience Wright of profile 774 (b. abt 1847).",
+    "dataset_source": "gmike_harmon_lineage",
+    "birth_date": "29 May 1895",
+    "birth_place": null,
+    "death_date": "16 Mar 1996",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28378,
+      "person_id": 12036,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Elizabeth Patience Harmon",
+      "citations": [
+        {
+          "citation_id": 37875,
+          "fact_id": 28378,
+          "source_id": 2729,
+          "evidence_text": "Ephraim Lincoln Harmon was one of their children and he was born January 16, 1891. He married Elizabeth Patience (Wright) Harmon. She was born May 29, 1895.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    },
+    {
+      "fact_id": 28379,
+      "person_id": 12036,
+      "fact_type": "Birth",
+      "date_string": "29 May 1895",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37876,
+          "fact_id": 28379,
+          "source_id": 79,
+          "evidence_text": "Indian Mission Church record: 'P. Elizabeth P. Harman 5/29/ 1895 - 3/16/ 1996'",
+          "source_title": "Record: mission1.htm",
+          "source_url": "mission1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28380,
+      "person_id": 12036,
+      "fact_type": "Death",
+      "date_string": "16 Mar 1996",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37877,
+          "fact_id": 28380,
+          "source_id": 79,
+          "evidence_text": "Indian Mission Church record: 'P. Elizabeth P. Harman 5/29/ 1895 - 3/16/ 1996'",
+          "source_title": "Record: mission1.htm",
+          "source_url": "mission1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28381,
+      "person_id": 12036,
+      "fact_type": "Burial",
+      "date_string": null,
+      "place_string": "Indian Mission Church Cemetery",
+      "value_string": "Gravestone inscription recorded in the Indian Mission Church record: 'My Righteousness I hold Fast and Will not let it go. Job 27-6'",
+      "citations": [
+        {
+          "citation_id": 37878,
+          "fact_id": 28381,
+          "source_id": 79,
+          "evidence_text": "Indian Mission Church record: 'P. Elizabeth P. Harman 5/29/ 1895 - 3/16/ 1996'",
+          "source_title": "Record: mission1.htm",
+          "source_url": "mission1.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's lineage post (2026-11-28) and Ephraim Lincoln Harmon's obituary (Mitsawokett obituaries), which names his widow as E. Patience Harmon.",
+      "certainty": "confirmed",
+      "rel_id": 790,
+      "rel_name": "Ephraim Lincoln Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's lineage post (2026-11-28): Isaac Clinton Harmon listed among Ephraim Lincoln and Elizabeth Patience's children; the Indian Mission Church record places Elizabeth P. Harman's stone (5/29/1895 - 3/16/1996) beside Isaac Clinton Harmon's (10/23/1916 - 3/25/1992).",
+      "certainty": "confirmed",
+      "rel_id": 766,
+      "rel_name": "Isaac Clinton Harmon"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12036,
+    "name": "Elizabeth Patience Harmon",
+    "children": []
+  }
+}

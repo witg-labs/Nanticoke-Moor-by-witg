@@ -1,0 +1,145 @@
+{
+  "person": {
+    "person_id": 12025,
+    "name": "Thomas Carney",
+    "first_name": "Thomas",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Carney",
+    "evidence_level": 3,
+    "source_page": "Kent County Wills (FamilySearch film 007652924)",
+    "birth_info": "",
+    "death_info": "1857",
+    "notes": "[Created by Carney-Miller package 2026-11-28.] Thomas Carney of Little Creek Hundred, Kent County, Delaware. His will (18 Dec 1856, proved 18 Sep 1857) names his wife Sarah and ten children. His executor son Gustavus's probate account distributes to his widow Sarah and nine children as heirs.",
+    "dataset_source": "familysearch",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": "1857",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28339,
+      "person_id": 12025,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Thomas Carney",
+      "citations": [
+        {
+          "citation_id": 37833,
+          "fact_id": 28339,
+          "source_id": 2722,
+          "evidence_text": "Will of Thomas Carney of Little Creek Hundred, Kent County, Delaware, dated 18 Dec 1856: wife Sarah receives the dwelling house, garden, orchard, and the north field; the remaining real estate goes equally to all my sons and daughters: Rebecca, Phebe, Veen [uncertain reading], Gustavus, Thomas, Morris, Cornelia, Ann, Sarah, Elijah.",
+          "source_title": "Kent County, Delaware, Wills 1849-1860: Will of Thomas Carney (18 Dec 1856, proved 18 Sep 1857)",
+          "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95D-KHL9",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28340,
+      "person_id": 12025,
+      "fact_type": "Death",
+      "date_string": "1857",
+      "place_string": "Little Creek Hundred, Kent County, Delaware",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37834,
+          "fact_id": 28340,
+          "source_id": 2722,
+          "evidence_text": "Will of Thomas Carney proved 18 Sep 1857 before P. W. Reynolds, Register of Wills, Kent County; letters granted to executor Gustavus Carney after Sarah Carney renounced.",
+          "source_title": "Kent County, Delaware, Wills 1849-1860: Will of Thomas Carney (18 Dec 1856, proved 18 Sep 1857)",
+          "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95D-KHL9",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28341,
+      "person_id": 12025,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "Delmarva Peninsula",
+      "value_string": "Documented in primary record: Probate-Carney",
+      "citations": [
+        {
+          "citation_id": 37835,
+          "fact_id": 28341,
+          "source_id": 658,
+          "evidence_text": "...Sarah Carney the Widow 1/3 Rebecca now the Widow of Myers Miller 1/9 of 2/3 Levi Carney 1/9 of 2/3 Phoebe the wife of Enoch Miller 1/9 of 2/3 Gustavus Carney this accountant 1/9 of 2/3 Thomas Carney 1/9 of 2/3 Morris Carney 1/9 of 2/3 Cornelia Ann...",
+          "source_title": "Record: Probate.htm",
+          "source_url": "probate_sussex.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Will of Thomas Carney (1856) leaves his wife Sarah the dwelling house, garden, orchard, and north field; his probate account names Sarah Carney the Widow with a 1/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 2205,
+      "rel_name": "Sarah Carney"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Will of Thomas Carney (1856) names Phebe among his sons and daughters; her 1911 death record names her father Thomas Carrey.",
+      "certainty": "confirmed",
+      "rel_id": 12028,
+      "rel_name": "Phoebe A. Carney Miller"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Gustavus Carney presented himself in 1858 as Executor of the Last Will and Testament of Thomas Carney; the will names Gustavus among his sons, and letters testamentary were granted to him as executor.",
+      "certainty": "confirmed",
+      "rel_id": 2204,
+      "rel_name": "Gustavus Carney"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Thomas Carney's probate account lists Levi Carney among the nine children as heirs at law with a 1/9 of 2/3 share. Levi is not named in the will itself; see the note on his profile.",
+      "certainty": "confirmed",
+      "rel_id": 2207,
+      "rel_name": "Levi Carney"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Will of Thomas Carney (1856) names Cornelia among his daughters; his probate account lists Cornelia Ann Carney with a 1/9 of 2/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 2210,
+      "rel_name": "Cornelia Ann Carney"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Thomas Carney's probate account lists Sally Carney among the nine children as heirs at law with a 1/9 of 2/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 2211,
+      "rel_name": "Sally Carney"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Thomas Carney's probate account lists Eliza Carney among the nine children as heirs at law with a 1/9 of 2/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 2212,
+      "rel_name": "Eliza Carney"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12025,
+    "name": "Thomas Carney",
+    "children": []
+  }
+}

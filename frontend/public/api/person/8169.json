@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "27 Sep 1930 Lewes Del",
     "death_info": "11 Apr 2006 Lewes",
-    "notes": " Funeral program (2006): 25 grandchildren, 27 great-grandchildren.",
+    "notes": "Funeral program (2006): 25 grandchildren, 27 great-grandchildren.\n[Ep9 Samuel facts package 2026-11-29] Birth date conflict, open: this profile carries 27 Sep 1930, Lewes, from his funeral program (Jequan's obituary-override ruling, 2026-11-27). His Social Security NUMIDENT application claims 7 Sep 1929, Millsboro, and a superseded citation on his Birth fact quotes a vital return recording 22 Sep 1929, Newark. A Delaware Public Archives birth-record search requested 2026-11-27 is the pending decider; no birth date here changes until it answers.",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "27 Sep 1930 Lewes Del",
     "birth_place": null,
@@ -147,6 +147,63 @@
           "source_title": "Statement of Jequan Davis, 2026-11-27 (family knowledge; Samuel Thompson Jr. correction audit)",
           "source_url": "",
           "source_dataset": "family_statement"
+        }
+      ]
+    },
+    {
+      "fact_id": 28385,
+      "person_id": 8169,
+      "fact_type": "Census",
+      "date_string": "1940",
+      "place_string": "Sussex County, Delaware",
+      "value_string": "1940 US Federal Census: enumerated as Samuel Thompson, son, age 9, in the household of his father Samuel Thompson (head, 44) and mother Martha Thompson (42), Sussex County, Delaware, ED 3-29, sheet 2B, household 45. Household also: Paul (19), Dale (17), George (14), Jack (8), Primrose (5), James (1).",
+      "citations": [
+        {
+          "citation_id": 37882,
+          "fact_id": 28385,
+          "source_id": 2731,
+          "evidence_text": "1940 United States Federal Census, Delaware, Sussex County, ED 3-29, sheet 2B, household 45 (FamilySearch ark VRZ2-26G): Samuel Thompson 44, Martha 42, Paul 19, Dale 17, George 14, Samuel 9, Jack 8, Primrose 5, James 1.",
+          "source_title": "1940 United States Federal Census, Sussex County, Delaware, ED 3-29, sheet 2B, household 45: Samuel Thompson household (FamilySearch ark VRZ2-26G)",
+          "source_url": "",
+          "source_dataset": "familysearch"
+        }
+      ]
+    },
+    {
+      "fact_id": 28386,
+      "person_id": 8169,
+      "fact_type": "Occupation",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "truck driver",
+      "citations": [
+        {
+          "citation_id": 37883,
+          "fact_id": 28386,
+          "source_id": 2732,
+          "evidence_text": "Delaware State News obituary, 15 Apr 2006 (GenealogyBank): Samuel Thompson Jr's occupation is given as truck driver.",
+          "source_title": "Obituary of Samuel Thompson Jr, Delaware State News, 15 Apr 2006 (GenealogyBank, FamilySearch ark QKTW-P2FX)",
+          "source_url": "",
+          "source_dataset": "genealogybank"
+        }
+      ]
+    },
+    {
+      "fact_id": 28387,
+      "person_id": 8169,
+      "fact_type": "Burial",
+      "date_string": null,
+      "place_string": "Millsboro, Delaware",
+      "value_string": "Burial at Millsboro, Delaware, per his newspaper obituary; no cemetery is named in any record found.",
+      "citations": [
+        {
+          "citation_id": 37884,
+          "fact_id": 28387,
+          "source_id": 2732,
+          "evidence_text": "Delaware State News obituary, 15 Apr 2006 (GenealogyBank): burial place given as Millsboro (town only); no cemetery named.",
+          "source_title": "Obituary of Samuel Thompson Jr, Delaware State News, 15 Apr 2006 (GenealogyBank, FamilySearch ark QKTW-P2FX)",
+          "source_url": "",
+          "source_dataset": "genealogybank"
         }
       ]
     }

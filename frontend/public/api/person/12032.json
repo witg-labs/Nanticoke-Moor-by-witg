@@ -1,0 +1,78 @@
+{
+  "person": {
+    "person_id": 12032,
+    "name": "Jane Harmon (Wife of William)",
+    "first_name": "Jane",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Harmon",
+    "evidence_level": 1,
+    "source_page": "Harmon Family Lineage post (GMike Harmon, 2026-11-28)",
+    "birth_info": "",
+    "death_info": "",
+    "notes": "[Created by Harmon lineage package 2026-11-28.] Known only from GMike Harmon's compiled lineage post; no dates or record evidence yet. Not the Jane Harmon of profile 1686 (b. 1833).",
+    "dataset_source": "gmike_harmon_lineage",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28369,
+      "person_id": 12032,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Jane Harmon (Wife of William)",
+      "citations": [
+        {
+          "citation_id": 37866,
+          "fact_id": 28369,
+          "source_id": 2729,
+          "evidence_text": "William Harman born in 1632 in Northampton county, Virginia. He married Jane Harman whose date of birth is unknown. They married in 1666.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    },
+    {
+      "fact_id": 28370,
+      "person_id": 12032,
+      "fact_type": "Marriage",
+      "date_string": "1666",
+      "place_string": null,
+      "value_string": "Married William Harman in 1666",
+      "citations": [
+        {
+          "citation_id": 37867,
+          "fact_id": 28370,
+          "source_id": 2729,
+          "evidence_text": "William Harman born in 1632 in Northampton county, Virginia. He married Jane Harman whose date of birth is unknown. They married in 1666.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): William Harman married Jane Harman in 1666.",
+      "certainty": "confirmed",
+      "rel_id": 8862,
+      "rel_name": "William Harmon"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12032,
+    "name": "Jane Harmon (Wife of William)",
+    "children": []
+  }
+}

@@ -8,11 +8,11 @@
     "married_last_name": "Parrish",
     "evidence_level": 3,
     "source_page": "MillerEnoch&PhoebeCarney.htm",
-    "birth_info": null,
+    "birth_info": "abt 1849",
     "death_info": null,
-    "notes": "Ingested from MillerEnoch&PhoebeCarney.htm | FindAGrave: no match",
+    "notes": "Ingested from MillerEnoch&PhoebeCarney.htm | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Rebuilt by the Carney-Miller package of 2026-11-28: linked as the daughter of Enoch D. Miller and Phoebe A. Carney Miller on the 1850 Duck Creek census household (Elizabeth, age 1), and her four enrichment boilerplate facts (Birth 1880, Census, Social Security Application, Marriage) were detached to the unassigned evidence register because their citations quote no life matching hers.",
     "dataset_source": "mitsawokett_delaware",
-    "birth_date": null,
+    "birth_date": "abt 1849",
     "birth_place": null,
     "death_date": null,
     "death_place": null
@@ -57,92 +57,62 @@
       ]
     },
     {
-      "fact_id": 22646,
+      "fact_id": 28367,
       "person_id": 6459,
       "fact_type": "Birth",
-      "date_string": "1880",
+      "date_string": "abt 1849",
       "place_string": "Delaware",
-      "value_string": "Born 1880",
+      "value_string": null,
       "citations": [
         {
-          "citation_id": 27179,
-          "fact_id": 22646,
-          "source_id": 1270,
-          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Elizabeth Miller Parrish, born 1880.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
+          "citation_id": 37864,
+          "fact_id": 28367,
+          "source_id": 853,
+          "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Elizabeth Miller, 1, in the household of Enoch and Phebe Miller.",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
+          "source_dataset": "Delaware Federal Census"
         }
       ]
     },
     {
-      "fact_id": 22647,
+      "fact_id": 28368,
       "person_id": 6459,
       "fact_type": "Census",
-      "date_string": "1880",
-      "place_string": "Delaware / Delmarva Peninsula",
-      "value_string": "Enumerated in 1880 US Federal Census",
+      "date_string": "1850",
+      "place_string": "Duck Creek Hundred, Kent County, Delaware",
+      "value_string": "Enumerated in 1850 US Federal Census",
       "citations": [
         {
-          "citation_id": 27180,
-          "fact_id": 22647,
-          "source_id": 856,
-          "evidence_text": "1880 United States Federal Census Schedule; Population schedule enumeration record for Elizabeth Miller Parrish in Delmarva.",
-          "source_title": "1880 United States Federal Census",
-          "source_url": "4240109-00724.jpg",
+          "citation_id": 37865,
+          "fact_id": 28368,
+          "source_id": 853,
+          "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358, enumerated 6 Jun 1850.",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
           "source_dataset": "Delaware Federal Census"
-        },
-        {
-          "citation_id": 27181,
-          "fact_id": 22647,
-          "source_id": 862,
-          "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Elizabeth Miller Parrish in Delmarva.",
-          "source_title": "1950 United States Federal Census",
-          "source_url": "43290879-Delaware-072502-0017.jpg",
-          "source_dataset": "Delaware Federal Census"
-        }
-      ]
-    },
-    {
-      "fact_id": 22648,
-      "person_id": 6459,
-      "fact_type": "Social Security Application",
-      "date_string": "1880",
-      "place_string": "United States",
-      "value_string": "Social Security Account Application (Form SS-5) on file for Elizabeth Miller Parrish",
-      "citations": [
-        {
-          "citation_id": 27182,
-          "fact_id": 22648,
-          "source_id": 1281,
-          "evidence_text": "Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Elizabeth Miller Parrish.",
-          "source_title": "Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT)",
-          "source_url": "https://www.archives.gov/research/genealogy/social-security",
-          "source_dataset": "social_security_administration"
-        }
-      ]
-    },
-    {
-      "fact_id": 22649,
-      "person_id": 6459,
-      "fact_type": "Marriage",
-      "date_string": null,
-      "place_string": "Delaware",
-      "value_string": "Marriage record documented for Elizabeth Miller Parrish",
-      "citations": [
-        {
-          "citation_id": 27183,
-          "fact_id": 22649,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Elizabeth Miller Parrish.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
         }
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Elizabeth, 1, in the household of Enoch Miller. Her Mitsawokett page (MillerEnoch&PhoebeCarney.htm) is the source of her profile.",
+      "certainty": "census_confirmed",
+      "rel_id": 12027,
+      "rel_name": "Enoch D. Miller"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Elizabeth, 1, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12028,
+      "rel_name": "Phoebe A. Carney Miller"
+    }
+  ],
   "photos": [
     {
       "person_id": 6459,
@@ -168,6 +138,39 @@
   "ancestry": {
     "id": 6459,
     "name": "Elizabeth Miller Parrish",
-    "children": []
+    "children": [
+      {
+        "id": 12027,
+        "name": "Enoch D. Miller",
+        "children": [
+          {
+            "id": 12026,
+            "name": "Debrix Miller (died before 1845)",
+            "children": []
+          },
+          {
+            "id": 174,
+            "name": "Sarah Concilor",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 12028,
+        "name": "Phoebe A. Carney Miller",
+        "children": [
+          {
+            "id": 12025,
+            "name": "Thomas Carney",
+            "children": []
+          },
+          {
+            "id": 2205,
+            "name": "Sarah Carney",
+            "children": []
+          }
+        ]
+      }
+    ]
   }
 }

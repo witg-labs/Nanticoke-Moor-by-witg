@@ -1,0 +1,105 @@
+{
+  "person": {
+    "person_id": 12033,
+    "name": "Comfort Harmon",
+    "first_name": "Comfort",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Harmon",
+    "evidence_level": 1,
+    "source_page": "Harmon Family Lineage post (GMike Harmon, 2026-11-28)",
+    "birth_info": "abt 1730",
+    "death_info": "",
+    "notes": "[Created by Harmon lineage package 2026-11-28.] Named once in a primary record (St. George's register, 1772, via Wright and Heinegg) as Job Harmon's wife; her surname is blank in that record. That she was Jemima Harmon's mother is Heinegg's 'probably', not a record statement, so no child link to Jemima is made here.",
+    "dataset_source": "gmike_harmon_lineage",
+    "birth_date": "abt 1730",
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28371,
+      "person_id": 12033,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Comfort Harmon",
+      "citations": [
+        {
+          "citation_id": 37868,
+          "fact_id": 28371,
+          "source_id": 2730,
+          "evidence_text": "Job Harman entry, quoting the St. George's Church register via F. Edward Wright, Vital Records of Kent and Sussex Counties, pp. 95, 101: 'Mulattoes: Shepherd son of Job and Comfort _____ b. 15 Apr 177(2)'. Her surname is blank in the register; 'Allen' is a later attribution found in no record.",
+          "source_title": "Paul Heinegg, Free Black Families of Colonial Delmarva, Harmon family (Record #45), Nabb Research Center, Enduring Connections",
+          "source_url": "https://enduringconnections.salisbury.edu/r/free_black_families_colonial_delmarva_heinegg/45",
+          "source_dataset": "heinegg"
+        }
+      ]
+    },
+    {
+      "fact_id": 28372,
+      "person_id": 12033,
+      "fact_type": "Birth",
+      "date_string": "abt 1730",
+      "place_string": null,
+      "value_string": "Born about 1730 (date rests on the GEDCOM layer only; no record gives her birth or death dates)",
+      "citations": [
+        {
+          "citation_id": 37869,
+          "fact_id": 28372,
+          "source_id": 2730,
+          "evidence_text": "Job Harman entry, quoting the St. George's Church register via F. Edward Wright, Vital Records of Kent and Sussex Counties, pp. 95, 101: 'Mulattoes: Shepherd son of Job and Comfort _____ b. 15 Apr 177(2)'. Her surname is blank in the register; 'Allen' is a later attribution found in no record.",
+          "source_title": "Paul Heinegg, Free Black Families of Colonial Delmarva, Harmon family (Record #45), Nabb Research Center, Enduring Connections",
+          "source_url": "https://enduringconnections.salisbury.edu/r/free_black_families_colonial_delmarva_heinegg/45",
+          "source_dataset": "heinegg"
+        }
+      ]
+    },
+    {
+      "fact_id": 28373,
+      "person_id": 12033,
+      "fact_type": "Document Mention",
+      "date_string": null,
+      "place_string": "St. George's Protestant Episcopal Church, Indian River Hundred, Delaware",
+      "value_string": "Named as Job's wife and Shepherd Harmon's mother in the St. George's register, 1772",
+      "citations": [
+        {
+          "citation_id": 37870,
+          "fact_id": 28373,
+          "source_id": 2730,
+          "evidence_text": "Job Harman entry, quoting the St. George's Church register via F. Edward Wright, Vital Records of Kent and Sussex Counties, pp. 95, 101: 'Mulattoes: Shepherd son of Job and Comfort _____ b. 15 Apr 177(2)'. Her surname is blank in the register; 'Allen' is a later attribution found in no record.",
+          "source_title": "Paul Heinegg, Free Black Families of Colonial Delmarva, Harmon family (Record #45), Nabb Research Center, Enduring Connections",
+          "source_url": "https://enduringconnections.salisbury.edu/r/free_black_families_colonial_delmarva_heinegg/45",
+          "source_dataset": "heinegg"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "St. George's Church register, 1772 (via Wright, Vital Records of Kent and Sussex Counties, pp. 95, 101, and Heinegg Record #45): 'Shepherd son of Job and Comfort _____ b. 15 Apr 177(2)'.",
+      "certainty": "confirmed",
+      "rel_id": 10540,
+      "rel_name": "Job Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Edward Harman (b. 1758) is listed among the children of Job Harman and Comfort Harman.",
+      "certainty": "confirmed",
+      "rel_id": 10546,
+      "rel_name": "Edward I Harmon"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12033,
+    "name": "Comfort Harmon",
+    "children": []
+  }
+}

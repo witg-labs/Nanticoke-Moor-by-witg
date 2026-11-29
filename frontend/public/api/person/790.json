@@ -10,7 +10,7 @@
     "source_page": "wrightw1.htm",
     "birth_info": "about 16 Jan 1891 \u2014 Millsboro, Sussex, Delaware, United States",
     "death_info": null,
-    "notes": "WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match | Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match",
+    "notes": "WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match | Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Spouse link to Elizabeth Patience (Wright) Harmon and parent links to Isaac Wilson Harmon (5839) and Lavina Ann Harmon added per GMike Harmon's lineage post (2026-11-28), corroborated for the marriage by his obituary naming widow E. Patience Harmon. His two older spouse rows (Nicey Wright 789, Jane Harmon 1686) quote texts about an earlier Ephraim Harmon generation and are flagged as probable misattachments, left in place for a separate ruling.",
     "dataset_source": "lynncjackson",
     "birth_date": "about 16 Jan 1891 \u2014 Millsboro, Sussex, Delaware, United States",
     "birth_place": null,
@@ -205,6 +205,38 @@
       "certainty": "confirmed",
       "rel_id": 1686,
       "rel_name": "Jane Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Lincoln Harmon (b. January 16, 1891) is listed among the children of Isaac Wilson Harman and Lavina Ann Harman.",
+      "certainty": "confirmed",
+      "rel_id": 5839,
+      "rel_name": "Isaac Wilson Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Lincoln Harmon (b. January 16, 1891) is listed among the children of Isaac Wilson Harman and Lavina Ann Harman.",
+      "certainty": "confirmed",
+      "rel_id": 12035,
+      "rel_name": "Lavina Ann Harmon"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's lineage post (2026-11-28) and Ephraim Lincoln Harmon's obituary (Mitsawokett obituaries), which names his widow as E. Patience Harmon.",
+      "certainty": "confirmed",
+      "rel_id": 12036,
+      "rel_name": "Elizabeth Patience Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's lineage post (2026-11-28): Isaac Clinton Harmon listed among Ephraim Lincoln and Elizabeth Patience's children; the Wright family page text on profile 766 also lists Clinton among Lincoln Harmon's children.",
+      "certainty": "confirmed",
+      "rel_id": 766,
+      "rel_name": "Isaac Clinton Harmon"
     }
   ],
   "photos": [
@@ -279,6 +311,89 @@
   "ancestry": {
     "id": 790,
     "name": "Ephraim Lincoln Harmon",
-    "children": []
+    "children": [
+      {
+        "id": 5839,
+        "name": "Isaac Wilson Harmon",
+        "children": [
+          {
+            "id": 5921,
+            "name": "Isaac W. Harmon",
+            "children": [
+              {
+                "id": 5808,
+                "name": "Ephraim Charles Harmon",
+                "children": [
+                  {
+                    "id": 9982,
+                    "name": "Robert Emanuel Harmon",
+                    "children": [
+                      {
+                        "id": 10546,
+                        "name": "Edward I Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 11663,
+                        "name": "Agnes Jackson",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 9983,
+                    "name": "Rachel Anne Johnson",
+                    "children": [
+                      {
+                        "id": 9984,
+                        "name": "Isaac Johnson",
+                        "children": []
+                      },
+                      {
+                        "id": 9985,
+                        "name": "Jemima WARD Johnson",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 12034,
+                "name": "Eunice Carmean (b. 1805)",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 10214,
+            "name": "Sarah Jane Sockum",
+            "children": [
+              {
+                "id": 9666,
+                "name": "Eunice White Ridgeway",
+                "children": [
+                  {
+                    "id": 10354,
+                    "name": "Jacob Ridgeway",
+                    "children": []
+                  },
+                  {
+                    "id": 10354,
+                    "name": "Jacob Ridgeway",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12035,
+        "name": "Lavina Ann Harmon",
+        "children": []
+      }
+    ]
   }
 }
