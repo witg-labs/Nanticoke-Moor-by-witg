@@ -42469,7 +42469,7 @@
     "death": "Jul 1922",
     "birth_year": null,
     "death_year": 1922,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "unknown",
     "death_place": "Jul 1922",
     "dataset": "mitsawokett_delaware",
@@ -42477,7 +42477,7 @@
     "primary_photo": "assets/archive_media/people/Wright_David_W.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 3
   },
   {
     "id": 7948,
@@ -42757,7 +42757,7 @@
     "death": "1965 (Millsboro, DE in 1965)",
     "birth_year": null,
     "death_year": 1965,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "unknown",
     "death_place": "1965 (Millsboro, DE in 1965)",
     "dataset": "mitsawokett_delaware",
@@ -42765,7 +42765,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 3
   },
   {
     "id": 7990,
@@ -57049,7 +57049,7 @@
     "death": "Aft. 1918 Delaware",
     "birth_year": 1876,
     "death_year": 1918,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "Feb 1876 Delaware",
     "death_place": "Aft. 1918 Delaware",
     "dataset": "davis_family_gedcom",
@@ -57057,7 +57057,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 5
   },
   {
     "id": 10539,
@@ -68731,7 +68731,7 @@
     "death": "16 Mar 1996",
     "birth_year": 1895,
     "death_year": 1996,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "29 May 1895",
     "death_place": "16 Mar 1996",
     "dataset": "gmike_harmon_lineage",
@@ -68739,7 +68739,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 3
   },
   {
     "id": 12037,
@@ -68830,5 +68830,23 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
+  },
+  {
+    "id": 12042,
+    "name": "David W. Wright (1846-1913)",
+    "surname": "1846-1913",
+    "birth": "25 May 1846",
+    "death": "30 Oct 1913",
+    "birth_year": 1846,
+    "death_year": 1913,
+    "state": "Pennsylvania",
+    "birth_place": "25 May 1846",
+    "death_place": "30 Oct 1913",
+    "dataset": "mitsawokett_compilation",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 3
   }
 ]

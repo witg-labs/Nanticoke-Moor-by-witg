@@ -313,7 +313,18 @@
       {
         "id": 10538,
         "name": "Agnes V Wright",
-        "children": []
+        "children": [
+          {
+            "id": 12042,
+            "name": "David W. Wright (1846-1913)",
+            "children": []
+          },
+          {
+            "id": 7941,
+            "name": "Emily C. Johnson Wright",
+            "children": []
+          }
+        ]
       }
     ]
   }
