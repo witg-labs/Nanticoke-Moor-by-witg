@@ -1,22 +1,28 @@
 # Horace Wright package — SPEC (ARMED 2026-11-29)
 
-Status: **ARMED** from the Wright audit state and the post-Wright
-live state. Package files: horace_wright_package.json (the armed
+Status: **ARMED** from the Wright audit state; count gates
+re-armed 2026-11-29 to the post-Bulk-Batch-2 live state (see
+the re-arm note below). Package files: horace_wright_package.json (the armed
 spec the apply reads), apply_horace_wright_package.py,
 harness_horace.py, audit_horace.py. This is the follow-up package
 the Wright line package (fixes/wright-line, PR #66) deferred to:
 it creates Horace E. Wright and completes Jequan's side of the
 second documented line to Isaac Clinton Harmon (766).
 
-Arming state (post-Wright, current live): persons 3825,
-facts 25969, citations 35580, relationships 3945, sources 2712,
-person_photos 3219, max person_id 12042.
+Arming state (post-Bulk-Batch-2, current live): persons 3830,
+facts 25964, citations 35575, relationships 3944, sources 2712,
+person_photos 3215, max person_id 12047.
 
-**Re-arm note:** these count gates target the post-Wright state
-above. If Bulk Batch 2 lands first, the count gates (and only
-they) need the same refresh the Wright package itself needed
-after Bulk Batch 1: update expected_counts to the then-current
-live counts, re-run the harness, ship. No content changes.
+**Re-arm note:** these count gates were originally armed to
+the post-Wright state (persons 3825, facts 25969, citations
+35580, relationships 3945, person_photos 3219, max person_id
+12042). Bulk Batch 2 landed first, so on 2026-11-29 the count
+gates (and only they) were refreshed to the post-Batch-2 state
+above, the same refresh the Wright package itself needed
+after Bulk Batch 1: expected_counts updated to the current
+live counts, harness re-run clean, ship. No content changes:
+links, facts, notes, source choice, and per-profile gates are
+exactly as first armed.
 
 ## Why this package exists
 
@@ -102,7 +108,7 @@ archive carries for this family, 611. No new source rows.
   source_page "WrightDavid.htm", birth_info "17 Nov 1892",
   death_info "1994", dataset_source "mitsawokett_compilation",
   evidence_level 1, first "Horace", middle "E.",
-  married_last_name "Wright". Expected runtime id 12043.
+  married_last_name "Wright". Expected runtime id 12048.
   Three facts, each with one citation to source 611:
   Name ("Horace E. Wright"), Birth (17 Nov 1892), Death (1994).
   His created notes state the compiled-source basis, identify
@@ -152,12 +158,12 @@ pattern for new rows.)
   in horace_wright_package.json (notes_appends).
 
 ### Expected deltas (armed in the package JSON)
-- persons 3825 → 3826 (+1: Horace)
-- facts 25969 → 25972 (+3: Horace's Name, Birth, Death)
-- citations 35580 → 35583 (+3, all to source 611)
-- relationships 3945 → 3949 (+4, listed above)
+- persons 3830 → 3831 (+1: Horace)
+- facts 25964 → 25967 (+3: Horace's Name, Birth, Death)
+- citations 35575 → 35578 (+3, all to source 611)
+- relationships 3944 → 3948 (+4, listed above)
 - sources 2712 → 2712 (0)
-- person_photos 3219 → 3219 (0)
+- person_photos 3215 → 3215 (0)
 - Fact counts unchanged on every gated profile (post-state
   gated: exact set for 10538; measured pre-state counts for
   8712, 9963, 9964, 8911).

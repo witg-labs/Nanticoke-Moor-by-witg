@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Standalone harness for the Horace Wright package.
 
-Builds a mock DB at the live pre-state counts (the post-Wright
-state) with the touched and fenced profiles seeded at their live
-person ids. The armed fact ids and relationship row ids in the
+Builds a mock DB at the live pre-state counts (the post-Bulk-
+Batch-2 state) with the touched and fenced profiles seeded at
+their live person ids. The armed fact ids and relationship row ids in the
 shipped package JSON are the LIVE ids, so the harness RE-ARMS a
 copy of the spec from the mock it built (every gated fact id and
 required relationship row id is read back from the mock, never
@@ -77,7 +77,7 @@ def build_mock(db):
                     [(pid, name) for pid, name in targets.items()])
     fillers = []
     fid = 1
-    while len(fillers) < 3825 - len(targets):
+    while len(fillers) < 3830 - len(targets):
         if fid not in targets:
             fillers.append((fid, f"Filler Person {fid}"))
         fid += 1
@@ -109,18 +109,18 @@ def build_mock(db):
     used = set(ARMED["fact_ids"][10538])
     filler = []
     fid = 1
-    while len(used) + len(filler) < 25969:
+    while len(used) + len(filler) < 25964:
         if fid not in used:
             filler.append((fid, 1, "Name"))
         fid += 1
     cur.executemany("INSERT INTO facts (fact_id, person_id, fact_type)"
                     " VALUES (?,?,?)", filler)
-    # Citations: 5 seeded above; fillers bring the total to 35580.
+    # Citations: 5 seeded above; fillers bring the total to 35575.
     n_cit = cur.execute("SELECT COUNT(*) FROM citations").fetchone()[0]
     cur.executemany("INSERT INTO citations (fact_id, source_id,"
                     " evidence_text) VALUES (?,?,?)",
                     [(filler[0][0], 1270, "filler citation")]
-                    * (35580 - n_cit))
+                    * (35575 - n_cit))
     # Relationships: every row the shipped gates require, seeded
     # with auto-assigned mock ids captured by (a, b, type).
     def add_rel(a, b, rtype):
@@ -146,17 +146,17 @@ def build_mock(db):
     used = {r[0] for r in cur.execute("SELECT id FROM relationships")}
     filler = []
     rid = 1
-    while len(used) + len(filler) < 3945:
+    while len(used) + len(filler) < 3944:
         if rid not in used:
             filler.append((rid, 1, 2, "spouse"))
         rid += 1
     cur.executemany("INSERT INTO relationships (id, person_a_id,"
                     " person_b_id, relationship_type) VALUES (?,?,?,?)",
                     filler)
-    # person_photos: fillers to 3219, is_primary left at its default.
+    # person_photos: fillers to 3215, is_primary left at its default.
     cur.executemany("INSERT INTO person_photos (id, person_id, photo_id)"
                     " VALUES (?,?,?)",
-                    [(i, 1, 1) for i in range(1, 3220)])
+                    [(i, 1, 1) for i in range(1, 3216)])
     con.commit()
     con.close()
 
@@ -201,15 +201,15 @@ def main():
     con = sqlite3.connect(db)
     cur = con.cursor()
     q = lambda s, a=(): cur.execute(s, a).fetchone()[0]
-    check(q("SELECT COUNT(*) FROM persons") == 3826, "persons 3826")
-    check(q("SELECT COUNT(*) FROM facts") == 25972, "facts 25972")
-    check(q("SELECT COUNT(*) FROM citations") == 35583,
-          "citations 35583")
-    check(q("SELECT COUNT(*) FROM relationships") == 3949,
-          "relationships 3949 (+4)")
+    check(q("SELECT COUNT(*) FROM persons") == 3831, "persons 3831")
+    check(q("SELECT COUNT(*) FROM facts") == 25967, "facts 25967")
+    check(q("SELECT COUNT(*) FROM citations") == 35578,
+          "citations 35578")
+    check(q("SELECT COUNT(*) FROM relationships") == 3948,
+          "relationships 3948 (+4)")
     check(q("SELECT COUNT(*) FROM sources") == 2712, "sources 2712")
-    check(q("SELECT COUNT(*) FROM person_photos") == 3219,
-          "person_photos 3219")
+    check(q("SELECT COUNT(*) FROM person_photos") == 3215,
+          "person_photos 3215")
 
     hit = cur.execute("SELECT person_id, birth_info, death_info,"
                       " dataset_source, evidence_level, notes FROM"
