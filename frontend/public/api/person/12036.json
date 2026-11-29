@@ -10,7 +10,7 @@
     "source_page": "Harmon Family Lineage post (GMike Harmon, 2026-11-28)",
     "birth_info": "29 May 1895",
     "death_info": "16 Mar 1996",
-    "notes": "[Created by Harmon lineage package 2026-11-28.] Wife of Ephraim Lincoln Harmon and mother of Isaac Clinton Harmon. Her husband's obituary (Mitsawokett obituaries page) names his widow as E. Patience Harmon and his sons as Clinton and Ephraim L. Harmon Jr. Not the Elizabeth Patience Wright of profile 774 (b. abt 1847).",
+    "notes": "[Created by Harmon lineage package 2026-11-28.] Wife of Ephraim Lincoln Harmon and mother of Isaac Clinton Harmon. Her husband's obituary (Mitsawokett obituaries page) names his widow as E. Patience Harmon and his sons as Clinton and Ephraim L. Harmon Jr. Not the Elizabeth Patience Wright of profile 774 (b. abt 1847).\n[Wright line package 2026-11-29] Father link added: Warren Talbert Wright (profile 7989, 'Talbert Wright'), per the Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Whittington Johnson PAF, gen. 5, entries 81-85), which list Elizabeth Patience Wright (b. 29 May 1895) among Warren Talbert's children. Her mother is not named in the compilation, so no maternal link is made. This completes a second documented line from this profile to Jequan Davis, through David W. Wright (1846-1913) and Emily C. Johnson. Compiled-source level, not primary-record proof; settling records: Warren Talbert Wright's death certificate and his 1900/1910 census households.",
     "dataset_source": "gmike_harmon_lineage",
     "birth_date": "29 May 1895",
     "birth_place": null,
@@ -111,6 +111,14 @@
       "certainty": "confirmed",
       "rel_id": 766,
       "rel_name": "Isaac Clinton Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Whittington Johnson PAF, gen. 5, entries 81-85): Elizabeth Patience Wright (b. 29 May 1895) is listed among the children of Warren Talbert Wright. Her mother is not named in the compilation, so no maternal link is made. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 7989,
+      "rel_name": "Talbert Wright"
     }
   ],
   "photos": [],
@@ -119,6 +127,23 @@
   "ancestry": {
     "id": 12036,
     "name": "Elizabeth Patience Harmon",
-    "children": []
+    "children": [
+      {
+        "id": 7989,
+        "name": "Talbert Wright",
+        "children": [
+          {
+            "id": 12042,
+            "name": "David W. Wright (1846-1913)",
+            "children": []
+          },
+          {
+            "id": 7941,
+            "name": "Emily C. Johnson Wright",
+            "children": []
+          }
+        ]
+      }
+    ]
   }
 }

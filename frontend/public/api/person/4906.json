@@ -10,7 +10,7 @@
     "source_page": "DurhamDonald.htm",
     "birth_info": "28 Jul 1933",
     "death_info": "26 Mar 2006 (aged 72)",
-    "notes": "Ingested from DurhamDonald.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/114195347/donald-durham",
+    "notes": "Ingested from DurhamDonald.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/114195347/donald-durham\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, TENTATIVE line approved 2026-11-28), the second lifespan on this profile (b. 1914, d. 1987, from the DurhamWilliamT&Mamie page) was split off to 'Donald Marvin Durham (1914-1987)', taking facts 4664, 4665, 4666. This profile keeps Donald Marvin Durham (b. 28 Jul 1933, d. 26 Mar 2006), his burial (Find a Grave #114195347), census and SS-5 facts, and photo 790. The 1922 marriage fact 12112 and the spouse rows 29168/29169 to Sarah V. Durham (2372) rest on a snippet about an 'Elmira' dying in Cheswold and fit neither man; both were detached to the package's unassigned-evidence register.]",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "28 Jul 1933",
     "birth_place": null,
@@ -94,91 +94,6 @@
       ]
     },
     {
-      "fact_id": 4664,
-      "person_id": 4906,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "Donald Marvin Durham",
-      "citations": [
-        {
-          "citation_id": 4658,
-          "fact_id": 4664,
-          "source_id": 315,
-          "evidence_text": null,
-          "source_title": "Record: DurhamWilliamT&Mamie.htm",
-          "source_url": "DurhamWilliamT&Mamie.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 4665,
-      "person_id": 4906,
-      "fact_type": "Birth",
-      "date_string": "1914",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 4659,
-          "fact_id": 4665,
-          "source_id": 315,
-          "evidence_text": null,
-          "source_title": "Record: DurhamWilliamT&Mamie.htm",
-          "source_url": "DurhamWilliamT&Mamie.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 4666,
-      "person_id": 4906,
-      "fact_type": "Death",
-      "date_string": "1987 (aged 72\u201373)",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 4660,
-          "fact_id": 4666,
-          "source_id": 315,
-          "evidence_text": null,
-          "source_title": "Record: DurhamWilliamT&Mamie.htm",
-          "source_url": "DurhamWilliamT&Mamie.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 12112,
-      "person_id": 4906,
-      "fact_type": "Marriage",
-      "date_string": "18 January, 1922",
-      "place_string": "Cheswold, Kent County, Delaware",
-      "value_string": "married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922",
-      "citations": [
-        {
-          "citation_id": 15822,
-          "fact_id": 12112,
-          "source_id": 1128,
-          "evidence_text": "Memorial assertion: Donald Marvin Durham documented in FindAGrave Memorial #114195347.",
-          "source_title": "Record: FindAGrave Memorial 114195347",
-          "source_url": "https://www.findagrave.com/memorial/114195347/donald-durham",
-          "source_dataset": "findagrave"
-        },
-        {
-          "citation_id": 24344,
-          "fact_id": 12112,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Donald Marvin Durham.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
       "fact_id": 20925,
       "person_id": 4906,
       "fact_type": "Burial",
@@ -245,16 +160,7 @@
       ]
     }
   ],
-  "relationships": [
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
-      "certainty": "confirmed",
-      "rel_id": 2372,
-      "rel_name": "Sarah V. Durham"
-    }
-  ],
+  "relationships": [],
   "photos": [
     {
       "person_id": 4906,

@@ -10,7 +10,7 @@
     "source_page": "WrightWarrenTalbertFamily.htm",
     "birth_info": "unknown",
     "death_info": "1965 (Millsboro, DE in 1965)",
-    "notes": "Ingested from WrightWarrenTalbertFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/271776827/t-wright",
+    "notes": "Ingested from WrightWarrenTalbertFamily.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/271776827/t-wright\n[Wright line package 2026-11-29] Identified as Warren Talbert Wright, son of David W. Wright and Emily C. Johnson, per the Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Nicholas Wright PAF, gen. 3, entry 18); the parent links to David W. Wright and Emily C. Johnson (7941), and the link from his daughter Elizabeth Patience (Wright) Harmon (12036), were added on that statement. This profile keeps the name 'Talbert Wright' in this package; renaming it to Warren Talbert Wright is a follow-up ruling. His wife is not named in the compilation statements this package rests on, so no spouse link is made and no maternal link is made for his children. Compiled-source level; settling record: his Delaware death certificate.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": null,
     "birth_place": null,
@@ -179,7 +179,32 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Nicholas Wright PAF, gen. 3, entry 18): Warren Talbert Wright is listed among the children of David W. Wright and Emily C. Johnson. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 12042,
+      "rel_name": "David W. Wright (1846-1913)"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Nicholas Wright PAF, gen. 3, entry 18): Warren Talbert Wright is listed among the children of David W. Wright and Emily C. Johnson. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 7941,
+      "rel_name": "Emily C. Johnson Wright"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Whittington Johnson PAF, gen. 5, entries 81-85): Elizabeth Patience Wright (b. 29 May 1895) is listed among the children of Warren Talbert Wright. Her mother is not named in the compilation, so no maternal link is made. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 12036,
+      "rel_name": "Elizabeth Patience Harmon"
+    }
+  ],
   "photos": [],
   "obituaries": [],
   "audit_flags": [
@@ -197,6 +222,17 @@
   "ancestry": {
     "id": 7989,
     "name": "Talbert Wright",
-    "children": []
+    "children": [
+      {
+        "id": 12042,
+        "name": "David W. Wright (1846-1913)",
+        "children": []
+      },
+      {
+        "id": 7941,
+        "name": "Emily C. Johnson Wright",
+        "children": []
+      }
+    ]
   }
 }

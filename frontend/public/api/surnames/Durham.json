@@ -1,6 +1,6 @@
 {
   "surname": "Durham",
-  "individual_count": 271,
+  "individual_count": 272,
   "photo_count": 263,
   "category_counts": {
     "documents": 17,
@@ -4125,8 +4125,20 @@
       "married_last_name": "Durham",
       "birth_info": "28 Jul 1933",
       "death_info": "26 Mar 2006 (aged 72)",
-      "notes": "Ingested from DurhamDonald.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/114195347/donald-durham",
+      "notes": "Ingested from DurhamDonald.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/114195347/donald-durham\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, TENTATIVE line approved 2026-11-28), the second lifespan on this profile (b. 1914, d. 1987, from the DurhamWilliamT&Mamie page) was split off to 'Donald Marvin Durham (1914-1987)', taking facts 4664, 4665, 4666. This profile keeps Donald Marvin Durham (b. 28 Jul 1933, d. 26 Mar 2006), his burial (Find a Grave #114195347), census and SS-5 facts, and photo 790. The 1922 marriage fact 12112 and the spouse rows 29168/29169 to Sarah V. Durham (2372) rest on a snippet about an 'Elmira' dying in Cheswold and fit neither man; both were detached to the package's unassigned-evidence register.]",
       "photo_count": 1
+    },
+    {
+      "person_id": 12039,
+      "name": "Donald Marvin Durham (1914-1987)",
+      "first_name": "Donald",
+      "middle_name": "Marvin",
+      "maiden_name": "",
+      "married_last_name": "Durham",
+      "birth_info": "1914",
+      "death_info": "1987 (aged 72\u201373)",
+      "notes": "[Created by split package 2026-11-29 from profile 4906.] Donald Marvin Durham, b. 1914, d. 1987 (aged 72-73). Split off profile 4906 under the Bulk Accuracy Ruling Sheet (Section 1, TENTATIVE line approved 2026-11-28). His Name, Birth and Death facts (4664, 4665, 4666) come from the DurhamWilliamT&Mamie page (source 315) with no quoted evidence on any citation. Caution recorded in the case file: both men are stated to have died at age 72, so this set may be a garbled duplicate of the 1933-2006 man rather than a second person; the profile is kept separate because the birth and death years are fully formed and 19 years apart, and the profile alone cannot collapse them. Flagged unproven.",
+      "photo_count": 0
     },
     {
       "person_id": 5132,

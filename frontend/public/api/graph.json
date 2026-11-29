@@ -25,12 +25,6 @@
       "source_page": "bible-c1.htm"
     },
     {
-      "id": 14,
-      "label": "Obediah Cott",
-      "group": "Cott",
-      "source_page": "bible-c1.htm"
-    },
-    {
       "id": 17,
       "label": "Martha A. Harmon",
       "group": "Harmon",
@@ -2887,12 +2881,6 @@
       "source_page": "DurhamDonald.htm"
     },
     {
-      "id": 4906,
-      "label": "Donald Marvin Durham",
-      "group": "Durham",
-      "source_page": "DurhamDonald.htm"
-    },
-    {
       "id": 4924,
       "label": "Franklin Durham",
       "group": "Durham",
@@ -4735,6 +4723,12 @@
       "source_page": "Wright%20Brothers%20Ontario.htm"
     },
     {
+      "id": 7941,
+      "label": "Emily C. Johnson Wright",
+      "group": "Wright",
+      "source_page": "WrightDavid.htm"
+    },
+    {
       "id": 7961,
       "label": "Jeanette WILSON",
       "group": "WILSON",
@@ -4751,6 +4745,12 @@
       "label": "Lydia Ann Wright Jackson",
       "group": "Jackson",
       "source_page": "WrightElwood.htm"
+    },
+    {
+      "id": 7989,
+      "label": "Talbert Wright",
+      "group": "Wright",
+      "source_page": "WrightWarrenTalbertFamily.htm"
     },
     {
       "id": 7990,
@@ -7216,14 +7216,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "John Wesley Cott and Sarah Cott were married January 28 A.D. 1862",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 14,
-      "to": 12,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848",
       "certainty": "confirmed"
     },
     {
@@ -14443,22 +14435,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 4906,
-      "to": 2372,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 2372,
-      "to": 4906,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Documented Marriage: Donald Marvin Durham married Sarah Durham (married \t\t\t\t\tSarah Durham    Elmira died in Cheswold DE on 18 January, 1922)",
-      "certainty": "confirmed"
-    },
-    {
       "from": 4945,
       "to": 571,
       "label": "spouse",
@@ -15352,14 +15328,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "Documented Marriage: William Nelson Wright married Mary Elizabeth (married Mary Elizabeth Clark on October 28, 1896)",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 12,
-      "to": 14,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Bible Register: Obediah Cott the son of John Cott & Sallie Cott died July 25, 1848",
       "certainty": "confirmed"
     },
     {
@@ -23528,6 +23496,14 @@
       "label": "child_of",
       "type": "child_of",
       "evidence": "Per GMike Harmon's lineage post (2026-11-28): Isaac Clinton Harmon listed among Ephraim Lincoln and Elizabeth Patience's children; the Wright family page text on profile 766 also lists Clinton among Lincoln Harmon's children.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 7989,
+      "to": 7941,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Nicholas Wright PAF, gen. 3, entry 18): Warren Talbert Wright is listed among the children of David W. Wright and Emily C. Johnson. Compiled-source level; not yet proven to the primary-record standard.",
       "certainty": "confirmed"
     }
   ]

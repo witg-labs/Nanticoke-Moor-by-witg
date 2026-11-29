@@ -1,0 +1,88 @@
+{
+  "person": {
+    "person_id": 12038,
+    "name": "Mary Wright",
+    "first_name": "Mary",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Wright",
+    "evidence_level": 1,
+    "source_page": "Wright%20Brothers%20Ontario.htm",
+    "birth_info": "12 Feb 1950",
+    "death_info": "21 Apr 2000 (aged 50)",
+    "notes": "[Created by split package 2026-11-29 from profile 2470.] Mary Wright, b. 12 Feb 1950, d. 21 Apr 2000 (aged 50). Split off profile 2470 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28). Her Name, Birth and Death facts (7343, 7344, 7345) come from the Wright Brothers Ontario page (source 610) with no quoted evidence on any citation; nothing ties her to Mary C. Simmons Wright (1792-1888) beyond the shared name. The 'Simmons' maiden name and the middle initial belong to the earlier woman's identity and are not carried here. Flagged unproven.",
+    "dataset_source": "mitsawokett_delaware",
+    "birth_date": "12 Feb 1950",
+    "birth_place": null,
+    "death_date": "21 Apr 2000 (aged 50)",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 7343,
+      "person_id": 12038,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Mary Wright.",
+      "citations": [
+        {
+          "citation_id": 7337,
+          "fact_id": 7343,
+          "source_id": 610,
+          "evidence_text": null,
+          "source_title": "Record: Wright%20Brothers%20Ontario.htm",
+          "source_url": "Wright%20Brothers%20Ontario.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 7344,
+      "person_id": 12038,
+      "fact_type": "Birth",
+      "date_string": "12 Feb 1950",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 7338,
+          "fact_id": 7344,
+          "source_id": 610,
+          "evidence_text": null,
+          "source_title": "Record: Wright%20Brothers%20Ontario.htm",
+          "source_url": "Wright%20Brothers%20Ontario.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 7345,
+      "person_id": 12038,
+      "fact_type": "Death",
+      "date_string": "21 Apr 2000 (aged 50)",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 7339,
+          "fact_id": 7345,
+          "source_id": 610,
+          "evidence_text": null,
+          "source_title": "Record: Wright%20Brothers%20Ontario.htm",
+          "source_url": "Wright%20Brothers%20Ontario.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12038,
+    "name": "Mary Wright",
+    "children": []
+  }
+}

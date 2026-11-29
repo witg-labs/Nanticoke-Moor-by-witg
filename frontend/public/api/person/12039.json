@@ -1,0 +1,88 @@
+{
+  "person": {
+    "person_id": 12039,
+    "name": "Donald Marvin Durham (1914-1987)",
+    "first_name": "Donald",
+    "middle_name": "Marvin",
+    "maiden_name": "",
+    "married_last_name": "Durham",
+    "evidence_level": 1,
+    "source_page": "DurhamWilliamT&Mamie.htm",
+    "birth_info": "1914",
+    "death_info": "1987 (aged 72\u201373)",
+    "notes": "[Created by split package 2026-11-29 from profile 4906.] Donald Marvin Durham, b. 1914, d. 1987 (aged 72-73). Split off profile 4906 under the Bulk Accuracy Ruling Sheet (Section 1, TENTATIVE line approved 2026-11-28). His Name, Birth and Death facts (4664, 4665, 4666) come from the DurhamWilliamT&Mamie page (source 315) with no quoted evidence on any citation. Caution recorded in the case file: both men are stated to have died at age 72, so this set may be a garbled duplicate of the 1933-2006 man rather than a second person; the profile is kept separate because the birth and death years are fully formed and 19 years apart, and the profile alone cannot collapse them. Flagged unproven.",
+    "dataset_source": "mitsawokett_delaware",
+    "birth_date": "1914",
+    "birth_place": null,
+    "death_date": "1987 (aged 72\u201373)",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 4664,
+      "person_id": 12039,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Donald Marvin Durham",
+      "citations": [
+        {
+          "citation_id": 4658,
+          "fact_id": 4664,
+          "source_id": 315,
+          "evidence_text": null,
+          "source_title": "Record: DurhamWilliamT&Mamie.htm",
+          "source_url": "DurhamWilliamT&Mamie.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 4665,
+      "person_id": 12039,
+      "fact_type": "Birth",
+      "date_string": "1914",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 4659,
+          "fact_id": 4665,
+          "source_id": 315,
+          "evidence_text": null,
+          "source_title": "Record: DurhamWilliamT&Mamie.htm",
+          "source_url": "DurhamWilliamT&Mamie.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 4666,
+      "person_id": 12039,
+      "fact_type": "Death",
+      "date_string": "1987 (aged 72\u201373)",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 4660,
+          "fact_id": 4666,
+          "source_id": 315,
+          "evidence_text": null,
+          "source_title": "Record: DurhamWilliamT&Mamie.htm",
+          "source_url": "DurhamWilliamT&Mamie.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12039,
+    "name": "Donald Marvin Durham (1914-1987)",
+    "children": []
+  }
+}

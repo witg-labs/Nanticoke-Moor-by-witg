@@ -98,13 +98,6 @@
     "description": "Documented child_of kinship connection between Whittinton Clark and Elizabeth Morris"
   },
   {
-    "family_a": "Coker",
-    "family_b": "Schroeder",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 18,
-    "description": "Documented spouse kinship connection between Lethia Harriett Coker and Burt Schroeder"
-  },
-  {
     "family_a": "Elizabeth",
     "family_b": "Sammons",
     "tie_type": "Marriage & Kinship Link",
@@ -117,6 +110,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 17,
     "description": "Documented spouse kinship connection between Sarah Elenor Puckham and Daniel David Durham"
+  },
+  {
+    "family_a": "Coker",
+    "family_b": "Schroeder",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 16,
+    "description": "Documented spouse kinship connection between Lethia Harriett Coker and Burt Schroeder"
   },
   {
     "family_a": "Carney",
@@ -546,6 +546,13 @@
     "description": "Documented parent_of kinship connection between Hester Jemima Carmean and Charles Thomas Morris"
   },
   {
+    "family_a": "Harmon",
+    "family_b": "Wright",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 4,
+    "description": "Documented spouse kinship connection between Ann Wright and Paynter Harman Nicey Harmon"
+  },
+  {
     "family_a": "Clark",
     "family_b": "Norwood",
     "tie_type": "Marriage & Kinship Link",
@@ -693,13 +700,6 @@
     "description": "Documented spouse_of kinship connection between Whittington Clark and Lydia Clark (Wife of Whittington)"
   },
   {
-    "family_a": "Harmon",
-    "family_b": "Wright",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 3,
-    "description": "Documented spouse kinship connection between Ann Wright and Paynter Harman Nicey Harmon"
-  },
-  {
     "family_a": "Dean",
     "family_b": "Harmon",
     "tie_type": "Marriage & Kinship Link",
@@ -812,11 +812,25 @@
     "description": "Documented spouse kinship connection between Adeline Bookram and George Harris"
   },
   {
+    "family_a": "1846-1913",
+    "family_b": "Wright",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 3,
+    "description": "Documented spouse kinship connection between David W. Wright (1846-1913) and Emily C. Johnson Wright"
+  },
+  {
     "family_a": "Cott",
     "family_b": "Wesley",
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented child_of kinship connection between John Wesley and John Wesley Cott"
+  },
+  {
+    "family_a": "1831-1848",
+    "family_b": "Cott",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented child_of kinship connection between Obediah Cott (1831-1848) and John Wesley Cott"
   },
   {
     "family_a": "Durham",
@@ -1034,19 +1048,5 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented spouse kinship connection between Rebecca Jackson and Wilbert Cuff"
-  },
-  {
-    "family_a": "Sisco",
-    "family_b": "Songo",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented spouse kinship connection between James Songo and Araminta Sisco"
-  },
-  {
-    "family_a": "Hughes",
-    "family_b": "William",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented spouse kinship connection between Beckett William and James Hughes"
   }
 ]

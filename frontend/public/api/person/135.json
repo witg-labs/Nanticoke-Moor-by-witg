@@ -10,7 +10,7 @@
     "source_page": "coker-j2.htm",
     "birth_info": "24 May 1924",
     "death_info": "15 Jul 2015 (aged 91)",
-    "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/230929181/donald-coker",
+    "notes": "| Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/230929181/donald-coker\n[Bulk batch1 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the second Donald Coker on this profile (b. 16 Apr 1950, d. 25 Mar 2021, from the Cheswold School page, source 222, no quoted evidence) was split off to his own profile, 'Donald Coker (1950-2021)', taking facts 3314, 3315, 3316. This profile keeps the Donald Coker who married Harriett Morgan (b. 24 May 1924, d. 15 Jul 2015), both photos (480, 482), the burial (Find a Grave #230929181) and the SS-5 fact. The 1967 'Burt Schroeder' marriage fact 11700 and spouse rows 28888/28889 fit neither man (the quoted text is a Carter/Hopewell page snippet) and were detached to the package's unassigned-evidence register under the Section 3 combined ruling.]",
     "dataset_source": "lynncjackson",
     "birth_date": "24 May 1924",
     "birth_place": null,
@@ -87,91 +87,6 @@
           "fact_id": 249,
           "source_id": 1270,
           "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Donald Coker, deceased 15 Jul 2015 (aged 91).",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 3314,
-      "person_id": 135,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "row: Donald Coker",
-      "citations": [
-        {
-          "citation_id": 3308,
-          "fact_id": 3314,
-          "source_id": 222,
-          "evidence_text": null,
-          "source_title": "Record: CheswoldSchool.htm",
-          "source_url": "CheswoldSchool.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 3315,
-      "person_id": 135,
-      "fact_type": "Birth",
-      "date_string": "16 Apr 1950",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 3309,
-          "fact_id": 3315,
-          "source_id": 222,
-          "evidence_text": null,
-          "source_title": "Record: CheswoldSchool.htm",
-          "source_url": "CheswoldSchool.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 3316,
-      "person_id": 135,
-      "fact_type": "Death",
-      "date_string": "25 Mar 2021 (aged 70)",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 3310,
-          "fact_id": 3316,
-          "source_id": 222,
-          "evidence_text": null,
-          "source_title": "Record: CheswoldSchool.htm",
-          "source_url": "CheswoldSchool.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 11700,
-      "person_id": 135,
-      "fact_type": "Marriage",
-      "date_string": "30 October 1967",
-      "place_string": null,
-      "value_string": "married Burt Schroeder   Hopewell died on 30 October 1967",
-      "citations": [
-        {
-          "citation_id": 15410,
-          "fact_id": 11700,
-          "source_id": 941,
-          "evidence_text": "Memorial assertion: Donald Coker documented in FindAGrave Memorial #230929181.",
-          "source_title": "Record: FindAGrave Memorial 230929181",
-          "source_url": "https://www.findagrave.com/memorial/230929181/donald-coker",
-          "source_dataset": "findagrave"
-        },
-        {
-          "citation_id": 16647,
-          "fact_id": 11700,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Donald Coker.",
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
@@ -272,14 +187,6 @@
       "certainty": "confirmed",
       "rel_id": 136,
       "rel_name": "Harriett Morgan"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: Donald Coker married Burt Schroeder (married Burt Schroeder   Hopewell died on 30 October 1967)",
-      "certainty": "confirmed",
-      "rel_id": 11873,
-      "rel_name": "Burt Schroeder"
     }
   ],
   "photos": [

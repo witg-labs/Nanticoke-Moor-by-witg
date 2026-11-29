@@ -1,0 +1,113 @@
+{
+  "person": {
+    "person_id": 12042,
+    "name": "David W. Wright (1846-1913)",
+    "first_name": "David",
+    "middle_name": "W.",
+    "maiden_name": "",
+    "married_last_name": "Wright",
+    "evidence_level": 1,
+    "source_page": "WrightDavid.htm",
+    "birth_info": "25 May 1846",
+    "death_info": "30 Oct 1913",
+    "notes": "[Created by Wright line package 2026-11-29.] David W. Wright (25 May 1846 - 30 Oct 1913) of Millsboro, husband of Emily C. Johnson (7941), father of Warren Talbert Wright (7989) and Agnes V. Wright (10538), per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18). Compiled-source level: Mitsawokett is a secondary compiled source, never a terminal citation, and this profile is not yet proven to the primary-record standard. Per the compilation his parents were Warren Wright (17 Aug 1803 - 25 Oct 1865) and Maria Sockum (1 Mar 1808 - 18 Oct 1881); profile 2466 'Maria Sockum Wright' is a candidate for his mother but is left unlinked pending her own verification, and no parent links are made for him here. Settling records: his 1880 census household (should show Warren Talbert and Agnes V. as children), Warren Talbert Wright's death certificate, and Horace E. Wright's 1994 Delaware death certificate. The profile name carries the years qualifier because the plain name 'David W. Wright' is already held by profile 497 (b. 1928, d. 1992), a different man.",
+    "dataset_source": "mitsawokett_compilation",
+    "birth_date": "25 May 1846",
+    "birth_place": null,
+    "death_date": "30 Oct 1913",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28388,
+      "person_id": 12042,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "David W. Wright (1846-1913)",
+      "citations": [
+        {
+          "citation_id": 37885,
+          "fact_id": 28388,
+          "source_id": 611,
+          "evidence_text": "Mitsawokett family page WrightDavid.htm (compiled genealogy): David W. Wright (25 May 1846 - 30 Oct 1913) of Millsboro, husband of Emily C. Johnson, father of Warren Talbert Wright and Agnes V. Wright.",
+          "source_title": "Record: WrightDavid.htm",
+          "source_url": "WrightDavid.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 28389,
+      "person_id": 12042,
+      "fact_type": "Birth",
+      "date_string": "25 May 1846",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37886,
+          "fact_id": 28389,
+          "source_id": 611,
+          "evidence_text": "Mitsawokett compiled genealogy (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18): David W. Wright born 25 May 1846, Millsboro, Sussex County, Delaware.",
+          "source_title": "Record: WrightDavid.htm",
+          "source_url": "WrightDavid.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 28390,
+      "person_id": 12042,
+      "fact_type": "Death",
+      "date_string": "30 Oct 1913",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37887,
+          "fact_id": 28390,
+          "source_id": 611,
+          "evidence_text": "Mitsawokett compiled genealogy (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18): David W. Wright died 30 Oct 1913, buried Indian Mission UMC Cemetery, Hollyville.",
+          "source_title": "Record: WrightDavid.htm",
+          "source_url": "WrightDavid.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18): David W. Wright of Millsboro married Emily C. Johnson. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 7941,
+      "rel_name": "Emily C. Johnson Wright"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightWarrenTalbertFamily.htm; Nicholas Wright PAF, gen. 3, entry 18): Warren Talbert Wright is listed among the children of David W. Wright and Emily C. Johnson. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 7989,
+      "rel_name": "Talbert Wright"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18 and gen. 4, entry 295): Agnes V. Wright is listed among the children of David W. Wright and Emily C. Johnson. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 10538,
+      "rel_name": "Agnes V Wright"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12042,
+    "name": "David W. Wright (1846-1913)",
+    "children": []
+  }
+}
