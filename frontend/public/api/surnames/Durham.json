@@ -1,6 +1,6 @@
 {
   "surname": "Durham",
-  "individual_count": 272,
+  "individual_count": 273,
   "photo_count": 263,
   "category_counts": {
     "documents": 17,
@@ -4737,7 +4737,19 @@
       "married_last_name": "Durham",
       "birth_info": "unknown",
       "death_info": "6 Sep 1941",
-      "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/297355147/hannah-durham",
+      "notes": "| Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/297355147/hannah-durham\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the pre-1788 Hannah Durham (daughter of John Durham, wife of Elijah Concilor) was split off to her own profile, 'Hannah Durham (wife of Elijah Concilor)', taking facts 538, 539, 12953, 13002, 13011, 13700, 15063 and the Elijah Concilor spouse link. This profile keeps the Hannah Durham who died 6 Sep 1941, with her burial (Find a Grave #297355147), the 1880/1940 census fact, and the marriage boilerplate fact. The Joel Petition facts about a third Hannah (Jeremiah Concilor's daughter, m. Perry Cork) \u2014 Name fact 11568 and Death fact 12518 \u2014 the Benjamin/Daniel Durham mentions (13299, 13350, 13591), and the Perry Cork spouse link were detached to the package's unassigned-evidence register. The durhm-j1.htm citation on the Death fact was marked SUPERSEDED: it quotes the first Hannah's marriage, not this death.",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12043,
+      "name": "Hannah Durham (wife of Elijah Concilor)",
+      "first_name": "Hannah",
+      "middle_name": "",
+      "maiden_name": "Durham",
+      "married_last_name": "Concilor",
+      "birth_info": "unknown",
+      "death_info": "unknown",
+      "notes": "[Created by split package 2026-11-29 from profile 337.] Hannah Durham, daughter of John Durham, who married Elijah Concilor sometime before 1788. Split off profile 337 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): profile 337 layered this woman with a Hannah Durham who died 6 Sep 1941 (burial and 1880/1940 census trail), who keeps profile 337. This profile takes the facts whose citations quote her own life: the durhm-j1.htm Name and Birth facts (538, 539) and the Document Mentions from concl-e1.htm, concl-j1.htm, concl-w1.htm, hewes-e1.htm and sisco.htm (12953, 13002, 13011, 13700, 15063), which name her as John Durham's daughter, Elijah Concilor's wife, and Jeremiah Concilor's mother, plus the spouse link to Elijah Concilor, re-pointed from 337. No birth or death date is documented for her on any citation; she was married by 1788. A third Hannah Durham (Jeremiah Concilor's daughter, who married Perry Cork) is documented in the Joel Petition material formerly on 337; her facts and the Perry Cork link were detached to this package's unassigned-evidence register, not attached here.",
       "photo_count": 0
     },
     {

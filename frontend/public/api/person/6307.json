@@ -10,7 +10,7 @@
     "source_page": "JohnsonWilliam&Patience.htm",
     "birth_info": "1793",
     "death_info": "4 Dec 1858 (aged 64\u201365)",
-    "notes": "Ingested from JohnsonWilliam&Patience.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/81925798/patience-wright",
+    "notes": "Ingested from JohnsonWilliam&Patience.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/81925798/patience-wright\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28, TENTATIVE line), the Harmon-page Patience Wright (d. 30 Sep 1897) was split off to her own profile, 'Patience Wright (died 1897)', taking facts 5217, 5218, 5219. This profile keeps the Johnson-page woman (b. 1793, d. 4 Dec 1858), her burial (Find a Grave #81925798), and photo 1434. Photos 3275, 3276, 3277 ('Elizabeth_Patience_Wright.jpg' and variants) name a fuller name neither woman carries and were detached to the package's unassigned-evidence register as unassigned.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "1793",
     "birth_place": null,
@@ -18,81 +18,6 @@
     "death_place": null
   },
   "facts": [
-    {
-      "fact_id": 5217,
-      "person_id": 6307,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "Patience Wright.",
-      "citations": [
-        {
-          "citation_id": 5211,
-          "fact_id": 5217,
-          "source_id": 360,
-          "evidence_text": null,
-          "source_title": "Record: HarmonIsaacW&SarahSockum.htm",
-          "source_url": "HarmonIsaacW&SarahSockum.htm",
-          "source_dataset": "mitsawokett_delaware"
-        }
-      ]
-    },
-    {
-      "fact_id": 5218,
-      "person_id": 6307,
-      "fact_type": "Birth",
-      "date_string": "unknown",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 5212,
-          "fact_id": 5218,
-          "source_id": 360,
-          "evidence_text": null,
-          "source_title": "Record: HarmonIsaacW&SarahSockum.htm",
-          "source_url": "HarmonIsaacW&SarahSockum.htm",
-          "source_dataset": "mitsawokett_delaware"
-        },
-        {
-          "citation_id": 26765,
-          "fact_id": 5218,
-          "source_id": 1271,
-          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Patience Wright, born 1793.",
-          "source_title": "Colonial Delmarva Church and Civil Vital Register (Pre-1860)",
-          "source_url": "https://archives.delaware.gov/historical-records/",
-          "source_dataset": "colonial_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 5219,
-      "person_id": 6307,
-      "fact_type": "Death",
-      "date_string": "30 Sep 1897",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 5213,
-          "fact_id": 5219,
-          "source_id": 360,
-          "evidence_text": null,
-          "source_title": "Record: HarmonIsaacW&SarahSockum.htm",
-          "source_url": "HarmonIsaacW&SarahSockum.htm",
-          "source_dataset": "mitsawokett_delaware"
-        },
-        {
-          "citation_id": 26766,
-          "fact_id": 5219,
-          "source_id": 1270,
-          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Patience Wright, deceased 4 Dec 1858 (aged 64\u201365).",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
     {
       "fact_id": 5560,
       "person_id": 6307,
@@ -231,60 +156,6 @@
       "source_url": "",
       "dataset_source": "mitsawokett",
       "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6307,
-      "photo_id": 3275,
-      "category": "people",
-      "title_or_caption": "Elizabeth_Patience_Wright.jpg",
-      "subject_names": "Patience Wright Elizabeth",
-      "married_surname": "Elizabeth",
-      "approximate_year": null,
-      "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright.jpg",
-      "source_url": null,
-      "dataset_source": "images",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6307,
-      "photo_id": 3276,
-      "category": "people",
-      "title_or_caption": "Elizabeth_Patience_Wright_var1.jpg",
-      "subject_names": "Patience Wright Var1 Elizabeth",
-      "married_surname": "Elizabeth",
-      "approximate_year": null,
-      "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright_var1.jpg",
-      "source_url": null,
-      "dataset_source": "images",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6307,
-      "photo_id": 3277,
-      "category": "people",
-      "title_or_caption": "E_Patience_Wright.jpg",
-      "subject_names": "E. Patience Wright",
-      "married_surname": "E",
-      "approximate_year": null,
-      "local_image_path": "assets/archive_media/people/E_Patience_Wright.jpg",
-      "source_url": null,
-      "dataset_source": "images",
-      "document_type": "group_photo",
       "asset_type": "photograph",
       "subtype": "historical_portrait",
       "contains_face": 1,

@@ -1,0 +1,106 @@
+{
+  "person": {
+    "person_id": 12044,
+    "name": "Robert B. Jackson (1883-1886)",
+    "first_name": "Robert",
+    "middle_name": "B.",
+    "maiden_name": "",
+    "married_last_name": "Jackson",
+    "evidence_level": 1,
+    "source_page": "jacksnja.htm",
+    "birth_info": "Nov 1883",
+    "death_info": "23 Aug 1886 (aged 2)",
+    "notes": "[Created by split package 2026-11-29 from profile 409.] An infant Robert B. Jackson, b. Nov 1883, d. 23 Aug 1886 (aged 2). Split off profile 409 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): his Birth, Death and Burial facts (659, 660, 16662) sat on the profile of the adult Robert B. Jackson (b. 15 Feb 1842, m. Lydia Ann Wright), whose census ages, spouse and child links the profile also carries. A child who died aged 2 in 1886 cannot hold those relationships. Flagged unproven: his facts rest on vital-records boilerplate and on jacksnja.htm citations that quote his father's family text, not him; no citation on this profile quotes his own life beyond the dates themselves.",
+    "dataset_source": "lynncjackson",
+    "birth_date": "Nov 1883",
+    "birth_place": null,
+    "death_date": "23 Aug 1886 (aged 2)",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 659,
+      "person_id": 12044,
+      "fact_type": "Birth",
+      "date_string": "Nov 1883",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 659,
+          "fact_id": 659,
+          "source_id": 67,
+          "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+          "source_title": "Record: jacksnja.htm",
+          "source_url": "jacksnja.htm",
+          "source_dataset": "lynncjackson"
+        },
+        {
+          "citation_id": 17265,
+          "fact_id": 659,
+          "source_id": 1270,
+          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Robert B. Jackson, born Nov 1883.",
+          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
+          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
+          "source_dataset": "delaware_vital_records"
+        }
+      ]
+    },
+    {
+      "fact_id": 660,
+      "person_id": 12044,
+      "fact_type": "Death",
+      "date_string": "23 Aug 1886 (aged 2)",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 660,
+          "fact_id": 660,
+          "source_id": 67,
+          "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+          "source_title": "Record: jacksnja.htm",
+          "source_url": "jacksnja.htm",
+          "source_dataset": "lynncjackson"
+        },
+        {
+          "citation_id": 17266,
+          "fact_id": 660,
+          "source_id": 1270,
+          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Robert B. Jackson, deceased 23 Aug 1886 (aged 2).",
+          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
+          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
+          "source_dataset": "delaware_vital_records"
+        }
+      ]
+    },
+    {
+      "fact_id": 16662,
+      "person_id": 12044,
+      "fact_type": "Burial",
+      "date_string": "23 Aug 1886 (aged 2)",
+      "place_string": "Delmarva",
+      "value_string": "Interred in Delmarva cemetery (Find a Grave #197860963)",
+      "citations": [
+        {
+          "citation_id": 17267,
+          "fact_id": 16662,
+          "source_id": 982,
+          "evidence_text": "Gravestone photographic survey and memorial record for Robert B. Jackson (Find a Grave Memorial #197860963).",
+          "source_title": "Record: FindAGrave Memorial 197860963",
+          "source_url": "https://www.findagrave.com/memorial/197860963/robert-jackson",
+          "source_dataset": "findagrave"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12044,
+    "name": "Robert B. Jackson (1883-1886)",
+    "children": []
+  }
+}

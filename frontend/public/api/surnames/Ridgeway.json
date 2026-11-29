@@ -1,6 +1,6 @@
 {
   "surname": "Ridgeway",
-  "individual_count": 107,
+  "individual_count": 108,
   "photo_count": 82,
   "category_counts": {
     "documents": 1,
@@ -2110,6 +2110,18 @@
       "death_info": null,
       "notes": "Ingested from CarterHopewellUmphrey.htm | FindAGrave: no match",
       "photo_count": 0
+    },
+    {
+      "person_id": 12046,
+      "name": "Sarah Catherine Ridgeway Carter",
+      "first_name": "Sarah",
+      "middle_name": "Catherine",
+      "maiden_name": "Ridgeway",
+      "married_last_name": "Carter",
+      "birth_info": "1807",
+      "death_info": "9 Feb 1867 (aged 59\u201360)",
+      "notes": "[Created by split package 2026-11-29 from profile 75.] Sarah Catherine Ridgeway Carter, b. 1807, d. 9 Feb 1867 (aged 59\u201360). Split off profile 75 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): profile 75 layered her with a Sarah Carter who died 22 Mar 1841, who keeps profile 75. The two women share a birth year but their deaths are 26 years apart, and the photograph of this woman (photo 376, dated about 1857, moved with her) excludes the 1841 death. This profile takes the CarterHopewellUmphrey.htm Name, Birth and Death facts (3200, 3201, 3202). Flagged unproven: those facts carry no citations at all; the Ridgeway maiden name and the 1867 death rest on the source page and the photograph alone.",
+      "photo_count": 1
     },
     {
       "person_id": 7158,
