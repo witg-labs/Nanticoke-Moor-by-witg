@@ -10,7 +10,7 @@
     "source_page": "probate_sussex.htm",
     "birth_info": null,
     "death_info": null,
-    "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
+    "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match\n[Carney-Miller package 2026-11-28] Identified by the Carney-Miller package of 2026-11-28 as the son and executor of Thomas Carney (will proved 1857); he is now linked as a child of Thomas Carney and Sarah Carney (2205). His Birth fact dated 1880 is enrichment boilerplate that quotes no matching life and is left in place for the bulk accuracy program.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": null,
     "birth_place": null,
@@ -151,7 +151,24 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Gustavus Carney presented himself in 1858 as Executor of the Last Will and Testament of Thomas Carney; the will names Gustavus among his sons, and letters testamentary were granted to him as executor.",
+      "certainty": "confirmed",
+      "rel_id": 12025,
+      "rel_name": "Thomas Carney"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Sarah Carney is the wife named in Thomas Carney's will and the widow of his probate account, in which Gustavus is the accountant.",
+      "certainty": "confirmed",
+      "rel_id": 2205,
+      "rel_name": "Sarah Carney"
+    }
+  ],
   "photos": [],
   "obituaries": [],
   "audit_flags": [
@@ -169,6 +186,17 @@
   "ancestry": {
     "id": 2204,
     "name": "Gustavus Carney",
-    "children": []
+    "children": [
+      {
+        "id": 12025,
+        "name": "Thomas Carney",
+        "children": []
+      },
+      {
+        "id": 2205,
+        "name": "Sarah Carney",
+        "children": []
+      }
+    ]
   }
 }

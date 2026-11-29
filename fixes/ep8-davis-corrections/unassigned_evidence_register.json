@@ -1,0 +1,20 @@
+{
+  "detached_facts": [],
+  "detached_from_person": 8192,
+  "detached_photos": [],
+  "detached_relationships": [
+    {
+      "certainty": "census_confirmed",
+      "disposition": "register",
+      "evidence_text": "Confirmed in 1930 US Federal Census as Daughter of household head (Milton, Sussex, Delaware, USA)",
+      "id": 28818,
+      "person_a_id": 8192,
+      "person_b_id": 3591,
+      "reason": "The former child link to John Clark (3591) was removed by this package: no record names him as her father, and a man who died in 1918 cannot be the father of her siblings born in the 1920s; whether profile 3591 is a different man or a duplicate of John Wesley Clark Jr (8193) remains open.",
+      "relationship_type": "child_of"
+    }
+  ],
+  "moved_relationships": [],
+  "package": "ep8-davis-corrections",
+  "run_date": "2026-11-28"
+}

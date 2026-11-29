@@ -10,7 +10,7 @@
     "source_page": "HarmanIsaacWillie.htm",
     "birth_info": "7 Jan 1847",
     "death_info": "8 Mar 1923 (aged 76)",
-    "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | Verified via FindAGrave: https://www.findagrave.com/memorial/66405904/isaac-harmon",
+    "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | Verified via FindAGrave: https://www.findagrave.com/memorial/66405904/isaac-harmon\n[Harmon lineage package 2026-11-28] Spouse link to Lavina Ann Harmon added per GMike Harmon's lineage post (2026-11-28), which gives Isaac Wilson's birth as 1863; this profile's Find a Grave based dates are 7 Jan 1847 - 8 Mar 1923. The conflict and this profile's overlap with 5921 are a queued conflation case.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "7 Jan 1847",
     "birth_place": null,
@@ -290,6 +290,22 @@
       "certainty": "confirmed",
       "rel_id": 10214,
       "rel_name": "Sarah Jane Sockum"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac Wilson Harman married Lavina Ann Harmon (Vina), born May 20, 1867.",
+      "certainty": "confirmed",
+      "rel_id": 12035,
+      "rel_name": "Lavina Ann Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Lincoln Harmon (b. January 16, 1891) is listed among the children of Isaac Wilson Harman and Lavina Ann Harman.",
+      "certainty": "confirmed",
+      "rel_id": 790,
+      "rel_name": "Ephraim Lincoln Harmon"
     }
   ],
   "photos": [
@@ -393,7 +409,68 @@
       {
         "id": 5921,
         "name": "Isaac W. Harmon",
-        "children": []
+        "children": [
+          {
+            "id": 5808,
+            "name": "Ephraim Charles Harmon",
+            "children": [
+              {
+                "id": 9982,
+                "name": "Robert Emanuel Harmon",
+                "children": [
+                  {
+                    "id": 10546,
+                    "name": "Edward I Harmon",
+                    "children": [
+                      {
+                        "id": 10540,
+                        "name": "Job Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 10540,
+                        "name": "Job Harmon",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 11663,
+                    "name": "Agnes Jackson",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 9983,
+                "name": "Rachel Anne Johnson",
+                "children": [
+                  {
+                    "id": 9984,
+                    "name": "Isaac Johnson",
+                    "children": []
+                  },
+                  {
+                    "id": 9985,
+                    "name": "Jemima WARD Johnson",
+                    "children": [
+                      {
+                        "id": 10401,
+                        "name": "Rachel Johnson",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 12034,
+            "name": "Eunice Carmean (b. 1805)",
+            "children": []
+          }
+        ]
       },
       {
         "id": 10214,
