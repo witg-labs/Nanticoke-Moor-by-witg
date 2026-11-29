@@ -1,0 +1,405 @@
+{
+ "package": "bulk-batch2",
+ "date": "2026-11-29",
+ "detached_facts": [
+  {
+   "fact": {
+    "fact_id": 11568,
+    "person_id": 337,
+    "fact_type": "Name",
+    "date_string": null,
+    "place_string": null,
+    "value_string": "daughter Hannah",
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 11161,
+     "fact_id": 11568,
+     "source_id": 659,
+     "evidence_text": "...my case it talks about Jeremiah Councilor son of Elijah and Jeremiah's widow Elizabeth. It also states that Jeremiah's daughter Hannah married Perry Cork. 4 Oct 1864 Kent Co. (Delaware) Orphan's Court Petition of Joel Durham of Dover Hd. states he is..."
+    }
+   ],
+   "reason": "Section 1 ruling for 337: Name fact 'daughter Hannah' whose only citation (11161, Durham Joel Petition 1864) quotes Jeremiah Concilor's daughter Hannah, who married Perry Cork \u2014 a third Hannah, of a later generation than either woman split by this package. Detached to the register with its citation; the ruling leaves her material to the register or a future profile of her own."
+  },
+  {
+   "fact": {
+    "fact_id": 12518,
+    "person_id": 337,
+    "fact_type": "Death",
+    "date_string": "1840",
+    "place_string": null,
+    "value_string": "d. 1840",
+    "place_id": null
+   },
+   "citations": [
+    {
+     "citation_id": 16225,
+     "fact_id": 12518,
+     "source_id": 659,
+     "evidence_text": "...Elijah and Jeremiah's widow Elizabeth. It also states that Jeremiah's daughter Hannah married Perry Cork. 4 Oct 1864 Kent Co. (Delaware) Orphan's Court Petition of Joel Durham of Dover Hd. state..."
+    }
+   ],
+   "reason": "Section 1 ruling for 337: Death fact '1840' whose only citation (16225, Durham Joel Petition 1864) quotes the same passage about Jeremiah Concilor's daughter Hannah (m. Perry Cork). It fits neither the pre-1788 wife of Elijah Concilor nor the woman who died 6 Sep 1941. Detached to the register with its citation."
+  },
+  {
+   "fact": {
+    "fact_id": 13299,
+    "person_id": 337,
+    "fact_type": "Document Mention",
+    "date_string": null,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Benjamin Durham",
+    "place_id": 2
+   },
+   "citations": [
+    {
+     "citation_id": 12101,
+     "fact_id": 13299,
+     "source_id": 46,
+     "evidence_text": "...Durham Elizabeth Durham Benjamin and Elizabeth Hansor Durham had at least the following children: Handsor Durham Hannah Durham Ellenor Durham Sometime in 1810 , Benjamin Durham died leaving no will. Letters of Administration on his estate were..."
+    }
+   ],
+   "reason": "Document Mention (durhm-b1.htm) whose citation (12101) names a Hannah Durham as a daughter of Benjamin Durham and Elizabeth Hansor \u2014 a fourth candidate identity on profile 337, matching neither woman split by this package (the pre-1788 Hannah was John Durham's daughter). Detached to the register with its citation."
+  },
+  {
+   "fact": {
+    "fact_id": 13350,
+    "person_id": 337,
+    "fact_type": "Document Mention",
+    "date_string": null,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Daniel Durham",
+    "place_id": 2
+   },
+   "citations": [
+    {
+     "citation_id": 12152,
+     "fact_id": 13350,
+     "source_id": 708,
+     "evidence_text": "...his wife \" Nicey\" Durham. Based on this will we know that Daniel had the following children: Hugh Durham Parker Durham Hannah Durham Joseph Durham Sarah Durham \"one not born yet\" In the will, Daniel says he is in poor health but there is no indication..."
+    }
+   ],
+   "reason": "Document Mention (Daniel Durham document) whose citation (12152) lists a Hannah Durham among Daniel Durham's children \u2014 matching neither woman split by this package. Detached to the register with its citation."
+  },
+  {
+   "fact": {
+    "fact_id": 13591,
+    "person_id": 337,
+    "fact_type": "Document Mention",
+    "date_string": null,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Elizabeth Hansor",
+    "place_id": 2
+   },
+   "citations": [
+    {
+     "citation_id": 12393,
+     "fact_id": 13591,
+     "source_id": 64,
+     "evidence_text": "...married before but he and Elizabeth had the following children: Handsor Durham (b.c. 1794 ) married Margaret Concilor Hannah Durham Eleanor Durham Much of Jolly's Neck Farm had been sold off before reaching Elizabeth, but she and Benjamin lived on..."
+    }
+   ],
+   "reason": "Document Mention (hansr-e1.htm) whose citation (12393) names a Hannah Durham as a daughter of Benjamin Durham and Elizabeth Hansor \u2014 the same fourth candidate as fact 13299. Detached to the register with its citation."
+  }
+ ],
+ "detached_relationships": [
+  {
+   "relationship": {
+    "id": 27872,
+    "person_a_id": 186,
+    "person_b_id": 337,
+    "relationship_type": "spouse",
+    "evidence_text": "daughter Hannah married Perry Cork.",
+    "certainty": "confirmed"
+   },
+   "reason": "Section 1 ruling for 337: the spouse link to Perry Cork (186) rests on the Joel Petition passage about Jeremiah Concilor's daughter Hannah, who married Perry Cork. She is a third Hannah \u2014 not the pre-1788 wife of Elijah Concilor (whose link is re-pointed to her new profile) and not the woman who died in 1941. Every stored row between 337 and 186 is recorded in full in the register and deleted."
+  }
+ ],
+ "detached_photos": [
+  {
+   "person_photo_row": {
+    "id": 205840,
+    "person_id": 6307,
+    "photo_id": 3275,
+    "confidence_score": 1.0,
+    "is_primary": 0
+   },
+   "unified_photo_catalog_row": {
+    "photo_id": 3275,
+    "category": "people",
+    "normalized_filename": "Elizabeth_Patience_Wright.jpg",
+    "original_filename": "wrightp2.htm_johnson1.jpg",
+    "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright.jpg",
+    "sha256_hash": "6c64d89468e19f2cce5e93b5eb41ffcf351fc570f7e2620903daf7dc627c0c82",
+    "file_size_bytes": 29554,
+    "mime_type": "image/jpeg",
+    "subject_names": "Patience Wright Elizabeth",
+    "surname": "Elizabeth",
+    "given_names": "Patience Wright",
+    "approximate_year": null,
+    "document_type": "portrait",
+    "dataset_source": "images",
+    "source_url": null,
+    "duplicate_cluster_id": null,
+    "is_primary_copy": 1,
+    "created_at": "2026-09-02 22:11:52",
+    "canonical_photo_id": 3275,
+    "dedup_type": "canonical",
+    "asset_type": "photograph",
+    "subtype": "historical_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 1,
+    "face_context": "primary_subject",
+    "routing_target": "photos",
+    "transcription": null,
+    "dates_mentioned": "[]",
+    "flag_for_human_review": 0,
+    "primary_person_id": 774,
+    "primary_person_name": "Elizabeth Patience Wright"
+   },
+   "photo_catalog_row": {
+    "photo_id": 3275,
+    "title_or_caption": "Elizabeth_Patience_Wright.jpg",
+    "subject_names": "Patience Wright Elizabeth",
+    "maiden_name": null,
+    "married_surname": "Elizabeth",
+    "location": null,
+    "approximate_year": null,
+    "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright.jpg",
+    "source_url": null,
+    "dataset_source": "images",
+    "media_type": "photos",
+    "transcript": null,
+    "document_type": "portrait",
+    "extracted_entities": null,
+    "transcription_confidence": null,
+    "asset_type": "photograph",
+    "subtype": "historical_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 0,
+    "face_context": "none",
+    "routing_target": "photos",
+    "dates_mentioned": null,
+    "flag_for_human_review": 0,
+    "primary_person_id": 774,
+    "primary_person_name": "Elizabeth Patience Wright"
+   },
+   "reason": "Section 1 case file for 6307: photo 3275, 'Elizabeth_Patience_Wright.jpg', shows a woman named Elizabeth Patience Wright \u2014 a fuller name neither Patience on profile 6307 carries. Unassigned between the two women and possibly a third (Elizabeth Patience Wright, later Harmon, b. 1895, profile 12036, is a research lead only, not an assignment). Detached to the register (person_photos row deleted; both catalog rows recorded).",
+   "catalog_primary_cleared": false
+  },
+  {
+   "person_photo_row": {
+    "id": 206553,
+    "person_id": 6307,
+    "photo_id": 3276,
+    "confidence_score": 1.0,
+    "is_primary": 0
+   },
+   "unified_photo_catalog_row": {
+    "photo_id": 3276,
+    "category": "people",
+    "normalized_filename": "Elizabeth_Patience_Wright_var1.jpg",
+    "original_filename": "wrightp2.htm_wright03.jpg",
+    "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright_var1.jpg",
+    "sha256_hash": "46cfc0a154e2d254ad7f7fdfdfa4cef4bbd3465bac1b9232615d136ca5b25181",
+    "file_size_bytes": 46005,
+    "mime_type": "image/jpeg",
+    "subject_names": "Patience Wright Var1 Elizabeth",
+    "surname": "Elizabeth",
+    "given_names": "Patience Wright",
+    "approximate_year": null,
+    "document_type": "portrait",
+    "dataset_source": "images",
+    "source_url": null,
+    "duplicate_cluster_id": null,
+    "is_primary_copy": 1,
+    "created_at": "2026-09-02 22:11:52",
+    "canonical_photo_id": 3276,
+    "dedup_type": "canonical",
+    "asset_type": "photograph",
+    "subtype": "historical_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 1,
+    "face_context": "primary_subject",
+    "routing_target": "photos",
+    "transcription": null,
+    "dates_mentioned": "[]",
+    "flag_for_human_review": 0,
+    "primary_person_id": 6307,
+    "primary_person_name": "Patience Wright"
+   },
+   "photo_catalog_row": {
+    "photo_id": 3276,
+    "title_or_caption": "Elizabeth_Patience_Wright_var1.jpg",
+    "subject_names": "Patience Wright Var1 Elizabeth",
+    "maiden_name": null,
+    "married_surname": "Elizabeth",
+    "location": null,
+    "approximate_year": null,
+    "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright_var1.jpg",
+    "source_url": null,
+    "dataset_source": "images",
+    "media_type": "photos",
+    "transcript": null,
+    "document_type": "portrait",
+    "extracted_entities": null,
+    "transcription_confidence": null,
+    "asset_type": "photograph",
+    "subtype": "historical_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 0,
+    "face_context": "none",
+    "routing_target": "photos",
+    "dates_mentioned": null,
+    "flag_for_human_review": 0,
+    "primary_person_id": 6307,
+    "primary_person_name": "Patience Wright"
+   },
+   "reason": "Section 1 case file for 6307: photo 3276, an 'Elizabeth_Patience_Wright.jpg' variant \u2014 same unassigned state as photo 3275. Detached to the register (person_photos row deleted; both catalog rows recorded).",
+   "catalog_primary_cleared": true
+  },
+  {
+   "person_photo_row": {
+    "id": 206234,
+    "person_id": 6307,
+    "photo_id": 3277,
+    "confidence_score": 1.0,
+    "is_primary": 0
+   },
+   "unified_photo_catalog_row": {
+    "photo_id": 3277,
+    "category": "people",
+    "normalized_filename": "E_Patience_Wright.jpg",
+    "original_filename": "wrightp3.htm_harmon02.jpg",
+    "local_image_path": "assets/archive_media/people/E_Patience_Wright.jpg",
+    "sha256_hash": "9fc23604217145898fc4154b3dd3f7b2317483c7763f21293555df5da226c404",
+    "file_size_bytes": 80795,
+    "mime_type": "image/jpeg",
+    "subject_names": "E. Patience Wright",
+    "surname": "E",
+    "given_names": "Patience Wright",
+    "approximate_year": null,
+    "document_type": "group_photo",
+    "dataset_source": "images",
+    "source_url": null,
+    "duplicate_cluster_id": null,
+    "is_primary_copy": 1,
+    "created_at": "2026-09-02 22:11:52",
+    "canonical_photo_id": 3277,
+    "dedup_type": "canonical",
+    "asset_type": "photograph",
+    "subtype": "historical_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 1,
+    "face_context": "primary_subject",
+    "routing_target": "photos",
+    "transcription": null,
+    "dates_mentioned": "[]",
+    "flag_for_human_review": 0,
+    "primary_person_id": 6307,
+    "primary_person_name": "Patience Wright"
+   },
+   "photo_catalog_row": {
+    "photo_id": 3277,
+    "title_or_caption": "E_Patience_Wright.jpg",
+    "subject_names": "E. Patience Wright",
+    "maiden_name": null,
+    "married_surname": "E",
+    "location": null,
+    "approximate_year": null,
+    "local_image_path": "assets/archive_media/people/E_Patience_Wright.jpg",
+    "source_url": null,
+    "dataset_source": "images",
+    "media_type": "photos",
+    "transcript": null,
+    "document_type": "portrait",
+    "extracted_entities": null,
+    "transcription_confidence": null,
+    "asset_type": "photograph",
+    "subtype": "historical_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 0,
+    "face_context": "none",
+    "routing_target": "photos",
+    "dates_mentioned": null,
+    "flag_for_human_review": 0,
+    "primary_person_id": 6307,
+    "primary_person_name": "Patience Wright"
+   },
+   "reason": "Section 1 case file for 6307: photo 3277, an 'Elizabeth_Patience_Wright.jpg' variant \u2014 same unassigned state as photo 3275. Detached to the register (person_photos row deleted; both catalog rows recorded).",
+   "catalog_primary_cleared": true
+  },
+  {
+   "person_photo_row": {
+    "id": 206378,
+    "person_id": 5091,
+    "photo_id": 82,
+    "confidence_score": 1.0,
+    "is_primary": 1
+   },
+   "unified_photo_catalog_row": {
+    "photo_id": 82,
+    "category": "people",
+    "normalized_filename": "Bard_Benjamin_And_John_And_Doris_Mom_And_Robert_And_Jackie.jpg",
+    "original_filename": "mitsawokett_BardBenjamin&John&Doris mom&Robert&Jackie.jpg",
+    "local_image_path": "assets/archive_media/people/Bard_Benjamin_And_John_And_Doris_Mom_And_Robert_And_Jackie.jpg",
+    "sha256_hash": "ed9b6c769777818d7bfbdfff5476127f97d5114325b7168706c8b6c86ab7483d",
+    "file_size_bytes": 72702,
+    "mime_type": "image/jpeg",
+    "subject_names": "Benjamin & John & Doris Mom & Robert & Jackie Bard",
+    "surname": "Bard",
+    "given_names": "Benjamin & John & Doris Mom & Robert & Jackie",
+    "approximate_year": "1931",
+    "document_type": "group_photo",
+    "dataset_source": "mitsawokett",
+    "source_url": "",
+    "duplicate_cluster_id": "cluster_ed9b6c769777",
+    "is_primary_copy": 1,
+    "created_at": "2026-09-02 22:11:51",
+    "canonical_photo_id": 82,
+    "dedup_type": "canonical",
+    "asset_type": "photograph",
+    "subtype": "group_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 1,
+    "face_context": "primary_subject",
+    "routing_target": "photos",
+    "transcription": null,
+    "dates_mentioned": "[\"1931\"]",
+    "flag_for_human_review": 0,
+    "primary_person_id": 5091,
+    "primary_person_name": "Robert John"
+   },
+   "photo_catalog_row": {
+    "photo_id": 82,
+    "title_or_caption": "Bard_Benjamin_And_John_And_Doris_Mom_And_Robert_And_Jackie.jpg",
+    "subject_names": "Benjamin & John & Doris Mom & Robert & Jackie Bard",
+    "maiden_name": null,
+    "married_surname": "Bard",
+    "location": null,
+    "approximate_year": "1931",
+    "local_image_path": "assets/archive_media/people/Bard_Benjamin_And_John_And_Doris_Mom_And_Robert_And_Jackie.jpg",
+    "source_url": "",
+    "dataset_source": "mitsawokett",
+    "media_type": "photograph",
+    "transcript": null,
+    "document_type": "group_photo",
+    "extracted_entities": null,
+    "transcription_confidence": null,
+    "asset_type": null,
+    "subtype": "group_portrait",
+    "confidence_score": 1.0,
+    "contains_face": 0,
+    "face_context": "none",
+    "routing_target": null,
+    "dates_mentioned": null,
+    "flag_for_human_review": 0,
+    "primary_person_id": 5091,
+    "primary_person_name": "Robert John"
+   },
+   "reason": "Section 1 ruling for 5091: photo 82 is a 1931 Bard family group photograph; both Robert Johns were dead by 1931 (1914 and 1916), so it is misassigned to this profile. Detached to the register (person_photos row deleted; both catalog rows recorded).",
+   "catalog_primary_cleared": true
+  }
+ ]
+}
