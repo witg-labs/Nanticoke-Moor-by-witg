@@ -5779,21 +5779,21 @@
   },
   {
     "id": 766,
-    "name": "Clinton Harmon",
+    "name": "Isaac Clinton Harmon",
     "surname": "Harmon",
-    "birth": "",
-    "death": "",
-    "birth_year": null,
-    "death_year": null,
+    "birth": "23 Oct 1916",
+    "death": "25 Mar 1992",
+    "birth_year": 1916,
+    "death_year": 1992,
     "state": "Delaware",
-    "birth_place": "",
-    "death_place": "",
+    "birth_place": "23 Oct 1916",
+    "death_place": "25 Mar 1992",
     "dataset": "lynncjackson",
     "has_photo": false,
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 1
+    "connections_count": 3
   },
   {
     "id": 767,
@@ -6009,7 +6009,7 @@
     "primary_photo": "assets/archive_media/people/Harman_Vina_Harmon.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 6
   },
   {
     "id": 791,
@@ -8781,7 +8781,7 @@
     "primary_photo": "assets/archive_media/documents/Harmon_Edward_1_Pension.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 6
+    "connections_count": 5
   },
   {
     "id": 2114,
@@ -30345,7 +30345,7 @@
     "primary_photo": "assets/archive_media/people/Harman_Vina_Harmon.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 4
   },
   {
     "id": 5810,
@@ -30471,7 +30471,7 @@
     "primary_photo": "assets/archive_media/people/Harmon_Isaac.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 4
   },
   {
     "id": 5843,
@@ -31047,7 +31047,7 @@
     "primary_photo": "assets/archive_media/people/Harmon_Isaac.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 26
+    "connections_count": 28
   },
   {
     "id": 5923,
@@ -48147,7 +48147,7 @@
     "primary_photo": "assets/archive_media/people/Johnson_William_Arthur_1.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 11
+    "connections_count": 12
   },
   {
     "id": 8863,
@@ -53835,7 +53835,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 11
+    "connections_count": 14
   },
   {
     "id": 9983,
@@ -53853,7 +53853,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 13
+    "connections_count": 14
   },
   {
     "id": 9984,
@@ -57093,7 +57093,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 19
+    "connections_count": 20
   },
   {
     "id": 10542,
@@ -57183,7 +57183,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 5
   },
   {
     "id": 10547,
@@ -65463,7 +65463,7 @@
     "primary_photo": "assets/archive_media/people/Bryant_Agnes_Ester_Harmon_Hurst.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 10
+    "connections_count": 11
   },
   {
     "id": 11665,
@@ -68645,6 +68645,96 @@
     "birth_place": "6 May 1867",
     "death_place": "25 Feb 1917",
     "dataset": "familysearch",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12032,
+    "name": "Jane Harmon (Wife of William)",
+    "surname": "William",
+    "birth": "",
+    "death": "",
+    "birth_year": null,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "",
+    "death_place": "",
+    "dataset": "gmike_harmon_lineage",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 1
+  },
+  {
+    "id": 12033,
+    "name": "Comfort Harmon",
+    "surname": "Harmon",
+    "birth": "abt 1730",
+    "death": "",
+    "birth_year": 1730,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "abt 1730",
+    "death_place": "",
+    "dataset": "gmike_harmon_lineage",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12034,
+    "name": "Eunice Carmean (b. 1805)",
+    "surname": "Unknown",
+    "birth": "1805",
+    "death": "",
+    "birth_year": 1805,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "1805",
+    "death_place": "",
+    "dataset": "gmike_harmon_lineage",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12035,
+    "name": "Lavina Ann Harmon",
+    "surname": "Harmon",
+    "birth": "20 May 1867",
+    "death": "",
+    "birth_year": 1867,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "20 May 1867",
+    "death_place": "",
+    "dataset": "gmike_harmon_lineage",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12036,
+    "name": "Elizabeth Patience Harmon",
+    "surname": "Harmon",
+    "birth": "29 May 1895",
+    "death": "16 Mar 1996",
+    "birth_year": 1895,
+    "death_year": 1996,
+    "state": "Delaware",
+    "birth_place": "29 May 1895",
+    "death_place": "16 Mar 1996",
+    "dataset": "gmike_harmon_lineage",
     "has_photo": false,
     "primary_photo": null,
     "has_obituary": false,

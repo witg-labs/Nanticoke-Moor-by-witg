@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "ABT 1780 Kent, Maryland, United States",
     "death_info": "Abt 1865 Murderkill Hundred, Sussex, Delaware, United States",
-    "notes": "",
+    "notes": "[Harmon lineage package 2026-11-28] GMike Harmon's lineage post names this man Emmanuel L. Harman, son of Edward Harmon (b. 1758) and Agnes Jackson; the child links to 10546 and 11663 were added on that statement. Whether 'Robert Emanuel' and 'Emmanuel L.' are the same man rests on the post and the matching dates and spouse; flagged, not proven.",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "ABT 1780 Kent, Maryland, United States",
     "birth_place": null,
@@ -286,6 +286,30 @@
       "certainty": "confirmed",
       "rel_id": 10258,
       "rel_name": "David Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Emmanuel L. Harman (b. 1780) is listed among the children of Edward Harman and Agnes (Jackson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 10546,
+      "rel_name": "Edward I Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Emmanuel L. Harman (b. 1780) is listed among the children of Edward Harman and Agnes (Jackson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 11663,
+      "rel_name": "Agnes Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Harmon (b. 1804) is listed among the children of Emmanuel L. Harman and Rachel Ann (Johnson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 5808,
+      "rel_name": "Ephraim Charles Harmon"
     }
   ],
   "photos": [],
@@ -305,6 +329,116 @@
   "ancestry": {
     "id": 9982,
     "name": "Robert Emanuel Harmon",
-    "children": []
+    "children": [
+      {
+        "id": 10546,
+        "name": "Edward I Harmon",
+        "children": [
+          {
+            "id": 10540,
+            "name": "Job Harmon",
+            "children": [
+              {
+                "id": 2098,
+                "name": "Edward Harmon",
+                "children": [
+                  {
+                    "id": 8862,
+                    "name": "William Harmon",
+                    "children": [
+                      {
+                        "id": 10540,
+                        "name": "Job Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 8861,
+                        "name": "Eunice Hester Miller",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 8862,
+                    "name": "William Harmon",
+                    "children": [
+                      {
+                        "id": 10540,
+                        "name": "Job Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 8861,
+                        "name": "Eunice Hester Miller",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 10554,
+                "name": "Patience Harmon",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 10540,
+            "name": "Job Harmon",
+            "children": [
+              {
+                "id": 2098,
+                "name": "Edward Harmon",
+                "children": [
+                  {
+                    "id": 8862,
+                    "name": "William Harmon",
+                    "children": [
+                      {
+                        "id": 10540,
+                        "name": "Job Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 8861,
+                        "name": "Eunice Hester Miller",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 8862,
+                    "name": "William Harmon",
+                    "children": [
+                      {
+                        "id": 10540,
+                        "name": "Job Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 8861,
+                        "name": "Eunice Hester Miller",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 10554,
+                "name": "Patience Harmon",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 11663,
+        "name": "Agnes Jackson",
+        "children": []
+      }
+    ]
   }
 }

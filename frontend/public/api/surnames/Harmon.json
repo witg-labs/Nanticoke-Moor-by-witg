@@ -1,6 +1,6 @@
 {
   "surname": "Harmon",
-  "individual_count": 277,
+  "individual_count": 282,
   "photo_count": 144,
   "category_counts": {
     "documents": 17,
@@ -2341,18 +2341,6 @@
       "photo_count": 0
     },
     {
-      "person_id": 766,
-      "name": "Clinton Harmon",
-      "first_name": "Clinton",
-      "middle_name": "",
-      "maiden_name": "",
-      "married_last_name": "Harmon",
-      "birth_info": null,
-      "death_info": null,
-      "notes": " | FindAGrave: no match",
-      "photo_count": 0
-    },
-    {
       "person_id": 9889,
       "name": "Clinton Long Harmon",
       "first_name": "Clinton",
@@ -2386,6 +2374,18 @@
       "birth_info": "20 Feb 1948 Accomack County, Virginia, USA",
       "death_info": "15 May 2023 Felton, Kent, Delaware, USA",
       "notes": "[Suffix 'Sr' realigned from surname field]",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12033,
+      "name": "Comfort Harmon",
+      "first_name": "Comfort",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Harmon",
+      "birth_info": "abt 1730",
+      "death_info": "",
+      "notes": "[Created by Harmon lineage package 2026-11-28.] Named once in a primary record (St. George's register, 1772, via Wright and Heinegg) as Job Harmon's wife; her surname is blank in that record. That she was Jemima Harmon's mother is Heinegg's 'probably', not a record statement, so no child link to Jemima is made here.",
       "photo_count": 0
     },
     {
@@ -2661,7 +2661,7 @@
       "married_last_name": "Harmon",
       "birth_info": "abt 1700",
       "death_info": "unknown",
-      "notes": "Ingested from preserved MainMenu.html record",
+      "notes": "Ingested from preserved MainMenu.html record\n[Harmon lineage package 2026-11-28] The Agnes Jackson marriage text quoted on facts 11419 and 13785 of this profile is his grandson Edward I Harmon's 1788 marriage, not his; the spouse link that sat here has been re-pointed to 10546.",
       "photo_count": 11
     },
     {
@@ -2759,6 +2759,18 @@
       "death_info": "7 Nov 1892 Kent Co, De, USA",
       "notes": "",
       "photo_count": 2
+    },
+    {
+      "person_id": 12036,
+      "name": "Elizabeth Patience Harmon",
+      "first_name": "Elizabeth",
+      "middle_name": "Patience",
+      "maiden_name": "Wright",
+      "married_last_name": "Harmon",
+      "birth_info": "29 May 1895",
+      "death_info": "16 Mar 1996",
+      "notes": "[Created by Harmon lineage package 2026-11-28.] Wife of Ephraim Lincoln Harmon and mother of Isaac Clinton Harmon. Her husband's obituary (Mitsawokett obituaries page) names his widow as E. Patience Harmon and his sons as Clinton and Ephraim L. Harmon Jr. Not the Elizabeth Patience Wright of profile 774 (b. abt 1847).",
+      "photo_count": 0
     },
     {
       "person_id": 9929,
@@ -2913,7 +2925,7 @@
       "married_last_name": "Harmon",
       "birth_info": "8 Feb 1806",
       "death_info": "13 Jul 1878 (aged 72)",
-      "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | Verified via FindAGrave: https://www.findagrave.com/memorial/53281844/ephraim-harmon",
+      "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | Verified via FindAGrave: https://www.findagrave.com/memorial/53281844/ephraim-harmon\n[Harmon lineage package 2026-11-28] Linked as son of Robert Emanuel Harmon (9982) and Rachel Anne Johnson (9983) and as father of Isaac W. Harmon (5921) per GMike Harmon's lineage post (2026-11-28). The post gives Ephraim's birth as 1804; this profile's Find a Grave based dates are 8 Feb 1806 - 13 Jul 1878. The Warren Wright text quoted here names a Nicey Wright as an Ephraim Harmon's wife; spouse rows quoting that text sit on profile 790 and may belong to this man. Open.",
       "photo_count": 3
     },
     {
@@ -2925,7 +2937,7 @@
       "married_last_name": "Harmon",
       "birth_info": "about 16 Jan 1891 \u2014 Millsboro, Sussex, Delaware, United States",
       "death_info": null,
-      "notes": "WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match | Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match",
+      "notes": "WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match | Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Spouse link to Elizabeth Patience (Wright) Harmon and parent links to Isaac Wilson Harmon (5839) and Lavina Ann Harmon added per GMike Harmon's lineage post (2026-11-28), corroborated for the marriage by his obituary naming widow E. Patience Harmon. His two older spouse rows (Nicey Wright 789, Jane Harmon 1686) quote texts about an earlier Ephraim Harmon generation and are flagged as probable misattachments, left in place for a separate ruling.",
       "photo_count": 3
     },
     {
@@ -2962,6 +2974,18 @@
       "birth_info": null,
       "death_info": "1925",
       "notes": "Ingested from DavisHarryE&EthelGClark.htm | FindAGrave: no match",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12034,
+      "name": "Eunice Carmean (b. 1805)",
+      "first_name": "Eunice",
+      "middle_name": "",
+      "maiden_name": "Carmean",
+      "married_last_name": "Harmon",
+      "birth_info": "1805",
+      "death_info": "",
+      "notes": "[Created by Harmon lineage package 2026-11-28.] Known from GMike Harmon's compiled lineage post only. Not the Eunice Carmean of profile 11119 (b. 1897). The Warren Wright page text quoted on Ephraim's profile names a Nicey Wright as an Ephraim Harmon's wife; whether that is this Ephraim, and how it sits with this marriage, is unresolved.",
       "photo_count": 0
     },
     {
@@ -3469,6 +3493,18 @@
       "photo_count": 0
     },
     {
+      "person_id": 766,
+      "name": "Isaac Clinton Harmon",
+      "first_name": "Isaac",
+      "middle_name": "Clinton",
+      "maiden_name": "",
+      "married_last_name": "Harmon",
+      "birth_info": "23 Oct 1916",
+      "death_info": "25 Mar 1992",
+      "notes": "| FindAGrave: no match\n[Harmon lineage package 2026-11-28] This profile is Isaac Clinton Harmon (23 Oct 1916 - 25 Mar 1992), son of Ephraim Lincoln Harmon and Elizabeth Patience (Wright) Harmon, husband of Patience Galloway, per the Indian Mission Church record quoted on this profile and GMike Harmon's lineage post (Delaware Genealogy group, 2026-11-28). The boilerplate 1880 facts formerly on this profile were detached as name-match artifacts.",
+      "photo_count": 0
+    },
+    {
       "person_id": 5921,
       "name": "Isaac W. Harmon",
       "first_name": "Isaac",
@@ -3477,7 +3513,7 @@
       "married_last_name": "Harmon",
       "birth_info": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
       "death_info": "16 Jul 1930 (aged 62)",
-      "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match",
+      "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Parent links to Ephraim Charles Harmon (5808) and Eunice Carmean added per GMike Harmon's lineage post (2026-11-28). This profile's stored vitals (b. about 1862, d. 1930) are his son Isaac Wilson's generation, it carries a second spouse link to profile 5920, and its notes cite the same WikiTree ID (Harmon-10342) as profile 5839: the profile is a known conflation and needs its own rebuild, not done here.",
       "photo_count": 5
     },
     {
@@ -3501,7 +3537,7 @@
       "married_last_name": "Harmon",
       "birth_info": "7 Jan 1847",
       "death_info": "8 Mar 1923 (aged 76)",
-      "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | Verified via FindAGrave: https://www.findagrave.com/memorial/66405904/isaac-harmon",
+      "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | Verified via FindAGrave: https://www.findagrave.com/memorial/66405904/isaac-harmon\n[Harmon lineage package 2026-11-28] Spouse link to Lavina Ann Harmon added per GMike Harmon's lineage post (2026-11-28), which gives Isaac Wilson's birth as 1863; this profile's Find a Grave based dates are 7 Jan 1847 - 8 Mar 1923. The conflict and this profile's overlap with 5921 are a queued conflation case.",
       "photo_count": 5
     },
     {
@@ -3575,6 +3611,18 @@
       "death_info": "26 Nov 1919 (aged 86)",
       "notes": "Nanticoke elder & primary informant for Frank G. Speck (c.1911-1920); Spouse of Ephraim Harmon | Verified via FindAGrave: https://www.findagrave.com/memorial/104675891/jane-harmon",
       "photo_count": 2
+    },
+    {
+      "person_id": 12032,
+      "name": "Jane Harmon (Wife of William)",
+      "first_name": "Jane",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Harmon",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by Harmon lineage package 2026-11-28.] Known only from GMike Harmon's compiled lineage post; no dates or record evidence yet. Not the Jane Harmon of profile 1686 (b. 1833).",
+      "photo_count": 0
     },
     {
       "person_id": 6502,
@@ -3874,6 +3922,18 @@
       "birth_info": null,
       "death_info": null,
       "notes": " | FindAGrave: no match",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12035,
+      "name": "Lavina Ann Harmon",
+      "first_name": "Lavina",
+      "middle_name": "Ann",
+      "maiden_name": "",
+      "married_last_name": "Harmon",
+      "birth_info": "20 May 1867",
+      "death_info": "",
+      "notes": "[Created by Harmon lineage package 2026-11-28.] Known from GMike Harmon's compiled lineage post only. Profile 5796 'Vina Harmon' (d. 1899, no dates or links) may be this woman or another; not merged without evidence.",
       "photo_count": 0
     },
     {
@@ -4653,7 +4713,7 @@
       "married_last_name": "Harmon",
       "birth_info": "ABT 1780 Kent, Maryland, United States",
       "death_info": "Abt 1865 Murderkill Hundred, Sussex, Delaware, United States",
-      "notes": "",
+      "notes": "[Harmon lineage package 2026-11-28] GMike Harmon's lineage post names this man Emmanuel L. Harman, son of Edward Harmon (b. 1758) and Agnes Jackson; the child links to 10546 and 11663 were added on that statement. Whether 'Robert Emanuel' and 'Emmanuel L.' are the same man rests on the post and the matching dates and spouse; flagged, not proven.",
       "photo_count": 0
     },
     {

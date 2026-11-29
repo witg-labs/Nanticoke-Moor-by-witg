@@ -1106,7 +1106,7 @@
     },
     {
       "id": 766,
-      "label": "Clinton Harmon",
+      "label": "Isaac Clinton Harmon",
       "group": "Harmon",
       "source_page": "wrightp3.htm"
     },
@@ -3291,6 +3291,12 @@
     {
       "id": 5805,
       "label": "Anna Johnson Harmon",
+      "group": "Harmon",
+      "source_page": "HarmanIsaacWillie.htm"
+    },
+    {
+      "id": 5808,
+      "label": "Ephraim Charles Harmon",
       "group": "Harmon",
       "source_page": "HarmanIsaacWillie.htm"
     },
@@ -7192,12 +7198,6 @@
       "id": 9557,
       "label": "Mary Priscilla Jackson-Jack Ridgeway",
       "group": "Ridgeway",
-      "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9559,
-      "label": "Howdie Thompson Jr",
-      "group": "Thompson",
       "source_page": "Davis Family Tree.ged"
     }
   ],
@@ -12845,14 +12845,6 @@
     {
       "from": 8913,
       "to": 8912,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9559,
-      "to": 8184,
       "label": "child_of",
       "type": "child_of",
       "evidence": "GEDCOM Family tree linkage",
@@ -23512,6 +23504,30 @@
       "label": "child_of",
       "type": "child_of",
       "evidence": "Sarah Carney is the widow of the probate account in which Eliza Carney is listed among the children as heirs at law.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 5921,
+      "to": 5808,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed among the children of Ephraim Harmon and Eunice (Carmean) Harman.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 790,
+      "to": 5839,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Lincoln Harmon (b. January 16, 1891) is listed among the children of Isaac Wilson Harman and Lavina Ann Harman.",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 766,
+      "to": 790,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "Per GMike Harmon's lineage post (2026-11-28): Isaac Clinton Harmon listed among Ephraim Lincoln and Elizabeth Patience's children; the Wright family page text on profile 766 also lists Clinton among Lincoln Harmon's children.",
       "certainty": "confirmed"
     }
   ]
