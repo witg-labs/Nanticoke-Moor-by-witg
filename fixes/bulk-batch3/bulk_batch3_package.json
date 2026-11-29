@@ -324,7 +324,7 @@
     {
       "fact_id": 11723,
       "field": "value_string",
-      "from": "was born in Kent County DE on January 4, 1837.",
+      "from": "was born in Kent County DE on January 4, 1837 .",
       "person_id": 286,
       "reason": "The value_string on Peregrine Cork's own Birth fact (abt 1782, Kent County) carries his daughter Hester Annie Cork's birth sentence verbatim. Cleared to NULL; the fact's date/place (abt 1782, Kent County, Delaware) are his and stay.",
       "to": null
