@@ -34,10 +34,13 @@ def main():
                       (PID,)).fetchone()
     print(dict(row) if row else "NOT FOUND")
     print("-- facts + citations --")
-    for f in cur.execute(
-            "SELECT * FROM facts WHERE person_id=? ORDER BY fact_id", (PID,)):
+    facts = cur.execute(
+        "SELECT * FROM facts WHERE person_id=? ORDER BY fact_id",
+        (PID,)).fetchall()
+    cur2 = con.cursor()
+    for f in facts:
         print(dict(f))
-        for c in cur.execute(
+        for c in cur2.execute(
                 "SELECT * FROM citations WHERE fact_id=? ORDER BY citation_id",
                 (f["fact_id"],)):
             print("   cit", dict(c))
