@@ -1,0 +1,241 @@
+{
+  "person": {
+    "person_id": 12028,
+    "name": "Phoebe A. Carney Miller",
+    "first_name": "Phoebe",
+    "middle_name": "A.",
+    "maiden_name": "Carney",
+    "married_last_name": "Miller",
+    "evidence_level": 3,
+    "source_page": "MillerEnoch&PhoebeCarney.htm",
+    "birth_info": "14 May 1823",
+    "death_info": "14 Mar 1911",
+    "notes": "[Created by Carney-Miller package 2026-11-28.] Phoebe A. Carney, called Libby, daughter of Thomas Carney of Little Creek Hundred (named as his daughter Phebe in his 1856 will; her 1911 Michigan death record names her father Thomas Carrey; her 1896 marriage index names father Thomas Kerney and mother Sarah Hughs). Wife of Enoch D. Miller; after his death she married John H. Richardson (16 Jun 1896) and died as Pheobe Richardson at Edmore, Michigan, 14 Mar 1911. Her mother's maiden name Hughes rests on that 1896 index entry, whose stated birth year (1834) conflicts with 1823; it is recorded here as supported but conflicted. The Phoebe Carney of profile 1693 (1850-1892) is a different woman.",
+    "dataset_source": "familysearch",
+    "birth_date": "14 May 1823",
+    "birth_place": null,
+    "death_date": "14 Mar 1911",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28351,
+      "person_id": 12028,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Phoebe A. Carney Miller",
+      "citations": [
+        {
+          "citation_id": 37847,
+          "fact_id": 28351,
+          "source_id": 445,
+          "evidence_text": null,
+          "source_title": "Record: MillerEnoch&PhoebeCarney.htm",
+          "source_url": "MillerEnoch&PhoebeCarney.htm",
+          "source_dataset": "mitsawokett_delaware"
+        },
+        {
+          "citation_id": 37848,
+          "fact_id": 28351,
+          "source_id": 2722,
+          "evidence_text": "Will of Thomas Carney (1856) names Phebe among his sons and daughters.",
+          "source_title": "Kent County, Delaware, Wills 1849-1860: Will of Thomas Carney (18 Dec 1856, proved 18 Sep 1857)",
+          "source_url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C95D-KHL9",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28352,
+      "person_id": 12028,
+      "fact_type": "Birth",
+      "date_string": "14 May 1823",
+      "place_string": "Kent County, Delaware",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37849,
+          "fact_id": 28352,
+          "source_id": 2724,
+          "evidence_text": "Michigan death record of Pheobe Richardson: died 14 Mar 1911 at Edmore, age 87 years 10 months, born Delaware, father Thomas Carrey.",
+          "source_title": "Michigan Deaths and Burials: Pheobe Richardson (d. 14 Mar 1911, Edmore, Montcalm County)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHGZ-2YK",
+          "source_dataset": "familysearch"
+        }
+      ]
+    },
+    {
+      "fact_id": 28353,
+      "person_id": 12028,
+      "fact_type": "Death",
+      "date_string": "14 Mar 1911",
+      "place_string": "Edmore, Montcalm County, Michigan",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37850,
+          "fact_id": 28353,
+          "source_id": 2724,
+          "evidence_text": "Michigan Deaths and Burials register: Pheobe Richardson, died 14 Mar 1911, Home Township (Edmore), Montcalm County, Michigan.",
+          "source_title": "Michigan Deaths and Burials: Pheobe Richardson (d. 14 Mar 1911, Edmore, Montcalm County)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHGZ-2YK",
+          "source_dataset": "familysearch"
+        }
+      ]
+    },
+    {
+      "fact_id": 28354,
+      "person_id": 12028,
+      "fact_type": "Census",
+      "date_string": "1850",
+      "place_string": "Duck Creek Hundred, Kent County, Delaware",
+      "value_string": "Enumerated in 1850 US Federal Census",
+      "citations": [
+        {
+          "citation_id": 37851,
+          "fact_id": 28354,
+          "source_id": 853,
+          "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Phebe Miller 26, in the household of Enoch Miller, with Delorix 7, Thomas 5, Elizabeth 1.",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28355,
+      "person_id": 12028,
+      "fact_type": "Census",
+      "date_string": "1880",
+      "place_string": "Bloomer Township, Montcalm County, Michigan",
+      "value_string": "Enumerated in 1880 US Federal Census",
+      "citations": [
+        {
+          "citation_id": 37852,
+          "fact_id": 28355,
+          "source_id": 856,
+          "evidence_text": "1880 US Federal Census, Bloomer Township, ED 227, sheet 26C: Phebe Miller 57, wife of Enoch Miller, with daughter Ella F. 15.",
+          "source_title": "1880 United States Federal Census",
+          "source_url": "4240109-00724.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28356,
+      "person_id": 12028,
+      "fact_type": "Marriage",
+      "date_string": "16 Jun 1896",
+      "place_string": "Montcalm County, Michigan",
+      "value_string": "Married John H. Richardson (second marriage, after Enoch's death)",
+      "citations": [
+        {
+          "citation_id": 37853,
+          "fact_id": 28356,
+          "source_id": 2725,
+          "evidence_text": "Michigan marriage index: Phebe Miller married John H. Richardson, 16 Jun 1896, Montcalm County; the index names her father Thomas Kerney and mother Sarah Hughs, but gives her birth as 1834, conflicting with 1823.",
+          "source_title": "Michigan Marriages index: Phebe Miller to John H. Richardson (16 Jun 1896, Montcalm County)",
+          "source_url": "https://www.familysearch.org/search/record/results?q.spouseGivenName=John%20H.&q.spouseSurname=Richardson&q.givenName=Phebe",
+          "source_dataset": "familysearch"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Deed of 13 Jul 1846 names Enoch Miller and Phebe his wife; 1850 and 1880 census households confirm the couple.",
+      "certainty": "confirmed",
+      "rel_id": 12027,
+      "rel_name": "Enoch D. Miller"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Will of Thomas Carney (1856) names Phebe among his sons and daughters; her 1911 death record names her father Thomas Carrey.",
+      "certainty": "confirmed",
+      "rel_id": 12025,
+      "rel_name": "Thomas Carney"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Sarah Carney is the wife named in Thomas Carney's will and the widow of his probate account; Phoebe's 1896 marriage index names her mother Sarah Hughs.",
+      "certainty": "confirmed",
+      "rel_id": 2205,
+      "rel_name": "Sarah Carney"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Delorix, 7, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12029,
+      "rel_name": "Delorix Miller"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Thomas, 5, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12030,
+      "rel_name": "Thomas Miller"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Elizabeth, 1, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 6459,
+      "rel_name": "Elizabeth Miller Parrish"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "1880 US Federal Census, Bloomer Township, ED 227, sheet 26C: Ella F., 15, daughter, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12031,
+      "rel_name": "Ella Frances Miller"
+    }
+  ],
+  "photos": [
+    {
+      "person_id": 12028,
+      "photo_id": 1527,
+      "category": "people",
+      "title_or_caption": "Miller_Enoch_And_Phoebe_Carney.jpg",
+      "subject_names": "Enoch & Phoebe Carney Miller",
+      "married_surname": "Miller",
+      "approximate_year": "1850",
+      "local_image_path": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
+      "source_url": "",
+      "dataset_source": "mitsawokett",
+      "document_type": "group_photo",
+      "asset_type": "photograph",
+      "subtype": "group_portrait",
+      "contains_face": 1,
+      "face_context": "primary_subject",
+      "routing_target": "photos"
+    }
+  ],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12028,
+    "name": "Phoebe A. Carney Miller",
+    "children": [
+      {
+        "id": 12025,
+        "name": "Thomas Carney",
+        "children": []
+      },
+      {
+        "id": 2205,
+        "name": "Sarah Carney",
+        "children": []
+      }
+    ]
+  }
+}

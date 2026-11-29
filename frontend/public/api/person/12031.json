@@ -1,0 +1,157 @@
+{
+  "person": {
+    "person_id": 12031,
+    "name": "Ella Frances Miller",
+    "first_name": "Ella",
+    "middle_name": "Frances",
+    "maiden_name": "Miller",
+    "married_last_name": "Meacham",
+    "evidence_level": 1,
+    "source_page": "MillerEnoch&PhoebeCarney.htm",
+    "birth_info": "6 May 1867",
+    "death_info": "25 Feb 1917",
+    "notes": "[Created by Carney-Miller package 2026-11-28.] Ella Frances Miller, in her parents' 1880 Bloomer Township household as Ella F., 15. She married a Meacham and died as Ella Meacham in Ionia County, Michigan, in 1917. Her death record names her father only as Miller and no mother; her place in this family rests on the 1880 household. Her Find a Grave birth date (6 May 1867) conflicts with the age 15 read in 1880 (born about 1865); both are kept visible.",
+    "dataset_source": "familysearch",
+    "birth_date": "6 May 1867",
+    "birth_place": null,
+    "death_date": "25 Feb 1917",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28363,
+      "person_id": 12031,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Ella Frances Miller",
+      "citations": [
+        {
+          "citation_id": 37860,
+          "fact_id": 28363,
+          "source_id": 2728,
+          "evidence_text": "Find a Grave memorial: Ella Frances Miller Meacham (6 May 1867 - 25 Feb 1917), Carson City Cemetery, Montcalm County, Michigan.",
+          "source_title": "Find a Grave: Ella Frances Miller Meacham (1867-1917), Carson City Cemetery",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:QVGY-1BNP",
+          "source_dataset": "findagrave"
+        }
+      ]
+    },
+    {
+      "fact_id": 28364,
+      "person_id": 12031,
+      "fact_type": "Birth",
+      "date_string": "6 May 1867",
+      "place_string": "Michigan",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37861,
+          "fact_id": 28364,
+          "source_id": 2728,
+          "evidence_text": "Find a Grave memorial gives birth 6 May 1867. The 1880 census reads her age as 15, pointing to about 1865; the conflict is noted, not resolved.",
+          "source_title": "Find a Grave: Ella Frances Miller Meacham (1867-1917), Carson City Cemetery",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:QVGY-1BNP",
+          "source_dataset": "findagrave"
+        }
+      ]
+    },
+    {
+      "fact_id": 28365,
+      "person_id": 12031,
+      "fact_type": "Death",
+      "date_string": "25 Feb 1917",
+      "place_string": "Ronald, Ionia County, Michigan",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37862,
+          "fact_id": 28365,
+          "source_id": 2727,
+          "evidence_text": "Michigan death record: Ella Meacham died 1917 in Ronald, Ionia County; buried 27 Feb 1917 at Carson City; father named only as Miller.",
+          "source_title": "Michigan Deaths: Ella Meacham (d. 25 Feb 1917, Ronald, Ionia County)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:FHW1-K92",
+          "source_dataset": "familysearch"
+        }
+      ]
+    },
+    {
+      "fact_id": 28366,
+      "person_id": 12031,
+      "fact_type": "Census",
+      "date_string": "1880",
+      "place_string": "Bloomer Township, Montcalm County, Michigan",
+      "value_string": "Enumerated in 1880 US Federal Census",
+      "citations": [
+        {
+          "citation_id": 37863,
+          "fact_id": 28366,
+          "source_id": 856,
+          "evidence_text": "1880 US Federal Census, Bloomer Township, ED 227, sheet 26C: Ella F. Miller, 15, daughter, in the household of Enoch and Phebe Miller.",
+          "source_title": "1880 United States Federal Census",
+          "source_url": "4240109-00724.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "1880 US Federal Census, Bloomer Township, ED 227, sheet 26C: Ella F., 15, daughter, in the household of Enoch Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12027,
+      "rel_name": "Enoch D. Miller"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "1880 US Federal Census, Bloomer Township, ED 227, sheet 26C: Ella F., 15, daughter, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12028,
+      "rel_name": "Phoebe A. Carney Miller"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12031,
+    "name": "Ella Frances Miller",
+    "children": [
+      {
+        "id": 12027,
+        "name": "Enoch D. Miller",
+        "children": [
+          {
+            "id": 12026,
+            "name": "Debrix Miller (died before 1845)",
+            "children": []
+          },
+          {
+            "id": 174,
+            "name": "Sarah Concilor",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 12028,
+        "name": "Phoebe A. Carney Miller",
+        "children": [
+          {
+            "id": 12025,
+            "name": "Thomas Carney",
+            "children": []
+          },
+          {
+            "id": 2205,
+            "name": "Sarah Carney",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

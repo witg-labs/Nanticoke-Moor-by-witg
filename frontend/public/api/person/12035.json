@@ -1,0 +1,86 @@
+{
+  "person": {
+    "person_id": 12035,
+    "name": "Lavina Ann Harmon",
+    "first_name": "Lavina",
+    "middle_name": "Ann",
+    "maiden_name": "",
+    "married_last_name": "Harmon",
+    "evidence_level": 1,
+    "source_page": "Harmon Family Lineage post (GMike Harmon, 2026-11-28)",
+    "birth_info": "20 May 1867",
+    "death_info": "",
+    "notes": "[Created by Harmon lineage package 2026-11-28.] Known from GMike Harmon's compiled lineage post only. Profile 5796 'Vina Harmon' (d. 1899, no dates or links) may be this woman or another; not merged without evidence.",
+    "dataset_source": "gmike_harmon_lineage",
+    "birth_date": "20 May 1867",
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28376,
+      "person_id": 12035,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Lavina Ann Harmon",
+      "citations": [
+        {
+          "citation_id": 37873,
+          "fact_id": 28376,
+          "source_id": 2729,
+          "evidence_text": "Isaac Wilson Harman was one of their children and he was born in 1863. He married Lavina Ann Harmon commonly known as (Vina). Vina was born May 20, 1867.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    },
+    {
+      "fact_id": 28377,
+      "person_id": 12035,
+      "fact_type": "Birth",
+      "date_string": "20 May 1867",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37874,
+          "fact_id": 28377,
+          "source_id": 2729,
+          "evidence_text": "Isaac Wilson Harman was one of their children and he was born in 1863. He married Lavina Ann Harmon commonly known as (Vina). Vina was born May 20, 1867.",
+          "source_title": "Harmon Family Lineage (Harmon Males), post by GMike Harmon, Delaware Genealogy Facebook group, 28 Nov 2026",
+          "source_url": "",
+          "source_dataset": "facebook"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac Wilson Harman married Lavina Ann Harmon (Vina), born May 20, 1867.",
+      "certainty": "confirmed",
+      "rel_id": 5839,
+      "rel_name": "Isaac Wilson Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Lincoln Harmon (b. January 16, 1891) is listed among the children of Isaac Wilson Harman and Lavina Ann Harman.",
+      "certainty": "confirmed",
+      "rel_id": 790,
+      "rel_name": "Ephraim Lincoln Harmon"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12035,
+    "name": "Lavina Ann Harmon",
+    "children": []
+  }
+}

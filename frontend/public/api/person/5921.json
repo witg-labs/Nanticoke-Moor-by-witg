@@ -10,7 +10,7 @@
     "source_page": "HarmonIsaacW&SarahSockum.htm",
     "birth_info": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
     "death_info": "16 Jul 1930 (aged 62)",
-    "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match",
+    "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Parent links to Ephraim Charles Harmon (5808) and Eunice Carmean added per GMike Harmon's lineage post (2026-11-28). This profile's stored vitals (b. about 1862, d. 1930) are his son Isaac Wilson's generation, it carries a second spouse link to profile 5920, and its notes cite the same WikiTree ID (Harmon-10342) as profile 5839: the profile is a known conflation and needs its own rebuild, not done here.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
     "birth_place": null,
@@ -437,6 +437,22 @@
       "certainty": "confirmed",
       "rel_id": 5979,
       "rel_name": "Ralph B. Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed among the children of Ephraim Harmon and Eunice (Carmean) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 5808,
+      "rel_name": "Ephraim Charles Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed among the children of Ephraim Harmon and Eunice (Carmean) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 12034,
+      "rel_name": "Eunice Carmean (b. 1805)"
     }
   ],
   "photos": [
@@ -547,6 +563,89 @@
   "ancestry": {
     "id": 5921,
     "name": "Isaac W. Harmon",
-    "children": []
+    "children": [
+      {
+        "id": 5808,
+        "name": "Ephraim Charles Harmon",
+        "children": [
+          {
+            "id": 9982,
+            "name": "Robert Emanuel Harmon",
+            "children": [
+              {
+                "id": 10546,
+                "name": "Edward I Harmon",
+                "children": [
+                  {
+                    "id": 10540,
+                    "name": "Job Harmon",
+                    "children": [
+                      {
+                        "id": 2098,
+                        "name": "Edward Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 10554,
+                        "name": "Patience Harmon",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 10540,
+                    "name": "Job Harmon",
+                    "children": [
+                      {
+                        "id": 2098,
+                        "name": "Edward Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 10554,
+                        "name": "Patience Harmon",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": 11663,
+                "name": "Agnes Jackson",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": 9983,
+            "name": "Rachel Anne Johnson",
+            "children": [
+              {
+                "id": 9984,
+                "name": "Isaac Johnson",
+                "children": []
+              },
+              {
+                "id": 9985,
+                "name": "Jemima WARD Johnson",
+                "children": [
+                  {
+                    "id": 10401,
+                    "name": "Rachel Johnson",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 12034,
+        "name": "Eunice Carmean (b. 1805)",
+        "children": []
+      }
+    ]
   }
 }

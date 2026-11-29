@@ -10,7 +10,7 @@
     "source_page": "probate_sussex.htm",
     "birth_info": "27 Feb. 1888",
     "death_info": "30 Dec 1893",
-    "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/298186788/eliza-carney",
+    "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/298186788/eliza-carney\n[Carney-Miller package 2026-11-28] Linked by the Carney-Miller package of 2026-11-28 as a child of Thomas and Sarah Carney on the probate account's heir list. This profile layers more than one Eliza: an Eliza Carney aged 40, a cook born in Pennsylvania, appears in the 1860 census (fact 15804), while the 1888 to 1893 dates come from a child's Find a Grave memorial. A split review is queued; no facts were moved by this package.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "27 Feb. 1888",
     "birth_place": null,
@@ -198,7 +198,24 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Thomas Carney's probate account lists Eliza Carney among the nine children as heirs at law with a 1/9 of 2/3 share.",
+      "certainty": "confirmed",
+      "rel_id": 12025,
+      "rel_name": "Thomas Carney"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Sarah Carney is the widow of the probate account in which Eliza Carney is listed among the children as heirs at law.",
+      "certainty": "confirmed",
+      "rel_id": 2205,
+      "rel_name": "Sarah Carney"
+    }
+  ],
   "photos": [],
   "obituaries": [],
   "audit_flags": [
@@ -226,6 +243,17 @@
   "ancestry": {
     "id": 2212,
     "name": "Eliza Carney",
-    "children": []
+    "children": [
+      {
+        "id": 12025,
+        "name": "Thomas Carney",
+        "children": []
+      },
+      {
+        "id": 2205,
+        "name": "Sarah Carney",
+        "children": []
+      }
+    ]
   }
 }

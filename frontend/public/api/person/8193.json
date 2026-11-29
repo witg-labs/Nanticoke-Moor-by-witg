@@ -152,6 +152,43 @@
       ]
     },
     {
+      "fact_id": 16058,
+      "person_id": 8193,
+      "fact_type": "Census",
+      "date_string": "1930",
+      "place_string": "Milton, Sussex County, Delaware",
+      "value_string": "1930 US Federal Census: Head, age 37. Household: John Clark (Head, age 37), Lulu Clark (Wife, age 35), Ethel Clark (Daughter, age 12), Carlisie Clark (Daughter, age 11), Millie Clark (Daughter, age 10), Wilfred Clark (Son, age 9), Arlie Clark (Son, age 4)",
+      "citations": [
+        {
+          "citation_id": 14868,
+          "fact_id": 16058,
+          "source_id": 860,
+          "evidence_text": "1930 United States Federal Census, Delaware, Milton, Sussex, Delaware, USA. Dwelling record #121401511",
+          "source_title": "1930 United States Federal Census",
+          "source_url": "4531895_00729.jpg",
+          "source_dataset": "Delaware Federal Census"
+        },
+        {
+          "citation_id": 21977,
+          "fact_id": 16058,
+          "source_id": 853,
+          "evidence_text": "1850 United States Federal Census Schedule; Population schedule enumeration record for John Clark in Delmarva. [Marked SUPERSEDED by john-clark-3591-untangle package 2026-11-28: boilerplate citation naming a different census; the fact records the 1930 household of John Wesley Clark Jr.]",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
+          "source_dataset": "Delaware Federal Census"
+        },
+        {
+          "citation_id": 21978,
+          "fact_id": 16058,
+          "source_id": 858,
+          "evidence_text": "1910 United States Federal Census Schedule; Population schedule enumeration record for John Clark in Delmarva. [Marked SUPERSEDED by john-clark-3591-untangle package 2026-11-28: boilerplate citation naming a different census; the fact records the 1930 household of John Wesley Clark Jr.]",
+          "source_title": "1910 United States Federal Census",
+          "source_url": "31111_4330855-01461.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
       "fact_id": 16097,
       "person_id": 8193,
       "fact_type": "Census",

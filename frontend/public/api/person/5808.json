@@ -10,7 +10,7 @@
     "source_page": "HarmanIsaacWillie.htm",
     "birth_info": "8 Feb 1806",
     "death_info": "13 Jul 1878 (aged 72)",
-    "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | Verified via FindAGrave: https://www.findagrave.com/memorial/53281844/ephraim-harmon",
+    "notes": "Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-11449 (Harmon-11449) | Verified via FindAGrave: https://www.findagrave.com/memorial/53281844/ephraim-harmon\n[Harmon lineage package 2026-11-28] Linked as son of Robert Emanuel Harmon (9982) and Rachel Anne Johnson (9983) and as father of Isaac W. Harmon (5921) per GMike Harmon's lineage post (2026-11-28). The post gives Ephraim's birth as 1804; this profile's Find a Grave based dates are 8 Feb 1806 - 13 Jul 1878. The Warren Wright text quoted here names a Nicey Wright as an Ephraim Harmon's wife; spouse rows quoting that text sit on profile 790 and may belong to this man. Open.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "8 Feb 1806",
     "birth_place": null,
@@ -198,7 +198,40 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Harmon (b. 1804) is listed among the children of Emmanuel L. Harman and Rachel Ann (Johnson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 9982,
+      "rel_name": "Robert Emanuel Harmon"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Harmon (b. 1804) is listed among the children of Emmanuel L. Harman and Rachel Ann (Johnson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 9983,
+      "rel_name": "Rachel Anne Johnson"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Harmon married Eunice (Carmean) Harman, born in 1805.",
+      "certainty": "confirmed",
+      "rel_id": 12034,
+      "rel_name": "Eunice Carmean (b. 1805)"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed among the children of Ephraim Harmon and Eunice (Carmean) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 5921,
+      "rel_name": "Isaac W. Harmon"
+    }
+  ],
   "photos": [
     {
       "person_id": 5808,
@@ -260,6 +293,100 @@
   "ancestry": {
     "id": 5808,
     "name": "Ephraim Charles Harmon",
-    "children": []
+    "children": [
+      {
+        "id": 9982,
+        "name": "Robert Emanuel Harmon",
+        "children": [
+          {
+            "id": 10546,
+            "name": "Edward I Harmon",
+            "children": [
+              {
+                "id": 10540,
+                "name": "Job Harmon",
+                "children": [
+                  {
+                    "id": 2098,
+                    "name": "Edward Harmon",
+                    "children": [
+                      {
+                        "id": 8862,
+                        "name": "William Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 8862,
+                        "name": "William Harmon",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 10554,
+                    "name": "Patience Harmon",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": 10540,
+                "name": "Job Harmon",
+                "children": [
+                  {
+                    "id": 2098,
+                    "name": "Edward Harmon",
+                    "children": [
+                      {
+                        "id": 8862,
+                        "name": "William Harmon",
+                        "children": []
+                      },
+                      {
+                        "id": 8862,
+                        "name": "William Harmon",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": 10554,
+                    "name": "Patience Harmon",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": 11663,
+            "name": "Agnes Jackson",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 9983,
+        "name": "Rachel Anne Johnson",
+        "children": [
+          {
+            "id": 9984,
+            "name": "Isaac Johnson",
+            "children": []
+          },
+          {
+            "id": 9985,
+            "name": "Jemima WARD Johnson",
+            "children": [
+              {
+                "id": 10401,
+                "name": "Rachel Johnson",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

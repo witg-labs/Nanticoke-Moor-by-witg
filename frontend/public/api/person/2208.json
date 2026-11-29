@@ -10,7 +10,7 @@
     "source_page": "probate_sussex.htm",
     "birth_info": "4 Aug 1924",
     "death_info": "30 Mar 1954 (aged 29)",
-    "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/161050789/enoch-miller",
+    "notes": "Ingested from preserved Probate.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/161050789/enoch-miller\n[Carney-Miller package 2026-11-28] The probate account text quoted on this profile's Name, Birth, and Death facts, and the Concilor document mention (fact 12958), describe the earlier Enoch Miller (about 1821 to 1893), husband of Phoebe Carney, who now has his own profile from the Carney-Miller package of 2026-11-28. This profile's own dates (born 4 Aug 1924, died 30 Mar 1954) stand as recorded.",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "4 Aug 1924",
     "birth_place": null,
@@ -208,26 +208,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2208,
-      "photo_id": 1527,
-      "category": "people",
-      "title_or_caption": "Miller_Enoch_And_Phoebe_Carney.jpg",
-      "subject_names": "Enoch & Phoebe Carney Miller",
-      "married_surname": "Miller",
-      "approximate_year": "1850",
-      "local_image_path": "assets/archive_media/people/Miller_Enoch_And_Phoebe_Carney.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

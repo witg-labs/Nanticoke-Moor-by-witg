@@ -1,0 +1,138 @@
+{
+  "person": {
+    "person_id": 12029,
+    "name": "Delorix Miller",
+    "first_name": "Delorix",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Miller",
+    "evidence_level": 1,
+    "source_page": "MillerEnoch&PhoebeCarney.htm",
+    "birth_info": "abt 1843",
+    "death_info": "",
+    "notes": "[Created by Carney-Miller package 2026-11-28.] Delorix Miller, age 7 in his parents' 1850 Duck Creek household. A Debrix Miller of Bloomer Township, Michigan, served in the 4th Michigan Infantry in the Civil War and filed a pension from Michigan in 1871; that the soldier is this Delorix is consistent (name, age, township) but is NOT proven, and is not asserted here.",
+    "dataset_source": "familysearch",
+    "birth_date": "abt 1843",
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28357,
+      "person_id": 12029,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Delorix Miller",
+      "citations": [
+        {
+          "citation_id": 37854,
+          "fact_id": 28357,
+          "source_id": 853,
+          "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Delorix Miller, 7, in the household of Enoch and Phebe Miller.",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28358,
+      "person_id": 12029,
+      "fact_type": "Birth",
+      "date_string": "abt 1843",
+      "place_string": "Delaware",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37855,
+          "fact_id": 28358,
+          "source_id": 853,
+          "evidence_text": "Age 7 at the 1850 census enumeration of 6 Jun 1850, born Delaware.",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28359,
+      "person_id": 12029,
+      "fact_type": "Census",
+      "date_string": "1850",
+      "place_string": "Duck Creek Hundred, Kent County, Delaware",
+      "value_string": "Enumerated in 1850 US Federal Census",
+      "citations": [
+        {
+          "citation_id": 37856,
+          "fact_id": 28359,
+          "source_id": 853,
+          "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358.",
+          "source_title": "1850 United States Federal Census",
+          "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Delorix, 7, in the household of Enoch Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12027,
+      "rel_name": "Enoch D. Miller"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "1850 US Federal Census, Duck Creek Hundred, house 358: Delorix, 7, in the household of Phebe Miller.",
+      "certainty": "census_confirmed",
+      "rel_id": 12028,
+      "rel_name": "Phoebe A. Carney Miller"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12029,
+    "name": "Delorix Miller",
+    "children": [
+      {
+        "id": 12027,
+        "name": "Enoch D. Miller",
+        "children": [
+          {
+            "id": 12026,
+            "name": "Debrix Miller (died before 1845)",
+            "children": []
+          },
+          {
+            "id": 174,
+            "name": "Sarah Concilor",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 12028,
+        "name": "Phoebe A. Carney Miller",
+        "children": [
+          {
+            "id": 12025,
+            "name": "Thomas Carney",
+            "children": []
+          },
+          {
+            "id": 2205,
+            "name": "Sarah Carney",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

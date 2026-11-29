@@ -10,7 +10,7 @@
     "source_page": "concl-e1.htm",
     "birth_info": "26 Feb 1837",
     "death_info": "17 Apr 1916 (aged 79)",
-    "notes": " | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/5063354/chester-cotton",
+    "notes": "| Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/5063354/chester-cotton\n[Carney-Miller package 2026-11-28] The spouse link on this profile belongs to the Debrix Miller who died before 1845 (see the link's own evidence text) and was re-pointed to his new profile by the Carney-Miller package of 2026-11-28. This profile's own dates (born 1837, died 1916) cannot belong to that man's wife as the Concilor record describes her; the conflict is flagged, not resolved.",
     "dataset_source": "lynncjackson",
     "birth_date": "26 Feb 1837",
     "birth_place": null,
@@ -166,8 +166,16 @@
       "role": "spouse",
       "evidence_text": "Sarah Concilor who married Debrix Miller(died before 1845)",
       "certainty": "confirmed",
-      "rel_id": 175,
-      "rel_name": "Debrix Miller"
+      "rel_id": 12026,
+      "rel_name": "Debrix Miller (died before 1845)"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "The 1846 deed recites Debrix Miller's widow as Sarah; the Concilor record names Sarah Concilor as Debrix Miller's wife.",
+      "certainty": "confirmed",
+      "rel_id": 12027,
+      "rel_name": "Enoch D. Miller"
     }
   ],
   "photos": [],

@@ -10,7 +10,7 @@
     "source_page": "jackson.htm",
     "birth_info": "18 Feb. 1772",
     "death_info": null,
-    "notes": "",
+    "notes": "[Harmon lineage package 2026-11-28] Her 27 Nov 1788 marriage to Edward Harmon belongs to Edward I Harmon (10546, b. abt 1758), and the spouse link now points to him. This profile also carries 1940 and 1950 census facts for a later Agnes Jackson, wife of Samuel Jackson (10725): the profile layers two women and needs its own split review.",
     "dataset_source": "lynncjackson",
     "birth_date": "18 Feb. 1772",
     "birth_place": null,
@@ -166,8 +166,8 @@
       "role": "spouse",
       "evidence_text": "Per the Lewes/Cool Springs records,  Agnes Jackson  married Edward Harmon on Nov. 27,",
       "certainty": "confirmed",
-      "rel_id": 2098,
-      "rel_name": "Edward Harmon"
+      "rel_id": 10546,
+      "rel_name": "Edward I Harmon"
     },
     {
       "relationship_type": "spouse_of",
@@ -240,6 +240,14 @@
       "certainty": "census_confirmed",
       "rel_id": 10730,
       "rel_name": "Bruce L. Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Emmanuel L. Harman (b. 1780) is listed among the children of Edward Harman and Agnes (Jackson) Harman.",
+      "certainty": "confirmed",
+      "rel_id": 9982,
+      "rel_name": "Robert Emanuel Harmon"
     }
   ],
   "photos": [
