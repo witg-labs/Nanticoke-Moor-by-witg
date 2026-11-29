@@ -3,8 +3,9 @@
 Family Archive bulk accuracy program, Batch 3. Source of rulings:
 `BULK_ACCURACY_RULING_SHEET.md` (ruled in full 2026-11-28), Section 2
 (the 12 detach/flag lines) and Section 3 (combined rulings), RULED
-PARTS ONLY. Built 2026-11-29. NOT pushed; the PC run comes after
-Batch 2, per the sequencing note below.
+PARTS ONLY. Built 2026-11-29; count gates re-armed to the
+post-Horace audit state 2026-11-29 (see Arming state and
+Sequencing below).
 
 ## Where this package lives
 
@@ -33,35 +34,47 @@ On the PC, the folder goes to `fixes/bulk-batch3/` on branch
 - `unassigned_evidence_register.json` — template; the apply writes
   the real register (full detached rows) at run time.
 
-## Arming state (live, post Batch 1 + Wright, 2026-11-29)
+## Arming state (live, post Batch 2 + Horace, re-armed 2026-11-29)
 
-persons 3825, facts 25969, citations 35580, relationships 3945,
-sources 2712, person_photos 3219, max person_id 12042. Profile fact
-sets and citation ids were armed from the production person JSONs
-fetched 2026-11-29 (the exports reflect the live DB). Stored
-relationship row ids are NOT knowable from the exports (the export's
-rel_id is the related person's id), so the two relationship detaches
-are endpoint-armed and resolved by the apply at run time.
+persons 3831, facts 25967, citations 35578, relationships 3948,
+sources 2712, person_photos 3215, max person_id 12048. These are the
+counts from the PC audit (`audit_bulk3.py`, run 2026-11-29 against
+the live DB after Batch 2 and the Horace package landed); the spec's
+count gates were re-armed to them the same day. Profile fact sets and
+citation ids were armed from the production person JSONs fetched
+2026-11-29 (the exports reflect the live DB). Stored relationship
+row ids are NOT knowable from the exports (the export's rel_id is
+the related person's id), so the two relationship detaches are
+endpoint-armed and resolved by the apply at run time; the audit
+resolved their stored rows (see the detach section), so the
+relationships after-count is now armed literally.
 
 ## Sequencing — READ BEFORE THE PC RUN
 
-Batch 3 runs AFTER Batch 2 (337, 409, 6307, 75, 5091 splits; Batch 2
-not yet built/run at build time). Batch 2 splits profile 75. The
-ruling sheet keeps the Schroeder items on the post-split profile 75
-("Sarah Morgan keeps id 75"), so they remain in scope here, but:
+Batch 3 runs AFTER Batch 2 (337, 409, 6307, 75, 5091 splits) and
+after the Horace package. Both have now landed. Batch 2 split
+profile 75; the ruling sheet keeps the Schroeder items on the
+post-split profile 75 ("Sarah Morgan keeps id 75"), so they remain
+in scope here.
 
-1. Run `audit_bulk3.py` on the PC first.
-2. Re-arm profile 75's fact-set gate in the spec copy from that audit
-   (its shipped gate is the pre-Batch-2 set, which the Batch 2 split
-   will have changed; facts 11687/12014 themselves must still be on
-   75 — if they are not, stop and report).
-3. Confirm both endpoint pairs (510↔752, 75↔11873) still hold stored
-   spouse rows, and that no flag target already carries a
-   fact_quality_flags row.
-4. Only then send the apply.
+The PC audit ran 2026-11-29 and settled the open items:
 
-The harness mock documents the same assumption: Batch 2 not run, 75
-seeded pre-split, one stored spouse row per pair.
+- Counts are the post-Horace state above; the spec's count gates
+  were re-armed to them (this re-arm).
+- Both endpoint pairs confirmed with stored row ids: 510↔752 holds
+  ONE row (27495); 75↔11873 holds TWO rows (28872, 28873). R = 3,
+  and the relationships after-count is armed at 3945.
+- No flag target carries a fact_quality_flags row yet (0 rows on
+  all seven targets).
+
+Still to do before the apply is sent: re-arm profile 75's fact-set
+gate in the spec copy from that audit (its shipped gate predates
+the Batch 2 split; facts 11687/12014 themselves must still be on
+75 — if they are not, stop and report).
+
+The harness mock documents the same state: post-Horace counts, 75
+seeded from the shipped spec gate, three stored spouse rows
+(1 + 2) matching the audit.
 
 ## What the package does
 
@@ -128,9 +141,12 @@ reviews settle them.
 - All stored `spouse` rows between 75 and 11873 (Burt Schroeder):
   from the same 'died on' parser sentence as facts 11687/12014.
 
-The apply resolves the rows live, records them in full in the
-register, and the relationships count check is `AUDIT_SETTLED`
-(before − rows detached). The mock carries one row per pair.
+The apply resolves the rows live and records them in full in the
+register. The PC audit of 2026-11-29 resolved the stored rows:
+510↔752 holds one row (27495) and 75↔11873 holds two rows (28872,
+28873), so R = 3 and the relationships after-count is armed
+literally at 3945 (3948 − 3). The mock carries the same three rows
+(1 + 2).
 
 ### Notes
 
@@ -160,15 +176,16 @@ appended on 14 profiles: 416, 119, 193, 286, 576, 410, 510, 5971,
    Flagged here for Jequan's eye, since it departs from the ruling
    sheet's literal wording.
 
-## Expected deltas (live)
+## Expected deltas (live, post-Horace re-arm 2026-11-29)
 
-- persons 3825 → 3825 (0)
-- facts 25969 → 25957 (−12 detached; the move is net 0)
-- citations 35580 → 35565 (−14 with detached facts, −1 detached
+- persons 3831 → 3831 (0)
+- facts 25967 → 25955 (−12 detached; the move is net 0)
+- citations 35578 → 35563 (−14 with detached facts, −1 detached
   citation)
-- relationships 3945 → 3945 − R, where R = stored spouse rows found
-  for the two pairs at run time (mock R = 2 → 3943)
-- sources 2712 → 2712 (0); person_photos 3219 → 3219 (0)
+- relationships 3948 → 3945 (−3: R = 3, audit-resolved 2026-11-29 —
+  one stored row for 510↔752 (27495), two for 75↔11873 (28872,
+  28873))
+- sources 2712 → 2712 (0); person_photos 3215 → 3215 (0)
 - fact_quality_flags +7 rows (not one of the six gated tables)
 
 ## Fenced out (not armed; pending)
@@ -200,10 +217,10 @@ appended on 14 profiles: 416, 119, 193, 286, 576, 410, 510, 5971,
 ## Harness result
 
 22/22 checks pass: mock counts exact at live totals; apply commits;
-post counts exact (relationships 3943 at mock R = 2); all 12 facts
+post counts exact (relationships 3945 at mock R = 3); all 12 facts
 detached, 15967 on 576, citation 17623 gone with fact 16836 intact,
 7 flags present, 11723 cleared, 510 reset, both pairs detached,
-markers on all 14 profiles, register written (12 facts, 2
+markers on all 14 profiles, register written (12 facts, 3
 relationships, 1 citation); re-run reports ALREADY APPLIED with
 counts stable; a tampered mock (citation 15457 removed) aborts with
 the DB unchanged; shipped JSON byte-stable.

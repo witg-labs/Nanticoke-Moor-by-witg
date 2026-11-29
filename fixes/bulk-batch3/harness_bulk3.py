@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Bulk Batch 3 harness.
 
-Builds a mock DB at the live counts (persons 3825, facts 25969,
-citations 35580, relationships 3945, sources 2712, person_photos 3219)
+Builds a mock DB at the live counts (persons 3831, facts 25967,
+citations 35578, relationships 3948, sources 2712, person_photos 3215)
 with the real schema constraints in force (persons.name UNIQUE,
 facts.fact_type NOT NULL, fact_quality_flags.fact_id PRIMARY KEY,
 person_photos.is_primary NOT NULL), seeds every profile/fact/citation
@@ -10,14 +10,16 @@ the package touches from the shipped spec, runs the shipped apply
 against the mock in a temp package dir, and checks the post-state.
 
 Documented mock assumptions:
-  - Batch 2 has NOT run in the mock: profile 75 is seeded in its
-    current pre-split state (fact set as exported 2026-11-29, facts
-    11687/12014 present, one stored spouse row to 11873). The live
-    Batch 3 run re-arms 75's gate from audit_bulk3.py, per the SPEC.
-  - Each endpoint pair has exactly ONE stored spouse row in the mock
-    (510->752 and 75->11873). The live row counts are whatever
-    audit_bulk3.py dumps; the apply resolves them at run time and the
-    relationships count is AUDIT_SETTLED in the spec.
+  - Batch 2 and the Horace package have run live; the counts are the
+    post-Horace state from the PC audit of 2026-11-29. The mock seeds
+    profile 75 from the shipped spec's fact-set gate (facts 11687/12014
+    present).
+  - The mock carries THREE stored spouse rows, matching the PC audit
+    of 2026-11-29: one for the 510<->752 pair (live row 27495) and two
+    for the 75<->11873 pair (live rows 28872, 28873), so R = 3. The
+    apply still resolves the rows by endpoints at run time, and the
+    spec's relationships after-count is armed literally at 3945
+    (3948 - 3).
   - fact_quality_flags starts empty for the seven flag targets.
   - The shipped bulk_batch3_package.json is never written to: the
     apply runs from a temp copy, and the harness asserts the shipped
@@ -233,7 +235,11 @@ def build_mock(db_path, spec, break_citation=None):
         "INSERT INTO relationships (id, person_a_id, person_b_id, "
         "relationship_type, evidence_text) VALUES "
         "(900002, 75, 11873, 'spouse', 'mock row')")
-    pad_rels = before["relationships"] - 2
+    cur.execute(
+        "INSERT INTO relationships (id, person_a_id, person_b_id, "
+        "relationship_type, evidence_text) VALUES "
+        "(900003, 11873, 75, 'spouse', 'mock row')")
+    pad_rels = before["relationships"] - 3
     cur.executemany(
         "INSERT INTO relationships (id, person_a_id, person_b_id, "
         "relationship_type) VALUES (?, 900000, 900001, 'spouse')",
@@ -294,9 +300,9 @@ def main():
           "rc=%d" % result.returncode)
     check("apply DONE", "DONE" in result.stdout)
 
-    expected_after = {"persons": 3825, "facts": 25957,
-                      "citations": 35565, "relationships": 3943,
-                      "sources": 2712, "person_photos": 3219}
+    expected_after = {"persons": 3831, "facts": 25955,
+                      "citations": 35563, "relationships": 3945,
+                      "sources": 2712, "person_photos": 3215}
     check("post counts", counts_of(db_path) == expected_after,
           str(counts_of(db_path)))
 
@@ -350,7 +356,7 @@ def main():
     check("register facts", len(register["detached_facts"]) == 12,
           str(len(register["detached_facts"])))
     check("register relationships",
-          len(register["detached_relationships"]) == 2,
+          len(register["detached_relationships"]) == 3,
           str(len(register["detached_relationships"])))
     check("register citations",
           len(register["detached_citations"]) == 1,
