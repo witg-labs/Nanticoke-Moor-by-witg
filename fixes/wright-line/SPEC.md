@@ -122,7 +122,7 @@ parent_of), spouse as a single row (the Harmon package's row
 5. child_of: 10538 → David (new), citing source 611's page.
 6. child_of: 10538 → 7941, citing source 611's page.
 (The brief's parenthetical listed five and said six; the recount
-is six: 1 spouse + 5 child_of. Relationships 3943 → 3949.)
+is six: 1 spouse + 5 child_of. Relationships 3939 → 3945.)
 
 ### Notes appends (4, marker "[Wright line package 2026-11-29]",
 append-only and marker-idempotent, on top of the marker in
@@ -158,12 +158,20 @@ for Emily; no fact in this package cites it). The apply gates
 all three rows on exact title, url, and dataset.
 
 ### Expected deltas (armed in the package JSON)
-- persons 3819 → 3820 (+1: David)
-- facts 25972 → 25975 (+3: David's Name, Birth, Death)
-- citations 35587 → 35590 (+3, all to source 611)
-- relationships 3943 → 3949 (+6, listed above)
+Re-armed 2026-11-29: Bulk Batch 1 applies FIRST against the same
+base state, so the gates below target the POST-Batch-1 state
+(persons 3824, facts 25966, citations 35577, relationships 3939,
+sources 2712, person_photos 3219, max person_id 12041), not the
+original audit state recorded at the top of this spec. The
+package's own deltas are unchanged (+1 person, +3 facts,
++3 citations, +6 relationships, sources and photos flat);
+David's runtime id will be 12042.
+- persons 3824 → 3825 (+1: David)
+- facts 25966 → 25969 (+3: David's Name, Birth, Death)
+- citations 35577 → 35580 (+3, all to source 611)
+- relationships 3939 → 3945 (+6, listed above)
 - sources 2712 → 2712 (0)
-- person_photos 3220 → 3220 (0)
+- person_photos 3219 → 3219 (0)
 - Fact counts unchanged on every touched profile: 7941 = 7,
   7989 = 7, 10538 = 5, 12036 = 4 (post-state gated).
 

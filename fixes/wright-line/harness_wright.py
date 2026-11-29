@@ -77,7 +77,7 @@ def build_mock(db):
                     [(pid, name) for pid, name in targets.items()])
     fillers = []
     fid = 1
-    while len(fillers) < 3819 - len(targets):
+    while len(fillers) < 3824 - len(targets):
         if fid not in targets:
             fillers.append((fid, f"Filler Person {fid}"))
         fid += 1
@@ -121,18 +121,18 @@ def build_mock(db):
         used |= set(v)
     filler = []
     fid = 1
-    while len(used) + len(filler) < 25972:
+    while len(used) + len(filler) < 25966:
         if fid not in used:
             filler.append((fid, 1, "Name"))
         fid += 1
     cur.executemany("INSERT INTO facts (fact_id, person_id, fact_type)"
                     " VALUES (?,?,?)", filler)
-    # Citations: 23 seeded above; fillers bring the total to 35587.
+    # Citations: 23 seeded above; fillers bring the total to 35577.
     n_cit = cur.execute("SELECT COUNT(*) FROM citations").fetchone()[0]
     cur.executemany("INSERT INTO citations (fact_id, source_id,"
                     " evidence_text) VALUES (?,?,?)",
                     [(filler[0][0], 1270, "filler citation")]
-                    * (35587 - n_cit))
+                    * (35577 - n_cit))
     # Relationships: the armed rows touching 10538 and 12036,
     # auto-assigned mock ids captured for re-arming.
     def add_rel(a, b, rtype, ev=None):
@@ -156,17 +156,17 @@ def build_mock(db):
     used = {r[0] for r in cur.execute("SELECT id FROM relationships")}
     filler = []
     rid = 1
-    while len(used) + len(filler) < 3943:
+    while len(used) + len(filler) < 3939:
         if rid not in used:
             filler.append((rid, 1, 2, "spouse"))
         rid += 1
     cur.executemany("INSERT INTO relationships (id, person_a_id,"
                     " person_b_id, relationship_type) VALUES (?,?,?,?)",
                     filler)
-    # person_photos: fillers to 3220, is_primary left at its default.
+    # person_photos: fillers to 3219, is_primary left at its default.
     cur.executemany("INSERT INTO person_photos (id, person_id, photo_id)"
                     " VALUES (?,?,?)",
-                    [(i, 1, 1) for i in range(1, 3221)])
+                    [(i, 1, 1) for i in range(1, 3220)])
     con.commit()
     con.close()
 
@@ -211,15 +211,15 @@ def main():
     con = sqlite3.connect(db)
     cur = con.cursor()
     q = lambda s, a=(): cur.execute(s, a).fetchone()[0]
-    check(q("SELECT COUNT(*) FROM persons") == 3820, "persons 3820")
-    check(q("SELECT COUNT(*) FROM facts") == 25975, "facts 25975")
-    check(q("SELECT COUNT(*) FROM citations") == 35590,
-          "citations 35590")
-    check(q("SELECT COUNT(*) FROM relationships") == 3949,
-          "relationships 3949 (+6)")
+    check(q("SELECT COUNT(*) FROM persons") == 3825, "persons 3825")
+    check(q("SELECT COUNT(*) FROM facts") == 25969, "facts 25969")
+    check(q("SELECT COUNT(*) FROM citations") == 35580,
+          "citations 35580")
+    check(q("SELECT COUNT(*) FROM relationships") == 3945,
+          "relationships 3945 (+6)")
     check(q("SELECT COUNT(*) FROM sources") == 2712, "sources 2712")
-    check(q("SELECT COUNT(*) FROM person_photos") == 3220,
-          "person_photos 3220")
+    check(q("SELECT COUNT(*) FROM person_photos") == 3219,
+          "person_photos 3219")
 
     hit = cur.execute("SELECT person_id, birth_info, death_info,"
                       " dataset_source, evidence_level, notes FROM"
