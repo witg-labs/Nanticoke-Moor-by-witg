@@ -4,6 +4,8 @@ second line through Elizabeth Patience (Wright) Harmon 12036).
 Run from the repo root on the PC:
   .venv/bin/python fixes/wright-line/audit_wright.py
 Prints everything needed to arm the package spec. Changes nothing.
+Updated 2026-11-29: also dumps 8712 and 8911 in full, the two
+profiles the Horace follow-up package turns on.
 """
 import json
 import sqlite3
@@ -23,6 +25,17 @@ PERSON_IDS = [12036, 9964, 9963, 10725, 12019, 9936, 766, 790]
 #   493   "David Wright Emily Johnson" - garbled merge, NOT David W.
 #   774   "Elizabeth Patience Wright" (b. 1850) - the elder namesake
 EXTRA_PERSON_IDS = [10538, 7989, 7941, 493, 774]
+
+# The Horace follow-up package turns on two profiles the first
+# audit pass did not dump in full:
+#   8712 "George Harvey Morris" - 10538's stored spouse (row 1182),
+#        identified in the compilation as Horace's father Harvey
+#   8911 - already linked as 10538's child (child_of row 1184,
+#        parent_of row 31256); may be Horace E. Wright, but his
+#        person row was never read, so the Wright line package
+#        created no Horace profile and made no link to 9964.
+# Dumping both in full lets the next run settle 8911's identity.
+FOLLOWUP_PERSON_IDS = [8712, 8911]
 
 NAME_PATTERNS = ("%David%Wright%", "%Warren%Wright%", "%Talbert%",
                  "%Horace%Wright%", "%Agnes%Wright%", "%Emily%Johnson%",
@@ -76,7 +89,7 @@ def main():
                 for r in cur.execute(f"PRAGMA table_info({t})")]
         print(t, json.dumps(cols))
 
-    for pid in PERSON_IDS + EXTRA_PERSON_IDS:
+    for pid in PERSON_IDS + EXTRA_PERSON_IDS + FOLLOWUP_PERSON_IDS:
         print(f"\n=== PERSON {pid} ===")
         dump_person(cur, cur2, pid)
 
