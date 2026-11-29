@@ -642,7 +642,7 @@
     "death_place": "22 Mar 1841 (aged 33\u201334)",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
+    "primary_photo": "assets/archive_media/documents/Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -1599,7 +1599,7 @@
     "primary_photo": "assets/archive_media/people/Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 1
   },
   {
     "id": 192,
@@ -2445,7 +2445,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 0
   },
   {
     "id": 340,
@@ -2955,13 +2955,13 @@
     "id": 409,
     "name": "Robert B. Jackson",
     "surname": "Jackson",
-    "birth": "Nov 1883",
-    "death": "23 Aug 1886 (aged 2)",
-    "birth_year": 1883,
-    "death_year": 1886,
+    "birth": "15 Feb 1842",
+    "death": "29 Dec 1915",
+    "birth_year": 1842,
+    "death_year": 1915,
     "state": "Delaware",
-    "birth_place": "Nov 1883",
-    "death_place": "23 Aug 1886 (aged 2)",
+    "birth_place": "15 Feb 1842",
+    "death_place": "29 Dec 1915",
     "dataset": "lynncjackson",
     "has_photo": true,
     "primary_photo": "assets/archive_media/people/Robert_B_Jackson.jpg",
@@ -26652,7 +26652,7 @@
     "death_place": "2 Jun 1914 (aged 66)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Bard_Benjamin_And_John_And_Doris_Mom_And_Robert_And_Jackie.jpg",
+    "primary_photo": "assets/archive_media/people/Durham_Robert_John.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -47239,7 +47239,7 @@
     "death": "aft 1918 Delaware",
     "birth_year": 1871,
     "death_year": 1918,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "Sept 1871 Delaware",
     "death_place": "aft 1918 Delaware",
     "dataset": "davis_family_gedcom",
@@ -47247,7 +47247,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 4
   },
   {
     "id": 8713,
@@ -53583,7 +53583,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 4
+    "connections_count": 5
   },
   {
     "id": 9964,
@@ -53593,7 +53593,7 @@
     "death": "23 Aug 2000 Millsboro, Sussex, Delaware, USA",
     "birth_year": 1913,
     "death_year": 2000,
-    "state": "Delaware",
+    "state": "Pennsylvania",
     "birth_place": "14 September 1913 Delaware",
     "death_place": "23 Aug 2000 Millsboro, Sussex, Delaware, USA",
     "dataset": "davis_family_gedcom",
@@ -53601,7 +53601,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 17
+    "connections_count": 18
   },
   {
     "id": 9965,
@@ -57057,7 +57057,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 6
   },
   {
     "id": 10539,
@@ -68848,5 +68848,113 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
+  },
+  {
+    "id": 12043,
+    "name": "Hannah Durham (wife of Elijah Concilor)",
+    "surname": "Concilor",
+    "birth": "unknown",
+    "death": "unknown",
+    "birth_year": null,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "unknown",
+    "death_place": "unknown",
+    "dataset": "lynncjackson",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
+  },
+  {
+    "id": 12044,
+    "name": "Robert B. Jackson (1883-1886)",
+    "surname": "1883-1886",
+    "birth": "Nov 1883",
+    "death": "23 Aug 1886 (aged 2)",
+    "birth_year": 1883,
+    "death_year": 1886,
+    "state": "Delaware",
+    "birth_place": "Nov 1883",
+    "death_place": "23 Aug 1886 (aged 2)",
+    "dataset": "lynncjackson",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 0
+  },
+  {
+    "id": 12045,
+    "name": "Patience Wright (died 1897)",
+    "surname": "Unknown",
+    "birth": "unknown",
+    "death": "30 Sep 1897",
+    "birth_year": null,
+    "death_year": 1897,
+    "state": "Delaware",
+    "birth_place": "unknown",
+    "death_place": "30 Sep 1897",
+    "dataset": "mitsawokett_delaware",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 0
+  },
+  {
+    "id": 12046,
+    "name": "Sarah Catherine Ridgeway Carter",
+    "surname": "Carter",
+    "birth": "1807",
+    "death": "9 Feb 1867 (aged 59\u201360)",
+    "birth_year": 1807,
+    "death_year": 1867,
+    "state": "Delaware",
+    "birth_place": "1807",
+    "death_place": "9 Feb 1867 (aged 59\u201360)",
+    "dataset": "mitsawokett_delaware",
+    "has_photo": true,
+    "primary_photo": "assets/archive_media/people/Carter_Sarah_Catherine_Ridgeway.jpg",
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 0
+  },
+  {
+    "id": 12047,
+    "name": "Robert John (1862-1916)",
+    "surname": "1862-1916",
+    "birth": "1862",
+    "death": "1916 (aged 53\u201354)",
+    "birth_year": 1862,
+    "death_year": 1916,
+    "state": "Delaware",
+    "birth_place": "1862",
+    "death_place": "1916 (aged 53\u201354)",
+    "dataset": "mitsawokett_delaware",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 0
+  },
+  {
+    "id": 12048,
+    "name": "Horace E. Wright",
+    "surname": "Wright",
+    "birth": "17 Nov 1892",
+    "death": "1994",
+    "birth_year": 1892,
+    "death_year": 1994,
+    "state": "Pennsylvania",
+    "birth_place": "17 Nov 1892",
+    "death_place": "1994",
+    "dataset": "mitsawokett_compilation",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 4
   }
 ]

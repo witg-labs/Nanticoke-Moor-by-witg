@@ -1,0 +1,88 @@
+{
+  "person": {
+    "person_id": 12047,
+    "name": "Robert John (1862-1916)",
+    "first_name": "Robert",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "John",
+    "evidence_level": 1,
+    "source_page": "DurhamLeshiaKelly.htm",
+    "birth_info": "1862",
+    "death_info": "1916 (aged 53\u201354)",
+    "notes": "[Created by split package 2026-11-29 from profile 5091.] Robert John, b. 1862, d. 1916 (aged 53\u201354). Split off profile 5091 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28): a single page (DurhamLeshiaKelly.htm) fed two complete, internally consistent lifespans into one profile; the b. 19 Apr 1848, d. 2 Jun 1914 man, who has the burial and census trail, keeps profile 5091. This profile takes the second Name, Birth and Death facts (4431, 4432, 4433). Flagged unproven: those facts carry no citations and no burial, census or relationship evidence; the page's running text treats two men (plausibly a father and son, or a Robert John Durham and another Robert John), and which of them this was is not settled.",
+    "dataset_source": "mitsawokett_delaware",
+    "birth_date": "1862",
+    "birth_place": null,
+    "death_date": "1916 (aged 53\u201354)",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 4431,
+      "person_id": 12047,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Robert John). He",
+      "citations": [
+        {
+          "citation_id": 4425,
+          "fact_id": 4431,
+          "source_id": 302,
+          "evidence_text": null,
+          "source_title": "Record: DurhamLeshiaKelly.htm",
+          "source_url": "DurhamLeshiaKelly.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 4432,
+      "person_id": 12047,
+      "fact_type": "Birth",
+      "date_string": "1862",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 4426,
+          "fact_id": 4432,
+          "source_id": 302,
+          "evidence_text": null,
+          "source_title": "Record: DurhamLeshiaKelly.htm",
+          "source_url": "DurhamLeshiaKelly.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
+    {
+      "fact_id": 4433,
+      "person_id": 12047,
+      "fact_type": "Death",
+      "date_string": "1916 (aged 53\u201354)",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 4427,
+          "fact_id": 4433,
+          "source_id": 302,
+          "evidence_text": null,
+          "source_title": "Record: DurhamLeshiaKelly.htm",
+          "source_url": "DurhamLeshiaKelly.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12047,
+    "name": "Robert John (1862-1916)",
+    "children": []
+  }
+}

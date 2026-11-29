@@ -1,6 +1,6 @@
 {
   "surname": "Wright",
-  "individual_count": 116,
+  "individual_count": 118,
   "photo_count": 89,
   "category_counts": {
     "documents": 9,
@@ -1100,7 +1100,7 @@
       "approximate_year": null,
       "document_type": "portrait",
       "transcription": null,
-      "person_id": 6307,
+      "person_id": null,
       "person_name": "Patience Wright"
     },
     {
@@ -1113,7 +1113,7 @@
       "approximate_year": null,
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 6307,
+      "person_id": null,
       "person_name": "Patience Wright"
     },
     {
@@ -1215,7 +1215,7 @@
       "married_last_name": "Wright",
       "birth_info": "14 September 1913 Delaware",
       "death_info": "23 Aug 2000 Millsboro, Sussex, Delaware, USA",
-      "notes": "",
+      "notes": "[Horace Wright package 2026-11-29] Father link added: Horace E. Wright (b. 17 Nov 1892, d. 1994), whose profile was created by the Horace Wright package, per the Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295), which name her as the daughter of Horace E. Wright and Arabella B. Morris. Her existing link to her mother (profile 9963) is unchanged. Compiled-source level, not primary-record proof; settling records: Horace E. Wright's 1994 Delaware death certificate and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris.",
       "photo_count": 0
     },
     {
@@ -1227,7 +1227,7 @@
       "married_last_name": "Wright",
       "birth_info": "Feb 1876 Delaware",
       "death_info": "Aft. 1918 Delaware",
-      "notes": "[Wright line package 2026-11-29] Identified as Agnes V. Wright, daughter of David W. Wright and Emily C. Johnson, per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18 and gen. 4, entry 295); the parent links to David W. Wright and Emily C. Johnson (7941) were added on that statement. Her stored spouse, George Harvey Morris (8712, relationship row 1182), is identified in the compilation as the Harvey Morris who married Agnes V. and fathered Horace E. Wright; that identification is flagged here, not proven to the primary-record standard. Her son Horace E. Wright (b. 17 Nov 1892, d. 1994, who carried his mother's surname) has no profile yet; whether profile 8911, already linked as her child, is Horace is the immediate follow-up question, and no link from Horace to Agnes Beatrice Wright (9964) is made until it is settled. Compiled-source level; settling records: Horace E. Wright's 1994 Delaware death certificate and Agnes V.'s death record.",
+      "notes": "[Wright line package 2026-11-29] Identified as Agnes V. Wright, daughter of David W. Wright and Emily C. Johnson, per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18 and gen. 4, entry 295); the parent links to David W. Wright and Emily C. Johnson (7941) were added on that statement. Her stored spouse, George Harvey Morris (8712, relationship row 1182), is identified in the compilation as the Harvey Morris who married Agnes V. and fathered Horace E. Wright; that identification is flagged here, not proven to the primary-record standard. Her son Horace E. Wright (b. 17 Nov 1892, d. 1994, who carried his mother's surname) has no profile yet; whether profile 8911, already linked as her child, is Horace is the immediate follow-up question, and no link from Horace to Agnes Beatrice Wright (9964) is made until it is settled. Compiled-source level; settling records: Horace E. Wright's 1994 Delaware death certificate and Agnes V.'s death record.\n[Horace Wright package 2026-11-29] Her son Horace E. Wright (b. 17 Nov 1892, d. 1994) now has his own profile, created by the Horace Wright package, and is linked as her child on the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126). The follow-up question the Wright line package left open is settled: profile 8911 is David Wesley Morris, a different son of hers, and is not Horace. Compiled-source level; settling record: Horace E. Wright's 1994 Delaware death certificate.",
       "photo_count": 0
     },
     {
@@ -1867,6 +1867,18 @@
       "photo_count": 0
     },
     {
+      "person_id": 12048,
+      "name": "Horace E. Wright",
+      "first_name": "Horace",
+      "middle_name": "E.",
+      "maiden_name": "",
+      "married_last_name": "Wright",
+      "birth_info": "17 Nov 1892",
+      "death_info": "1994",
+      "notes": "[Created by Horace Wright package 2026-11-29.] Horace E. Wright (17 Nov 1892 - 1994) of Millsboro, son of Agnes V. Wright (10538) and George Harvey Morris (8712), per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126). He carried his mother's surname: his father is the compilation's Harvey Morris, stored in the archive as George Harvey Morris, Agnes V. Wright's husband. He married Arabella B. Morris on 26 Feb 1913; her archive profile is 9963, stored under her married name 'Arabella B. Wright' (her name correction is fenced for a separate ruling, and this package does not alter her profile). Their daughter is Agnes Beatrice Wright (9964). Compiled-source level: Mitsawokett is a secondary compiled source, never a terminal citation, and this profile is not yet proven to the primary-record standard. Settling records: his 1994 Delaware death certificate (which should name his parents) and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris.",
+      "photo_count": 0
+    },
+    {
       "person_id": 9529,
       "name": "Howard Cornelius Wright",
       "first_name": "Howard",
@@ -2259,8 +2271,20 @@
       "married_last_name": "Wright",
       "birth_info": "1793",
       "death_info": "4 Dec 1858 (aged 64\u201365)",
-      "notes": "Ingested from JohnsonWilliam&Patience.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/81925798/patience-wright",
-      "photo_count": 4
+      "notes": "Ingested from JohnsonWilliam&Patience.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/81925798/patience-wright\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28, TENTATIVE line), the Harmon-page Patience Wright (d. 30 Sep 1897) was split off to her own profile, 'Patience Wright (died 1897)', taking facts 5217, 5218, 5219. This profile keeps the Johnson-page woman (b. 1793, d. 4 Dec 1858), her burial (Find a Grave #81925798), and photo 1434. Photos 3275, 3276, 3277 ('Elizabeth_Patience_Wright.jpg' and variants) name a fuller name neither woman carries and were detached to the package's unassigned-evidence register as unassigned.",
+      "photo_count": 1
+    },
+    {
+      "person_id": 12045,
+      "name": "Patience Wright (died 1897)",
+      "first_name": "Patience",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Wright",
+      "birth_info": "unknown",
+      "death_info": "30 Sep 1897",
+      "notes": "[Created by split package 2026-11-29 from profile 6307.] Patience Wright, d. 30 Sep 1897, from the Harmon page (HarmonIsaacW&SarahSockum.htm). Split off profile 6307 under the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28, TENTATIVE line): profile 6307 carried two death dates 39 years apart, hers and the 4 Dec 1858 death of the Johnson-page Patience Wright (b. 1793), who keeps profile 6307. This profile takes the Harmon-page Name, Birth and Death facts (5217, 5218, 5219). Flagged unproven: no citation on those facts quotes evidence for her; the vital-records citations on her Birth and Death facts state the other woman's dates and are marked SUPERSEDED by this package. TENTATIVE ruling: if the Harmon page's Patience proves on inspection to be a mention of the 1858 woman with an erroneous date, this profile's fact set is the set the ruling's fallback sends to the register instead.",
+      "photo_count": 0
     },
     {
       "person_id": 6270,

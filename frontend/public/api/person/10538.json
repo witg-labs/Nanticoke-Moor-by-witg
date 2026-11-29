@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "Feb 1876 Delaware",
     "death_info": "Aft. 1918 Delaware",
-    "notes": "[Wright line package 2026-11-29] Identified as Agnes V. Wright, daughter of David W. Wright and Emily C. Johnson, per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18 and gen. 4, entry 295); the parent links to David W. Wright and Emily C. Johnson (7941) were added on that statement. Her stored spouse, George Harvey Morris (8712, relationship row 1182), is identified in the compilation as the Harvey Morris who married Agnes V. and fathered Horace E. Wright; that identification is flagged here, not proven to the primary-record standard. Her son Horace E. Wright (b. 17 Nov 1892, d. 1994, who carried his mother's surname) has no profile yet; whether profile 8911, already linked as her child, is Horace is the immediate follow-up question, and no link from Horace to Agnes Beatrice Wright (9964) is made until it is settled. Compiled-source level; settling records: Horace E. Wright's 1994 Delaware death certificate and Agnes V.'s death record.",
+    "notes": "[Wright line package 2026-11-29] Identified as Agnes V. Wright, daughter of David W. Wright and Emily C. Johnson, per the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 3, entry 18 and gen. 4, entry 295); the parent links to David W. Wright and Emily C. Johnson (7941) were added on that statement. Her stored spouse, George Harvey Morris (8712, relationship row 1182), is identified in the compilation as the Harvey Morris who married Agnes V. and fathered Horace E. Wright; that identification is flagged here, not proven to the primary-record standard. Her son Horace E. Wright (b. 17 Nov 1892, d. 1994, who carried his mother's surname) has no profile yet; whether profile 8911, already linked as her child, is Horace is the immediate follow-up question, and no link from Horace to Agnes Beatrice Wright (9964) is made until it is settled. Compiled-source level; settling records: Horace E. Wright's 1994 Delaware death certificate and Agnes V.'s death record.\n[Horace Wright package 2026-11-29] Her son Horace E. Wright (b. 17 Nov 1892, d. 1994) now has his own profile, created by the Horace Wright package, and is linked as her child on the Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126). The follow-up question the Wright line package left open is settled: profile 8911 is David Wesley Morris, a different son of hers, and is not Horace. Compiled-source level; settling record: Horace E. Wright's 1994 Delaware death certificate.",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "Feb 1876 Delaware",
     "birth_place": null,
@@ -173,6 +173,14 @@
       "certainty": "confirmed",
       "rel_id": 7941,
       "rel_name": "Emily C. Johnson Wright"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mitsawokett compiled genealogies (WrightDavid.htm; Nicholas Wright PAF, gen. 4, entry 295; Whittington Johnson PAF, gen. 4, entry 126): Horace E. Wright is listed as the son of Harvey Morris and Agnes V. Wright; he carried his mother's surname. Compiled-source level; not yet proven to the primary-record standard.",
+      "certainty": "confirmed",
+      "rel_id": 12048,
+      "rel_name": "Horace E. Wright"
     }
   ],
   "photos": [],
