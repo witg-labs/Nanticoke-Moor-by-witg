@@ -168,7 +168,7 @@ export default function HomeScreen() {
           </button>
           <a href="https://writteninthegenome.blog" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2">
             <img src="/logo.webp" alt="Logo" className="w-7 h-7 rounded-lg border border-[#C68B59]/40 object-cover" onError={e => { e.target.style.display = 'none'; }} />
-            <span className="font-serif-header font-bold text-sm text-[#F3EBE3]">Genetic Archive</span>
+            <span className="font-serif-header font-bold text-sm text-[#F3EBE3]">Tidewater Creole Family Archive</span>
           </a>
         </div>
 
@@ -206,7 +206,7 @@ export default function HomeScreen() {
               <div className="flex items-center gap-2.5">
                 <img src="/logo.webp" alt="Logo" className="w-8 h-8 rounded-lg border border-[#C68B59]/40 object-cover" onError={e => { e.target.style.display = 'none'; }} />
                 <div>
-                  <h2 className="font-serif-header font-bold text-sm text-[#F3EBE3]">Genetic Archive</h2>
+                  <h2 className="font-serif-header font-bold text-sm text-[#F3EBE3]">Tidewater Creole Family Archive</h2>
                   <p className="text-[10px] text-[#A8A096]">Written In The Genome</p>
                 </div>
               </div>
@@ -337,7 +337,7 @@ export default function HomeScreen() {
             <div>
               <div className="flex items-center gap-1.5">
                 <h1 className="font-serif-header font-bold text-base leading-tight text-[#F3EBE3] group-hover:text-[#D4A373] transition-colors">
-                  Genetic Archive
+                  Tidewater Creole Family Archive
                 </h1>
               </div>
               <p className="text-[10px] text-[#A8A096] font-sans font-medium tracking-wide">
@@ -1177,7 +1177,7 @@ export default function HomeScreen() {
                     rel="noopener noreferrer"
                     className="text-[#D4A373] hover:underline font-semibold flex items-center gap-1.5"
                   >
-                    <span>🧬 Genetic Archive</span>
+                    <span>🧬 Tidewater Creole Family Archive</span>
                   </a>
                 </li>
               </ul>
@@ -1221,7 +1221,7 @@ export default function HomeScreen() {
 
           <div className="pt-8 border-t border-[#26221E] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#665E54]">
             <p>© 2026 Written In The Genome. All Rights Reserved.</p>
-            <p>Genetic Archive v3.0 • MacFamilyTree Workspace • {stats.persons || 4887} Preserved Profiles</p>
+            <p>Tidewater Creole Family Archive v3.0 • MacFamilyTree Workspace • {stats.persons || 4887} Preserved Profiles</p>
           </div>
         </div>
       </footer>

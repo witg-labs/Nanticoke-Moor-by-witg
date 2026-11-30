@@ -81,7 +81,7 @@ export default function SplashScreen({ onEnter }) {
             marginBottom: 12,
             lineHeight: 1.1,
           }}>
-            Tidewater Families
+            Tidewater Creole Family Archive
           </h1>
 
           {/* Subtitle */}
