@@ -33,7 +33,7 @@ BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 DB_PATH = os.path.join(BASE_DIR, 'preservation_output', 'genealogy_preservation.db')
 MEDIA_BASE = os.path.join(BASE_DIR, 'preservation_output', 'assets', 'archive_media')
 CENSUS_DIR = os.path.join(BASE_DIR, 'preservation_output', 'ancestry_documents', 'delaware_census')
-PUCKHAM_DIR = os.path.join(BASE_DIR, 'preservation_output', 'scraped_media', 'puckham_collection')
+PUCKHAM_DIR = os.path.join(BASE_DIR, 'preservation_output', 'collected_media', 'puckham_collection')
 
 # Import ONNX OCR engine from our upgraded pipeline
 sys.path.insert(0, os.path.join(BASE_DIR, 'scripts'))

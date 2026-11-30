@@ -88,8 +88,8 @@ const profiles = [
     }
   }
 
-  fs.writeFileSync('wikitree_profiles_scraped.json', JSON.stringify(results, null, 2));
-  console.log(`Successfully collected ${results.length} WikiTree profiles to scratch/wikitree_profiles_scraped.json`);
+  fs.writeFileSync('wikitree_profiles_collected.json', JSON.stringify(results, null, 2));
+  console.log(`Successfully collected ${results.length} WikiTree profiles to scratch/wikitree_profiles_collected.json`);
 
   await browser.close();
 })();
