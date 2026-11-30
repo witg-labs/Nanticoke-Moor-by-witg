@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Module: Moors of Delaware Crawler & Parser (scrape_moors_delaware.py)
+Module: Moors of Delaware Crawler & Parser (import_moors_delaware.py)
 =====================================================================
 Crawls and parses Joseph A. Romeo's 'The Moors of Delaware' genealogical database
 from Wayback captures into genealogy_preservation.db.
@@ -22,7 +22,7 @@ MOORS_ROOT = "http://www.moors-delaware.com/GenDat/"
 CDX_QUERY = "http://web.archive.org/cdx/search/cdx?url=moors-delaware.com/*&output=json"
 
 session = requests.Session()
-session.headers.update({"User-Agent": "Mozilla/5.0 MoorsScraper/1.0"})
+session.headers.update({"User-Agent": "Mozilla/5.0 MoorsImporter/1.0"})
 
 def init_moors_db(conn):
     c = conn.cursor()
@@ -68,7 +68,7 @@ def fetch_moors_cdx_urls():
 
     return list(captures.values())
 
-def scrape_moors_database():
+def import_moors_database():
     print("=== [Module] Starting Moors of Delaware Preservation & Parser ===")
     conn = sqlite3.connect(DB_PATH)
     init_moors_db(conn)
@@ -143,4 +143,4 @@ def scrape_moors_database():
     print(f"=== [Moors] Completed. Preserved {records_saved} Moors pages and {persons_saved} individuals. ===")
 
 if __name__ == "__main__":
-    scrape_moors_database()
+    import_moors_database()

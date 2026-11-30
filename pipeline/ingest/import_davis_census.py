@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-scrape_davis_census.py
+import_davis_census.py
 
-Automated Ancestry.com Historical Document Scraper for Delmarva Genealogies.
+Automated Ancestry.com Historical Document Importer for Delmarva Genealogies.
 Connects to an authenticated Chrome browser session (port 9222) via CDP.
 
 Capabilities:
@@ -243,7 +243,7 @@ async def get_person_sources(client, pid):
     sources = await client.eval_js(js)
     return sources or []
 
-async def scrape_census_record(client, record_url, person_name, target_dir):
+async def import_census_record(client, record_url, person_name, target_dir):
     """Extracts transcript and downloads high-res image from a record or interactive viewer URL."""
     print(f"    Inspecting Record: {record_url}")
     
@@ -447,7 +447,7 @@ async def scrape_census_record(client, record_url, person_name, target_dir):
 
     return meta
 
-async def run_scraper(target_surnames=None, max_new_records=50):
+async def run_importer(target_surnames=None, max_new_records=50):
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     os.makedirs(FRONTEND_DIR, exist_ok=True)
 
@@ -455,7 +455,7 @@ async def run_scraper(target_surnames=None, max_new_records=50):
         target_surnames = ["Davis"]
 
     print("=" * 70)
-    print("  ANCESTRY.COM DELMARVA DOCUMENT PRESERVATION SCRAPER")
+    print("  ANCESTRY.COM DELMARVA DOCUMENT PRESERVATION IMPORTER")
     print(f"  Target Surnames: {', '.join(target_surnames)}")
     print(f"  Output Directory: {OUTPUT_DIR}")
     print(f"  Frontend Mirror: {FRONTEND_DIR}")
@@ -538,7 +538,7 @@ async def run_scraper(target_surnames=None, max_new_records=50):
 
                     href = s["href"]
                     try:
-                        meta = await scrape_census_record(client, href, name, OUTPUT_DIR)
+                        meta = await import_census_record(client, href, name, OUTPUT_DIR)
                         if meta:
                             total_saved += 1
                             processed_keys.add(key)
@@ -546,7 +546,7 @@ async def run_scraper(target_surnames=None, max_new_records=50):
                             with open(processed_urls_file, "a", encoding="utf-8") as f:
                                 f.write(href + "\n")
                     except Exception as ex:
-                        print(f"    [Error scraping record]: {ex}")
+                        print(f"    [Error importing record]: {ex}")
 
                     await asyncio.sleep(2.5)
 
@@ -556,7 +556,7 @@ async def run_scraper(target_surnames=None, max_new_records=50):
     await client.close()
 
     print("\n" + "=" * 70)
-    print(f"  SCRAPING COMPLETE: {total_saved} new records preserved and synced!")
+    print(f"  IMPORT COMPLETE: {total_saved} new records preserved and synced!")
     print("=" * 70)
 
     # Automatically run integration
@@ -571,4 +571,4 @@ if __name__ == "__main__":
     surnames = ["Davis"]
     if len(sys.argv) > 1 and not sys.argv[1].startswith("--"):
         surnames = [s.strip() for s in sys.argv[1].split(",")]
-    asyncio.run(run_scraper(target_surnames=surnames, max_new_records=30))
+    asyncio.run(run_importer(target_surnames=surnames, max_new_records=30))

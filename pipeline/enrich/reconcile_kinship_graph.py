@@ -37,8 +37,8 @@ NOISE_EXACT_NAMES = {
 }
 
 def clean_noise_entities(cur):
-    """Purge scraping phrase fragments and normalize historic names."""
-    print("Pass 1: Cleaning scraper phrase fragments and normalizing names...")
+    """Purge imported phrase fragments and normalize historic names."""
+    print("Pass 1: Cleaning imported phrase fragments and normalizing names...")
     
     cur.execute("UPDATE persons SET name = 'Wally Thompson' WHERE name = 'wally Thompson'")
     cur.execute("UPDATE persons SET name = 'Chief Tamanend' WHERE name = 'councilor Tamanend'")

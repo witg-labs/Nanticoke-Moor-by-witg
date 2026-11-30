@@ -2,7 +2,7 @@
 """
 purge_modern_artifacts.py
 =========================
-Permanently purges modern web template artifacts, scraped celebrity/stock photos,
+Permanently purges modern web template artifacts, collected celebrity/stock photos,
 and non-family graphics from SQLite database and filesystem.
 """
 
@@ -25,7 +25,7 @@ KNOWN_JUNK_PIDS = [
 
 def purge_artifacts():
     print("==================================================================")
-    print("PURGING MODERN SCRAPED ARTIFACTS & CELEBRITY/STOCK PHOTOS")
+    print("PURGING MODERN COLLECTED ARTIFACTS & CELEBRITY/STOCK PHOTOS")
     print("==================================================================")
 
     conn = sqlite3.connect(DB_PATH)

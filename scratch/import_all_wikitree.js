@@ -84,12 +84,12 @@ const profiles = [
 
       results.push(data);
     } catch (err) {
-      console.error(`Error scraping ${item.id}:`, err.message);
+      console.error(`Error collecting ${item.id}:`, err.message);
     }
   }
 
   fs.writeFileSync('wikitree_profiles_scraped.json', JSON.stringify(results, null, 2));
-  console.log(`Successfully scraped ${results.length} WikiTree profiles to scratch/wikitree_profiles_scraped.json`);
+  console.log(`Successfully collected ${results.length} WikiTree profiles to scratch/wikitree_profiles_scraped.json`);
 
   await browser.close();
 })();

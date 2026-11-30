@@ -6,7 +6,7 @@ Remediate GEDCOM & Suffix Surname Engine
 1. Purges all 13 unrelated Cremeen (Ohio) profiles and associated records.
 2. Preserves legitimate in-law families (Carmean, Ingram, Hitchens, Dickerson, Cordrey, Conaway, Goldsborough, Turner).
 3. Repairs all generational suffix surname errors (e.g. surname recorded as Jr/Sr instead of family name).
-4. Cleans malformed single-name records and scraping relics.
+4. Cleans malformed single-name records and import relics.
 5. Re-verifies relational integrity.
 """
 
@@ -75,7 +75,7 @@ def run_remediation():
     all_persons = c.fetchall()
 
     suffix_repaired = 0
-    scraping_relics_fixed = 0
+    import_relics_fixed = 0
 
     for pid, name, first_name, middle_name, maiden_name, married_last_name in all_persons:
         raw_name = (name or '').strip()
@@ -92,7 +92,7 @@ def run_remediation():
         new_married = married_last_name or ''
         needs_update = False
 
-        # Clean corrupted scraping relics in first_name or married_last_name
+        # Clean corrupted import relics in first_name or married_last_name
         if new_first in ['Seated:', 'Jr.;', 'Standing:', 'Left:', 'Right:']:
             new_first = words[0] if words else ''
             needs_update = True

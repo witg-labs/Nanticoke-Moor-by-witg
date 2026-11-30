@@ -6,7 +6,7 @@ Audits every person profile in genealogy_preservation.db and non-destructively
 enriches it with facts from THREE sources (in priority order):
   1. Person XML profiles in preservation_output/profiles/
   2. The person's linked source page (pages.filename = persons.source_page)
-  3. Secondary cross-page name search across all scraped pages
+  3. Secondary cross-page name search across all archived pages
 
 Follows Zero Speculation and Zero Hallucination Policy:
   - Only extracts facts EXPLICITLY stated in a source document
@@ -180,7 +180,7 @@ class EnrichmentStats:
 
 
 def is_valid_person_name(name: str) -> bool:
-    """Filter out garbage rows created by scraper errors (e.g., 'She never', 'Larry is the')."""
+    """Filter out garbage rows created by import errors (e.g., 'She never', 'Larry is the')."""
     if not name or not name.strip():
         return False
     words = name.strip().split()

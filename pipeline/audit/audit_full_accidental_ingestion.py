@@ -3,7 +3,7 @@
 Full Archive Accidental Ingestion Audit Script
 =============================================
 Performs a rigorous, multi-layered audit across all tables in genealogy_preservation.db
-to detect any accidental ingestions, scrapings of non-genealogical assets,
+to detect any accidental ingestions, collections of non-genealogical assets,
 grammatical fragment entities, or web UI artifacts.
 """
 

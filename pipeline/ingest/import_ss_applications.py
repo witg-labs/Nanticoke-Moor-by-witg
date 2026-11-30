@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Module: Social Security Applications Preservation (scrape_ss_applications.py)
+Module: Social Security Applications Preservation (import_ss_applications.py)
 =============================================================================
-Scrapes and preserves Social Security Application records and primary document images 
+Collects and preserves Social Security Application records and primary document images 
 contributed by Lishia Durham Heard from Mitsawokett:
 https://nativeamericansofdelawarestate.com/SocialSecurityApplications.htm
 """
@@ -39,7 +39,7 @@ def init_ssa_schema(conn):
     """)
     conn.commit()
 
-def scrape_ss_applications():
+def import_ss_applications():
     print("=== Starting Social Security Applications Preservation ===")
     if not os.path.exists(DB_PATH):
         print(f"Error: Database not found at {DB_PATH}")
@@ -137,4 +137,4 @@ def scrape_ss_applications():
     print(f"=== SSA Preservation Complete! Cataloged {records_count} application records and downloaded {images_downloaded} primary document scans. ===")
 
 if __name__ == "__main__":
-    scrape_ss_applications()
+    import_ss_applications()

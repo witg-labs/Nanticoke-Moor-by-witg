@@ -241,7 +241,7 @@ def sanitize_xml_profiles():
 
 
 def sanitize_markdown_reports():
-    """Sanitize markdown audit reports that referenced scraped emails."""
+    """Sanitize markdown audit reports that referenced collected emails."""
     print("Step 3: Sanitizing Markdown Audit Reports...")
     reports = [
         os.path.join(PROJECT_ROOT, "disconnected_surnames_report.md"),

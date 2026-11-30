@@ -1215,7 +1215,7 @@ GAZETTEER_DATA = [
     }
 ]
 
-# Set of 14 non-spatial false place strings (text notes/dates from scrapers)
+# Set of 14 non-spatial false place strings (text notes/dates from imports)
 TEMPORAL_NOISE_STRINGS = {
     '1943 and Margaret in 1973',
     'the time of his death in 1788',

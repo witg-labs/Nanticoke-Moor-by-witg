@@ -7,9 +7,9 @@ Normalizes inverted and misordered names in the genealogy database:
    'Cuff Florence' -> 'Florence Cuff', 'Norwood-Green Christina Mae' -> 'Christina Mae Norwood-Green',
    'Counceller Ella Davis' -> 'Ella Davis Counceller', 'McCarty James' -> 'James McCarty', etc.).
 2. Normalizes obituary married-name inversions (e.g. 'Dangerfield Phyllis Lorraine Durham' -> 'Phyllis Lorraine Durham Dangerfield').
-3. Strips scraper artifact prefixes ('Front --', 'front--', 'Miss ', 'Mrs ', 'Sr. ', 'Jr. ').
+3. Strips ingest artifact prefixes ('Front --', 'front--', 'Miss ', 'Mrs ', 'Sr. ', 'Jr. ').
 4. Strips town suffixes mistakenly appended from obituaries ('Millsboro', 'Lewes', 'Seaford').
-5. Safely merges scraper duplicate fragments ('John Wesley the' -> 'John Wesley', 'Sarah Cott the' -> 'Sarah Cott',
+5. Safely merges ingest duplicate fragments ('John Wesley the' -> 'John Wesley', 'Sarah Cott the' -> 'Sarah Cott',
    'Obediah Cott the' -> 'Obediah Cott', 'David Holder' -> 'David Holder', etc.) into their primary records.
 6. Prunes non-person junk records ('Check it out', 'Sincerely yours', 'High School diploma',
    'Carter kids Davis', 'Bea Davis Memorial Service', 'truly yours', 'Milford Memorial Hospital',
@@ -269,7 +269,7 @@ def main():
         11231: "Burton C. Street",
         11240: "George H. Webb",
 
-        # Trailing scraper junk stripping
+        # Trailing ingest junk stripping
         11390: "Robert B. Morris",
         11574: "John Morgan",
         11796: "Ida Patience Johnson",

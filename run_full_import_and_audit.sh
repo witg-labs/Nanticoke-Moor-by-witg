@@ -1,10 +1,10 @@
 #!/bin/bash
 set -e
-echo "Starting full scrape..."
-python3 scrape_mitsawokett.py
-python3 scrape_mitsawokett_photos_v2.py
-python3 scrape_moors_delaware.py
-python3 scrape_obituaries.py
+echo "Starting full import..."
+python3 import_mitsawokett.py
+python3 import_mitsawokett_photos_v2.py
+python3 import_moors_delaware.py
+python3 import_obituaries.py
 
 echo "Starting cleaning and deduplication..."
 python3 clean_person_names_v2.py

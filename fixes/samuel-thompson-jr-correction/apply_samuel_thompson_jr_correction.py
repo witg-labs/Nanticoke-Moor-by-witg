@@ -105,7 +105,7 @@ DATA = json.load(open(os.path.join(HERE,
                                    "samuel_thompson_jr_correction.json")))
 REGISTER_PATH = os.path.join(HERE, DATA["register_file"])
 DEFAULT_DB = os.path.expanduser(
-    "~/Desktop/Antigravity Projects/lynncjackson-genealogy-scraper/"
+    "~/Desktop/Antigravity Projects/tidewater-archiver/"
     "preservation_output/genealogy_preservation.db")
 CLEARED = DATA["cleared_value"]
 EXP = DATA["expected"]

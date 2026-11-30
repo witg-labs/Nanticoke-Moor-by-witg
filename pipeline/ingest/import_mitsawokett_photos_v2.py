@@ -32,7 +32,7 @@ IGNORE_IMAGES = [
 ]
 
 session = requests.Session()
-session.headers.update({"User-Agent": "Mozilla/5.0 MitsawokettPhotoScraperV2/1.0"})
+session.headers.update({"User-Agent": "Mozilla/5.0 MitsawokettPhotoImporterV2/1.0"})
 
 def link_photos_to_persons(conn):
     print("Linking photos to persons via fuzzy matching...", flush=True)
@@ -66,8 +66,8 @@ def link_photos_to_persons(conn):
     conn.commit()
     print(f"Created {links_created} person_photo links.", flush=True)
 
-def scrape_mitsawokett_photos():
-    print("=== Starting Mitsawokett Photo Archive Scraper V2 ===", flush=True)
+def import_mitsawokett_photos():
+    print("=== Starting Mitsawokett Photo Archive Importer V2 ===", flush=True)
     
     pages_to_visit = []
     visited_pages = set()
@@ -237,11 +237,11 @@ def scrape_mitsawokett_photos():
         print(f"  {name}: {cnt}", flush=True)
         
     conn.close()
-    print("=== Scraping & Cataloging Complete ===", flush=True)
+    print("=== Collection & Cataloging Complete ===", flush=True)
 
 if __name__ == "__main__":
     try:
-        scrape_mitsawokett_photos()
+        import_mitsawokett_photos()
     except Exception as e:
         print(f"FATAL ERROR: {e}")
         import traceback
