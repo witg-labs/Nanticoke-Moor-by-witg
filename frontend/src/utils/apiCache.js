@@ -1,5 +1,5 @@
 /**
- * Centralized In-Memory API Cache for Lynn C. Jackson Family Archive
+ * Centralized In-Memory API Cache for the Tidewater Creole Family Archive
  * Prevents redundant multi-megabyte network downloads across tabs, drawers, and modals.
  */
 

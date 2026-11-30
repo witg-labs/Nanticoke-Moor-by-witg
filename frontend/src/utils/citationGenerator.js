@@ -7,7 +7,7 @@
  * Also generates standard GEDCOM 5.5.1 individual lineage excerpts.
  */
 
-const REPOSITORY_NAME = "Written In The Genome Family Archive";
+const REPOSITORY_NAME = "Tidewater Creole Family Archive";
 const REPOSITORY_URL = typeof window !== 'undefined' ? window.location.origin : "https://familyarchive.writteninthegenome.blog";
 
 function formatDate(date) {
@@ -30,8 +30,8 @@ export function generateEvidenceExplainedCitation(item, type = 'person') {
 
     return {
       referenceNote: `${REPOSITORY_NAME}, digital evidence database and genealogical proof repository (${REPOSITORY_URL} : accessed ${accessDate}), individual profile and evidence model for ${name}${vitalStr}, ID #${pid}; original records preserved from "${sourcePage}".`,
-      subsequentNote: `Written In The Genome Family Archive, individual profile for ${name} (ID #${pid}).`,
-      sourceListEntry: `Davis, Jequan, compiler. Written In The Genome Family Archive. Online database of individual profiles, evidence, and photographs. ${REPOSITORY_URL} : ${year}.`
+      subsequentNote: `Tidewater Creole Family Archive, individual profile for ${name} (ID #${pid}).`,
+      sourceListEntry: `Davis, Jequan, compiler. Tidewater Creole Family Archive. Online database of individual profiles, evidence, and photographs. ${REPOSITORY_URL} : ${year}.`
     };
   }
 
@@ -41,8 +41,8 @@ export function generateEvidenceExplainedCitation(item, type = 'person') {
     const cem = item.cemetery_location ? `, burial in ${item.cemetery_location}` : '';
     return {
       referenceNote: `"${decName} Obituary"${dDate}${cem}, preserved in ${REPOSITORY_NAME}, Obituary Vault (${REPOSITORY_URL} : accessed ${accessDate}).`,
-      subsequentNote: `Written In The Genome Family Archive, obituary for ${decName}.`,
-      sourceListEntry: `Davis, Jequan, compiler. Written In The Genome Family Archive. Obituary and Memorial Vault. ${REPOSITORY_URL} : ${year}.`
+      subsequentNote: `Tidewater Creole Family Archive, obituary for ${decName}.`,
+      sourceListEntry: `Davis, Jequan, compiler. Tidewater Creole Family Archive. Obituary and Memorial Vault. ${REPOSITORY_URL} : ${year}.`
     };
   }
 
@@ -50,8 +50,8 @@ export function generateEvidenceExplainedCitation(item, type = 'person') {
     const title = item.title || item.normalized_filename || item.filename || "Historical Document";
     return {
       referenceNote: `"${title}", historical primary record, preserved in ${REPOSITORY_NAME} (${REPOSITORY_URL} : accessed ${accessDate}).`,
-      subsequentNote: `Written In The Genome Family Archive, record "${title}".`,
-      sourceListEntry: `Davis, Jequan, compiler. Written In The Genome Family Archive. Primary record transcriptions and documents. ${REPOSITORY_URL} : ${year}.`
+      subsequentNote: `Tidewater Creole Family Archive, record "${title}".`,
+      sourceListEntry: `Davis, Jequan, compiler. Tidewater Creole Family Archive. Primary record transcriptions and documents. ${REPOSITORY_URL} : ${year}.`
     };
   }
 
@@ -99,7 +99,7 @@ export function generateBibTeX(item, _type = 'person') {
 
   return `@misc{delmarva_${id},
   author = {{Jequan Davis}},
-  title = {${name} - Written In The Genome Family Archive},
+  title = {${name} - Tidewater Creole Family Archive},
   year = {${year}},
   url = {${REPOSITORY_URL}},
   note = {Accessed: ${formatDate(new Date())}}
@@ -119,7 +119,7 @@ export function generateGedcomExcerpt(profile) {
     '0 HEAD',
     '1 SOUR WITG_FAMILY_ARCHIVE',
     '2 VERS 2.0',
-    '2 NAME Written In The Genome Family Archive',
+    '2 NAME Tidewater Creole Family Archive',
     '1 GEDC',
     '2 VERS 5.5.1',
     '2 FORM LINEAGE-LINKED',

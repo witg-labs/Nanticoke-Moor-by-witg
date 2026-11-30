@@ -1,6 +1,6 @@
 /**
  * Google Analytics 4 (GA4) Integration Utility
- * Written In The Genome — Genetic Archive
+ * Written In The Genome — Tidewater Creole Family Archive
  */
 
 export const GA_MEASUREMENT_ID = window.VITE_GA_MEASUREMENT_ID || 'G-MEASUREMENT_ID';

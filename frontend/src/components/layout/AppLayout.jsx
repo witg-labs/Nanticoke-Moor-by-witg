@@ -123,10 +123,10 @@ export default function AppLayout() {
               />
               <div>
                 <h1 className="font-serif-header text-sm sm:text-base font-bold text-[#F3EBE3] group-hover:text-[#D4A373] transition-colors tracking-tight leading-none">
-                  Lynn C. Jackson & Mitsawokett
+                  Tidewater Creole Family Archive
                 </h1>
                 <p className="text-[10px] font-mono text-[#8C8275] tracking-wider uppercase mt-0.5">
-                  Delmarva Afro-Indigenous Family Archive
+                  Written In The Genome
                 </p>
               </div>
             </NavLink>
@@ -354,7 +354,7 @@ export default function AppLayout() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div>
             <p className="font-serif-header text-sm text-[#E5E1DB] font-semibold">
-              Lynn C. Jackson & Mitsawokett Delmarva Afro-Indigenous Preservation Project
+              Tidewater Creole Family Archive • Written In The Genome
             </p>
             <p className="text-[11px] font-mono text-[#8C8275] mt-1">
               Scholarly citations adhering to Elizabeth Shown Mills (Evidence Explained) & Chicago Manual of Style (17th ed.)
@@ -405,7 +405,7 @@ export default function AppLayout() {
           isOpen={isCitationOpen}
           onClose={() => setIsCitationOpen(false)}
           item={{
-            name: "Written In The Genome Family Archive",
+            name: "Tidewater Creole Family Archive",
             person_id: "DELMARVA-ARCHIVE-MAIN",
             source_page: "Archive home and index pages"
           }}
