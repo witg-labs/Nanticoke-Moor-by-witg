@@ -2,10 +2,11 @@
 """Harness for the Phase 1 persona layer package.
 
 Builds a mock DB with the real core-table columns and constraints,
-seeds three citation-cluster shapes (single-source with a Name
+seeds four citation-cluster shapes (single-source with a Name
 fact; one fact cited by two sources, one with NULL evidence text;
-a multi-citation cluster with no Name fact) plus one profile with
-an uncited fact, arms a temp copy of the spec from the mock (the
+a multi-citation cluster with no Name fact; a citation with a
+NULL source_id, the shape that aborted the first live re-run)
+plus one profile with an uncited fact, arms a temp copy of the spec from the mock (the
 shipped persona_layer_package.json keeps its live-armed values),
 runs the apply as a subprocess, and checks:
 
@@ -115,7 +116,8 @@ def build_mock(db_path):
          (105, 22, 502, "died 1950 per Source B"),
          (106, 31, 503, "Gamma in 1910 census, line 1"),
          (107, 31, 503, "Gamma in 1910 census, line 2"),
-         (108, 31, 503, None)])
+         (108, 31, 503, None),
+         (109, 12, None, "born 1900, source not recorded")])
     cur.execute(
         "INSERT INTO relationships (id, person_a_id, person_b_id, "
         "relationship_type, evidence_text, certainty) VALUES "
@@ -180,11 +182,11 @@ def main():
     spec_path = os.path.join(tmp, "spec.json")
     build_mock(db_path)
     spec = arm_spec(db_path, spec_path)
-    check("mock arms 4 clusters", spec["expected_clusters"] == 4)
+    check("mock arms 5 clusters", spec["expected_clusters"] == 5)
     check("mock arms 3 persons with clusters",
           spec["expected_persons_with_clusters"] == 3)
-    check("mock arms 8 citations covered",
-          spec["expected_citations_covered"] == 8)
+    check("mock arms 9 citations covered",
+          spec["expected_citations_covered"] == 9)
 
     res = run_apply(db_path, spec_path)
     print(res.stdout[-1500:])
@@ -193,9 +195,9 @@ def main():
     conn = sqlite3.connect(db_path)
     cur = conn.cursor()
     cur.execute("SELECT COUNT(*) FROM personas")
-    check("personas == 4", cur.fetchone()[0] == 4)
+    check("personas == 5", cur.fetchone()[0] == 5)
     cur.execute("SELECT COUNT(*) FROM person_persona_links")
-    check("links == 4", cur.fetchone()[0] == 4)
+    check("links == 5", cur.fetchone()[0] == 5)
     cur.execute("SELECT COUNT(*) FROM persona_facts")
     check("persona_facts empty", cur.fetchone()[0] == 0)
     cur.execute("SELECT COUNT(*) FROM person_persona_links "
@@ -203,7 +205,7 @@ def main():
                 "'persona-layer-phase1' AND rationale = ?",
                 (spec["link_rationale"],))
     check("all links accepted with rationale and decider",
-          cur.fetchone()[0] == 4)
+          cur.fetchone()[0] == 5)
     counts_after = apply_mod.core_counts(cur)
     check("core counts unchanged",
           counts_after == spec["expected_counts"])
@@ -235,6 +237,18 @@ def main():
     rec3 = json.loads(by_key[(3, 503)][3])
     check("shape 3: 3-citation cluster, ids sorted",
           rec3["citation_ids"] == [106, 107, 108])
+    pnull = by_key.get((1, None))
+    check("shape 4: NULL-source citation forms a persona",
+          pnull is not None)
+    if pnull is not None:
+        recn = json.loads(pnull[3])
+        check("shape 4: persona source_id is NULL, citation and "
+              "evidence carried, name from profile",
+              pnull[1] is None
+              and recn["citation_ids"] == [109]
+              and recn["evidence_texts"]["109"]
+              == "born 1900, source not recorded"
+              and recn["name_from"] == "profile")
     check("uncited profile got no persona",
           all(pid != 4 for pid, _ in by_key))
 
@@ -246,9 +260,12 @@ def main():
     if os.path.exists(reg):
         with open(reg, "r", encoding="utf-8") as fh:
             reg_data = json.load(fh)
-        check("register records 4 personas / 4 links",
-              reg_data["personas_created"] == 4
-              and reg_data["links_created"] == 4)
+        check("register records 5 personas / 5 links",
+              reg_data["personas_created"] == 5
+              and reg_data["links_created"] == 5)
+        check("register records the NULL-source cluster",
+              reg_data["null_source_clusters"] == 1
+              and reg_data["null_source_citations"] == 1)
         os.remove(reg)
     else:
         check("register file exists beside apply", False)
@@ -259,7 +276,7 @@ def main():
     conn = sqlite3.connect(db_path)
     cur = conn.cursor()
     cur.execute("SELECT COUNT(*) FROM personas")
-    check("personas still 4 after re-run", cur.fetchone()[0] == 4)
+    check("personas still 5 after re-run", cur.fetchone()[0] == 5)
     conn.close()
 
     # Tamper test: fresh mock, arm, edit a concluded fact, apply

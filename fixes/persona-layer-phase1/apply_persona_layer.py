@@ -215,6 +215,11 @@ def main():
             raise GateError("persons with clusters %d, expected %d"
                             % (persons_with,
                                spec["expected_persons_with_clusters"]))
+        null_source_clusters = sum(
+            1 for (_, s) in clusters if s is None)
+        null_source_citations = sum(
+            len(c["citation_ids"])
+            for (p, s), c in clusters.items() if s is None)
         covered = sum(len(c["citation_ids"])
                       for c in clusters.values())
         if covered != spec["expected_citations_covered"]:
@@ -260,7 +265,18 @@ def main():
 
         n_personas = 0
         n_links = 0
-        for (pid, sid) in sorted(clusters):
+        # Sort key must tolerate source_id None: the live DB
+        # carries citations whose source_id IS NULL (22 rows at
+        # the 2026-11-30 audit scale). They cluster under
+        # (person_id, None) inside the audited cluster count and
+        # form personas with source_id NULL: a mention whose
+        # source was never recorded. Plain sorted() on the raw
+        # keys raises TypeError comparing None to int (first
+        # re-run abort, 2026-11-30).
+        for (pid, sid) in sorted(
+                clusters,
+                key=lambda k: (k[0], k[1] is None,
+                               k[1] if k[1] is not None else 0)):
             cl = clusters[(pid, sid)]
             if cl["name_values"]:
                 name = sorted(cl["name_values"])[0][1]
@@ -328,6 +344,8 @@ def main():
         "backup": backup_path,
         "personas_created": n_personas,
         "links_created": n_links,
+        "null_source_clusters": null_source_clusters,
+        "null_source_citations": null_source_citations,
         "persona_facts_created": 0,
         "core_counts_after": spec["expected_counts"],
         "fingerprints_verified": len(spec["fingerprints"]),
