@@ -5,7 +5,7 @@ comprehensive_photo_audit_and_fix.py
 Comprehensive photo filename and entity audit pipeline for the Lynn Jackson & Mitsawokett Archive.
 Applies DeepSeek architectural recommendations:
 1. Normalizes and parses filenames into clean, dignified human-readable titles.
-2. Identifies and corrects scraper bleed-through titles (e.g. 'Margaret 2', 'Ephraim 2', 'Adeline Farmer').
+2. Identifies and corrects ingest bleed-through titles (e.g. 'Margaret 2', 'Ephraim 2', 'Adeline Farmer').
 3. Accurately classifies categories and document types (portrait, group_photo, document, family_tree, tombstone).
 4. Extracts biographical metadata (birth/death dates, relationships: Sonof, Husb, Wifeof, Uncle).
 5. Implements Zero-Hallucination Entity Resolution against the `persons` database to attach `primary_person_id`
@@ -22,7 +22,7 @@ from collections import defaultdict
 DB_PATH = 'preservation_output/genealogy_preservation.db'
 TRANSCRIPTIONS_DIR = 'frontend/public/api/transcriptions'
 
-# Known scraper page-level bleed titles where the scraper slapped the page title on every image
+# Known ingest page-level bleed titles where the import slapped the page title on every image
 BLEED_TITLES = {
     'margaret 2', 'ephraim 2', 'peter 2', 'lillian 2', 'catherine 2', 'adeline farmer',
     'mitsawokett research group members', 'lucille johnson', 'charlotte delores ingram jackson',
@@ -404,7 +404,7 @@ def main():
         curr_clean = (current_subj or '').strip()
         curr_lower = curr_clean.lower()
 
-        # Check if scraper bleed or complete disconnect from filename
+        # Check if ingest bleed or complete disconnect from filename
         fn_tokens = [t.lower() for t in re.sub(r'[^a-z0-9_]', '', filename).split('_') 
                      if len(t) > 2 and t.lower() not in ['and', 'family', 'collection', 'photo', 'ancestry', 'tree', 'tombstone', 'cem', 'funeral', 'pgm', 'program', 'jpg', 'png']]
         overlap = any(tok in curr_lower for tok in fn_tokens) if fn_tokens else True
@@ -415,14 +415,14 @@ def main():
         if len(parts) >= 2 and parts[0] in known_surnames and new_title != curr_clean:
             is_reversed_raw = True
 
-        # Check for first-name contradiction (e.g. filename says Harry E. Davis, but scraper put Ethel G. Clark Davis)
+        # Check for first-name contradiction (e.g. filename says Harry E. Davis, but import put Ethel G. Clark Davis)
         first_name_mismatch = False
         subj_words = [t.lower() for t in re.sub(r'[^a-zA-Z ]', '', curr_clean).split() if t]
         if subj_words and fn_tokens:
             subj_first = subj_words[0]
             if (subj_first not in fn_tokens and 
                 subj_first not in ['the', 'bloomsbury', 'unknown', 'group', 'collection', 'family', 'reunion', 'mitsawokett', 'delaware', 'draft', 'peter', 'catherine', 'margaret', 'ephraim', 'lillian']):
-                # If filename contains a distinct given name, this is a clear scraper mismatch!
+                # If filename contains a distinct given name, this is a clear ingest mismatch!
                 first_name_mismatch = True
 
         needs_title_update = False

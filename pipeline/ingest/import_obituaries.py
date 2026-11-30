@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Obituary Scraper & Relational Linker (scrape_obituaries.py)
+Obituary Importer & Relational Linker (import_obituaries.py)
 ==========================================================
-Scrapes, parses, and catalogers obituaries and death notices from
+Collects, parses, and catalogs obituaries and death notices from
 https://nativeamericansofdelawarestate.com/Obituaries%20added%202016-04-03.htm
 
 Features:
@@ -26,7 +26,7 @@ DB_PATH = os.path.join(OUTPUT_DIR, "genealogy_preservation.db")
 TARGET_URL = "https://nativeamericansofdelawarestate.com/Obituaries%20added%202016-04-03.htm"
 
 session = requests.Session()
-session.headers.update({"User-Agent": "Mozilla/5.0 MitsawokettObituaryScraper/2.0"})
+session.headers.update({"User-Agent": "Mozilla/5.0 MitsawokettObituaryImporter/2.0"})
 
 def init_obituary_schema(conn):
     c = conn.cursor()
@@ -90,8 +90,8 @@ def extract_deceased_name(text):
     words = text.split()[:4]
     return " ".join(words).strip(",. ")
 
-def scrape_obituaries():
-    print("=== Starting Mitsawokett Obituary Scraper V2 ===", flush=True)
+def import_obituaries():
+    print("=== Starting Mitsawokett Obituary Importer V2 ===", flush=True)
     
     conn = sqlite3.connect(DB_PATH, timeout=60.0)
     conn.execute("PRAGMA journal_mode=WAL")
@@ -163,4 +163,4 @@ def scrape_obituaries():
     print(f"=== Obituary Preservation Complete! Saved {total_obits} obituaries and {total_links} person-obituary links. ===", flush=True)
 
 if __name__ == "__main__":
-    scrape_obituaries()
+    import_obituaries()

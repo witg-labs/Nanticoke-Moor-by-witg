@@ -48,7 +48,7 @@ import json, os, shutil, sqlite3, sys, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, "eli_norwood_card.json")))
 DEFAULT_DB = os.path.expanduser(
-    "~/Desktop/Antigravity Projects/lynncjackson-genealogy-scraper/"
+    "~/Desktop/Antigravity Projects/tidewater-archiver/"
     "preservation_output/genealogy_preservation.db")
 
 

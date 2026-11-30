@@ -2,7 +2,7 @@
 """
 integrate_census_documents.py
 
-Integrates scraped Ancestry.com Delaware Census records into:
+Integrates imported Ancestry.com Delaware Census records into:
 1. SQLite database (unified_photo_catalog and photo_catalog)
 2. Person linkages (matching Davis ancestors)
 3. Frontend transcription JSONs for the Document Drawer

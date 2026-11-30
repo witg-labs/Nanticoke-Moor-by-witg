@@ -2,7 +2,7 @@
   "name": "scratch",
   "version": "1.0.0",
   "description": "",
-  "main": "scrape_wikitree.js",
+  "main": "import_wikitree.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },

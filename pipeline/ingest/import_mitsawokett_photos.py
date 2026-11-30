@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Module 1: Mitsawokett Photo Index & Detail Scraper (scrape_mitsawokett_photos.py)
+Module 1: Mitsawokett Photo Index & Detail Importer (import_mitsawokett_photos.py)
 ==================================================================================
 Crawls photo index pages, group photo sections, and unidentified photo pages across
 Mitsawokett Photo Archive (nativeamericansofdelawarestate.com/Mitsawokett Photos/).
@@ -31,7 +31,7 @@ TARGET_INDEXES = [
 ]
 
 session = requests.Session()
-session.headers.update({"User-Agent": "Mozilla/5.0 MitsawokettPhotoScraper/1.0"})
+session.headers.update({"User-Agent": "Mozilla/5.0 MitsawokettPhotoImporter/1.0"})
 
 def init_photo_schema(conn):
     c = conn.cursor()
@@ -81,8 +81,8 @@ def parse_maiden_and_married_names(text: str):
 
     return maiden, married
 
-def scrape_mitsawokett_photos():
-    print("=== Starting Mitsawokett Photo Archive Scraper ===")
+def import_mitsawokett_photos():
+    print("=== Starting Mitsawokett Photo Archive Importer ===")
     if not os.path.exists(DB_PATH):
         print(f"Error: Database not found at {DB_PATH}")
         return
@@ -182,7 +182,7 @@ def scrape_mitsawokett_photos():
 
     conn.commit()
     conn.close()
-    print(f"=== Mitsawokett Photo Scraper Complete! Cataloged {catalog_entries} photos and downloaded {photos_downloaded} new high-res image assets. ===")
+    print(f"=== Mitsawokett Photo Importer Complete! Cataloged {catalog_entries} photos and downloaded {photos_downloaded} new high-res image assets. ===")
 
 if __name__ == "__main__":
-    scrape_mitsawokett_photos()
+    import_mitsawokett_photos()

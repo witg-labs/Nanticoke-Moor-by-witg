@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-ancestry_scraper.py
+ancestry_import.py
 
-Interactive & Automated Ancestry.com Document Scraper via Chrome DevTools Protocol (CDP).
+Interactive & Automated Ancestry.com Document Importer via Chrome DevTools Protocol (CDP).
 Connects to an existing Chrome browser session (port 9222) where the user is signed in.
 
 Capabilities:
 1. Verifies active Ancestry authentication session.
-2. Supports scraping Delaware Census Collections:
+2. Supports importing Delaware Census Collections:
    - 1850 (collection 8054)
    - 1860 (collection 7667)
    - 1870 (collection 7163)
@@ -172,9 +172,9 @@ def main():
     if len(sys.argv) > 1 and sys.argv[1] == "--check-login":
         asyncio.run(monitor_login())
     else:
-        print("Ancestry Document Scraper Ready.")
+        print("Ancestry Document Importer Ready.")
         print("Usage:")
-        print("  python3 ancestry_scraper.py --check-login")
+        print("  python3 ancestry_import.py --check-login")
 
 if __name__ == "__main__":
     main()

@@ -4,7 +4,7 @@ Comprehensive Photo Archive Audit & Document Transcription Engine
 (audit_and_transcribe_photos.py)
 ==================================================================
 1. Audits all media records in genealogy_preservation.db.
-2. Eliminates all false "Menu" surnames, subjects, and titles caused by legacy scraper navigation bar text.
+2. Eliminates all false "Menu" surnames, subjects, and titles caused by legacy source navigation bar text.
 3. Extracts authentic historical names, kinships, maiden names, and married surnames from filenames, URLs, and captions.
 4. Classifies media into granular genealogical types (portrait, group_photo, tombstone, legal_indenture,
    military_record, bible_record, vital_certificate, newspaper_clipping, funeral_program, obituary, historical_document).

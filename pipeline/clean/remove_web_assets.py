@@ -2,7 +2,7 @@
 """
 remove_web_assets.py
 ====================
-Permanently removes scraped website template graphics, copyright banners,
+Permanently removes collected website template graphics, copyright banners,
 navigation buttons, telemetry pixels, news logos, and divider graphics
 from the unified archive and SQLite database.
 """
@@ -23,7 +23,7 @@ WEB_ASSET_PIDS = [
 
 def run_purge():
     print("==================================================================")
-    print("PURGING SCRAPED WEB TEMPLATE ASSETS & BANNERS")
+    print("PURGING COLLECTED WEB TEMPLATE ASSETS & BANNERS")
     print("==================================================================")
 
     conn = sqlite3.connect(DB_PATH)

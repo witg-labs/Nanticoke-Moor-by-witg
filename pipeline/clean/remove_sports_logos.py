@@ -2,7 +2,7 @@
 """
 remove_sports_logos.py
 ======================
-Permanently purges scraped commercial sports logos (MLB / NFL team logos and icons)
+Permanently purges collected commercial sports logos (MLB / NFL team logos and icons)
 from the genealogical preservation archive and SQLite database catalog.
 """
 

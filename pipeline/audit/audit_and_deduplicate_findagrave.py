@@ -111,7 +111,7 @@ def run_audit_and_deduplication():
             c.execute("UPDATE persons SET notes = ? WHERE person_id = ?", (cleaned_notes, victim_id))
             print(f"  [Cleaned Cross-Polluted Memorial] ID {victim_id}: {row['name']} (was tagged with {pat})")
 
-    # 1D: Clean scraper text fragment names
+    # 1D: Clean imported text fragment names
     c.execute("""
         UPDATE persons 
         SET name = 'Polly Handsor',

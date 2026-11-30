@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Scrape Photo Survey Labels (scrape_survey_photo_labels.py)
+Import Photo Survey Labels (import_survey_photo_labels.py)
 =========================================================
 Crawls all 28 Photo Survey index pages on nativeamericansofdelawarestate.com
 and extracts the EXACT text label next to every 'Photo Survey*.jpg' image.
@@ -22,8 +22,8 @@ SURVEY_URLS = [
     for i in range(1, 29)
 ]
 
-def scrape_survey_labels():
-    print("=== Scraping Photo Survey Labels from All 28 Survey Pages ===", flush=True)
+def import_survey_labels():
+    print("=== Collecting Photo Survey Labels from All 28 Survey Pages ===", flush=True)
     
     label_map = {} # image_filename -> clean_label
 
@@ -92,9 +92,9 @@ def scrape_survey_labels():
     conn.close()
 
     print(f"==================================================")
-    print(f"Survey Photo Label Scrape Complete.")
+    print(f"Survey Photo Label Import Complete.")
     print(f"Total Photos Labeled with Real Names: {updated}")
     print(f"==================================================")
 
 if __name__ == "__main__":
-    scrape_survey_labels()
+    import_survey_labels()

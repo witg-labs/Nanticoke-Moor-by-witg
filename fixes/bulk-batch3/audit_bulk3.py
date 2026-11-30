@@ -27,7 +27,7 @@ import sys
 
 DEFAULT_DB = (
     "/home/jequan/Desktop/Antigravity Projects/"
-    "lynncjackson-genealogy-scraper/preservation_output/"
+    "tidewater-archiver/preservation_output/"
     "genealogy_preservation.db"
 )
 

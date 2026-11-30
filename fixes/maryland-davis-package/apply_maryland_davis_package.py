@@ -72,7 +72,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(HERE, "maryland_davis_package.json")))
 REGISTER_PATH = os.path.join(HERE, DATA["register_file"])
 DEFAULT_DB = os.path.expanduser(
-    "~/Desktop/Antigravity Projects/lynncjackson-genealogy-scraper/"
+    "~/Desktop/Antigravity Projects/tidewater-archiver/"
     "preservation_output/genealogy_preservation.db")
 EXP = DATA["expected"]
 MD = 11253

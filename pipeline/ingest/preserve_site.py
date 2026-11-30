@@ -2,7 +2,7 @@
 """
 Lynn C. Jackson Genealogy Preservation Pipeline
 ================================================
-Fully catalogs, scrapes, cleans, and structures the archived genealogy website 
+Fully catalogs, collects, cleans, and structures the archived genealogy website 
 from the Internet Archive Wayback Machine into a clean local SQLite database and media directory.
 
 Setup:
@@ -150,7 +150,7 @@ class GenealogyPreservationPipeline:
         print(f"Discovered {len(unique_captures)} unique target paths.")
         return unique_captures
 
-    # --- Step 2: Scrape & Clean Pages ---
+    # --- Step 2: Collect & Clean Pages ---
     def clean_wayback_html(self, html: str) -> BeautifulSoup:
         """Strip Wayback Machine wrappers, injected scripts, and toolbar elements."""
         soup = BeautifulSoup(html, "html.parser")
@@ -184,10 +184,10 @@ class GenealogyPreservationPipeline:
 
         return soup
 
-    def scrape_and_clean_page(self, rel_path: str, timestamp: str, orig_url: str) -> Optional[Dict]:
+    def collect_and_clean_page(self, rel_path: str, timestamp: str, orig_url: str) -> Optional[Dict]:
         """Fetch, clean HTML, and extract structured page content."""
         wayback_url = f"{WAYBACK_BASE}{timestamp}/{orig_url}"
-        print(f"Scraping page: {rel_path}")
+        print(f"Collecting page: {rel_path}")
 
         try:
             resp = self.session.get(wayback_url, timeout=30)
@@ -299,7 +299,7 @@ class GenealogyPreservationPipeline:
 
     # --- Execution Pipeline ---
     def run(self):
-        """Execute CDX discovery, scraping, cleaning, media downloading, and database build."""
+        """Execute CDX discovery, collection, cleaning, media downloading, and database build."""
         print("=== Starting Lynn C. Jackson Genealogy Preservation Pipeline ===")
         
         captures = self.discover_urls()
@@ -316,7 +316,7 @@ class GenealogyPreservationPipeline:
             if ext in [".jpg", ".jpeg", ".gif", ".png", ".bmp", ".pdf", ".css", ".js"]:
                 continue
             
-            page_data = self.scrape_and_clean_page(rel_path, timestamp, orig_url)
+            page_data = self.collect_and_clean_page(rel_path, timestamp, orig_url)
             if page_data:
                 self.save_page_to_db(page_data)
                 self.download_media(page_data["soup"], rel_path, timestamp)

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Module: Mitsawokett Family Histories Crawler (scrape_mitsawokett.py)
+Module: Mitsawokett Family Histories Crawler (import_mitsawokett.py)
 ===================================================================
 Crawls and parses the 'Native Americans of Delaware State' (Mitsawokett) 
 17th Century Native American Community Family History Reports database:

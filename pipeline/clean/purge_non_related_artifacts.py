@@ -2,7 +2,7 @@
 """
 Purge Non-Related & Accidentally Ingested Artifacts
 ===================================================
-Systematically purges non-related scraping artifacts from the Lynn Jackson
+Systematically purges non-related ingestion artifacts from the Lynn Jackson
 genealogical preservation archive:
 1. Purges non-genealogical pages (.gif binary, banner/bbar iframes, parked domain ad pages, directory listings).
 2. Purges website section title graphics, watermark slices, and ghost records from photo catalogs.

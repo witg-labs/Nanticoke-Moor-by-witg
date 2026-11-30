@@ -63,11 +63,11 @@ SPEC_PATH = os.path.join(PACKAGE_DIR, "bulk_batch3_package.json")
 OUT_REGISTER = os.path.join(PACKAGE_DIR, "unassigned_evidence_register.json")
 DEFAULT_DB = (
     "/home/jequan/Desktop/Antigravity Projects/"
-    "lynncjackson-genealogy-scraper/preservation_output/"
+    "tidewater-archiver/preservation_output/"
     "genealogy_preservation.db"
 )
 REPO_ROOT_CANDIDATES = [
-    "/home/jequan/Desktop/Antigravity Projects/lynncjackson-genealogy-scraper",
+    "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver",
 ]
 
 

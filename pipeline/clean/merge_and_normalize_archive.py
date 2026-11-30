@@ -73,7 +73,7 @@ def normalize_filename(category, fname, page_titles, meta_subject=None):
         base = page_match.group(2)
         page_title = page_titles.get(page_fn, "")
     
-    # Strip common technical/scraper prefixes
+    # Strip common technical/ingest prefixes
     base = re.sub(r'^mitsawokett_', '', base)
     base = re.sub(r'^ssa_', '', base)
     

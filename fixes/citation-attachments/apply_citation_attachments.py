@@ -54,7 +54,7 @@ def find_link_model(cur):
 
 def main():
     db_path = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser(
-        "~/Desktop/Antigravity Projects/lynncjackson-genealogy-scraper/"
+        "~/Desktop/Antigravity Projects/tidewater-archiver/"
         "preservation_output/genealogy_preservation.db")
     if not os.path.exists(db_path):
         sys.exit(f"DB not found: {db_path}")
