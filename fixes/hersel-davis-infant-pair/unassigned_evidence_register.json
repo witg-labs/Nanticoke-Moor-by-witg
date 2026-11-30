@@ -1,10 +1,256 @@
 {
   "register": "unassigned_evidence",
   "created_by_package": "hersel-davis-infant-pair",
-  "detached_facts": [],
-  "detached_relationships": [],
-  "detached_citations": [],
-  "detached_person_photos": [],
-  "retired_person": null,
-  "upc_updates": []
+  "retired_person": {
+    "person_id": 2646,
+    "name": "Hershel Davis",
+    "source_page": "DavisHesterMorris.htm",
+    "birth_info": "1926",
+    "death_info": "1930 (aged 3–4)",
+    "notes": "Son of Hester Morris Davis and Morris Davis. Ingested from DavisHesterMorris.htm.",
+    "dataset_source": "mitsawokett_delaware",
+    "first_name": "Hershel",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Davis",
+    "evidence_level": 3,
+    "suffix": null
+  },
+  "detached_facts": [
+    {
+      "fact_id": 3797,
+      "person_id": 8158,
+      "fact_type": "Birth",
+      "date_string": "14 May 1921",
+      "place_string": null,
+      "value_string": null,
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 3791,
+          "fact_id": 3797,
+          "source_id": 148,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 30127,
+          "fact_id": 3797,
+          "source_id": 1270,
+          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Hersel R. Davis, born 3 Jun 1915."
+        }
+      ],
+      "reason": "Duplicated infant layer on 8158 (b. 14 May 1921 / d. 12 Mar 1922): no citation quotes these dates; detached as an unattributed infant under the prevention rule."
+    },
+    {
+      "fact_id": 3798,
+      "person_id": 8158,
+      "fact_type": "Death",
+      "date_string": "12 Mar 1922 (aged 9 months)",
+      "place_string": null,
+      "value_string": null,
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 3792,
+          "fact_id": 3798,
+          "source_id": 148,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 30128,
+          "fact_id": 3798,
+          "source_id": 1270,
+          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Hersel R. Davis, deceased 2005 (aged 89–90)."
+        }
+      ],
+      "reason": "Duplicated infant layer on 8158 (b. 14 May 1921 / d. 12 Mar 1922): no citation quotes these dates; detached as an unattributed infant under the prevention rule."
+    },
+    {
+      "fact_id": 7592,
+      "person_id": 8158,
+      "fact_type": "Birth",
+      "date_string": "14 May 1921",
+      "place_string": null,
+      "value_string": null,
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 7586,
+          "fact_id": 7592,
+          "source_id": 622,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 37738,
+          "fact_id": 7592,
+          "source_id": 148,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 37739,
+          "fact_id": 7592,
+          "source_id": 1270,
+          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Hersel R. Davis, born 3 Jun 1915."
+        }
+      ],
+      "reason": "Duplicated infant layer on 8158 (b. 14 May 1921 / d. 12 Mar 1922): no citation quotes these dates; detached as an unattributed infant under the prevention rule."
+    },
+    {
+      "fact_id": 7593,
+      "person_id": 8158,
+      "fact_type": "Death",
+      "date_string": "12 Mar 1922 (aged 9 months)",
+      "place_string": null,
+      "value_string": null,
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 7587,
+          "fact_id": 7593,
+          "source_id": 622,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 37740,
+          "fact_id": 7593,
+          "source_id": 148,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 37741,
+          "fact_id": 7593,
+          "source_id": 1270,
+          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Hersel R. Davis, deceased 2005 (aged 89–90)."
+        }
+      ],
+      "reason": "Duplicated infant layer on 8158 (b. 14 May 1921 / d. 12 Mar 1922): no citation quotes these dates; detached as an unattributed infant under the prevention rule."
+    },
+    {
+      "fact_id": 2165,
+      "person_id": 2646,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Hershel Davis",
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 2159,
+          "fact_id": 2165,
+          "source_id": 148,
+          "evidence_text": null
+        }
+      ],
+      "reason": "Fact of retired duplicate profile 2646 (Hershel Davis), merged into 8158 under the 2026-11-18 one-person ruling; recorded here as the retired layer."
+    },
+    {
+      "fact_id": 2166,
+      "person_id": 2646,
+      "fact_type": "Birth",
+      "date_string": "1926",
+      "place_string": null,
+      "value_string": null,
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 2160,
+          "fact_id": 2166,
+          "source_id": 148,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 20771,
+          "fact_id": 2166,
+          "source_id": 1270,
+          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Hershel Davis, born 1926."
+        }
+      ],
+      "reason": "Fact of retired duplicate profile 2646 (Hershel Davis), merged into 8158 under the 2026-11-18 one-person ruling; recorded here as the retired layer."
+    },
+    {
+      "fact_id": 2167,
+      "person_id": 2646,
+      "fact_type": "Death",
+      "date_string": "1930 (aged 3–4)",
+      "place_string": null,
+      "value_string": null,
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 2161,
+          "fact_id": 2167,
+          "source_id": 148,
+          "evidence_text": null
+        },
+        {
+          "citation_id": 20772,
+          "fact_id": 2167,
+          "source_id": 1270,
+          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Hershel Davis, deceased 1930 (aged 3–4)."
+        }
+      ],
+      "reason": "Fact of retired duplicate profile 2646 (Hershel Davis), merged into 8158 under the 2026-11-18 one-person ruling; recorded here as the retired layer."
+    },
+    {
+      "fact_id": 18743,
+      "person_id": 2646,
+      "fact_type": "Marriage",
+      "date_string": null,
+      "place_string": "Delaware",
+      "value_string": "Marriage record documented for Hershel Davis",
+      "place_id": null,
+      "citations": [
+        {
+          "citation_id": 20774,
+          "fact_id": 18743,
+          "source_id": 1270,
+          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Hershel Davis."
+        }
+      ],
+      "reason": "Fact of retired duplicate profile 2646 (Hershel Davis), merged into 8158 under the 2026-11-18 one-person ruling; recorded here as the retired layer."
+    }
+  ],
+  "detached_relationships": [
+    {
+      "id": 440,
+      "person_a_id": 11247,
+      "person_b_id": 2646,
+      "relationship_type": "parent_of",
+      "evidence_text": "Hester Morris Davis mother of Hershel (Hersel) Davis (DavisHesterMorris.htm)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": 32173,
+      "person_a_id": 12006,
+      "person_b_id": 2646,
+      "relationship_type": "parent_of",
+      "evidence_text": "Verified via FindAGrave Memorial 158876354 & Harmony Cemetery records",
+      "certainty": "confirmed"
+    }
+  ],
+  "detached_citations": [
+    {
+      "citation_id": 20773,
+      "fact_id": 16041,
+      "source_id": 860,
+      "evidence_text": "1930 United States Federal Census Schedule; Population schedule enumeration record for Hershel Davis in Delmarva.",
+      "reason": "1930 census boilerplate attached to the 1920 census fact 16041; detached when the fact moved to 8158."
+    }
+  ],
+  "detached_person_photos": [
+    {
+      "id": 208156,
+      "person_id": 2646,
+      "photo_id": 3415,
+      "confidence_score": 1.0,
+      "is_primary": 0
+    }
+  ],
+  "upc_updates": [
+    {
+      "photo_id": 3415,
+      "primary_person_id_was": 2646,
+      "primary_person_id_now": null
+    }
+  ]
 }
