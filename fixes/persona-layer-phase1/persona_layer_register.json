@@ -1,0 +1,58 @@
+{
+  "applied_at": "2026-11-30T23:48:16Z",
+  "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261130-184816",
+  "core_counts_after": {
+    "citations": 35542,
+    "facts": 25942,
+    "person_photos": 3214,
+    "persons": 3830,
+    "relationships": 3943,
+    "sources": 2714
+  },
+  "db": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db",
+  "fingerprints_verified": 25,
+  "links_created": 23458,
+  "null_source_citations": 22,
+  "null_source_clusters": 20,
+  "package": "persona-layer-phase1",
+  "persona_facts_created": 0,
+  "personas_created": 23458,
+  "uncited_persons_no_persona": [
+    {
+      "name": "Lydia Clark (Wife of Whittington)",
+      "person_id": 12008
+    },
+    {
+      "name": "Nathaniel Clark (Son of Whittington)",
+      "person_id": 12009
+    },
+    {
+      "name": "Latin Clark",
+      "person_id": 12010
+    },
+    {
+      "name": "Unknown Clark (Wife of Eli Mosley)",
+      "person_id": 12011
+    },
+    {
+      "name": "Unknown Clark (Wife of Bowen Harman)",
+      "person_id": 12012
+    },
+    {
+      "name": "Unknown Clark (Wife of James Palmer)",
+      "person_id": 12013
+    },
+    {
+      "name": "Eli Mosley",
+      "person_id": 12014
+    },
+    {
+      "name": "James Palmer",
+      "person_id": 12015
+    },
+    {
+      "name": "Bowen Harman",
+      "person_id": 12016
+    }
+  ]
+}
