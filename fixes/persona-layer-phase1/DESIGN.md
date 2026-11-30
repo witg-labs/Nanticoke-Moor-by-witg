@@ -1,6 +1,6 @@
 # Phase 1: Persona Layer. Design for Review
 
-Status: DRAFT for Jequan's review, 2026-11-30. No apply exists yet.
+Status: APPROVED by Jequan 2026-11-30, all three decisions below as designed (cluster key (person, source); persona_facts empty at backfill; Phase 3 items fenced out). PC audit ran clean 2026-11-30: 23,458 clusters, core counts at the post-Hersel baseline, 25 fingerprints captured in AUDIT_RESULTS_2026-11-30.md. Package build follows.
 Source brief: `~/workspace/your_files/archive-architecture-upgrades-2026-11-30.md`
 (approved by Jequan 2026-11-30). This design follows the usual
 discipline: audit first (script ships with this design), design
