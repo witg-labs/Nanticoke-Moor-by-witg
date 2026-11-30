@@ -13860,24 +13860,6 @@
     "connections_count": 0
   },
   {
-    "id": 2646,
-    "name": "Hershel Davis",
-    "surname": "Davis",
-    "birth": "1926",
-    "death": "1930 (aged 3\u20134)",
-    "birth_year": 1926,
-    "death_year": 1930,
-    "state": "Delaware",
-    "birth_place": "1926",
-    "death_place": "1930 (aged 3\u20134)",
-    "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/documents/1940_Hershel_David_255049.json",
-    "has_obituary": false,
-    "has_citations": true,
-    "connections_count": 2
-  },
-  {
     "id": 2647,
     "name": "Lorraine Carney",
     "surname": "Carney",
@@ -64851,7 +64833,7 @@
     "primary_photo": "assets/archive_media/people/Davis_Hester_Morris.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 23
+    "connections_count": 22
   },
   {
     "id": 11248,
@@ -68199,7 +68181,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 11
+    "connections_count": 10
   },
   {
     "id": 12007,

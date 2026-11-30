@@ -248,14 +248,6 @@
     {
       "relationship_type": "parent_of",
       "role": "child",
-      "evidence_text": "Hester Morris Davis mother of Hershel (Hersel) Davis (DavisHesterMorris.htm)",
-      "certainty": "confirmed",
-      "rel_id": 2646,
-      "rel_name": "Hershel Davis"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 8675,

@@ -1,6 +1,6 @@
 {
   "surname": "Davis",
-  "individual_count": 154,
+  "individual_count": 153,
   "photo_count": 365,
   "category_counts": {
     "documents": 266,
@@ -2048,7 +2048,7 @@
       "approximate_year": "1940",
       "document_type": "census_record",
       "transcription": "## 1940 United States Federal Census - Hershel David Household\n**Jurisdiction**: Sussex, Delaware\n**Archival Citation**: Year: 1940; Census Place: Sussex, Delaware; Roll: m-t0627-00548; Page: 21B; Enumeration District: 3-43\n\n### Individual Classification\n- **Primary Name**: Hershel David\n- **Age in 1940**: 24\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Single\n- **Relation to Head of House**: Son\n- **Occupation**: Laborer\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Hester David | 63 | Head |\n| Hershel David | 24 | Son |\n| Bertha Clark | 10 | Granddaughter |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
-      "person_id": 2646,
+      "person_id": null,
       "person_name": "Hershel Davis"
     },
     {
@@ -5450,20 +5450,8 @@
       "married_last_name": "Davis",
       "birth_info": "3 Jun 1913",
       "death_info": "9 Aug 2005 (Millsboro, DE)",
-      "notes": "Buried at Harmony Cemetery, Millsboro, Sussex County, Delaware. Inscribed in harmony1.htm: \"son of Hester Davis\". Verified via FindAGrave Memorial 36964560. [Birth year ruled 2026-11-27 by Jequan Davis: June 3, 1913, per his 1947 Delaware marriage certificate (File No. 4339), which states his birth as June 3, 1913 and his age as 34. The funeral program's June 3, 1915 is superseded and is kept visible here as superseded.]\n[Correction, obituary-dates package 2026-11-27: death set to 9 Aug 2005, Green Valley Terrace, Millsboro, and burial to Harmony Cemetery, per his funeral program, Watson memorial card, and newspaper obituary, supplied by Jequan Davis; the program cover's July 9, 2005 is a misprint (July 9 was a Saturday; he died on a Tuesday). The duplicated infant birth and death facts (14 May 1921 / 12 Mar 1922) still on this profile are a separate conflation item, not settled here.]",
+      "notes": "Buried at Harmony Cemetery, Millsboro, Sussex County, Delaware. Inscribed in harmony1.htm: \"son of Hester Davis\". Verified via FindAGrave Memorial 36964560. [Birth year ruled 2026-11-27 by Jequan Davis: June 3, 1913, per his 1947 Delaware marriage certificate (File No. 4339), which states his birth as June 3, 1913 and his age as 34. The funeral program's June 3, 1915 is superseded and is kept visible here as superseded.]\n[Correction, obituary-dates package 2026-11-27: death set to 9 Aug 2005, Green Valley Terrace, Millsboro, and burial to Harmony Cemetery, per his funeral program, Watson memorial card, and newspaper obituary, supplied by Jequan Davis; the program cover's July 9, 2005 is a misprint (July 9 was a Saturday; he died on a Tuesday). The duplicated infant birth and death facts (14 May 1921 / 12 Mar 1922) still on this profile are a separate conflation item, not settled here.] [Hersel Davis merge package 2026-11-30] Profile 2646 (Hershel Davis, from DavisHesterMorris.htm) is retired as this man's duplicate, under Jequan Davis's ruling of 2026-11-18 that Hersel and Hershel Davis are one person. The Mitsawokett page itself names him \"Hershel (Hersel)\", and the 1920 census fact that sat on 2646 (Hershel, age 6, in his mother Hester's household) is now on this profile. Profile 2646's 1926 birth and 1930 death layer rested only on boilerplate vital-record text; it is recorded in the package register as superseded duplicate data. The duplicated infant birth and death facts (14 May 1921 / 12 Mar 1922) formerly on this profile are detached to the same register as an unattributed infant layer: none of their citations quotes those dates, two quote the superseded 1915 birth and two quote this man's 2005 death, and no record on file identifies the infant. The 1940 census document formerly linked to 2646 (titled \"Hershel David Household\") is also detached to the register; it carries a different surname and cannot be this man.",
       "photo_count": 10
-    },
-    {
-      "person_id": 2646,
-      "name": "Hershel Davis",
-      "first_name": "Hershel",
-      "middle_name": "",
-      "maiden_name": "",
-      "married_last_name": "Davis",
-      "birth_info": "1926",
-      "death_info": "1930 (aged 3\u20134)",
-      "notes": "Son of Hester Morris Davis and Morris Davis. Ingested from DavisHesterMorris.htm.",
-      "photo_count": 1
     },
     {
       "person_id": 11247,

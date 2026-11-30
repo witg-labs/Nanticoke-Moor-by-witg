@@ -1801,12 +1801,6 @@
       "source_page": null
     },
     {
-      "id": 2646,
-      "label": "Hershel Davis",
-      "group": "Davis",
-      "source_page": "DavisHesterMorris.htm"
-    },
-    {
       "id": 2674,
       "label": "Ella Durham Sammons",
       "group": "Sammons",
@@ -7199,6 +7193,12 @@
       "label": "John S Thompson",
       "group": "Thompson",
       "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9562,
+      "label": "Paul L. Thompson Sr",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -10508,6 +10508,22 @@
     },
     {
       "from": 8146,
+      "to": 8147,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9562,
+      "to": 9097,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9562,
       "to": 8147,
       "label": "child_of",
       "type": "child_of",
