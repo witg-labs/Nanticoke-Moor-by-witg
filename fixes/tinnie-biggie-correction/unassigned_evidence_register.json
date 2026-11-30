@@ -1,1 +1,170 @@
-{"created_by_package":"tinnie-biggie-correction","detached_citations":[],"detached_facts":[],"detached_relationships":[],"notes":"Template for the register the tinnie-biggie-correction apply writes at run time. Detached facts and citations are recorded here in full (the live rows are captured by the apply before deletion) so nothing removed from profiles 10097 and 10098 is lost and any item can be reattached by a later package. Expected at run time: 7 detached facts (with their 9 citations riding) and 1 detached citation (33393, from Birth fact 9486 on profile 10098, which itself stays).","register":"unassigned_evidence"}
+{
+  "register": "unassigned_evidence",
+  "created_by_package": "tinnie-biggie-correction",
+  "detached_facts": [
+    {
+      "fact": {
+        "fact_id": 25822,
+        "person_id": 10097,
+        "fact_type": "Burial",
+        "date_string": "5 May 1997 (aged 71)",
+        "place_string": "Delmarva",
+        "value_string": "Interred in Delmarva cemetery (Find a Grave #31896956)",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33388,
+          "fact_id": 25822,
+          "source_id": 2498,
+          "evidence_text": "Gravestone photographic survey and memorial record for Tinnie Thompson (Find a Grave Memorial #31896956)."
+        }
+      ],
+      "reason": "Name-match boilerplate for a different 'Tinnie Thompson': Find a Grave memorial #31896956 is a man who died 5 May 1997 aged 71. This profile is Douglas Thompson (Tinnie), a living man (Jequan's statement, 2026-11-29), son of Samuel Thompson Jr (8169). The citation quotes the other man's memorial, not this man's life, so under the prevention rule the fact detaches to the register."
+    },
+    {
+      "fact": {
+        "fact_id": 25823,
+        "person_id": 10097,
+        "fact_type": "Census",
+        "date_string": "1930",
+        "place_string": "Delaware / Delmarva Peninsula",
+        "value_string": "Enumerated in 1930 US Federal Census",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33389,
+          "fact_id": 25823,
+          "source_id": 860,
+          "evidence_text": "1930 United States Federal Census Schedule; Population schedule enumeration record for Tinnie Thompson in Delmarva."
+        },
+        {
+          "citation_id": 33390,
+          "fact_id": 25823,
+          "source_id": 862,
+          "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Tinnie Thompson in Delmarva."
+        }
+      ],
+      "reason": "Census boilerplate naming only 'Tinnie Thompson' in Delmarva; one of its citations (33390) is a 1950 schedule citation riding a 1930-dated fact. Nothing quotes this living man's own life. Detaches to the register under the prevention rule."
+    },
+    {
+      "fact": {
+        "fact_id": 25824,
+        "person_id": 10097,
+        "fact_type": "Social Security Application",
+        "date_string": "1925",
+        "place_string": "United States",
+        "value_string": "Social Security Account Application (Form SS-5) on file for Tinnie Thompson",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33391,
+          "fact_id": 25824,
+          "source_id": 1281,
+          "evidence_text": "Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Tinnie Thompson."
+        }
+      ],
+      "reason": "A 1925 SS-5 application cannot belong to this man, a son of Samuel Thompson Jr (born 1930); it predates his father's birth. Name-match boilerplate for another Tinnie Thompson. Detaches to the register."
+    },
+    {
+      "fact": {
+        "fact_id": 25825,
+        "person_id": 10097,
+        "fact_type": "Marriage",
+        "date_string": null,
+        "place_string": "Delaware",
+        "value_string": "Marriage record documented for Tinnie Thompson",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33392,
+          "fact_id": 25825,
+          "source_id": 1270,
+          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Tinnie Thompson."
+        }
+      ],
+      "reason": "Undated marriage boilerplate naming only 'Tinnie Thompson'; no citation quotes a marriage of this living man. Detaches to the register under the prevention rule."
+    },
+    {
+      "fact": {
+        "fact_id": 25826,
+        "person_id": 10098,
+        "fact_type": "Burial",
+        "date_string": "24 Jun 1864",
+        "place_string": "Delmarva",
+        "value_string": "Interred in Delmarva cemetery (Find a Grave #22932360)",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33395,
+          "fact_id": 25826,
+          "source_id": 2499,
+          "evidence_text": "Gravestone photographic survey and memorial record for Biggie Thompson (Find a Grave Memorial #22932360)."
+        }
+      ],
+      "reason": "Name-match boilerplate for a different man: Find a Grave memorial #22932360 ('b-thompson') carries a 24 Jun 1864 burial. This profile is Donnell Thompson (Biggie), a living man (Jequan's statement, 2026-11-29), son of Samuel Thompson Jr (8169). Detaches to the register under the prevention rule."
+    },
+    {
+      "fact": {
+        "fact_id": 25827,
+        "person_id": 10098,
+        "fact_type": "Census",
+        "date_string": "1800",
+        "place_string": "Delaware / Delmarva Peninsula",
+        "value_string": "Enumerated in 1800 US Federal Census",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33396,
+          "fact_id": 25827,
+          "source_id": 1276,
+          "evidence_text": "1800 United States Federal Census Schedule; Population schedule enumeration record for Biggie Thompson in Delmarva."
+        },
+        {
+          "citation_id": 33397,
+          "fact_id": 25827,
+          "source_id": 854,
+          "evidence_text": "1860 United States Federal Census Schedule; Population schedule enumeration record for Biggie Thompson in Delmarva."
+        }
+      ],
+      "reason": "Census boilerplate: an 1800-dated fact carrying 1800 and 1860 schedule citations for a 'Biggie Thompson' in Delmarva, generations before this living man. Detaches to the register under the prevention rule."
+    },
+    {
+      "fact": {
+        "fact_id": 25828,
+        "person_id": 10098,
+        "fact_type": "Marriage",
+        "date_string": null,
+        "place_string": "Delaware",
+        "value_string": "Marriage record documented for Biggie Thompson",
+        "place_id": null
+      },
+      "citations": [
+        {
+          "citation_id": 33398,
+          "fact_id": 25828,
+          "source_id": 1270,
+          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Biggie Thompson."
+        }
+      ],
+      "reason": "Undated marriage boilerplate naming only 'Biggie Thompson'; no citation quotes a marriage of this living man. Detaches to the register under the prevention rule."
+    }
+  ],
+  "detached_relationships": [],
+  "detached_citations": [
+    {
+      "citation": {
+        "citation_id": 33393,
+        "fact_id": 9486,
+        "source_id": 1270,
+        "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Biggie Thompson, born unknown."
+      },
+      "reason": "Vital-return boilerplate ('Official vital return recording Biggie Thompson, born unknown') riding Birth fact 9486. It records nothing about this living man and is not his record. The fact itself stays (it asserts nothing; its GEDCOM citation 9480 stays). The citation is recorded in the register's detached_citations."
+    }
+  ]
+}
