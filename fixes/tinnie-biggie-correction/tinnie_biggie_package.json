@@ -1,0 +1,259 @@
+{
+  "counts_after": {
+    "citations": 35553,
+    "facts": 25948,
+    "person_photos": 3215,
+    "persons": 3831,
+    "relationships": 3945,
+    "sources": 2712
+  },
+  "counts_before": {
+    "citations": 35563,
+    "facts": 25955,
+    "person_photos": 3215,
+    "persons": 3831,
+    "relationships": 3945,
+    "sources": 2712
+  },
+  "detach_citations": [
+    {
+      "citation_id": 33393,
+      "fact_id": 9486,
+      "person_id": 10098,
+      "reason": "Vital-return boilerplate ('Official vital return recording Biggie Thompson, born unknown') riding Birth fact 9486. It records nothing about this living man and is not his record. The fact itself stays (it asserts nothing; its GEDCOM citation 9480 stays). The citation is recorded in the register's detached_citations.",
+      "source_id": 1270
+    }
+  ],
+  "detach_facts": [
+    {
+      "citation_ids": [
+        33388
+      ],
+      "date_string": "5 May 1997 (aged 71)",
+      "fact_id": 25822,
+      "fact_type": "Burial",
+      "person_id": 10097,
+      "place_string": "Delmarva",
+      "reason": "Name-match boilerplate for a different 'Tinnie Thompson': Find a Grave memorial #31896956 is a man who died 5 May 1997 aged 71. This profile is Douglas Thompson (Tinnie), a living man (Jequan's statement, 2026-11-29), son of Samuel Thompson Jr (8169). The citation quotes the other man's memorial, not this man's life, so under the prevention rule the fact detaches to the register.",
+      "value_string": "Interred in Delmarva cemetery (Find a Grave #31896956)"
+    },
+    {
+      "citation_ids": [
+        33389,
+        33390
+      ],
+      "date_string": "1930",
+      "fact_id": 25823,
+      "fact_type": "Census",
+      "person_id": 10097,
+      "place_string": "Delaware / Delmarva Peninsula",
+      "reason": "Census boilerplate naming only 'Tinnie Thompson' in Delmarva; one of its citations (33390) is a 1950 schedule citation riding a 1930-dated fact. Nothing quotes this living man's own life. Detaches to the register under the prevention rule.",
+      "value_string": "Enumerated in 1930 US Federal Census"
+    },
+    {
+      "citation_ids": [
+        33391
+      ],
+      "date_string": "1925",
+      "fact_id": 25824,
+      "fact_type": "Social Security Application",
+      "person_id": 10097,
+      "place_string": "United States",
+      "reason": "A 1925 SS-5 application cannot belong to this man, a son of Samuel Thompson Jr (born 1930); it predates his father's birth. Name-match boilerplate for another Tinnie Thompson. Detaches to the register.",
+      "value_string": "Social Security Account Application (Form SS-5) on file for Tinnie Thompson"
+    },
+    {
+      "citation_ids": [
+        33392
+      ],
+      "date_string": null,
+      "fact_id": 25825,
+      "fact_type": "Marriage",
+      "person_id": 10097,
+      "place_string": "Delaware",
+      "reason": "Undated marriage boilerplate naming only 'Tinnie Thompson'; no citation quotes a marriage of this living man. Detaches to the register under the prevention rule.",
+      "value_string": "Marriage record documented for Tinnie Thompson"
+    },
+    {
+      "citation_ids": [
+        33395
+      ],
+      "date_string": "24 Jun 1864",
+      "fact_id": 25826,
+      "fact_type": "Burial",
+      "person_id": 10098,
+      "place_string": "Delmarva",
+      "reason": "Name-match boilerplate for a different man: Find a Grave memorial #22932360 ('b-thompson') carries a 24 Jun 1864 burial. This profile is Donnell Thompson (Biggie), a living man (Jequan's statement, 2026-11-29), son of Samuel Thompson Jr (8169). Detaches to the register under the prevention rule.",
+      "value_string": "Interred in Delmarva cemetery (Find a Grave #22932360)"
+    },
+    {
+      "citation_ids": [
+        33396,
+        33397
+      ],
+      "date_string": "1800",
+      "fact_id": 25827,
+      "fact_type": "Census",
+      "person_id": 10098,
+      "place_string": "Delaware / Delmarva Peninsula",
+      "reason": "Census boilerplate: an 1800-dated fact carrying 1800 and 1860 schedule citations for a 'Biggie Thompson' in Delmarva, generations before this living man. Detaches to the register under the prevention rule.",
+      "value_string": "Enumerated in 1800 US Federal Census"
+    },
+    {
+      "citation_ids": [
+        33398
+      ],
+      "date_string": null,
+      "fact_id": 25828,
+      "fact_type": "Marriage",
+      "person_id": 10098,
+      "place_string": "Delaware",
+      "reason": "Undated marriage boilerplate naming only 'Biggie Thompson'; no citation quotes a marriage of this living man. Detaches to the register under the prevention rule.",
+      "value_string": "Marriage record documented for Biggie Thompson"
+    }
+  ],
+  "fact_set_gates": {
+    "10097": [
+      9482,
+      25822,
+      25823,
+      25824,
+      25825,
+      28317
+    ],
+    "10098": [
+      9485,
+      9486,
+      25826,
+      25827,
+      25828,
+      28318
+    ]
+  },
+  "fenced_out": [
+    {
+      "ids": "the men behind memorials #31896956 and #22932360 and the 1925 SS-5 / census / marriage boilerplate",
+      "why": "No profiles are created for them in this package. Identifying the earlier Tinnie Thompson and the 'B. Thompson' of memorial #22932360 is separate research, not ruled; the detached register entries preserve the facts in full for it."
+    },
+    {
+      "ids": "birth dates for 10097 and 10098",
+      "why": "Both men are living; under the living-people rule no dates are entered or displayed for them. This package adds none."
+    },
+    {
+      "ids": "the Find a Grave memorials themselves",
+      "why": "External site; untouched. Only the archive's notes link to them is removed."
+    }
+  ],
+  "kept_facts": [
+    {
+      "fact_id": 9482,
+      "fact_type": "Name",
+      "person_id": 10097,
+      "reason": "His Name fact; its funeral-program citation (37777) identifies this profile as Samuel Thompson Jr's son Douglas Thompson."
+    },
+    {
+      "fact_id": 28317,
+      "fact_type": "Nickname",
+      "person_id": 10097,
+      "reason": "Nickname 'Tinnie' per Jequan Davis's statement of 2026-11-27 (citation 37776)."
+    },
+    {
+      "fact_id": 9485,
+      "fact_type": "Name",
+      "person_id": 10098,
+      "reason": "His Name fact; its funeral-program citation (37779) identifies this profile as Samuel Thompson Jr's son Donnell Thompson."
+    },
+    {
+      "fact_id": 9486,
+      "fact_type": "Birth",
+      "person_id": 10098,
+      "reason": "Asserts nothing (date 'unknown'); stays with its GEDCOM citation 9480. Only its vital-return boilerplate citation 33393 detaches."
+    },
+    {
+      "fact_id": 28318,
+      "fact_type": "Nickname",
+      "person_id": 10098,
+      "reason": "Nickname 'Biggie' per Jequan Davis's statement of 2026-11-27 (citation 37778)."
+    }
+  ],
+  "marker": "[Tinnie-Biggie package 2026-11-30]",
+  "notes_rewrites": [
+    {
+      "from": " | Verified via FindAGrave: https://www.findagrave.com/memorial/31896956/tinnie-thompson",
+      "person_id": 10097,
+      "reason": "The profile's whole notes value is the Find a Grave verification segment for memorial #31896956, the other man's memorial. It is removed (gate on the exact current string) and replaced with the living-twin note. The word 'Living' is deliberate: it triggers the exporter's living redaction, consistent with the living-people rule.",
+      "to": "[Tinnie-Biggie package 2026-11-30] Living. Twin brother of Donnell Thompson (Biggie). The Find a Grave memorial formerly linked here (#31896956) is a different man's; the burial, census, SS-5, and marriage facts attached by name match were detached to the unassigned-evidence register."
+    },
+    {
+      "from": " | Verified via FindAGrave: https://www.findagrave.com/memorial/22932360/b-thompson",
+      "person_id": 10098,
+      "reason": "Same as 10097, for memorial #22932360 ('b-thompson'). The replacement note also records the detached vital-return citation on his Birth fact.",
+      "to": "[Tinnie-Biggie package 2026-11-30] Living. Twin brother of Douglas Thompson (Tinnie). The Find a Grave memorial formerly linked here (#22932360) is a different man's; the burial, census, and marriage facts attached by name match were detached to the unassigned-evidence register, and the vital-return citation on his Birth fact was detached with them."
+    }
+  ],
+  "package": "tinnie-biggie-correction",
+  "person_field_updates": [
+    {
+      "field": "first_name",
+      "from": "Tinnie",
+      "name": "Douglas Thompson (Tinnie)",
+      "person_id": 10097,
+      "reason": "The person row carried his nickname as first_name. The funeral-program citation on his Name fact 9482 identifies him as Douglas Thompson; the nickname stays on Nickname fact 28317 and in the profile name.",
+      "to": "Douglas"
+    },
+    {
+      "field": "first_name",
+      "from": "Biggie",
+      "name": "Donnell Thompson (Biggie)",
+      "person_id": 10098,
+      "reason": "The person row carried his nickname as first_name. The funeral-program citation on his Name fact 9485 identifies him as Donnell Thompson; the nickname stays on Nickname fact 28318 and in the profile name.",
+      "to": "Donnell"
+    }
+  ],
+  "person_rows": {
+    "10097": {
+      "birth_info": "unknown",
+      "death_info": "unknown",
+      "first_name": "Tinnie",
+      "name": "Douglas Thompson (Tinnie)",
+      "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/31896956/tinnie-thompson"
+    },
+    "10098": {
+      "birth_info": "unknown",
+      "death_info": "unknown",
+      "first_name": "Biggie",
+      "name": "Donnell Thompson (Biggie)",
+      "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/22932360/b-thompson"
+    }
+  },
+  "relationship_gates": [
+    {
+      "id": 3070,
+      "person_a_id": 10097,
+      "person_b_id": 8169,
+      "reason": "Douglas's child_of row to his father Samuel Thompson Jr; kept, gated present before and after.",
+      "relationship_type": "child_of"
+    },
+    {
+      "id": 3071,
+      "person_a_id": 10097,
+      "person_b_id": 8212,
+      "reason": "Douglas's child_of row to his mother Annabelle Thompson; kept, gated present before and after.",
+      "relationship_type": "child_of"
+    },
+    {
+      "id": 3068,
+      "person_a_id": 10098,
+      "person_b_id": 8169,
+      "reason": "Donnell's child_of row to his father Samuel Thompson Jr; kept, gated present before and after.",
+      "relationship_type": "child_of"
+    },
+    {
+      "id": 3069,
+      "person_a_id": 10098,
+      "person_b_id": 8212,
+      "reason": "Donnell's child_of row to his mother Annabelle Thompson; kept, gated present before and after.",
+      "relationship_type": "child_of"
+    }
+  ]
+}
