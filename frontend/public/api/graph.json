@@ -835,12 +835,6 @@
       "source_page": "morgan-j.htm"
     },
     {
-      "id": 510,
-      "label": "Leomond Morgan",
-      "group": "Morgan",
-      "source_page": "morgan-m.htm"
-    },
-    {
       "id": 514,
       "label": "Marion Durham",
       "group": "Durham",
@@ -1025,12 +1019,6 @@
       "label": "Louise Wright",
       "group": "Wright",
       "source_page": "wright-d.htm"
-    },
-    {
-      "id": 752,
-      "label": "Mary Jane Norwood Jackson",
-      "group": "Jackson",
-      "source_page": "wright-e.htm"
     },
     {
       "id": 754,
@@ -7199,6 +7187,18 @@
       "label": "Howdie Thompson Jr",
       "group": "Thompson",
       "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9560,
+      "label": "Helen Thompson",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
+    },
+    {
+      "id": 9561,
+      "label": "John S Thompson",
+      "group": "Thompson",
+      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -10547,6 +10547,38 @@
       "certainty": "confirmed"
     },
     {
+      "from": 9561,
+      "to": 9097,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9561,
+      "to": 8147,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9560,
+      "to": 9097,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
+      "from": 9560,
+      "to": 8147,
+      "label": "child_of",
+      "type": "child_of",
+      "evidence": "GEDCOM Family tree linkage",
+      "certainty": "confirmed"
+    },
+    {
       "from": 8257,
       "to": 9097,
       "label": "child_of",
@@ -13120,14 +13152,6 @@
       "label": "spouse",
       "type": "spouse",
       "evidence": "Sarah Hewes  later married James Dean {Arch. Vol. A23, pg. 195} and my line of DEANS descends from her.",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 752,
-      "to": 510,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": ". He then married Mary Jane Norwood Jackson (widow of Isreal Jackson).",
       "certainty": "confirmed"
     },
     {

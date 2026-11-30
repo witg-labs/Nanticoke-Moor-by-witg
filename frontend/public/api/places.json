@@ -825,7 +825,7 @@
       "latitude": 38.78,
       "longitude": -75.6,
       "historical_notes": "Western Sussex hundred bordering Caroline and Dorchester counties, Maryland; major corridor for trans-border kin mobility.",
-      "fact_count": 9
+      "fact_count": 8
     },
     {
       "place_id": 38,
@@ -895,7 +895,7 @@
       "latitude": 39.3643,
       "longitude": -74.4229,
       "historical_notes": "Coastal resort city in Atlantic County, NJ; site of Children's Seashore House.",
-      "fact_count": 1
+      "fact_count": 0
     },
     {
       "place_id": 53,
@@ -951,7 +951,7 @@
       "latitude": 39.2173,
       "longitude": -75.5864,
       "historical_notes": "Historic capital settlement of the Kent County Lenape/Moor community (originally known as Moortown or Moortown Station).",
-      "fact_count": 18
+      "fact_count": 17
     },
     {
       "place_id": 64,

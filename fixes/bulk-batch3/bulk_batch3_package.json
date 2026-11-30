@@ -1,0 +1,562 @@
+{
+  "counts_after": {
+    "citations": 35563,
+    "facts": 25955,
+    "person_photos": 3215,
+    "persons": 3831,
+    "relationships": 3945,
+    "sources": 2712
+  },
+  "counts_before": {
+    "citations": 35578,
+    "facts": 25967,
+    "person_photos": 3215,
+    "persons": 3831,
+    "relationships": 3948,
+    "sources": 2712
+  },
+  "detach_citations": [
+    {
+      "citation_id": 17623,
+      "fact_id": 16836,
+      "person_id": 503,
+      "reason": "FindAGrave memorial #14214198 is Harley Wymore's memorial, not Araminta Sisco's; the citation on her Burial fact 16836 is removed to the register. The fact itself stays (its value_string still names the memorial number; that text is fenced for the Section 4 review of profile 503).",
+      "source_id": 1005
+    }
+  ],
+  "detach_facts": [
+    {
+      "citation_ids": [
+        15457
+      ],
+      "date_string": "15 February, 1842",
+      "fact_id": 11747,
+      "fact_type": "Birth",
+      "person_id": 416,
+      "place_string": null,
+      "reason": "FindAGrave memorial #46502258 layer (1842-1915 Wesley Jackson) machine-attached to the 1813-1870 Wesley Jackson. Its only citation is memorial boilerplate quoting neither life, so under the prevention rule it goes to the register, not to profile 409; reattachment to the rebuilt 409 is a later one-line package.",
+      "value_string": null
+    },
+    {
+      "citation_ids": [
+        15458
+      ],
+      "date_string": "29 December, 1915",
+      "fact_id": 11748,
+      "fact_type": "Death",
+      "person_id": 416,
+      "place_string": null,
+      "reason": "Same #46502258 layer as fact 11747; register, not 409 (prevention rule: citation quotes neither life).",
+      "value_string": null
+    },
+    {
+      "citation_ids": [
+        15459
+      ],
+      "date_string": "29 December, 1915",
+      "fact_id": 11749,
+      "fact_type": "Death",
+      "person_id": 416,
+      "place_string": null,
+      "reason": "Duplicate of fact 11748 from the same #46502258 layer; register.",
+      "value_string": null
+    },
+    {
+      "citation_ids": [
+        15420
+      ],
+      "date_string": "1739",
+      "fact_id": 11710,
+      "fact_type": "Death",
+      "person_id": 193,
+      "place_string": null,
+      "reason": "An earlier Concilor Thomas's 1739 death (source conc-j.htm) machine-attached to the Concilor Thomas who died 31 Jan 1908. Register as unassigned.",
+      "value_string": "died in 1739"
+    },
+    {
+      "citation_ids": [
+        14776
+      ],
+      "date_string": "January 4, 1837",
+      "fact_id": 15966,
+      "fact_type": "Birth",
+      "person_id": 286,
+      "place_string": null,
+      "reason": "States his daughter Hester Annie Cork's birth (munce-j1.htm text), machine-attached to Peregrine Cork. Register: it duplicates fact 15955 already correctly on Hester's own profile 576, so it is not moved.",
+      "value_string": "Born January 4, 1837"
+    },
+    {
+      "citation_ids": [
+        15486,
+        17654
+      ],
+      "date_string": "7 November, 1929",
+      "fact_id": 11776,
+      "fact_type": "Death",
+      "person_id": 510,
+      "place_string": null,
+      "reason": "Leomond Morgan Jr's 1929 death (Children's Seashore House, Atlantic City) machine-attached to his father Leomond Sr. Register: no clean separate profile for Leomond Jr was ruled in this package.",
+      "value_string": null
+    },
+    {
+      "citation_ids": [
+        16220
+      ],
+      "date_string": "1949",
+      "fact_id": 12513,
+      "fact_type": "Death",
+      "person_id": 510,
+      "place_string": null,
+      "reason": "Second stray death date on 510 from the same sisco-a.htm layering; no citation quotes a 1949 death for this man. Register as unassigned.",
+      "value_string": null
+    },
+    {
+      "citation_ids": [
+        14770
+      ],
+      "date_string": "June 30, 1865",
+      "fact_id": 15960,
+      "fact_type": "Birth",
+      "person_id": 7,
+      "place_string": null,
+      "reason": "Second birth date on John Lopeman with a source-less citation; the 2 Sep 1872 birth (fact 5) stands. Register as unverified.",
+      "value_string": "Born June 30, 1865"
+    },
+    {
+      "citation_ids": [
+        15588
+      ],
+      "date_string": "1917",
+      "fact_id": 11878,
+      "fact_type": "Death",
+      "person_id": 31,
+      "place_string": null,
+      "reason": "A 1917 death cannot belong to the boy who died 19 Feb 1867 aged 9-10 (fact 51). Register as unassigned.",
+      "value_string": "died 1917"
+    },
+    {
+      "citation_ids": [
+        15397,
+        16472
+      ],
+      "date_string": "30 October 1967",
+      "fact_id": 11687,
+      "fact_type": "Marriage",
+      "person_id": 75,
+      "place_string": null,
+      "reason": "'Died on' parser class: the sentence is Hopewell Umphrey Carter's death line from carty-h3.htm, machine-read as a marriage of Sarah Carter to Burt Schroeder. Register. Armed on profile 75 after the Batch 2 split (Sarah Morgan keeps id 75).",
+      "value_string": "married Burt Schroeder Hopewell died on 30 October 1967"
+    },
+    {
+      "citation_ids": [
+        15724
+      ],
+      "date_string": "30 October 1967",
+      "fact_id": 12014,
+      "fact_type": "Marriage",
+      "person_id": 75,
+      "place_string": null,
+      "reason": "Duplicate of fact 11687 from the same parser pass. Register.",
+      "value_string": "married Burt Schroeder Hopewell died on 30 October 1967"
+    },
+    {
+      "citation_ids": [
+        15480
+      ],
+      "date_string": "6 September, 1894",
+      "fact_id": 11770,
+      "fact_type": "Birth",
+      "person_id": 503,
+      "place_string": "Cheswold, Kent County, Delaware",
+      "reason": "This is her son Edward Morgan's birth (morgan-e.htm: Edward, son of James K. Morgan and Araminta Sisco, born Cheswold 6 Sep 1894). The ruling sheet says detach to Edward's profile, but no clean profile for Edward (1894-1976) exists: the only Edward Morgan profile, 315, is the 1739-1816 man carrying the younger Edward's mentions (itself a conflation candidate). Register, so the fact reattaches when Edward's profile is created or 315 is split. Its citation 15480 is the Harley Wymore memorial #14214198 boilerplate and travels with the fact into the register.",
+      "value_string": "was born in Cheswold DE \ton 6 September, 1894 ."
+    }
+  ],
+  "detach_relationships": [
+    {
+      "endpoints": [
+        510,
+        752
+      ],
+      "reason": "The stored spouse row(s) between Leomond Morgan Sr (510) and Mary Jane Norwood Jackson (752) belong to Leomond Jr's marriage to Mary Jane Norwood (sisco-a.htm). Detached to the register. Row ids are endpoint-armed: the apply resolves every stored 'spouse' row between this pair, in either direction, from the live DB at run time (audit_bulk3.py dumps them first).",
+      "relationship_type": "spouse",
+      "row_id": null
+    },
+    {
+      "endpoints": [
+        75,
+        11873
+      ],
+      "reason": "The stored spouse row(s) between Sarah Carter (75) and Burt Schroeder (11873) come from the same 'died on' parser sentence as facts 11687/12014. Detached to the register. Endpoint-armed like the 510/752 pair; re-checked against audit_bulk3.py output after the Batch 2 split of profile 75.",
+      "relationship_type": "spouse",
+      "row_id": null
+    }
+  ],
+  "fact_moves": [
+    {
+      "citation_ids": [
+        14777
+      ],
+      "date_string": "August 23, 1904",
+      "fact_id": 15967,
+      "fact_type": "Death",
+      "from_person_id": 286,
+      "reason": "Hester Annie Cork's death (munce-j1.htm), machine-attached to her father Peregrine Cork (286). Moved to her own profile 576, whose citations quote the same munce-j1 text naming her as Peregrine's daughter.",
+      "to_person_id": 576,
+      "value_string": "Died August 23, 1904"
+    }
+  ],
+  "fact_set_gates": {
+    "193": [
+      346,
+      347,
+      348,
+      11376,
+      11710,
+      16440,
+      16441,
+      16442
+    ],
+    "286": [
+      439,
+      440,
+      441,
+      11464,
+      11723,
+      15966,
+      15967,
+      16490,
+      16491
+    ],
+    "31": [
+      49,
+      50,
+      51,
+      1494,
+      11573,
+      11878,
+      16206,
+      16207,
+      16208
+    ],
+    "416": [
+      679,
+      680,
+      681,
+      11747,
+      11748,
+      11749,
+      12530,
+      13659,
+      13773,
+      13779,
+      13806,
+      13821,
+      13837,
+      15663,
+      15763,
+      15878,
+      16681,
+      16682,
+      16683
+    ],
+    "503": [
+      874,
+      875,
+      876,
+      11770,
+      14164,
+      14197,
+      14528,
+      14954,
+      14971,
+      15006,
+      15052,
+      15701,
+      16836,
+      16837,
+      16838,
+      16839
+    ],
+    "510": [
+      884,
+      11455,
+      11776,
+      12513,
+      13473,
+      14096,
+      14198,
+      14218,
+      14972,
+      16853,
+      16854
+    ],
+    "576": [
+      935,
+      11791,
+      15955,
+      16936,
+      16937
+    ],
+    "7": [
+      4,
+      5,
+      6,
+      11231,
+      15960,
+      16167,
+      16168,
+      16169,
+      16170
+    ],
+    "75": [
+      142,
+      143,
+      144,
+      11687,
+      12014,
+      12604,
+      16274,
+      16275
+    ]
+  },
+  "fact_value_corrections": [
+    {
+      "fact_id": 11723,
+      "field": "value_string",
+      "from": "was born in Kent County DE on January 4, 1837 .",
+      "person_id": 286,
+      "reason": "The value_string on Peregrine Cork's own Birth fact (abt 1782, Kent County) carries his daughter Hester Annie Cork's birth sentence verbatim. Cleared to NULL; the fact's date/place (abt 1782, Kent County, Delaware) are his and stay.",
+      "to": null
+    }
+  ],
+  "fenced_out": [
+    {
+      "ids": "facts 11742, 11743 on profile 409; facts 11744, 11745 on profile 410",
+      "why": "The 8 Jan 1939 death layer, believed to be John A. Jackson's. Destination depends on Jequan's pending decision (create a John A. Jackson profile vs register). No John A. Jackson profile exists (only 18 'John Jackson' 1864-1914 and 418 'John A. Jackson' 1816-1877). Fenced consistently in both the Section 2 line for 410 and Section 3. Profile 410's fact-set gate therefore still includes 11744/11745."
+    },
+    {
+      "ids": "the ~25 additional 'died on' marriage facts beyond the ruled subset (combined audit found 50 rows in the class; ruled subset = 135's fact 11700, done in Batch 1, plus 75's facts 11687/12014 here)",
+      "why": "Not ruled. Burt Schroeder's (11873) remaining false spouse rows to other profiles ride with this follow-up ruling and are untouched here; only the 75 pair is detached."
+    },
+    {
+      "ids": "profile 503 full split (nine spouse rows, second Araminta layering, Burial fact 16836 value_string and person-row notes still naming memorial #14214198)",
+      "why": "Section 4 separate review. Batch 3 does only the ruled 11770 detach and the #14214198 citation removals."
+    },
+    {
+      "ids": "profile 5971 Sr/Jr relationship layer",
+      "why": "Section 4 separate review. Batch 3 only flags fact 1119."
+    },
+    {
+      "ids": "profile 2266 second-Hodge question",
+      "why": "Section 4 separate review. Batch 3 only flags facts 1699/1700."
+    },
+    {
+      "ids": "profile 31 facts 49-51 evidence layering",
+      "why": "Section 4 separate review. Batch 3 only detaches fact 11878."
+    },
+    {
+      "ids": "Section 5 subsets (GEDCOM-only remainders, fact-less stubs, photo reassignments incl. photo 1434, duplicate pairs)",
+      "why": "Later packages by the ruling sheet's own sequencing."
+    },
+    {
+      "ids": "adjacent issues noticed while arming, not ruled: profile 576 Death fact 11791 ('1840') and its person-row death_info; profile 315 Edward Morgan conflation (1739-1816 man carrying the 1894-1976 Edward's mentions); profile 119 Burial fact 16328 carrying the 1992 date",
+      "why": "Outside the ruling sheet's Batch 3 lines. Recorded here so they are not lost; each needs its own ruling."
+    }
+  ],
+  "flag_facts": [
+    {
+      "fact_id": 11695,
+      "flag": "superseded",
+      "note": "Bulk batch3: candidate death date '14 December, 1992'. Its only citation is FindAGrave memorial #259704597 boilerplate quoting no date; flagged superseded-candidate pending a direct read of that memorial. Person row keeps 1992 meanwhile.",
+      "person_id": 119
+    },
+    {
+      "fact_id": 11762,
+      "flag": "superseded",
+      "note": "Bulk batch3: candidate death date '13 July, 1981'. Its only citation is FindAGrave memorial #259704597 boilerplate quoting no date; flagged superseded-candidate pending a direct read of that memorial.",
+      "person_id": 119
+    },
+    {
+      "fact_id": 1119,
+      "flag": "superseded",
+      "note": "Bulk batch3: 'about 1871' birth flagged superseded. Its sourced citation (26111) is boilerplate stating 1882, matching fact 1118 and the person row; the 1871 value is unsupported.",
+      "person_id": 5971
+    },
+    {
+      "fact_id": 1699,
+      "flag": "superseded",
+      "note": "Bulk batch3: '1892' birth flagged superseded-candidate. The profile layers a 1842 Kent County probate deponent with an 1892-1972 man whose dates rest on generated vital-record boilerplate; fact 11896 gives the memorial's birth as 1820. Split question fenced for Section 4 review.",
+      "person_id": 2266
+    },
+    {
+      "fact_id": 1700,
+      "flag": "superseded",
+      "note": "Bulk batch3: '1972' death flagged superseded-candidate; same layering as fact 1699. Split question fenced for Section 4 review.",
+      "person_id": 2266
+    },
+    {
+      "fact_id": 6098,
+      "flag": "generic_unverified",
+      "note": "Bulk batch3: '9 May 1900' death flagged generic_unverified. No citation quotes a 1900 death for Stephen Fleming; fact 6106 ('29 Aug 1916') is the death of record.",
+      "person_id": 6787
+    },
+    {
+      "fact_id": 15813,
+      "flag": "generic_unverified",
+      "note": "Bulk batch3: 1860 Racial Classification flagged generic_unverified. It enumerates a 10-year-old Lydia; this Lydia Ann Wright was born 1827 and cannot be that child.",
+      "person_id": 410
+    }
+  ],
+  "marker": "[Bulk batch3 package 2026-11-29]",
+  "notes_appends": [
+    {
+      "person_id": 416,
+      "text": "Bulk batch3: Birth fact 11747 and Death facts 11748/11749 (the FindAGrave memorial #46502258 layer, a Wesley Jackson of 1842-1915) detached to the unassigned-evidence register. Their citations quote neither this profile's 1813-1870 life nor the 1842-1915 life, so they stay in the register pending a sourced match. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 119,
+      "text": "Bulk batch3: Death facts 11695 ('14 December, 1992') and 11762 ('13 July, 1981') flagged as superseded candidates. Both rest only on FindAGrave memorial #259704597 boilerplate that quotes no date; the 1992 date stays on the person row pending a direct read of that memorial. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 193,
+      "text": "Bulk batch3: Death fact 11710 ('died in 1739') detached to the unassigned-evidence register; it belongs to an earlier Concilor Thomas, not this man (died 31 Jan 1908). [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 286,
+      "text": "Bulk batch3: Birth fact 15966 and Death fact 15967 state his daughter Hester Annie Cork's dates (born 4 Jan 1837, died 23 Aug 1904, per munce-j1.htm). Fact 15966 went to the register (it duplicates fact 15955 already on Hester's profile 576); fact 15967 was moved to profile 576. Birth fact 11723's value_string, which carried Hester's birth sentence, was cleared. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 576,
+      "text": "Bulk batch3: Death fact 15967 ('August 23, 1904', from munce-j1.htm) moved here from her father Peregrine Cork's profile 286, where it was machine-attached. Her existing Death fact 11791 ('1840') conflicts with it and is left in place pending its own ruling. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 410,
+      "text": "Bulk batch3: Racial Classification fact 15813 flagged generic_unverified (the 1860 census entry is a 10-year-old Lydia; this woman was born 1827). Death facts 11744/11745 (8 Jan 1939) are left in place, fenced pending the John A. Jackson profile decision. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 510,
+      "text": "Bulk batch3: Death facts 11776 ('7 November, 1929', his son Leomond Jr's death) and 12513 ('1949') detached to the unassigned-evidence register, and the spouse rows to Mary Jane Norwood Jackson (752) detached to the register (that marriage is Leomond Jr's, to Mary Jane Norwood). Person-row death reset to unknown; his 1976 death is attested only in mention text and is not entered as a fact. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 5971,
+      "text": "Bulk batch3: Birth fact 1119 ('about 1871') flagged superseded; its only sourced citation is boilerplate stating 1882, matching fact 1118 and the person row. The Sr/Jr relationship layer on this profile is fenced for a separate review and is untouched here. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 6787,
+      "text": "Bulk batch3: Death fact 6098 ('9 May 1900') flagged generic_unverified; fact 6106 ('29 Aug 1916') is kept as the death of record. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 7,
+      "text": "Bulk batch3: Birth fact 15960 ('June 30, 1865') detached to the unassigned-evidence register as unverified; the 2 Sep 1872 birth (fact 5) stands. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 31,
+      "text": "Bulk batch3: Death fact 11878 ('1917') detached to the unassigned-evidence register; this boy died 19 Feb 1867 (fact 51). The layering of facts 49-51 is fenced for a separate review. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 2266,
+      "text": "Bulk batch3: Birth fact 1699 ('1892') and Death fact 1700 ('1972') flagged as superseded candidates. The 1842 Kent County probate deponent cannot be the 1892-1972 man, whose dates rest on generated vital-record boilerplate and FindAGrave memorial #228775740 (fact 11896 gives his birth as 1820). Whether a second John B. Hodge profile is warranted is fenced for a separate review. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 503,
+      "text": "Bulk batch3: Birth fact 11770 (6 Sep 1894, Cheswold) detached to the unassigned-evidence register: it is her son Edward Morgan's birth (morgan-e.htm), and no clean profile for Edward (1894-1976) exists to receive it (profile 315 is the 1739-1816 Edward Morgan carrying the younger man's mentions). The FindAGrave memorial #14214198 (Harley Wymore) citations were removed from fact 11770 and from Burial fact 16836 to the register. Her full split is fenced for a separate review; her spouse rows, and the memorial number still appearing in fact 16836's value and in the pre-existing note text, are untouched. [Bulk batch3 package 2026-11-29]"
+    },
+    {
+      "person_id": 75,
+      "text": "Bulk batch3: Marriage facts 11687/12014 ('married Burt Schroeder Hopewell died on 30 October 1967') and the spouse rows to Burt Schroeder (11873) detached to the unassigned-evidence register. The sentence is Hopewell Umphrey Carter's death line from carty-h3.htm, not a marriage of this Sarah Carter. Armed on this profile after the Batch 2 split. [Bulk batch3 package 2026-11-29]"
+    }
+  ],
+  "package": "bulk-batch3",
+  "person_rows": {
+    "11873": {
+      "birth_info": null,
+      "death_info": null,
+      "name": "Burt Schroeder"
+    },
+    "119": {
+      "birth_info": "unknown",
+      "death_info": "14 December, 1992 (Philadelphia on 14 December, 1992)",
+      "name": "Francis Lawrence Jackson"
+    },
+    "193": {
+      "birth_info": "unknown",
+      "death_info": "31 Jan 1908",
+      "name": "Concilor Thomas"
+    },
+    "2266": {
+      "birth_info": "1892",
+      "death_info": "1972 (aged 79–80)",
+      "name": "John B Hodge"
+    },
+    "286": {
+      "birth_info": "abt 1782",
+      "death_info": "unknown",
+      "name": "Peregrine Cork"
+    },
+    "31": {
+      "birth_info": "1857",
+      "death_info": "19 Feb 1867 (aged 9–10)",
+      "name": "James McCarty"
+    },
+    "410": {
+      "birth_info": "1827",
+      "death_info": "1902 (aged 74–75)",
+      "name": "Lydia Ann Wright"
+    },
+    "416": {
+      "birth_info": "12 Jun 1813",
+      "death_info": "10 Sep 1870 (aged 57)",
+      "name": "Wesley Jackson"
+    },
+    "503": {
+      "birth_info": "14 Feb 1881",
+      "death_info": "22 Mar 1969 (aged 88)",
+      "name": "Araminta Sisco"
+    },
+    "510": {
+      "birth_info": null,
+      "death_info": "7 November, 1929 (the Children's Seashore House in Atlantic City on \t\t7 November, 1929)",
+      "name": "Leomond Morgan"
+    },
+    "576": {
+      "birth_info": "January 4, 1837",
+      "death_info": "1840",
+      "name": "Hester Annie Cork"
+    },
+    "5971": {
+      "birth_info": "8 May 1882",
+      "death_info": "2 Jan 1949 (aged 66)",
+      "name": "Noah C. Harmon"
+    },
+    "6787": {
+      "birth_info": "unknown",
+      "death_info": "29 Aug 1916",
+      "name": "Stephen Fleming"
+    },
+    "7": {
+      "birth_info": "2 Sep 1872",
+      "death_info": "30 Mar 1917 (aged 44)",
+      "name": "John Lopeman"
+    },
+    "75": {
+      "birth_info": "1807",
+      "death_info": "22 Mar 1841 (aged 33–34)",
+      "name": "Sarah Carter"
+    },
+    "752": {
+      "birth_info": null,
+      "death_info": null,
+      "name": "Mary Jane Norwood Jackson"
+    }
+  },
+  "person_updates": [
+    {
+      "death_info_from": "7 November, 1929 (the Children's Seashore House in Atlantic City on \t\t7 November, 1929)",
+      "death_info_to": "unknown",
+      "name": "Leomond Morgan",
+      "person_id": 510,
+      "reason": "The person row carries the detached 1929 death (his son Leomond Jr's). Reset to unknown, the Batch 1 profile-7356 precedent. His own 1976 death is attested only in mention text (sisco-a.htm) and is not entered as a fact."
+    }
+  ]
+}

@@ -645,7 +645,7 @@
     "primary_photo": "assets/archive_media/documents/Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 1
   },
   {
     "id": 76,
@@ -4036,18 +4036,18 @@
     "name": "Leomond Morgan",
     "surname": "Morgan",
     "birth": "",
-    "death": "7 November, 1929 (the Children's Seashore House in Atlantic City on \t\t7 November, 1929)",
+    "death": "unknown",
     "birth_year": null,
-    "death_year": 1929,
+    "death_year": null,
     "state": "Delaware",
     "birth_place": "",
-    "death_place": "7 November, 1929 (the Children's Seashore House in Atlantic City on \t\t7 November, 1929)",
+    "death_place": "unknown",
     "dataset": "lynncjackson",
     "has_photo": false,
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 1
+    "connections_count": 0
   },
   {
     "id": 514,
@@ -5595,7 +5595,7 @@
     "primary_photo": "assets/archive_media/people/Davis_Mary_Eliz_Jackson.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 1
+    "connections_count": 0
   },
   {
     "id": 754,
@@ -65877,7 +65877,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 36
+    "connections_count": 34
   },
   {
     "id": 11874,

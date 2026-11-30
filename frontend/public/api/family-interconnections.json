@@ -252,13 +252,6 @@
     "description": "Documented spouse kinship connection between Jeremiah M Thompson Jr and Martha E. Pierce"
   },
   {
-    "family_a": "Carter",
-    "family_b": "Schroeder",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 10,
-    "description": "Documented spouse kinship connection between Hopewell Umphrey Carter and Burt Schroeder"
-  },
-  {
     "family_a": "Both",
     "family_b": "Jackson",
     "tie_type": "Marriage & Kinship Link",
@@ -334,6 +327,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 8,
     "description": "Documented child_of kinship connection between Jacob Hanzer and William Hansor Handsor"
+  },
+  {
+    "family_a": "Carter",
+    "family_b": "Schroeder",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 8,
+    "description": "Documented spouse kinship connection between Hopewell Umphrey Carter and Burt Schroeder"
   },
   {
     "family_a": "Clifton",

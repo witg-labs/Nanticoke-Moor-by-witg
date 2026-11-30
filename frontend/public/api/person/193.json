@@ -10,7 +10,7 @@
     "source_page": "concl-w1.htm",
     "birth_info": "unknown",
     "death_info": "31 Jan 1908",
-    "notes": "Linked to concilor.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/237992419/c-thomas",
+    "notes": "Linked to concilor.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/237992419/c-thomas\nBulk batch3: Death fact 11710 ('died in 1739') detached to the unassigned-evidence register; it belongs to an earlier Concilor Thomas, not this man (died 31 Jan 1908). [Bulk batch3 package 2026-11-29]",
     "dataset_source": "lynncjackson",
     "birth_date": null,
     "birth_place": null,
@@ -109,25 +109,6 @@
           "source_title": "Record: durhm-j1.htm",
           "source_url": "durhm-j1.htm",
           "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 11710,
-      "person_id": 193,
-      "fact_type": "Death",
-      "date_string": "1739",
-      "place_string": null,
-      "value_string": "died in 1739",
-      "citations": [
-        {
-          "citation_id": 15420,
-          "fact_id": 11710,
-          "source_id": 951,
-          "evidence_text": "Memorial assertion: Concilor Thomas documented in FindAGrave Memorial #237992419.",
-          "source_title": "Record: FindAGrave Memorial 237992419",
-          "source_url": "https://www.findagrave.com/memorial/237992419/c-thomas",
-          "source_dataset": "findagrave"
         }
       ]
     },
