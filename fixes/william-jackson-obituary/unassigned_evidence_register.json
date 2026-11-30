@@ -1,0 +1,74 @@
+{
+  "register": "unassigned_evidence",
+  "created_by_package": "william-jackson-obituary",
+  "agnes_branch": "created",
+  "created_sources": [
+    {
+      "source_id": 2733,
+      "title": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection)",
+      "url": null,
+      "dataset": "funeral_home_obituary"
+    },
+    {
+      "source_id": 2734,
+      "title": "Obituary of Agnes G. Jackson (Mitsawokett obituary collection)",
+      "url": null,
+      "dataset": "funeral_home_obituary"
+    }
+  ],
+  "created_facts": [
+    {
+      "fact_id": 28394,
+      "person_id": 12019,
+      "fact_type": "Occupation",
+      "value_string": "retired carpenter and farmer"
+    },
+    {
+      "fact_id": 28395,
+      "person_id": 12019,
+      "fact_type": "Affiliation",
+      "value_string": "Member of Harmony United Methodist Church, Millsboro, Delaware"
+    }
+  ],
+  "created_citations": [
+    {
+      "citation_id": 37891,
+      "fact_id": 28394,
+      "source_id": 2733,
+      "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): he was a retired carpenter and farmer."
+    },
+    {
+      "citation_id": 37892,
+      "fact_id": 28395,
+      "source_id": 2733,
+      "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): he was a member of Harmony United Methodist Church, Millsboro."
+    },
+    {
+      "citation_id": 37893,
+      "fact_id": 10131,
+      "source_id": 2733,
+      "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): he died at home in Millsboro."
+    },
+    {
+      "citation_id": 37894,
+      "fact_id": 28332,
+      "source_id": 2733,
+      "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): funeral service 11 a.m. Friday 18 Jul 2003 at Harmony United Methodist Church, with burial in the church cemetery. CONFLICT FLAGGED, not resolved: this fact's 19 Jul 2003 date rests on the Mitsawokett family-history pages; the obituary's service date is Friday 18 Jul 2003."
+    },
+    {
+      "citation_id": 37895,
+      "fact_id": 28333,
+      "source_id": 2733,
+      "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): names his wife as 'Doreen Clark Jackson,' his wife of 53 years (marriage about 1950; no date is set on this fact). She is the Allece Dorene Clark named in this fact."
+    },
+    {
+      "citation_id": 37896,
+      "fact_id": 10129,
+      "source_id": 2734,
+      "evidence_text": "Obituary of Agnes G. Jackson (Mitsawokett obituary collection): names William Jackson of Millsboro among her surviving sons, corroborating this man's parentage. Cited as corroboration only: the obituary's Agnes G. Jackson died 23 Apr 2000, while profile 9964 (Agnes Beatrice Wright) carries 23 Aug 2000 and a different middle initial, so this obituary is NOT attached to 9964."
+    }
+  ],
+  "detached_facts": [],
+  "detached_relationships": [],
+  "detached_citations": []
+}

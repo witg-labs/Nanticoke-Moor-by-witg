@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "Oct 1930 (Millsboro, DE)",
     "death_info": "15 Jul 2003 (Millsboro, DE)",
-    "notes": "[Created by split package 2026-11-27 from profile 439.] William Edward Jackson Sr, called Billy. UNPROVEN profile: split from the conflated William Jackson profile 439 under Jequan Davis's ruling of 2026-11-22, with identity, dates, and family as researched on 2026-11-22 (split research register, item 1). Born Oct 1930 near Millsboro (SSDI-derived listings give 7 Oct 1930; the Mitsawokett family-history pages give 9 Oct 1930; the two-day discrepancy is unresolved, so the birth is carried at month precision). Died 15 Jul 2003 at Millsboro; buried 19 Jul 2003 in Harmony Cemetery, Millsboro. Son of Samuel Jackson and Agnes Beatrice Wright. Married Allece Dorene Clark, daughter of Walter Linford Clark and Arzelia Ellen Morris (no profile for her yet, so no spouse link). His children, named here until their own profiles exist: William E. Jackson Jr., Kevin W. Jackson, and Horace K. Jackson Sr.",
+    "notes": "[Created by split package 2026-11-27 from profile 439.] William Edward Jackson Sr, called Billy. UNPROVEN profile: split from the conflated William Jackson profile 439 under Jequan Davis's ruling of 2026-11-22, with identity, dates, and family as researched on 2026-11-22 (split research register, item 1). Born Oct 1930 near Millsboro (SSDI-derived listings give 7 Oct 1930; the Mitsawokett family-history pages give 9 Oct 1930; the two-day discrepancy is unresolved, so the birth is carried at month precision). Died 15 Jul 2003 at Millsboro; buried 19 Jul 2003 in Harmony Cemetery, Millsboro. Son of Samuel Jackson and Agnes Beatrice Wright. Married Allece Dorene Clark, daughter of Walter Linford Clark and Arzelia Ellen Morris (no profile for her yet, so no spouse link). His children, named here until their own profiles exist: William E. Jackson Jr., Kevin W. Jackson, and Horace K. Jackson Sr. [William Jackson obituary package 2026-11-30] His own obituary (Watson Funeral Home, published 16 Jul 2003; Mitsawokett obituary collection) is now on file as a source: died at home in Millsboro; retired carpenter and farmer; member of Harmony United Methodist Church; funeral service 11 a.m. Friday 18 Jul 2003 at the church; seven grandchildren and two great-grandchildren. Two conflicts stand as flags, not fixes: his birth day (7 Oct per SSDI-derived listings, 9 Oct 1930 per the family pages; carried at month precision) and his burial (19 Jul 2003 per the family pages; the obituary puts the service, with burial in the church cemetery, on Friday 18 Jul). A further flag: the corroborating obituary filed for his mother is for an 'Agnes G. Jackson' who died 23 Apr 2000, while profile 9964 (Agnes Beatrice Wright) carries 23 Aug 2000; the initial and the month differ, so that obituary is cited here as corroboration only and is NOT attached to 9964. Brother Bruce L. Jackson already has profile 10730, linked to both parents; no change. The 1940 and 1950 census households naming him are on file at his father's profile 10725. Open pulls: the about-1950 Delaware marriage certificate and the Sussex Register of Wills 2003 estate file.",
     "dataset_source": "davis_family_gedcom",
     "suffix": "Sr",
     "birth_date": "Oct 1930",
@@ -43,6 +43,15 @@
           "evidence_text": "Watson Funeral Home obituary of Betty Bernice (Jackson) Hall: names her parents as Samuel and Agnes Wright Jackson and lists her brother William Jackson among those who predeceased her, consistent with this man's parentage and his 2003 death.",
           "source_title": "Obituary of Betty Bernice (Jackson) Hall, Watson Funeral Home: names her parents as Samuel and Agnes Wright Jackson and her brother William Jackson among those who predeceased her",
           "source_url": "",
+          "source_dataset": "funeral_home_obituary"
+        },
+        {
+          "citation_id": 37896,
+          "fact_id": 10129,
+          "source_id": 2734,
+          "evidence_text": "Obituary of Agnes G. Jackson (Mitsawokett obituary collection): names William Jackson of Millsboro among her surviving sons, corroborating this man's parentage. Cited as corroboration only: the obituary's Agnes G. Jackson died 23 Apr 2000, while profile 9964 (Agnes Beatrice Wright) carries 23 Aug 2000 and a different middle initial, so this obituary is NOT attached to 9964.",
+          "source_title": "Obituary of Agnes G. Jackson (Mitsawokett obituary collection)",
+          "source_url": null,
           "source_dataset": "funeral_home_obituary"
         }
       ]
@@ -136,6 +145,15 @@
           "source_title": "U.S. Social Security Death Index: William E Jackson (1930-2003), Millsboro, Delaware (SSDI-derived listings: b. 7 Oct 1930, d. 15 Jul 2003, last residence ZIP 19966)",
           "source_url": "",
           "source_dataset": "social_security_administration"
+        },
+        {
+          "citation_id": 37893,
+          "fact_id": 10131,
+          "source_id": 2733,
+          "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): he died at home in Millsboro.",
+          "source_title": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection)",
+          "source_url": null,
+          "source_dataset": "funeral_home_obituary"
         }
       ]
     },
@@ -155,6 +173,15 @@
           "source_title": "Mitsawokett family-history pages: William Edward Jackson Sr (Billy), son of Samuel Benton Jackson Sr and Agnes Beatrice Wright, husband of Allece Dorene Clark (secondary source)",
           "source_url": "",
           "source_dataset": "mitsawokett_primary"
+        },
+        {
+          "citation_id": 37894,
+          "fact_id": 28332,
+          "source_id": 2733,
+          "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): funeral service 11 a.m. Friday 18 Jul 2003 at Harmony United Methodist Church, with burial in the church cemetery. CONFLICT FLAGGED, not resolved: this fact's 19 Jul 2003 date rests on the Mitsawokett family-history pages; the obituary's service date is Friday 18 Jul 2003.",
+          "source_title": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection)",
+          "source_url": null,
+          "source_dataset": "funeral_home_obituary"
         }
       ]
     },
@@ -174,6 +201,15 @@
           "source_title": "Mitsawokett family-history pages: William Edward Jackson Sr (Billy), son of Samuel Benton Jackson Sr and Agnes Beatrice Wright, husband of Allece Dorene Clark (secondary source)",
           "source_url": "",
           "source_dataset": "mitsawokett_primary"
+        },
+        {
+          "citation_id": 37895,
+          "fact_id": 28333,
+          "source_id": 2733,
+          "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): names his wife as 'Doreen Clark Jackson,' his wife of 53 years (marriage about 1950; no date is set on this fact). She is the Allece Dorene Clark named in this fact.",
+          "source_title": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection)",
+          "source_url": null,
+          "source_dataset": "funeral_home_obituary"
         }
       ]
     },
@@ -193,6 +229,44 @@
           "source_title": "Mitsawokett family-history pages: William Edward Jackson Sr (Billy), son of Samuel Benton Jackson Sr and Agnes Beatrice Wright, husband of Allece Dorene Clark (secondary source)",
           "source_url": "",
           "source_dataset": "mitsawokett_primary"
+        }
+      ]
+    },
+    {
+      "fact_id": 28394,
+      "person_id": 12019,
+      "fact_type": "Occupation",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "retired carpenter and farmer",
+      "citations": [
+        {
+          "citation_id": 37891,
+          "fact_id": 28394,
+          "source_id": 2733,
+          "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): he was a retired carpenter and farmer.",
+          "source_title": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection)",
+          "source_url": null,
+          "source_dataset": "funeral_home_obituary"
+        }
+      ]
+    },
+    {
+      "fact_id": 28395,
+      "person_id": 12019,
+      "fact_type": "Affiliation",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Member of Harmony United Methodist Church, Millsboro, Delaware",
+      "citations": [
+        {
+          "citation_id": 37892,
+          "fact_id": 28395,
+          "source_id": 2733,
+          "evidence_text": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection): he was a member of Harmony United Methodist Church, Millsboro.",
+          "source_title": "Obituary of William Edward Jackson Sr (Watson Funeral Home, Millsboro; published 16 Jul 2003; Mitsawokett obituary collection)",
+          "source_url": null,
+          "source_dataset": "funeral_home_obituary"
         }
       ]
     }
