@@ -1,0 +1,144 @@
+{
+ "package": "graph-export-phase2",
+ "generated_at": "2026-12-01T01:17:22Z",
+ "baseline": {
+  "persons": 3830,
+  "relationships": 3943,
+  "personas": 23458,
+  "person_persona_links": 23458
+ },
+ "row_classes": {
+  "documented": 863,
+  "compiled": 953,
+  "excluded_cross_dataset_match": 98,
+  "asserted": 2029
+ },
+ "rows_total": 3943,
+ "excluded_cross_dataset_rows": 98,
+ "family_rows_on_edges": 3845,
+ "pair_strongest": {
+  "documented": 528,
+  "compiled": 532,
+  "excluded_cross_dataset_match": 97,
+  "asserted": 1469
+ },
+ "pairs_total": 2626,
+ "pairs_spanning_classes": 58,
+ "excluded_only_pairs": 97,
+ "family_edges": 2529,
+ "persons_in_any_pair": 1875,
+ "nodes_exported": 1824,
+ "parent_child_direction_conflicts": 3,
+ "null_evidence_rows": [
+  {
+   "id": 25294,
+   "type": "parent_of",
+   "a": 11248,
+   "a_name": "Sara Ann Thompson",
+   "b": 1681,
+   "b_name": "John Asbury Thompson"
+  },
+  {
+   "id": 25295,
+   "type": "parent_of",
+   "a": 11249,
+   "a_name": "Boen Clark",
+   "b": 10421,
+   "b_name": "James H Clark"
+  },
+  {
+   "id": 25296,
+   "type": "parent_of",
+   "a": 11250,
+   "a_name": "Ann Clark",
+   "b": 10421,
+   "b_name": "James H Clark"
+  },
+  {
+   "id": 25297,
+   "type": "parent_of",
+   "a": 9336,
+   "a_name": "James Clark",
+   "b": 11249,
+   "b_name": "Boen Clark"
+  },
+  {
+   "id": 25298,
+   "type": "parent_of",
+   "a": 11251,
+   "a_name": "Lydia Nau-Gwa-Ok-Wa Norwood Clark",
+   "b": 11249,
+   "b_name": "Boen Clark"
+  },
+  {
+   "id": 25299,
+   "type": "parent_of",
+   "a": 10421,
+   "a_name": "James H Clark",
+   "b": 10334,
+   "b_name": "William Russell Wyniaco Clark"
+  },
+  {
+   "id": 25300,
+   "type": "parent_of",
+   "a": 11252,
+   "a_name": "Nancy Harmon Clark",
+   "b": 10334,
+   "b_name": "William Russell Wyniaco Clark"
+  },
+  {
+   "id": 25301,
+   "type": "parent_of",
+   "a": 10334,
+   "a_name": "William Russell Wyniaco Clark",
+   "b": 1687,
+   "b_name": "Ferdinand Chief Sea Gull Clark"
+  }
+ ],
+ "spot_checks": [
+  {
+   "pair": [
+    9964,
+    10725
+   ],
+   "names": [
+    "Agnes Beatrice Wright",
+    "Samuel Jackson"
+   ],
+   "documented_paths_len_le_4": 0
+  },
+  {
+   "pair": [
+    5921,
+    11872
+   ],
+   "names": [
+    "Isaac W. Harmon",
+    "Lillie White"
+   ],
+   "documented_paths_len_le_4": 0
+  },
+  {
+   "pair": [
+    8679,
+    8837
+   ],
+   "names": [
+    "John W Thompson",
+    "Mary Thompson"
+   ],
+   "documented_paths_len_le_4": 8
+  }
+ ],
+ "outputs": {
+  "documented-links.json": {
+   "bytes": 1990871,
+   "sha256": "217e3c00e2f215f265c9f3d8faf2bb8ad21a31a83aa0957baa238afa7490a017"
+  },
+  "documented-links.graphml": {
+   "bytes": 778967,
+   "sha256": "22976f8b9be56a8850930e20ea478b79dbf15f33580a713689b10df64d7f6ed7"
+  }
+ },
+ "gates_passed": true
+}
