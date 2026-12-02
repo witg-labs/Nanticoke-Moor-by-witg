@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "1837 Sussex Co, Delaware",
     "death_info": "19 February 1908 Millsboro, Delaware, USA",
-    "notes": "",
+    "notes": "[Sockum disentangle package 2026-12-02: child rows for Thomas W. Harmon, Noah C. Harmon, Lillie Mae Harmon, Nancy Harmon, and Ralph B. Harmon were re-pointed here from profile 5920, where the family dossier layer had been cross-attached. See the package register.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "1837 Sussex Co, Delaware",
     "birth_place": null,
@@ -321,6 +321,46 @@
       "certainty": "confirmed",
       "rel_id": 9668,
       "rel_name": "Ceathew Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+      "certainty": "confirmed",
+      "rel_id": 5963,
+      "rel_name": "Thomas W. Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+      "certainty": "confirmed",
+      "rel_id": 5971,
+      "rel_name": "Noah C. Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+      "certainty": "confirmed",
+      "rel_id": 5973,
+      "rel_name": "Lillie Mae Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+      "certainty": "confirmed",
+      "rel_id": 5978,
+      "rel_name": "Nancy Harmon"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+      "certainty": "confirmed",
+      "rel_id": 5979,
+      "rel_name": "Ralph B. Harmon"
     }
   ],
   "photos": [
