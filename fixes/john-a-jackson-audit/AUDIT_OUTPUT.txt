@@ -1,0 +1,106 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+persona baseline OK
+== PROFILE 409 ==
+PERSON 409 | name: Robert B. Jackson | first: Robert | middle: B. | maiden:  | married: Jackson | suffix: None | level: 3 | dataset: lynncjackson | source_page: jacksnja.htm
+  birth_info: 15 Feb 1842
+  death_info: 29 Dec 1915
+  notes: Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson [Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person...
+  fingerprint: fbf09a698d7fbf75efb1677db370070574b98c27e06cfdee7c50c8e21c41d0a6
+  FACTS (7):
+    fact 658 | Name | date: NULL | place: NULL | value: Robert B. Jackson
+      cit 658 | source: 67 | John A. Jackson Preserved Primary Document • jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 193...
+    fact 11742 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+      cit 15452 | source: 982 | Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.
+    fact 11743 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+      cit 15453 | source: 982 | Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.
+    fact 15664 | Racial Classification | date: 1850 | place: Sussex County, Delaware | value: Enumerated as 'M' (Mulatto), age 7
+      cit 14466 | source: 15 | 1850 Census: Jackson, Robert — F | Robert | 7 | M | James M. | 4
+    fact 15764 | Racial Classification | date: 1860 | place: Sussex County, Delaware | value: Enumerated as 'M' (Mulatto), age 17
+      cit 14566 | source: 687 | 1860 Census: Jackson, Robert — M | Robert | 17 | M | M | James
+    fact 15872 | Racial Classification | date: 1870 | place: Sussex County, Delaware | value: Enumerated as 'M' (Mulatto), age 27
+      cit 14674 | source: 688 | 1870 Census: Jackson, Robert — JACKSON | Robert | 27 | M | M | seaman
+    fact 16663 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Robert B. Jackson
+      cit 17268 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Robert B. Jackson.
+  RELATIONSHIPS (2):
+    rel 882 | a 409 -> b 7978 | spouse | confirmed | other: 7978 Lydia Ann Wright Jackson | GEDCOM Family @F70@ marriage
+    rel 883 | a 8791 -> b 409 | child_of | confirmed | other: 8791 Mary E Jackson | GEDCOM Family tree linkage
+  PERSONA_LINKS (6):
+    link 1718 | persona 1718 | accepted | source: 15 | Robert B. Jackson
+    link 1719 | persona 1719 | accepted | source: 67 | Robert B. Jackson
+    link 1720 | persona 1720 | accepted | source: 687 | Robert B. Jackson
+    link 1721 | persona 1721 | accepted | source: 688 | Robert B. Jackson
+    link 1722 | persona 1722 | accepted | source: 982 | Robert B. Jackson
+    link 1723 | persona 1723 | accepted | source: 1270 | Robert B. Jackson
+== PROFILE 410 ==
+PERSON 410 | name: Lydia Ann Wright | first: Lydia | middle: Ann | maiden:  | married: Wright | suffix: None | level: 3 | dataset: lynncjackson | source_page: jacksnja.htm
+  birth_info: 1827
+  death_info: 1902 (aged 74–75)
+  notes: Linked to wright-l.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/108017060/lydia-wright Bulk batch3: Racial Classification fact 15813 flagged generic_unverified (the 1860 census entry is a 10-year-old Lydia; this woman was born 1827). Death facts 11744/11745 (8 Jan 1939) are left in place, fenced pending the John A. Jackson profile decision. [Bulk batch3 package 2026-11-29]
+  fingerprint: 494633a69d8aa1a28a7f17ec06471b4f99bb516d67312927f56fdc7ff334082d
+  FACTS (12):
+    fact 661 | Name | date: NULL | place: NULL | value: Lydia Ann Wright
+      cit 661 | source: 67 | John A. Jackson Preserved Primary Document • jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 193...
+    fact 662 | Birth | date: 1827 | place: NULL | value: NULL
+      cit 662 | source: 67 | John A. Jackson Preserved Primary Document • jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 193...
+      cit 17269 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording Lydia Ann Wright, born 1827.
+    fact 663 | Death | date: 1902 (aged 74–75) | place: NULL | value: NULL
+      cit 663 | source: 67 | John A. Jackson Preserved Primary Document • jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 193...
+      cit 17270 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Lydia Ann Wright, deceased 1902 (aged 74–75).
+    fact 733 | Name | date: NULL | place: NULL | value: Lydia Wright
+      cit 733 | source: 74 | Levin Jackson Preserved Primary Document • jacksonl.htm Levin Jackson was the son of Robert B. Jackson and Lydia Wright. He was born in Sussex Co., DE on 28 October, 1893 . On 31 May, 1914 he married ...
+    fact 734 | Birth | date: 1827 | place: NULL | value: NULL
+      cit 734 | source: 74 | Levin Jackson Preserved Primary Document • jacksonl.htm Levin Jackson was the son of Robert B. Jackson and Lydia Wright. He was born in Sussex Co., DE on 28 October, 1893 . On 31 May, 1914 he married ...
+    fact 735 | Death | date: 1902 (aged 74–75) | place: NULL | value: NULL
+      cit 735 | source: 74 | Levin Jackson Preserved Primary Document • jacksonl.htm Levin Jackson was the son of Robert B. Jackson and Lydia Wright. He was born in Sussex Co., DE on 28 October, 1893 . On 31 May, 1914 he married ...
+    fact 11744 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+      cit 15454 | source: 983 | Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.
+    fact 11745 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+      cit 15455 | source: 983 | Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.
+    fact 15813 | Racial Classification | date: 1860 | place: Sussex County, Delaware | value: Enumerated as 'M' (Mulatto), age 10
+      cit 14615 | source: 687 | 1860 Census: Wright, Lydia — Lydia | 10 | F | M | Return | 9
+    fact 16664 | Burial | date: 1902 (aged 74–75) | place: Delmarva | value: Interred in Delmarva cemetery (Find a Grave #108017060)
+      cit 17271 | source: 983 | Gravestone photographic survey and memorial record for Lydia Ann Wright (Find a Grave Memorial #108017060).
+    fact 16665 | Census | date: 1830 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1830 US Federal Census
+      cit 17272 | source: 1279 | 1830 United States Federal Census Schedule; Population schedule enumeration record for Lydia Ann Wright in Delmarva.
+      cit 17273 | source: 857 | 1900 United States Federal Census Schedule; Population schedule enumeration record for Lydia Ann Wright in Delmarva.
+    fact 16666 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Lydia Ann Wright
+      cit 17274 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Lydia Ann Wright.
+  RELATIONSHIPS (0):
+  PERSONA_LINKS (8):
+    link 1724 | persona 1724 | accepted | source: 67 | Lydia Ann Wright
+    link 1725 | persona 1725 | accepted | source: 74 | Lydia Wright
+    link 1726 | persona 1726 | accepted | source: 687 | Lydia Ann Wright
+    link 1727 | persona 1727 | accepted | source: 857 | Lydia Ann Wright
+    link 1728 | persona 1728 | accepted | source: 983 | Lydia Ann Wright
+    link 1729 | persona 1729 | accepted | source: 1270 | Lydia Ann Wright
+    link 1730 | persona 1730 | accepted | source: 1271 | Lydia Ann Wright
+    link 1731 | persona 1731 | accepted | source: 1279 | Lydia Ann Wright
+== SECTION 2: THE FOUR FENCED FACTS ==
+FACT 11742 | on person 409 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+  cit 15452 | source: 982 | title: Record: FindAGrave Memorial 197860963 | url: https://www.findagrave.com/memorial/197860963/robert-jackson | Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.
+  PERSONAS VIA CITATION_ID (0): []
+FACT 11743 | on person 409 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+  cit 15453 | source: 982 | title: Record: FindAGrave Memorial 197860963 | url: https://www.findagrave.com/memorial/197860963/robert-jackson | Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.
+  PERSONAS VIA CITATION_ID (0): []
+FACT 11744 | on person 410 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+  cit 15454 | source: 983 | title: Record: FindAGrave Memorial 108017060 | url: https://www.findagrave.com/memorial/108017060/lydia-wright | Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.
+  PERSONAS VIA CITATION_ID (0): []
+FACT 11745 | on person 410 | Death | date: 8 January, 1939 | place: NULL | value: died 8 January, 1939
+  cit 15455 | source: 983 | title: Record: FindAGrave Memorial 108017060 | url: https://www.findagrave.com/memorial/108017060/lydia-wright | Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.
+  PERSONAS VIA CITATION_ID (0): []
+== SECTION 3: EVERY JOHN JACKSON PROFILE ==
+COUNT: 2
+  18 | John Jackson | b: 1864 | d: 29 Apr 1914 (aged 49–50) | lynncjackson
+  418 | John A. Jackson | b: 1816 | d: 23 Oct 1877 (aged 60–61) | lynncjackson
+== SECTION 4: JACKSNJA SOURCE ROWS ==
+  source 67 | Record: jacksnja.htm | jacksnja.htm | lynncjackson
+AUDIT COMPLETE
