@@ -2,9 +2,11 @@
 
 Built 2026-12-02 from the 1039 conflation review audit (Part 5 of the master audit run, branch chore/harmon-1039-review). This package runs AFTER the agnes-disentangle package; its baseline is the post-Agnes state.
 
-Baseline (gated): persons 3827, facts 25921, citations 35512, relationships 3930, sources 2714, person_photos 3209, person_obituaries 122, personas 23458, person_persona_links 23458.
+Baseline (gated): persons 3827, facts 25921, citations 35512, relationships 3924, sources 2714, person_photos 3209, person_obituaries 122, personas 23458, person_persona_links 23458.
 
-Post state (gated): persons 3827, facts 25909, citations 35499, relationships 3928, all other counts unchanged.
+Post state (gated): persons 3827, facts 25909, citations 35499, relationships 3922, all other counts unchanged.
+
+Re-arm note (Agnes fixup cascade, 2026-12-02): baseline and post relationships were each lowered by 6 (3930 -> 3924 and 3928 -> 3922) because the Agnes disentangle package ahead of this one in the run gained six additional relationship deletions in its 2026-12-02 fixup (the superseded GEDCOM child_of rows 2443-2453; see that package's SPEC). This package's operations do not change.
 
 Fingerprints (gated, from the audit): 1039 = d1c08ffe3faa3cd713d6e000f1082d3ea4bb1a307704236b1523c2bcfecd768c; 9667 = 4510b7fd4fa19b28c5fdd1873d14088ebe168f9976ee3d5d0b494d90c7931875.
 
