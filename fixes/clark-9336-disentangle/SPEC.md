@@ -2,9 +2,11 @@
 
 Built 2026-12-02 from the Clark 9336 row-level disentangle audit (Part 7 of the master audit run, branch chore/clark-9336-disentangle) and the Set 1 fact-level check, which killed the 9336/10421 merge. Jequan ruled 2026-12-01: 9336 James Clark and 10421 James H Clark are two distinct men (identity settled); the pair stays in the disentangle queue for 9336's tangled relationship rows. Jequan directed the row-level disentangle audit 2026-12-02 ("Do it"). This package runs AFTER the harmon-1039-cleanup package.
 
-Baseline (gated): persons 3827, facts 25909, citations 35499, relationships 3928, sources 2714, person_photos 3209, person_obituaries 122, personas 23458, person_persona_links 23458.
+Baseline (gated): persons 3827, facts 25909, citations 35499, relationships 3922, sources 2714, person_photos 3209, person_obituaries 122, personas 23458, person_persona_links 23458.
 
-Post state (gated): persons 3827, facts 25907, citations 35495, relationships 3921, all other counts unchanged.
+Post state (gated): persons 3827, facts 25907, citations 35495, relationships 3915, all other counts unchanged.
+
+Re-arm note (Agnes fixup cascade, 2026-12-02): baseline and post relationships were each lowered by 6 (3928 -> 3922 and 3921 -> 3915) because the Agnes disentangle package earlier in the run gained six additional relationship deletions in its 2026-12-02 fixup (the superseded GEDCOM child_of rows 2443-2453; see that package's SPEC). This package's operations do not change.
 
 ## Findings
 
