@@ -1,0 +1,181 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+persona baseline OK
+== PROFILE 9964 ==
+PERSON 9964 | name: Agnes Beatrice Wright | first: Agnes | middle: Beatrice | maiden:  | married: Wright | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 14 September 1913 Delaware
+  death_info: 23 Aug 2000 Millsboro, Sussex, Delaware, USA
+  notes: [Horace Wright package 2026-11-29] Father link added: Horace E. Wright (b. 17 Nov 1892, d. 1994), whose profile was created by the Horace Wright package, per the Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295), which name her as the daughter of Horace E. Wright and Arabella B. Morris. Her existing link to her mother (profile 9963) is unch...
+  fingerprint: 2ed567259d5d8af6814b2045dcc903cfbb908deb4acbbe86d23469d9de968c4a
+  FACTS (6):
+    fact 9322 | Name | date: NULL | place: NULL | value: Agnes Beatrice Wright
+      cit 9316 | source: 622 | NULL
+    fact 9323 | Birth | date: 14 September 1913 Delaware | place: NULL | value: NULL
+      cit 9317 | source: 622 | NULL
+      cit 33130 | source: 1270 | Civil & Vital Birth Registration; Official vital return recording Agnes Beatrice Wright, born 14 September 1913 Delaware.
+    fact 9324 | Death | date: 23 Aug 2000 Millsboro, Sussex, Delaware, USA | place: NULL | value: NULL
+      cit 9318 | source: 622 | NULL
+      cit 33131 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Agnes Beatrice Wright, deceased 23 Aug 2000 Millsboro, Sussex...
+    fact 25705 | Census | date: 1920 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1920 US Federal Census
+      cit 33132 | source: 859 | 1920 United States Federal Census Schedule; Population schedule enumeration record for Agnes Beatrice Wright in Delmarva.
+      cit 33133 | source: 862 | 1950 United States Federal Census Schedule; Population schedule enumeration record for Agnes Beatrice Wright in Delmarva.
+    fact 25706 | Social Security Application | date: 1913 | place: United States | value: Social Security Account Application (Form SS-5) on file for Agnes Beatrice Wright
+      cit 33134 | source: 1281 | Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Agnes Beatrice Wright.
+    fact 25707 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Agnes Beatrice Wright
+      cit 33135 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Agnes Beatrice Wright.
+  RELATIONSHIPS (18):
+    rel 2439 | a 9964 -> b 10725 | spouse | confirmed | other: 10725 Samuel Jackson | GEDCOM Family @F273@ marriage
+    rel 2443 | a 9965 -> b 9964 | child_of | confirmed | other: 9965 Betty Bernice Jackson | GEDCOM Family tree linkage
+    rel 2445 | a 10727 -> b 9964 | child_of | confirmed | other: 10727 Robert Winston Jackson | GEDCOM Family tree linkage
+    rel 2447 | a 9374 -> b 9964 | child_of | confirmed | other: 9374 Samuel Benson Jackson Jr | GEDCOM Family tree linkage
+    rel 2449 | a 10728 -> b 9964 | child_of | confirmed | other: 10728 George Bendell Jackson | GEDCOM Family tree linkage
+    rel 2451 | a 10729 -> b 9964 | child_of | confirmed | other: 10729 Blenda A. Jackson | GEDCOM Family tree linkage
+    rel 2453 | a 10730 -> b 9964 | child_of | confirmed | other: 10730 Bruce L. Jackson | GEDCOM Family tree linkage
+    rel 4418 | a 9964 -> b 9963 | child_of | confirmed | other: 9963 Arabella B. Wright | GEDCOM Family tree linkage
+    rel 31495 | a 10725 -> b 9964 | spouse | confirmed | other: 10725 Samuel Jackson | Davis Family Tree GEDCOM family marriage record
+    rel 31502 | a 9964 -> b 9965 | parent_of | confirmed | other: 9965 Betty Bernice Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31503 | a 9964 -> b 10727 | parent_of | confirmed | other: 10727 Robert Winston Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31504 | a 9964 -> b 9374 | parent_of | confirmed | other: 9374 Samuel Benson Jackson Jr | Davis Family Tree GEDCOM parent-child record
+    rel 31505 | a 9964 -> b 10728 | parent_of | confirmed | other: 10728 George Bendell Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31506 | a 9964 -> b 10729 | parent_of | confirmed | other: 10729 Blenda A. Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31507 | a 9964 -> b 10730 | parent_of | confirmed | other: 10730 Bruce L. Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31938 | a 9963 -> b 9964 | parent_of | confirmed | other: 9963 Arabella B. Wright | Davis Family Tree GEDCOM parent-child record
+    rel 32199 | a 12019 -> b 9964 | child_of | confirmed | other: 12019 William Edward Jackson Sr | GEDCOM Family tree linkage
+    rel 32251 | a 9964 -> b 12048 | child_of | confirmed | other: 12048 Horace E. Wright | Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295): Agnes Beatrice Wright is listed as the daughter of ...
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (5):
+    link 18728 | persona 18728 | accepted | source: 622 | Agnes Beatrice Wright
+    link 18729 | persona 18729 | accepted | source: 859 | Agnes Beatrice Wright
+    link 18730 | persona 18730 | accepted | source: 862 | Agnes Beatrice Wright
+    link 18731 | persona 18731 | accepted | source: 1270 | Agnes Beatrice Wright
+    link 18732 | persona 18732 | accepted | source: 1281 | Agnes Beatrice Wright
+  UPC_PRIMARY (0): []
+  PC_PRIMARY (0): []
+== PROFILE 11663 ==
+PERSON 11663 | name: Agnes Jackson | first: Agnes | middle: None | maiden: None | married: Jackson | suffix: None | level: 3 | dataset: lynncjackson | source_page: jackson.htm
+  birth_info: 18 Feb. 1772
+  death_info: NULL
+  notes: [Harmon lineage package 2026-11-28] Her 27 Nov 1788 marriage to Edward Harmon belongs to Edward I Harmon (10546, b. abt 1758), and the spouse link now points to him. This profile also carries 1940 and 1950 census facts for a later Agnes Jackson, wife of Samuel Jackson (10725): the profile layers two women and needs its own split review.
+  fingerprint: 026f66d95522d61554d85aaf778f813283aeec70db72b73c62a290ab5be858dc
+  FACTS (6):
+    fact 11418 | Name | date: NULL | place: NULL | value: Agnes Jackson
+      cit 11011 | source: 71 | ...Jackson" as head of a household of 8 free colored persons in Indian River Hundred. Per the Lewes/Cool Springs records, Agnes Jackson married Edward Harmon on...
+    fact 12511 | Birth | date: 18 Feb. 1772 | place: NULL | value: born 18 Feb. 1772
+      cit 16218 | source: 71 | ...colored persons in Indian River Hundred. Per the Lewes/Cool Springs records, Agnes Jackson married Edward Harmon on Nov. 27, 1788 , Isreal Jackson married Po...
+      cit 36949 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording Agnes Jackson, born 18 Feb. 1772.
+    fact 15472 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14274 | source: 137 | ...War information for Edward Harmon (b abt 1758 – 19 Jun 1834 ) who I believe to be Native American. He married Agnes Jackson (b abt 1770 – death unknown) on 2...
+    fact 16087 | Census | date: 1940 | place: Sussex County, Delaware | value: 1940 US Federal Census: Wife, age 26. Household: Samuel Jackson (Head, age 30), Agnes Jackson (Wife, age 26), William E Jackson (Son, age 9), Bettis Jackson (Da...
+      cit 14897 | source: 861 | 1940 United States Federal Census, Delaware, Sussex, Delaware. Dwelling record #254599
+      cit 36950 | source: 1275 | 1790 United States Federal Census Schedule; Population schedule enumeration record for Agnes Jackson in Delmarva.
+      cit 36951 | source: 1280 | 1840 United States Federal Census Schedule; Population schedule enumeration record for Agnes Jackson in Delmarva.
+    fact 16107 | Census | date: 1950 | place: Sussex County, Delaware | value: 1950 US Federal Census: Wife, age 36. Household: Samuel Jackson (Head, age 41), Agnes Jackson (Wife, age 36), Wm Edward Jackson (Son, age 19), Betty Jackson (Da...
+      cit 14917 | source: 862 | 1950 United States Federal Census, Delaware, Sussex, Delaware, USA. Dwelling record #1211860
+    fact 27729 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Agnes Jackson
+      cit 36952 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Agnes Jackson.
+  RELATIONSHIPS (11):
+    rel 26698 | a 11663 -> b 10546 | spouse | confirmed | other: 10546 Edward I Harmon | Per the Lewes/Cool Springs records,  Agnes Jackson  married Edward Harmon on Nov. 27,
+    rel 28830 | a 10725 -> b 11663 | spouse | census_confirmed | other: 10725 Samuel Jackson | Confirmed in 1950 US Federal Census household (Sussex, Delaware, USA)
+    rel 28831 | a 439 -> b 11663 | child_of | census_confirmed | other: 439 William Jackson | Confirmed in 1940 US Federal Census as Son of household head (Sussex, Delaware)
+    rel 28833 | a 9564 -> b 11663 | child_of | census_confirmed | other: 9564 Robert Jackson | Confirmed in 1940 US Federal Census as Son of household head (Sussex, Delaware)
+    rel 28837 | a 9965 -> b 11663 | child_of | census_confirmed | other: 9965 Betty Bernice Jackson | Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)
+    rel 28838 | a 10727 -> b 11663 | child_of | census_confirmed | other: 10727 Robert Winston Jackson | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 28839 | a 9374 -> b 11663 | child_of | census_confirmed | other: 9374 Samuel Benson Jackson Jr | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 28840 | a 10728 -> b 11663 | child_of | census_confirmed | other: 10728 George Bendell Jackson | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 28841 | a 10729 -> b 11663 | child_of | census_confirmed | other: 10729 Blenda A. Jackson | Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)
+    rel 28842 | a 10730 -> b 11663 | child_of | census_confirmed | other: 10730 Bruce L. Jackson | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 32230 | a 9982 -> b 11663 | child_of | confirmed | other: 9982 Robert Emanuel Harmon | Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Emmanuel L. Harman (b. 1780) is listed among the children of Edward Harman and ...
+  PERSON_PHOTOS (1): [{"id": 207413, "photo_id": 157, "confidence_score": 1.0, "is_primary": 1}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (8):
+    link 22712 | persona 22712 | accepted | source: 71 | Agnes Jackson
+    link 22713 | persona 22713 | accepted | source: 137 | Agnes Jackson
+    link 22714 | persona 22714 | accepted | source: 861 | Agnes Jackson
+    link 22715 | persona 22715 | accepted | source: 862 | Agnes Jackson
+    link 22716 | persona 22716 | accepted | source: 1270 | Agnes Jackson
+    link 22717 | persona 22717 | accepted | source: 1271 | Agnes Jackson
+    link 22718 | persona 22718 | accepted | source: 1275 | Agnes Jackson
+    link 22719 | persona 22719 | accepted | source: 1280 | Agnes Jackson
+  UPC_PRIMARY (0): []
+  PC_PRIMARY (0): []
+== PROFILE 10725 ==
+PERSON 10725 | name: Samuel Jackson | first: Samuel | middle:  | maiden:  | married: Jackson | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: abt 1910 Delaware
+  death_info: 10 Aug 1989 Millsboro, Sussex, Delaware, USA
+  notes: 
+  fingerprint: 6b73cbd789d6eb9e855e64a9135015fc96932be416fde2577002bd52ff9c0d39
+  FACTS (11):
+    fact 10126 | Name | date: NULL | place: NULL | value: Samuel Jackson
+    fact 10127 | Birth | date: abt 1910 Delaware | place: NULL | value: NULL
+    fact 10128 | Death | date: 10 Aug 1989 Millsboro, Sussex, Delaware, USA | place: NULL | value: NULL
+    fact 12706 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Census-Kent County
+    fact 13794 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Jackson
+    fact 15245 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Tax Lists
+    fact 15943 | Racial Classification | date: 1840 | place: Kent County, Delaware | value: Enumerated as 'M' (Mulatto), age 14
+    fact 16086 | Census | date: 1940 | place: Sussex County, Delaware | value: 1940 US Federal Census: Head, age 30. Household: Samuel Jackson (Head, age 30), Agnes Jackson (Wife, age 26), William E Jackson (Son, age 9), Bettis Jackson (Da...
+    fact 16106 | Census | date: 1950 | place: Sussex County, Delaware | value: 1950 US Federal Census: Head, age 41. Household: Samuel Jackson (Head, age 41), Agnes Jackson (Wife, age 36), Wm Edward Jackson (Son, age 19), Betty Jackson (Da...
+    fact 26328 | Social Security Application | date: 1910 | place: United States | value: Social Security Account Application (Form SS-5) on file for Samuel Jackson
+    fact 26329 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Samuel Jackson
+  RELATIONSHIPS (18):
+    rel 2439 | a 9964 -> b 10725 | spouse | confirmed | other: 9964 Agnes Beatrice Wright | GEDCOM Family @F273@ marriage
+    rel 2440 | a 439 -> b 10725 | child_of | census_confirmed | other: 439 William Jackson | Confirmed in 1940 US Federal Census as Son of household head (Sussex, Delaware)
+    rel 2442 | a 9965 -> b 10725 | child_of | census_confirmed | other: 9965 Betty Bernice Jackson | Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)
+    rel 2444 | a 10727 -> b 10725 | child_of | census_confirmed | other: 10727 Robert Winston Jackson | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 2446 | a 9374 -> b 10725 | child_of | census_confirmed | other: 9374 Samuel Benson Jackson Jr | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 2448 | a 10728 -> b 10725 | child_of | census_confirmed | other: 10728 George Bendell Jackson | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 2450 | a 10729 -> b 10725 | child_of | census_confirmed | other: 10729 Blenda A. Jackson | Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)
+    rel 2452 | a 10730 -> b 10725 | child_of | census_confirmed | other: 10730 Bruce L. Jackson | Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)
+    rel 28830 | a 10725 -> b 11663 | spouse | census_confirmed | other: 11663 Agnes Jackson | Confirmed in 1950 US Federal Census household (Sussex, Delaware, USA)
+    rel 28832 | a 9564 -> b 10725 | child_of | census_confirmed | other: 9564 Robert Jackson | Confirmed in 1940 US Federal Census as Son of household head (Sussex, Delaware)
+    rel 31495 | a 10725 -> b 9964 | spouse | confirmed | other: 9964 Agnes Beatrice Wright | Davis Family Tree GEDCOM family marriage record
+    rel 31496 | a 10725 -> b 9965 | parent_of | confirmed | other: 9965 Betty Bernice Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31497 | a 10725 -> b 10727 | parent_of | confirmed | other: 10727 Robert Winston Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31498 | a 10725 -> b 9374 | parent_of | confirmed | other: 9374 Samuel Benson Jackson Jr | Davis Family Tree GEDCOM parent-child record
+    rel 31499 | a 10725 -> b 10728 | parent_of | confirmed | other: 10728 George Bendell Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31500 | a 10725 -> b 10729 | parent_of | confirmed | other: 10729 Blenda A. Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 31501 | a 10725 -> b 10730 | parent_of | confirmed | other: 10730 Bruce L. Jackson | Davis Family Tree GEDCOM parent-child record
+    rel 32198 | a 12019 -> b 10725 | child_of | census_and_research | other: 12019 William Edward Jackson Sr | 1940 US Federal Census household of Samuel Jackson names son William E Jackson, age 9; split research register (2026-11-22) identifies this man as the son of Sa...
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+== SECTION 2: PAIR COMPARISON ==
+SHARED RELATIVES (7): [9374, 9965, 10725, 10727, 10728, 10729, 10730]
+  shared 9374 Samuel Benson Jackson Jr
+    vs 9964: rel 31504 | a 9964 -> b 9374 | parent_of | confirmed
+    vs 9964: rel 2447 | a 9374 -> b 9964 | child_of | confirmed
+    vs 11663: rel 28839 | a 9374 -> b 11663 | child_of | census_confirmed
+  shared 9965 Betty Bernice Jackson
+    vs 9964: rel 31502 | a 9964 -> b 9965 | parent_of | confirmed
+    vs 9964: rel 2443 | a 9965 -> b 9964 | child_of | confirmed
+    vs 11663: rel 28837 | a 9965 -> b 11663 | child_of | census_confirmed
+  shared 10725 Samuel Jackson
+    vs 9964: rel 2439 | a 9964 -> b 10725 | spouse | confirmed
+    vs 9964: rel 31495 | a 10725 -> b 9964 | spouse | confirmed
+    vs 11663: rel 28830 | a 10725 -> b 11663 | spouse | census_confirmed
+  shared 10727 Robert Winston Jackson
+    vs 9964: rel 31503 | a 9964 -> b 10727 | parent_of | confirmed
+    vs 9964: rel 2445 | a 10727 -> b 9964 | child_of | confirmed
+    vs 11663: rel 28838 | a 10727 -> b 11663 | child_of | census_confirmed
+  shared 10728 George Bendell Jackson
+    vs 9964: rel 31505 | a 9964 -> b 10728 | parent_of | confirmed
+    vs 9964: rel 2449 | a 10728 -> b 9964 | child_of | confirmed
+    vs 11663: rel 28840 | a 10728 -> b 11663 | child_of | census_confirmed
+  shared 10729 Blenda A. Jackson
+    vs 9964: rel 31506 | a 9964 -> b 10729 | parent_of | confirmed
+    vs 9964: rel 2451 | a 10729 -> b 9964 | child_of | confirmed
+    vs 11663: rel 28841 | a 10729 -> b 11663 | child_of | census_confirmed
+  shared 10730 Bruce L. Jackson
+    vs 9964: rel 31507 | a 9964 -> b 10730 | parent_of | confirmed
+    vs 9964: rel 2453 | a 10730 -> b 9964 | child_of | confirmed
+    vs 11663: rel 28842 | a 10730 -> b 11663 | child_of | census_confirmed
+DIRECT ROWS BETWEEN THE PAIR (0): []
+PERSONAS LINKED TO BOTH (0): []
+AUDIT COMPLETE
