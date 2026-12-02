@@ -2,9 +2,11 @@
 
 Built 2026-12-02 from the John A. Jackson creation audit (Part 2 of the master audit run, branch chore/john-a-jackson-audit). Ruling (Jequan, 2026-12-02): create a profile for John A. Jackson, the jacksnja.htm man (b. 2 Apr 1869, d. 8 Jan 1939), son of Robert B. Jackson (409) and Lydia Ann Wright (410). This package runs AFTER the clark-9336-disentangle package; its baseline is the post-disentangle state.
 
-Baseline (gated): persons 3827, facts 25907, citations 35495, relationships 3921, sources 2714, person_photos 3209, person_obituaries 122, personas 23458, person_persona_links 23458.
+Baseline (gated): persons 3827, facts 25907, citations 35495, relationships 3915, sources 2714, person_photos 3209, person_obituaries 122, personas 23458, person_persona_links 23458.
 
-Post state (gated): persons 3828, facts 25906, citations 35494, relationships 3923, sources 2714, person_photos 3209, person_obituaries 122, personas 23459, person_persona_links 23459.
+Post state (gated): persons 3828, facts 25906, citations 35494, relationships 3917, sources 2714, person_photos 3209, person_obituaries 122, personas 23459, person_persona_links 23459.
+
+Re-arm note (Agnes fixup cascade, 2026-12-02): baseline and post relationships were each lowered by 6 (3921 -> 3915 and 3923 -> 3917) because the Agnes disentangle package earlier in the run gained six additional relationship deletions in its 2026-12-02 fixup (the superseded GEDCOM child_of rows 2443-2453; see that package's SPEC). This package's operations do not change.
 
 Fingerprints (gated): 409 = fbf09a698d7fbf75efb1677db370070574b98c27e06cfdee7c50c8e21c41d0a6; 410 = 494633a69d8aa1a28a7f17ec06471b4f99bb516d67312927f56fdc7ff334082d.
 
