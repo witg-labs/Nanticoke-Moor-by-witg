@@ -1,0 +1,155 @@
+{
+ "applied_at": "2026-12-02T07:58:38Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-025838",
+ "citations_deleted": [
+  {
+   "citation_id": 16107,
+   "evidence_text": "WikiTree assertion: James Clark documented in WikiTree lineage profile Clark-93419.",
+   "fact_id": 12397,
+   "source_id": 1250
+  },
+  {
+   "citation_id": 32079,
+   "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James Clark.",
+   "fact_id": 12397,
+   "source_id": 1270
+  },
+  {
+   "citation_id": 16161,
+   "evidence_text": "WikiTree assertion: James H Clark documented in WikiTree lineage profile Clark-93419.",
+   "fact_id": 12451,
+   "source_id": 1250
+  },
+  {
+   "citation_id": 33772,
+   "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James H Clark.",
+   "fact_id": 12451,
+   "source_id": 1270
+  }
+ ],
+ "facts_deleted": [
+  {
+   "date_string": "23 September, 1900",
+   "fact_id": 12397,
+   "fact_type": "Marriage",
+   "person_id": 9336,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "married Cassius MOSLEY on 23 September, 1900"
+  },
+  {
+   "date_string": "23 September, 1900",
+   "fact_id": 12451,
+   "fact_type": "Marriage",
+   "person_id": 10421,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "married Cassius MOSLEY on 23 September, 1900"
+  }
+ ],
+ "followups": [
+  "9350 Levin Clark rows 3615/3616 store him as child_of 10334 William Russell Wyniaco Clark and 10335 Jane Clark, direction-flipped against his parent_of rows 31738-31741 and 31798; left unchanged, needs its own ruling.",
+  "10421 duplicate-parent scaffolding rows 25295 (Boen Clark 11249) and 25296 (Ann Clark 11250) duplicate the Bowen Clark 9335 / Ann W. Johnson 10420 parentage (rows 733/734/31161/31163); left unchanged pending the duplicate-Lydia scaffolding review.",
+  "9336 still carries two father rows: 730 (Bowen Clark 9335) and 3443 (Levin Clark 9350); left unchanged, no ruling yet on which stands.",
+  "Both 9336 and 10421 still cite WikiTree Clark-93419 in their notes and share birth 22 Jan 1831; identity ruled distinct 2026-12-01; the shared birth layer is a separate question.",
+  "11248 Sara Ann Thompson spouse rows 29550/29551 to 2372 Sarah V. Durham carry garbled evidence text; outside this package's gates, spotted only."
+ ],
+ "notes_appended": [
+  {
+   "note": " [Clark 9336 disentangle package 2026-12-02: the 1900 Cassius Mosley marriage fact and spouse rows were template contamination shared with profiles 10421 and 9350 and were removed; the row making Lydia E Norwood (9334) this man's parent was removed as contradictory to their spouse row. See the package register.]",
+   "person_id": 9336
+  },
+  {
+   "note": " [Clark 9336 disentangle package 2026-12-02: the 1900 Cassius Mosley marriage fact and spouse rows were template contamination shared with profiles 9336 and 9350 and were removed. See the package register.]",
+   "person_id": 10421
+  }
+ ],
+ "package": "clark-9336-disentangle",
+ "post_counts": {
+  "citations": 35495,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3915,
+  "sources": 2714
+ },
+ "pre_counts": {
+  "citations": 35499,
+  "facts": 25909,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3922,
+  "sources": 2714
+ },
+ "relationships_deleted": [
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Davis Family Tree GEDCOM parent-child record",
+   "id": 31158,
+   "person_a_id": 9334,
+   "person_b_id": 9336,
+   "reason": "9334 parent_of 9336 makes Lydia E Norwood the mother of her own husband (rel 725 makes her his spouse); the parent row is the contradiction and is removed.",
+   "relationship_type": "parent_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Documented Marriage: James Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
+   "id": 29436,
+   "person_a_id": 9336,
+   "person_b_id": 11878,
+   "reason": "Spouse row to Cassius Mosley 11878 created from the contaminated 1900 marriage fact 12397 (WikiTree Clark-93419 template bleed); 9336 died 1834.",
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Documented Marriage: James Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
+   "id": 29437,
+   "person_a_id": 11878,
+   "person_b_id": 9336,
+   "reason": "Reciprocal spouse row to Cassius Mosley 11878 created from the contaminated 1900 marriage fact 12397 (WikiTree Clark-93419 template bleed); 9336 died 1834.",
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Documented Marriage: James H Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
+   "id": 29506,
+   "person_a_id": 10421,
+   "person_b_id": 11878,
+   "reason": "Spouse row to Cassius Mosley 11878 created from the contaminated 1900 marriage fact 12451 (WikiTree Clark-93419 template bleed).",
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Documented Marriage: James H Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
+   "id": 29507,
+   "person_a_id": 11878,
+   "person_b_id": 10421,
+   "reason": "Reciprocal spouse row to Cassius Mosley 11878 created from the contaminated 1900 marriage fact 12451 (WikiTree Clark-93419 template bleed).",
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Documented Marriage: Levin Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
+   "id": 29438,
+   "person_a_id": 9350,
+   "person_b_id": 11878,
+   "reason": "Spouse row to Cassius Mosley 11878 created from the same contaminated 1900 marriage template; Levin Clark 9350 died 1 Sep 1835.",
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Documented Marriage: Levin Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
+   "id": 29439,
+   "person_a_id": 11878,
+   "person_b_id": 9350,
+   "reason": "Reciprocal spouse row to Cassius Mosley 11878 created from the same contaminated 1900 marriage template; Levin Clark 9350 died 1 Sep 1835.",
+   "relationship_type": "spouse"
+  }
+ ]
+}
