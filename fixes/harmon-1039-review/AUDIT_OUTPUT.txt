@@ -1,0 +1,134 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+persona baseline OK
+== PROFILE 1039 ==
+PERSON 1039 | name: John Wesley Harmon | first: John | middle: Wesley | maiden:  | married: Harmon | suffix: None | level: 3 | dataset: moors_delaware | source_page: moors_moors.aspx
+  birth_info: 1820 (the year 1820)
+  death_info: 20 Jun 1939
+  notes: Moor/Nanticoke lineage record - Harmon cluster | Verified via FindAGrave: https://www.findagrave.com/memorial/197220951/john-harmon | Merged duplicate #1045: Moor/Nanticoke lineage record - Harmon cluster | FindAGrave: no match
+  fingerprint: d1c08ffe3faa3cd713d6e000f1082d3ea4bb1a307704236b1523c2bcfecd768c
+  FACTS (19):
+    fact 1229 | Name | date: NULL | place: NULL | value: John Wesley Harmon
+      cit 1229 | source: 119 | NULL
+    fact 1230 | Birth | date: unknown | place: NULL | value: NULL
+      cit 1230 | source: 119 | NULL
+      cit 18464 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording John Wesley Harmon, born 1820 (the year 1820).
+    fact 1231 | Death | date: 20 Jun 1939 | place: NULL | value: NULL
+      cit 1231 | source: 119 | NULL
+      cit 18465 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording John Wesley Harmon, deceased 20 Jun 1939.
+    fact 1235 | Name | date: NULL | place: NULL | value: John W Harmon
+      cit 1235 | source: 119 | NULL
+    fact 11847 | Birth | date: 1820 | place: NULL | value: Born in the year 1820 .
+      cit 15557 | source: 1025 | Memorial assertion: John Wesley Harmon documented in FindAGrave Memorial #197220951.
+    fact 11849 | Birth | date: 1820 | place: NULL | value: Born in the year 1820 .
+      cit 15559 | source: 1025 | Memorial assertion: John Wesley Harmon documented in FindAGrave Memorial #197220951.
+    fact 12719 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Census-Sussex County
+      cit 11521 | source: 682 | ...Harmon Dagsboro Hd. "free colored" 2 1 0 1 0 0 0 1 392 Ephraim Harmon Dagsboro Hd. "free colored" 1 0 1 0 ? ? ? ? 230 John Harmon Nanticoke Hd. "free colored...
+    fact 12720 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Census-Sussex County
+      cit 11522 | source: 682 | ...Harmon Dagsboro Hd. "free colored" 2 1 0 1 0 0 0 1 392 Ephraim Harmon Dagsboro Hd. "free colored" 1 0 1 0 ? ? ? ? 230 John Harmon Nanticoke Hd. "free colored...
+    fact 13578 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Cornelius Hansor
+      cit 12380 | source: 63 | ...Nehemiah and Henrietta: Emily L. Hansley ( 1885 - 1943 ) married William Nutter Harmon Lena Hansley ( 1885 - ) married John Harmon Clara Hansley (c. 1888 - 1...
+    fact 13579 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Cornelius Hansor
+      cit 12381 | source: 63 | ...Nehemiah and Henrietta: Emily L. Hansley ( 1885 - 1943 ) married William Nutter Harmon Lena Hansley ( 1885 - ) married John Harmon Clara Hansley (c. 1888 - 1...
+    fact 15156 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: taxlist1.htm
+      cit 13958 | source: 835 | ...Hundred Delinquents 608 John Harman 4 Joseph Lathron 3 Additonal Delinquents 1786 Miller Durham 4 Jonathan Clark 2 John Harmon 4 609 Benja. Cambridge do Deli...
+    fact 15157 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: taxlist1.htm
+      cit 13959 | source: 835 | ...Hundred Delinquents 608 John Harman 4 Joseph Lathron 3 Additonal Delinquents 1786 Miller Durham 4 Jonathan Clark 2 John Harmon 4 609 Benja. Cambridge do Deli...
+    fact 15431 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14233 | source: 843 | ...1814 in Delaware; died abt 1862 in Delaware. Children of Emmanuel Harmon Jr. and Eunice Street were as follows:   i John Harmon, born abt 1832 . ii George W....
+    fact 15432 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14234 | source: 843 | ...1814 in Delaware; died abt 1862 in Delaware. Children of Emmanuel Harmon Jr. and Eunice Street were as follows:   i John Harmon, born abt 1832 . ii George W....
+    fact 15517 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14319 | source: 662 | ...Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Clark, William R....
+    fact 15518 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14320 | source: 662 | ...Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Clark, William R....
+    fact 17332 | Burial | date: 20 Jun 1939 | place: Delmarva | value: Interred in Delmarva cemetery (Find a Grave #197220951)
+      cit 18466 | source: 1025 | Gravestone photographic survey and memorial record for John Wesley Harmon (Find a Grave Memorial #197220951).
+    fact 17333 | Census | date: 1820 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1820 US Federal Census
+      cit 18467 | source: 1278 | 1820 United States Federal Census Schedule; Population schedule enumeration record for John Wesley Harmon in Delmarva.
+      cit 18468 | source: 860 | 1930 United States Federal Census Schedule; Population schedule enumeration record for John Wesley Harmon in Delmarva.
+    fact 17334 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for John Wesley Harmon
+      cit 18469 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for John Wesley Harmon.
+  RELATIONSHIPS (2):
+    rel 208 | a 8 -> b 1039 | cross_dataset_match | confirmed | other: 8 John Wesley | Cross-dataset entity match (78.8% confidence) between Lynn C. Jackson archive and Moors of Delaware | Cross-dataset entity match (75.9% confidence) between Lynn...
+    rel 209 | a 12 -> b 1039 | cross_dataset_match | confirmed | other: 12 John Wesley Cott | Cross-dataset entity match (76.5% confidence) between Lynn C. Jackson archive and Moors of Delaware
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (11):
+    link 3329 | persona 3329 | accepted | source: 63 | John Wesley Harmon
+    link 3330 | persona 3330 | accepted | source: 119 | John Wesley Harmon
+    link 3331 | persona 3331 | accepted | source: 662 | John Wesley Harmon
+    link 3332 | persona 3332 | accepted | source: 682 | John Wesley Harmon
+    link 3333 | persona 3333 | accepted | source: 835 | John Wesley Harmon
+    link 3334 | persona 3334 | accepted | source: 843 | John Wesley Harmon
+    link 3335 | persona 3335 | accepted | source: 860 | John Wesley Harmon
+    link 3336 | persona 3336 | accepted | source: 1025 | John Wesley Harmon
+    link 3337 | persona 3337 | accepted | source: 1270 | John Wesley Harmon
+    link 3338 | persona 3338 | accepted | source: 1271 | John Wesley Harmon
+    link 3339 | persona 3339 | accepted | source: 1278 | John Wesley Harmon
+== PROFILE 9667 ==
+PERSON 9667 | name: John Wesley Harmon Sr | first: John | middle: Wesley | maiden: Harmon | married: Harmon | suffix: Sr | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 29 June 1857 Indian River Hundred, Sussex County, Delaware, United States of America
+  death_info: 13 July 1890 Indian River Hundred, Sussex County, Delaware, United States of America
+  notes: [Suffix 'Sr' realigned from surname field]
+  fingerprint: 4510b7fd4fa19b28c5fdd1873d14088ebe168f9976ee3d5d0b494d90c7931875
+  FACTS (10):
+    fact 9012 | Name | date: NULL | place: NULL | value: John Wesley Harmon Sr
+      cit 9006 | source: 622 | NULL
+    fact 9013 | Birth | date: 29 June 1857 Indian River Hundred, Sussex County, Delaware, United States of Ame... | place: NULL | value: NULL
+      cit 9007 | source: 622 | NULL
+      cit 32580 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording John Wesley Harmon Sr, born 29 June 1857 Indian River Hundred, Sussex County, Delaware, United...
+    fact 9014 | Death | date: 13 July 1890 Indian River Hundred, Sussex County, Delaware, United States of Ame... | place: NULL | value: NULL
+      cit 9008 | source: 622 | NULL
+      cit 32581 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording John Wesley Harmon Sr, deceased 13 July 1890 Indian River Hun...
+    fact 12419 | Marriage | date: 1918 | place: NULL | value: married Lillie White in 1918
+      cit 16129 | source: 622 | Archival assertion: married Lillie White in 1918 (1918) documented in primary lineage manifest.
+      cit 32584 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for John Wesley Harmon Sr.
+    fact 12735 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Census-Sussex County
+      cit 11537 | source: 682 | ...Harmon Dagsboro Hd. "free colored" 2 1 0 1 0 0 0 1 392 Ephraim Harmon Dagsboro Hd. "free colored" 1 0 1 0 ? ? ? ? 230 John Harmon Nanticoke Hd. "free colored...
+    fact 13584 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Cornelius Hansor
+      cit 12386 | source: 63 | ...Nehemiah and Henrietta: Emily L. Hansley ( 1885 - 1943 ) married William Nutter Harmon Lena Hansley ( 1885 - ) married John Harmon Clara Hansley (c. 1888 - 1...
+    fact 15183 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: taxlist1.htm
+      cit 13985 | source: 835 | ...Hundred Delinquents 608 John Harman 4 Joseph Lathron 3 Additonal Delinquents 1786 Miller Durham 4 Jonathan Clark 2 John Harmon 4 609 Benja. Cambridge do Deli...
+    fact 15442 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14244 | source: 843 | ...1814 in Delaware; died abt 1862 in Delaware. Children of Emmanuel Harmon Jr. and Eunice Street were as follows:   i John Harmon, born abt 1832 . ii George W....
+    fact 15537 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14339 | source: 662 | ...Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Clark, William R....
+    fact 25448 | Census | date: 1860 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1860 US Federal Census
+      cit 32582 | source: 854 | 1860 United States Federal Census Schedule; Population schedule enumeration record for John Wesley Harmon Sr in Delmarva.
+      cit 32583 | source: 856 | 1880 United States Federal Census Schedule; Population schedule enumeration record for John Wesley Harmon Sr in Delmarva.
+  RELATIONSHIPS (4):
+    rel 1027 | a 9667 -> b 5921 | child_of | confirmed | other: 5921 Isaac W. Harmon | GEDCOM Family tree linkage
+    rel 1028 | a 9667 -> b 10214 | child_of | confirmed | other: 10214 Sarah Jane Sockum | GEDCOM Family tree linkage
+    rel 29468 | a 9667 -> b 11872 | spouse | confirmed | other: 11872 Lillie White | Documented Marriage: John Wesley Harmon Sr married Lillie White (married Lillie White in 1918)
+    rel 29469 | a 11872 -> b 9667 | spouse | confirmed | other: 11872 Lillie White | Documented Marriage: John Wesley Harmon Sr married Lillie White (married Lillie White in 1918)
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (10):
+    link 18153 | persona 18153 | accepted | source: 63 | John Wesley Harmon Sr
+    link 18154 | persona 18154 | accepted | source: 622 | John Wesley Harmon Sr
+    link 18155 | persona 18155 | accepted | source: 662 | John Wesley Harmon Sr
+    link 18156 | persona 18156 | accepted | source: 682 | John Wesley Harmon Sr
+    link 18157 | persona 18157 | accepted | source: 835 | John Wesley Harmon Sr
+    link 18158 | persona 18158 | accepted | source: 843 | John Wesley Harmon Sr
+    link 18159 | persona 18159 | accepted | source: 854 | John Wesley Harmon Sr
+    link 18160 | persona 18160 | accepted | source: 856 | John Wesley Harmon Sr
+    link 18161 | persona 18161 | accepted | source: 1270 | John Wesley Harmon Sr
+    link 18162 | persona 18162 | accepted | source: 1271 | John Wesley Harmon Sr
+== SECTION 2: 1039 FACTS BUCKETED BY YEAR ==
+BUCKET before_1880 (3): [11847, 11849, 17333]
+BUCKET 1880_to_1910 (0): []
+BUCKET after_1910 (2): [1231, 17332]
+BUCKET no_year (14): [1229, 1230, 1235, 12719, 12720, 13578, 13579, 15156, 15157, 15431, 15432, 15517, 15518, 17334]
+1039 FACT TOTAL: 19
+DIRECT ROWS BETWEEN THE PAIR (0): []
+PERSONAS LINKED TO BOTH (0): []
+AUDIT COMPLETE
