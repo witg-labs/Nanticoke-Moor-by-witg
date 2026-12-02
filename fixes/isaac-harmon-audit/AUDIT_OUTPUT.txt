@@ -1,0 +1,207 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+baseline state: post-set1
+== PROFILE 5814 ==
+PERSON 5814 | name: Isaac Wilson Willie Harmon | first: Isaac | middle: Wilson Willie | maiden:  | married: Harmon | suffix: None | level: 3 | dataset: mitsawokett_delaware | source_page: HarmanIsaacWillie.htm
+  birth_info: about 1862 — Millsboro, Sussex, Delaware, United States
+  death_info: 6 Sept. 1889
+  notes: Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match
+  fingerprint: 3795855951ed031f3d256e0aa1f532137f83ea7027719684661af4799268fbe0
+  FACTS (11):
+    fact 5034 | Name | date: NULL | place: NULL | value: Isaac Wilson Willie Harmon
+      cit 5028 | source: 351 | NULL
+    fact 5035 | Birth | date: about 1862 — Millsboro, Sussex, Delaware, United States | place: NULL | value: NULL
+      cit 5029 | source: 351 | NULL
+      cit 25829 | source: 1270 | Civil & Vital Birth Registration; Official vital return recording Isaac Wilson Willie Harmon, born about 1862 — Millsboro, Sussex, Delaware, United States.
+    fact 12177 | Death | date: 6 Sept. 1889 | place: NULL | value: died on 6 Sept. 1889
+      cit 15887 | source: 1145 | WikiTree assertion: Isaac Wilson Willie Harmon documented in WikiTree lineage profile Harmon-10342.
+      cit 25830 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Isaac Wilson Willie Harmon, deceased 6 Sept. 1889.
+    fact 13840 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Rebecca Jackson
+      cit 12642 | source: 644 | ...She died in Sussex Co., DE in 1944 . She died in Sussex Co., DE in 1944 . Rebecca married Levin T. HARMON , the son of Isaac Harmon and Sarah Sockum. Levin w...
+    fact 14058 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Moors
+      cit 12860 | source: 729 | ...does not bear up to close scrutiny. The first appearance in the official records came at the trial of Levin Sockum and Isaac Harmon , Nanticoke descendants l...
+    fact 14378 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Obits
+      cit 13180 | source: 747 | ...Beach. Interment will be in the Isreal Cemetary, Lewes. Friends may call at the church between 7 and 8 tomorrow night. Isaac Harmon March 10, 1967 MILLSBORO:...
+    fact 15082 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Sockum
+      cit 13884 | source: 111 | ...gun powder to a negro. For an account of the story, see Moors Sarah Sockum daughter of Levin Sockum and wife of Isaac Harmon In 1757 John Scokem and his wife...
+    fact 15317 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Elizabeth Patience Wright
+      cit 14119 | source: 114 | ...Arthur had the following children: Clinton Johnson William Howard Johnson who married Eliza Ann Harmon, daughter of Isaac Harmon and Sara Jane Sockum Childre...
+    fact 15528 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14330 | source: 662 | ...Wright, Return Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Cl...
+    fact 21843 | Census | date: 1870 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1870 US Federal Census
+      cit 25831 | source: 855 | 1870 United States Federal Census Schedule; Population schedule enumeration record for Isaac Wilson Willie Harmon in Delmarva.
+      cit 25832 | source: 856 | 1880 United States Federal Census Schedule; Population schedule enumeration record for Isaac Wilson Willie Harmon in Delmarva.
+    fact 21844 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Isaac Wilson Willie Harmon
+      cit 25833 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Isaac Wilson Willie Harmon.
+  RELATIONSHIPS (0):
+  PERSON_PHOTOS (5): [{"id": 206131, "photo_id": 1185, "confidence_score": 1.0, "is_primary": 1}, {"id": 206478, "photo_id": 1197, "confidence_score": 1.0, "is_primary": 0}, {"id": 207130, "photo_id": 1221, "confidence_score": 1.0, "is_primary": 0}, {"id": 207195, "photo_id": 1211, "confidence_score": 1.0, "is_primary": 0}, {"id": 207217, "photo_id": 1188, "confidence_score": 1.0, "is_primary": 0}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (11):
+    link 11439 | persona 11439 | accepted | source: 111 | Isaac Wilson Willie Harmon
+    link 11440 | persona 11440 | accepted | source: 114 | Isaac Wilson Willie Harmon
+    link 11441 | persona 11441 | accepted | source: 351 | Isaac Wilson Willie Harmon
+    link 11442 | persona 11442 | accepted | source: 644 | Isaac Wilson Willie Harmon
+    link 11443 | persona 11443 | accepted | source: 662 | Isaac Wilson Willie Harmon
+    link 11444 | persona 11444 | accepted | source: 729 | Isaac Wilson Willie Harmon
+    link 11445 | persona 11445 | accepted | source: 747 | Isaac Wilson Willie Harmon
+    link 11446 | persona 11446 | accepted | source: 855 | Isaac Wilson Willie Harmon
+    link 11447 | persona 11447 | accepted | source: 856 | Isaac Wilson Willie Harmon
+    link 11448 | persona 11448 | accepted | source: 1145 | Isaac Wilson Willie Harmon
+    link 11449 | persona 11449 | accepted | source: 1270 | Isaac Wilson Willie Harmon
+  UPC_PRIMARY (0): []
+  PC_PRIMARY (0): []
+== PROFILE 5921 ==
+PERSON 5921 | name: Isaac W. Harmon | first: Isaac | middle: W. | maiden:  | married: Harmon | suffix: None | level: 3 | dataset: mitsawokett_delaware | source_page: HarmonIsaacW&SarahSockum.htm
+  birth_info: about 1862 — Millsboro, Sussex, Delaware, United States
+  death_info: 16 Jul 1930 (aged 62)
+  notes: Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match [Harmon lineage package 2026-11-28] Parent links to Ephraim Charles Harmon (5808) and Eunice Carmean added per GMike Harmon's lineage post (2026-11-28). This profil...
+  fingerprint: 182ad6a3bdab2fe1e2fe880ebec0bb2efb137805a74314c93c9d56fb4cdb384a
+  FACTS (13):
+    fact 5151 | Name | date: NULL | place: NULL | value: Isaac W. Harmon
+      cit 5145 | source: 360 | NULL
+    fact 5152 | Birth | date: about 1862 — Millsboro, Sussex, Delaware, United States | place: NULL | value: NULL
+      cit 5146 | source: 360 | NULL
+      cit 26034 | source: 1270 | Civil & Vital Birth Registration; Official vital return recording Isaac W. Harmon, born about 1862 — Millsboro, Sussex, Delaware, United States.
+    fact 5153 | Name | date: NULL | place: NULL | value: Isaac Harmon
+      cit 5147 | source: 360 | NULL
+    fact 5154 | Birth | date: about 1862 — Millsboro, Sussex, Delaware, United States | place: NULL | value: NULL
+      cit 5148 | source: 360 | NULL
+    fact 5155 | Death | date: 16 Jul 1930 (aged 62) | place: NULL | value: NULL
+      cit 5149 | source: 360 | NULL
+      cit 26035 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Isaac W. Harmon, deceased 16 Jul 1930 (aged 62).
+    fact 13842 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Rebecca Jackson
+      cit 12644 | source: 644 | ...She died in Sussex Co., DE in 1944 . She died in Sussex Co., DE in 1944 . Rebecca married Levin T. HARMON , the son of Isaac Harmon and Sarah Sockum. Levin w...
+    fact 14060 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Moors
+      cit 12862 | source: 729 | ...does not bear up to close scrutiny. The first appearance in the official records came at the trial of Levin Sockum and Isaac Harmon , Nanticoke descendants l...
+    fact 14381 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Obits
+      cit 13183 | source: 747 | ...Beach. Interment will be in the Isreal Cemetary, Lewes. Friends may call at the church between 7 and 8 tomorrow night. Isaac Harmon March 10, 1967 MILLSBORO:...
+    fact 15084 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Sockum
+      cit 13886 | source: 111 | ...gun powder to a negro. For an account of the story, see Moors Sarah Sockum daughter of Levin Sockum and wife of Isaac Harmon In 1757 John Scokem and his wife...
+    fact 15319 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Elizabeth Patience Wright
+      cit 14121 | source: 114 | ...Arthur had the following children: Clinton Johnson William Howard Johnson who married Eliza Ann Harmon, daughter of Isaac Harmon and Sara Jane Sockum Childre...
+    fact 15530 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14332 | source: 662 | ...Wright, Return Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Cl...
+    fact 21967 | Census | date: 1870 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1870 US Federal Census
+      cit 26036 | source: 855 | 1870 United States Federal Census Schedule; Population schedule enumeration record for Isaac W. Harmon in Delmarva.
+      cit 26037 | source: 860 | 1930 United States Federal Census Schedule; Population schedule enumeration record for Isaac W. Harmon in Delmarva.
+    fact 21968 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Isaac W. Harmon
+      cit 26038 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Isaac W. Harmon.
+  RELATIONSHIPS (28):
+    rel 1026 | a 5921 -> b 10214 | spouse | confirmed | other: 10214 Sarah Jane Sockum | GEDCOM Family @F94@ marriage
+    rel 1027 | a 9667 -> b 5921 | child_of | confirmed | other: 9667 John Wesley Harmon Sr | GEDCOM Family tree linkage
+    rel 1029 | a 5977 -> b 5921 | child_of | confirmed | other: 5977 Eunice W. Harmon | GEDCOM Family tree linkage
+    rel 1033 | a 5964 -> b 5921 | child_of | confirmed | other: 5964 Levin T. Harmon | GEDCOM Family tree linkage
+    rel 1035 | a 5839 -> b 5921 | child_of | confirmed | other: 5839 Isaac Wilson Harmon | GEDCOM Family tree linkage
+    rel 1037 | a 10254 -> b 5921 | child_of | confirmed | other: 10254 Ephram Lincoln Harman | GEDCOM Family tree linkage
+    rel 1039 | a 10251 -> b 5921 | child_of | confirmed | other: 10251 Nancy T. Harmon | GEDCOM Family tree linkage
+    rel 1043 | a 9669 -> b 5921 | child_of | confirmed | other: 9669 Lillie Mae Jackson | GEDCOM Family tree linkage
+    rel 1045 | a 10253 -> b 5921 | child_of | confirmed | other: 10253 David Harman | GEDCOM Family tree linkage
+    rel 1047 | a 10252 -> b 5921 | child_of | confirmed | other: 10252 Daniel Harman | GEDCOM Family tree linkage
+    rel 1049 | a 9270 -> b 5921 | child_of | confirmed | other: 9270 Elizabeth Anne Harmon | GEDCOM Family tree linkage
+    rel 1051 | a 9668 -> b 5921 | child_of | confirmed | other: 9668 Ceathew Harmon | GEDCOM Family tree linkage
+    rel 30748 | a 5920 -> b 5921 | spouse | confirmed | other: 5920 Sarah Jane Sockum Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30749 | a 5921 -> b 5920 | spouse | confirmed | other: 5920 Sarah Jane Sockum Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30764 | a 5963 -> b 5921 | child_of | confirmed | other: 5963 Thomas W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30765 | a 5921 -> b 5963 | parent_of | confirmed | other: 5963 Thomas W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30767 | a 5921 -> b 5964 | parent_of | confirmed | other: 5964 Levin T. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30768 | a 5971 -> b 5921 | child_of | confirmed | other: 5971 Noah C. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30769 | a 5921 -> b 5971 | parent_of | confirmed | other: 5971 Noah C. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30770 | a 5973 -> b 5921 | child_of | confirmed | other: 5973 Lillie Mae Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30771 | a 5921 -> b 5973 | parent_of | confirmed | other: 5973 Lillie Mae Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30773 | a 5921 -> b 5977 | parent_of | confirmed | other: 5977 Eunice W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30774 | a 5978 -> b 5921 | child_of | confirmed | other: 5978 Nancy Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30775 | a 5921 -> b 5978 | parent_of | confirmed | other: 5978 Nancy Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30776 | a 5979 -> b 5921 | child_of | confirmed | other: 5979 Ralph B. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30777 | a 5921 -> b 5979 | parent_of | confirmed | other: 5979 Ralph B. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 32234 | a 5921 -> b 5808 | child_of | confirmed | other: 5808 Ephraim Charles Harmon | Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed amo...
+    rel 32235 | a 5921 -> b 12034 | child_of | confirmed | other: 12034 Eunice Carmean (b. 1805) | Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac W. Harman (b. 1829) is listed amo...
+  PERSON_PHOTOS (5): [{"id": 204980, "photo_id": 1185, "confidence_score": 1.0, "is_primary": 1}, {"id": 205295, "photo_id": 1197, "confidence_score": 1.0, "is_primary": 0}, {"id": 205921, "photo_id": 1221, "confidence_score": 1.0, "is_primary": 0}, {"id": 205979, "photo_id": 1211, "confidence_score": 1.0, "is_primary": 0}, {"id": 206005, "photo_id": 1188, "confidence_score": 1.0, "is_primary": 0}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (10):
+    link 11654 | persona 11654 | accepted | source: 111 | Isaac W. Harmon
+    link 11655 | persona 11655 | accepted | source: 114 | Isaac W. Harmon
+    link 11656 | persona 11656 | accepted | source: 360 | Isaac W. Harmon
+    link 11657 | persona 11657 | accepted | source: 644 | Isaac W. Harmon
+    link 11658 | persona 11658 | accepted | source: 662 | Isaac W. Harmon
+    link 11659 | persona 11659 | accepted | source: 729 | Isaac W. Harmon
+    link 11660 | persona 11660 | accepted | source: 747 | Isaac W. Harmon
+    link 11661 | persona 11661 | accepted | source: 855 | Isaac W. Harmon
+    link 11662 | persona 11662 | accepted | source: 860 | Isaac W. Harmon
+    link 11663 | persona 11663 | accepted | source: 1270 | Isaac W. Harmon
+  UPC_PRIMARY (2): [{"photo_id": 1185, "normalized_filename": "Harmon_Isaac.jpg"}, {"photo_id": 1188, "normalized_filename": "Harmon_Isaac_W_2.jpg"}]
+  PC_PRIMARY (2): [{"photo_id": 1185}, {"photo_id": 1188}]
+== PROFILE 5839 ==
+PERSON 5839 | name: Isaac Wilson Harmon | first: Isaac | middle: Wilson | maiden:  | married: Harmon | suffix: None | level: 3 | dataset: mitsawokett_delaware | source_page: HarmanIsaacWillie.htm
+  birth_info: 7 Jan 1847
+  death_info: 8 Mar 1923 (aged 76)
+  notes: Ingested from HarmanIsaacWillie.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | Verified via FindAGrave: https://www.findagrave.com/memorial/66405904/isaac-harmon [Harmon lineage package 2026-11-28] Spouse link to Lavina Ann Harmon added per GMike Harmon's lineage post (2...
+  fingerprint: 7559f31c64549ec066647f51cc884fb3f57db6943a17cb03685f75d4fa3204f1
+  FACTS (12):
+    fact 5054 | Name | date: NULL | place: NULL | value: Isaac Wilson Harmon
+      cit 5048 | source: 351 | NULL
+    fact 5055 | Birth | date: 7 Jan 1847 | place: NULL | value: NULL
+      cit 5049 | source: 351 | NULL
+      cit 25851 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording Isaac Wilson Harmon, born 7 Jan 1847.
+    fact 5056 | Death | date: 8 Mar 1923 (aged 76) | place: NULL | value: NULL
+      cit 5050 | source: 351 | NULL
+      cit 25852 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Isaac Wilson Harmon, deceased 8 Mar 1923 (aged 76).
+    fact 13841 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Rebecca Jackson
+      cit 12643 | source: 644 | ...She died in Sussex Co., DE in 1944 . She died in Sussex Co., DE in 1944 . Rebecca married Levin T. HARMON , the son of Isaac Harmon and Sarah Sockum. Levin w...
+    fact 14059 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Moors
+      cit 12861 | source: 729 | ...does not bear up to close scrutiny. The first appearance in the official records came at the trial of Levin Sockum and Isaac Harmon , Nanticoke descendants l...
+    fact 14379 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Obits
+      cit 13181 | source: 747 | ...Beach. Interment will be in the Isreal Cemetary, Lewes. Friends may call at the church between 7 and 8 tomorrow night. Isaac Harmon March 10, 1967 MILLSBORO:...
+    fact 15083 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Sockum
+      cit 13885 | source: 111 | ...gun powder to a negro. For an account of the story, see Moors Sarah Sockum daughter of Levin Sockum and wife of Isaac Harmon In 1757 John Scokem and his wife...
+    fact 15318 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Elizabeth Patience Wright
+      cit 14120 | source: 114 | ...Arthur had the following children: Clinton Johnson William Howard Johnson who married Eliza Ann Harmon, daughter of Isaac Harmon and Sara Jane Sockum Childre...
+    fact 15529 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14331 | source: 662 | ...Wright, Return Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Cl...
+    fact 21855 | Burial | date: 8 Mar 1923 (aged 76) | place: Delmarva | value: Interred in Delmarva cemetery (Find a Grave #66405904)
+      cit 25853 | source: 1963 | Gravestone photographic survey and memorial record for Isaac Wilson Harmon (Find a Grave Memorial #66405904).
+    fact 21856 | Census | date: 1850 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1850 US Federal Census
+      cit 25854 | source: 853 | 1850 United States Federal Census Schedule; Population schedule enumeration record for Isaac Wilson Harmon in Delmarva.
+      cit 25855 | source: 859 | 1920 United States Federal Census Schedule; Population schedule enumeration record for Isaac Wilson Harmon in Delmarva.
+    fact 21857 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Isaac Wilson Harmon
+      cit 25856 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Isaac Wilson Harmon.
+  RELATIONSHIPS (4):
+    rel 1035 | a 5839 -> b 5921 | child_of | confirmed | other: 5921 Isaac W. Harmon | GEDCOM Family tree linkage
+    rel 1036 | a 5839 -> b 10214 | child_of | confirmed | other: 10214 Sarah Jane Sockum | GEDCOM Family tree linkage
+    rel 32236 | a 5839 -> b 12035 | spouse | confirmed | other: 12035 Lavina Ann Harmon | Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Isaac Wilson Harman married Lavina Ann ...
+    rel 32237 | a 790 -> b 5839 | child_of | confirmed | other: 790 Ephraim Lincoln Harmon | Per GMike Harmon's compiled lineage post (Delaware Genealogy group, 2026-11-28): Ephraim Lincoln Harmon (b. January 16, ...
+  PERSON_PHOTOS (5): [{"id": 205547, "photo_id": 1185, "confidence_score": 1.0, "is_primary": 1}, {"id": 205872, "photo_id": 1197, "confidence_score": 1.0, "is_primary": 0}, {"id": 206563, "photo_id": 1221, "confidence_score": 1.0, "is_primary": 0}, {"id": 206614, "photo_id": 1211, "confidence_score": 1.0, "is_primary": 0}, {"id": 206646, "photo_id": 1188, "confidence_score": 1.0, "is_primary": 0}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (12):
+    link 11473 | persona 11473 | accepted | source: 111 | Isaac Wilson Harmon
+    link 11474 | persona 11474 | accepted | source: 114 | Isaac Wilson Harmon
+    link 11475 | persona 11475 | accepted | source: 351 | Isaac Wilson Harmon
+    link 11476 | persona 11476 | accepted | source: 644 | Isaac Wilson Harmon
+    link 11477 | persona 11477 | accepted | source: 662 | Isaac Wilson Harmon
+    link 11478 | persona 11478 | accepted | source: 729 | Isaac Wilson Harmon
+    link 11479 | persona 11479 | accepted | source: 747 | Isaac Wilson Harmon
+    link 11480 | persona 11480 | accepted | source: 853 | Isaac Wilson Harmon
+    link 11481 | persona 11481 | accepted | source: 859 | Isaac Wilson Harmon
+    link 11482 | persona 11482 | accepted | source: 1270 | Isaac Wilson Harmon
+    link 11483 | persona 11483 | accepted | source: 1271 | Isaac Wilson Harmon
+    link 11484 | persona 11484 | accepted | source: 1963 | Isaac Wilson Harmon
+  UPC_PRIMARY (0): []
+  PC_PRIMARY (0): []
+== SECTION 2: PAIRWISE COMPARISONS ==
+PAIR 5814 <-> 5921 | shared relatives: 0 []
+  DIRECT ROWS (0): []
+  PERSONAS LINKED TO BOTH (0): []
+PAIR 5814 <-> 5839 | shared relatives: 0 []
+  DIRECT ROWS (0): []
+  PERSONAS LINKED TO BOTH (0): []
+PAIR 5921 <-> 5839 | shared relatives: 1 [10214]
+  DIRECT ROWS (1): [{"id": 1035, "person_a_id": 5839, "person_b_id": 5921, "relationship_type": "child_of", "certainty": "confirmed"}]
+  PERSONAS LINKED TO BOTH (0): []
+AUDIT COMPLETE
