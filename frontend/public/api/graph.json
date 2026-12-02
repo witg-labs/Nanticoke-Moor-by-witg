@@ -21404,14 +21404,6 @@
     },
     {
       "from": 9334,
-      "to": 9336,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9334,
       "to": 9335,
       "label": "parent_of",
       "type": "parent_of",

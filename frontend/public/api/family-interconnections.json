@@ -70,13 +70,6 @@
     "description": "Documented child_of kinship connection between Luther Mosley Sammons and Rosella Mosley"
   },
   {
-    "family_a": "Clark",
-    "family_b": "Mosley",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 22,
-    "description": "Documented spouse kinship connection between Albeda Clark and Cassius Mosley"
-  },
-  {
     "family_a": "Bookram",
     "family_b": "Scott",
     "tie_type": "Marriage & Kinship Link",
@@ -131,6 +124,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 16,
     "description": "Documented spouse kinship connection between Lethia Harriett Coker and Burt Schroeder"
+  },
+  {
+    "family_a": "Clark",
+    "family_b": "Mosley",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 16,
+    "description": "Documented spouse kinship connection between Albeda Clark and Cassius Mosley"
   },
   {
     "family_a": "Carney",
@@ -553,13 +553,6 @@
     "description": "Documented spouse kinship connection between Ann Wright and Paynter Harman Nicey Harmon"
   },
   {
-    "family_a": "Clark",
-    "family_b": "Norwood",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 4,
-    "description": "Documented spouse kinship connection between Lydia E Norwood and James Clark"
-  },
-  {
     "family_a": "Morris",
     "family_b": "Sammons",
     "tie_type": "Marriage & Kinship Link",
@@ -712,6 +705,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 3,
     "description": "Documented cross_dataset_match kinship connection between Margaret Harmon and Margaret Durham"
+  },
+  {
+    "family_a": "Clark",
+    "family_b": "Norwood",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 3,
+    "description": "Documented spouse kinship connection between Lydia E Norwood and James Clark"
   },
   {
     "family_a": "Johnson",
