@@ -1,0 +1,165 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+persona baseline OK
+== PROFILE 9352 ==
+PERSON 9352 | name: William Aydelott Clark | first: William | middle: Aydelott | maiden:  | married: Clark | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 30 Nov 1855
+  death_info: 1837 Knox Co IN
+  notes: WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421)
+  fingerprint: dc5acd681b9d29e87c7ccbf6194d2e540e9cd6b2c802d2af61028f72fe6a7801
+  FACTS (10):
+    fact 8716 | Name | date: NULL | place: NULL | value: William Aydelott Clark
+      cit 8710 | source: 622 | NULL
+    fact 8718 | Death | date: 1837 Knox Co IN | place: NULL | value: NULL
+      cit 8712 | source: 622 | NULL
+      cit 32086 | source: 1271 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William Aydelott Clark, deceased 1837 Knox Co IN.
+    fact 12399 | Birth | date: 30 Nov 1855 | place: NULL | value: 30 Nov 1855 None
+      cit 16109 | source: 1251 | WikiTree assertion: William Aydelott Clark documented in WikiTree lineage profile Clark-93421.
+      cit 32085 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording William Aydelott Clark, born 30 Nov 1855.
+    fact 12848 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Albeda Coker
+      cit 11650 | source: 18 | ...Cassius MOSLEY and then to Calvin CLARK. Calvin was born in Millsboro, Sussex Co., DE on 22 October, 1887 , the son of William Clark and Flornece Drain. He b...
+    fact 14919 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Probate-Morgan
+      cit 13721 | source: 817 | ...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, t...
+    fact 15181 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: taxlist1.htm
+      cit 13983 | source: 835 | ...Little Creek Hundred 1778 Clear complete list Robert Butcher 12 Jacob Butcher 4 Selow Butcher 2 William Coursey 15 William Clark 4 John Cott 6 Willm Consalor...
+    fact 15227 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Tax Lists
+      cit 14029 | source: 836 | ...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd...
+    fact 15270 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: David Wright
+      cit 14072 | source: 112 | ...1889 - ) who married Winona J. Harmon Beth (died as an infant) Ward Wright (never married) Louise Wright who married William Clark They had the following chi...
+    fact 15534 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14336 | source: 662 | ...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents o...
+    fact 25223 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William Aydelott Clark
+      cit 32087 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William Aydelott Clark.
+  RELATIONSHIPS (1):
+    rel 3435 | a 9352 -> b 9350 | child_of | confirmed | other: 9350 Levin Clark | GEDCOM Family tree linkage
+  PERSON_PHOTOS (2): [{"id": 204985, "photo_id": 776, "confidence_score": 1.0, "is_primary": 1}, {"id": 205896, "photo_id": 1918, "confidence_score": 1.0, "is_primary": 0}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (10):
+    link 17630 | persona 17630 | accepted | source: 18 | William Aydelott Clark
+    link 17631 | persona 17631 | accepted | source: 112 | William Aydelott Clark
+    link 17632 | persona 17632 | accepted | source: 622 | William Aydelott Clark
+    link 17633 | persona 17633 | accepted | source: 662 | William Aydelott Clark
+    link 17634 | persona 17634 | accepted | source: 817 | William Aydelott Clark
+    link 17635 | persona 17635 | accepted | source: 835 | William Aydelott Clark
+    link 17636 | persona 17636 | accepted | source: 836 | William Aydelott Clark
+    link 17637 | persona 17637 | accepted | source: 1251 | William Aydelott Clark
+    link 17638 | persona 17638 | accepted | source: 1270 | William Aydelott Clark
+    link 17639 | persona 17639 | accepted | source: 1271 | William Aydelott Clark
+== PROFILE 10336 ==
+PERSON 10336 | name: William Vine Clark Jr | first: William | middle: Vine | maiden: Clark | married: Clark | suffix: Jr | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 30 Nov 1855
+  death_info: 1743 Sussex, Delaware, USA
+  notes: WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421) [Suffix 'Jr' realigned from surname field]
+  fingerprint: ba3d092ac73e1b7e6d36541333002d43e868415a5b5baf13d81a48668e5cb640
+  FACTS (10):
+    fact 9635 | Name | date: NULL | place: NULL | value: William Vine Clark Jr.
+      cit 9629 | source: 622 | NULL
+    fact 9637 | Death | date: 1743 Sussex, Delaware, USA | place: NULL | value: NULL
+      cit 9631 | source: 622 | NULL
+      cit 33654 | source: 1271 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William Vine Clark Jr, deceased 1743 Sussex, Delaware, USA.
+    fact 12445 | Birth | date: 30 Nov 1855 | place: NULL | value: 30 Nov 1855 None
+      cit 16155 | source: 1251 | WikiTree assertion: William Vine Clark Jr documented in WikiTree lineage profile Clark-93421.
+      cit 33653 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording William Vine Clark Jr, born 30 Nov 1855.
+    fact 12850 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Albeda Coker
+      cit 11652 | source: 18 | ...Cassius MOSLEY and then to Calvin CLARK. Calvin was born in Millsboro, Sussex Co., DE on 22 October, 1887 , the son of William Clark and Flornece Drain. He b...
+    fact 14921 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Probate-Morgan
+      cit 13723 | source: 817 | ...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, t...
+    fact 15188 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: taxlist1.htm
+      cit 13990 | source: 835 | ...Little Creek Hundred 1778 Clear complete list Robert Butcher 12 Jacob Butcher 4 Selow Butcher 2 William Coursey 15 William Clark 4 John Cott 6 Willm Consalor...
+    fact 15237 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Tax Lists
+      cit 14039 | source: 836 | ...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd...
+    fact 15271 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: David Wright
+      cit 14073 | source: 112 | ...1889 - ) who married Winona J. Harmon Beth (died as an infant) Ward Wright (never married) Louise Wright who married William Clark They had the following chi...
+    fact 15543 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14345 | source: 662 | ...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents o...
+    fact 25940 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William Vine Clark Jr
+      cit 33655 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William Vine Clark Jr.
+  RELATIONSHIPS (2):
+    rel 3641 | a 10336 -> b 10337 | child_of | confirmed | other: 10337 William CLARKE Esq | GEDCOM Family tree linkage
+    rel 3647 | a 10334 -> b 10336 | child_of | confirmed | other: 10334 William Russell Wyniaco Clark | GEDCOM Family tree linkage
+  PERSON_PHOTOS (2): [{"id": 206624, "photo_id": 1918, "confidence_score": 1.0, "is_primary": 0}, {"id": 207675, "photo_id": 776, "confidence_score": 1.0, "is_primary": 1}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (10):
+    link 19311 | persona 19311 | accepted | source: 18 | William Vine Clark Jr
+    link 19312 | persona 19312 | accepted | source: 112 | William Vine Clark Jr
+    link 19313 | persona 19313 | accepted | source: 622 | William Vine Clark Jr.
+    link 19314 | persona 19314 | accepted | source: 662 | William Vine Clark Jr
+    link 19315 | persona 19315 | accepted | source: 817 | William Vine Clark Jr
+    link 19316 | persona 19316 | accepted | source: 835 | William Vine Clark Jr
+    link 19317 | persona 19317 | accepted | source: 836 | William Vine Clark Jr
+    link 19318 | persona 19318 | accepted | source: 1251 | William Vine Clark Jr
+    link 19319 | persona 19319 | accepted | source: 1270 | William Vine Clark Jr
+    link 19320 | persona 19320 | accepted | source: 1271 | William Vine Clark Jr
+== PROFILE 10337 ==
+PERSON 10337 | name: William CLARKE Esq | first: William | middle: CLARKE | maiden: Clark | married: CLARKE | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 30 Nov 1855
+  death_info: 24 April 1705 Lewes Hundred, Sussex, Delaware, USA
+  notes: WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421)
+  fingerprint: cfeae0f76fdb0217b82c8267725f5eb4b6eaef04dbe84aafe0aa34c07f09ccca
+  FACTS (7):
+    fact 9638 | Name | date: NULL | place: NULL | value: William CLARKE Esq.
+      cit 9632 | source: 622 | NULL
+    fact 9640 | Death | date: 24 April 1705 Lewes Hundred, Sussex, Delaware, USA | place: NULL | value: NULL
+      cit 9634 | source: 622 | NULL
+      cit 33657 | source: 1271 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William CLARKE Esq, deceased 24 April 1705 Lewes Hundred, Sus...
+    fact 12446 | Birth | date: 30 Nov 1855 | place: NULL | value: 30 Nov 1855 None
+      cit 16156 | source: 1251 | WikiTree assertion: William CLARKE Esq documented in WikiTree lineage profile Clark-93421.
+      cit 33656 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording William CLARKE Esq, born 30 Nov 1855.
+    fact 14922 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Probate-Morgan
+      cit 13724 | source: 817 | ...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, t...
+    fact 15238 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Tax Lists
+      cit 14040 | source: 836 | ...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd...
+    fact 15544 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14346 | source: 662 | ...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents o...
+    fact 25941 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William CLARKE Esq
+      cit 33658 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William CLARKE Esq.
+  RELATIONSHIPS (1):
+    rel 3641 | a 10336 -> b 10337 | child_of | confirmed | other: 10336 William Vine Clark Jr | GEDCOM Family tree linkage
+  PERSON_PHOTOS (2): [{"id": 205662, "photo_id": 776, "confidence_score": 1.0, "is_primary": 1}, {"id": 207633, "photo_id": 1918, "confidence_score": 1.0, "is_primary": 0}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (7):
+    link 19321 | persona 19321 | accepted | source: 622 | William CLARKE Esq.
+    link 19322 | persona 19322 | accepted | source: 662 | William CLARKE Esq
+    link 19323 | persona 19323 | accepted | source: 817 | William CLARKE Esq
+    link 19324 | persona 19324 | accepted | source: 836 | William CLARKE Esq
+    link 19325 | persona 19325 | accepted | source: 1251 | William CLARKE Esq
+    link 19326 | persona 19326 | accepted | source: 1270 | William CLARKE Esq
+    link 19327 | persona 19327 | accepted | source: 1271 | William CLARKE Esq
+== SECTION 2: THREE-WAY COMPARISONS ==
+PAIR 9352 <-> 10336 | shared relatives: 0 []
+  DIRECT ROWS (0): []
+  IDENTICAL FACTS (type, date, value): 7 of 10 / 10
+    identical: Birth | 30 Nov 1855 | 30 Nov 1855 None
+    identical: Document Mention | None | Documented in primary record: Albeda Coker
+    identical: Document Mention | None | Documented in primary record: David Wright
+    identical: Document Mention | None | Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaw...
+    identical: Document Mention | None | Documented in primary record: Probate-Morgan
+    identical: Document Mention | None | Documented in primary record: Tax Lists
+    identical: Document Mention | None | Documented in primary record: taxlist1.htm
+  PERSONAS LINKED TO BOTH (0): []
+PAIR 9352 <-> 10337 | shared relatives: 0 []
+  DIRECT ROWS (0): []
+  IDENTICAL FACTS (type, date, value): 4 of 10 / 7
+    identical: Birth | 30 Nov 1855 | 30 Nov 1855 None
+    identical: Document Mention | None | Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaw...
+    identical: Document Mention | None | Documented in primary record: Probate-Morgan
+    identical: Document Mention | None | Documented in primary record: Tax Lists
+  PERSONAS LINKED TO BOTH (0): []
+PAIR 10336 <-> 10337 | shared relatives: 0 []
+  DIRECT ROWS (1): [{"id": 3641, "person_a_id": 10336, "person_b_id": 10337, "relationship_type": "child_of", "certainty": "confirmed"}]
+  IDENTICAL FACTS (type, date, value): 4 of 10 / 7
+    identical: Birth | 30 Nov 1855 | 30 Nov 1855 None
+    identical: Document Mention | None | Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaw...
+    identical: Document Mention | None | Documented in primary record: Probate-Morgan
+    identical: Document Mention | None | Documented in primary record: Tax Lists
+  PERSONAS LINKED TO BOTH (0): []
+RELATIVES SHARED BY ALL THREE: 0 []
+AUDIT COMPLETE
