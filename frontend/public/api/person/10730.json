@@ -182,18 +182,10 @@
     {
       "relationship_type": "child_of",
       "role": "parent",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 9964,
-      "rel_name": "Agnes Beatrice Wright"
-    },
-    {
-      "relationship_type": "child_of",
-      "role": "parent",
       "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
       "certainty": "census_confirmed",
-      "rel_id": 11663,
-      "rel_name": "Agnes Jackson"
+      "rel_id": 9964,
+      "rel_name": "Agnes Beatrice Wright"
     }
   ],
   "photos": [],

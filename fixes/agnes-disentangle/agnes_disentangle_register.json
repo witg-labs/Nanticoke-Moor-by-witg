@@ -1,0 +1,275 @@
+{
+ "applied_at": "2026-12-02T07:57:06Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-025705",
+ "citations_detached": [
+  {
+   "citation_id": 36950,
+   "evidence_text": "1790 United States Federal Census Schedule; Population schedule enumeration record for Agnes Jackson in Delmarva.",
+   "fact_id": 16087,
+   "source_id": 1275
+  },
+  {
+   "citation_id": 36951,
+   "evidence_text": "1840 United States Federal Census Schedule; Population schedule enumeration record for Agnes Jackson in Delmarva.",
+   "fact_id": 16087,
+   "source_id": 1280
+  },
+  {
+   "citation_id": 33133,
+   "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Agnes Beatrice Wright in Delmarva.",
+   "fact_id": 25705,
+   "source_id": 862
+  }
+ ],
+ "facts_moved": [
+  {
+   "fact": {
+    "date_string": "1940",
+    "fact_id": 16087,
+    "fact_type": "Census",
+    "person_id": 11663,
+    "place_id": 10,
+    "place_string": "Sussex County, Delaware",
+    "value_string": "1940 US Federal Census: Wife, age 26. Household: Samuel Jackson (Head, age 30), Agnes Jackson (Wife, age 26), William E Jackson (Son, age 9), Bettis Jackson (Daughter, age 7), Robert Jackson (Son, age 5), Benson Jackson (Son, age 4), Bendel Jackson (Son, age 2)"
+   },
+   "from": 11663,
+   "to": 9964
+  },
+  {
+   "fact": {
+    "date_string": "1950",
+    "fact_id": 16107,
+    "fact_type": "Census",
+    "person_id": 11663,
+    "place_id": 10,
+    "place_string": "Sussex County, Delaware",
+    "value_string": "1950 US Federal Census: Wife, age 36. Household: Samuel Jackson (Head, age 41), Agnes Jackson (Wife, age 36), Wm Edward Jackson (Son, age 19), Betty Jackson (Daughter, age 18), Robert W Jackson (Son, age 16), Samuel B Jackson (Son, age 14), George Jackson (Son, age 13), Blenda Jackson (Daughter, age 10), Bruce Jackson (Son, age 7)"
+   },
+   "from": 11663,
+   "to": 9964
+  }
+ ],
+ "name_field_changes": {
+  "maiden_name": {
+   "from": "",
+   "to": "Wright"
+  },
+  "married_last_name": {
+   "from": "Wright",
+   "to": "Jackson"
+  }
+ },
+ "notes_appended": [
+  9964,
+  11663
+ ],
+ "package": "agnes-disentangle",
+ "post_counts": {
+  "citations": 35512,
+  "facts": 25921,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3924,
+  "sources": 2714
+ },
+ "pre_counts": {
+  "citations": 35515,
+  "facts": 25921,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3933,
+  "sources": 2714
+ },
+ "relationships_deleted": [
+  {
+   "certainty": "census_confirmed",
+   "evidence_text": "Confirmed in 1950 US Federal Census household (Sussex, Delaware, USA)",
+   "id": 28830,
+   "person_a_id": 10725,
+   "person_b_id": 11663,
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "census_confirmed",
+   "evidence_text": "Confirmed in 1940 US Federal Census as Son of household head (Sussex, Delaware)",
+   "id": 28831,
+   "person_a_id": 439,
+   "person_b_id": 11663,
+   "relationship_type": "child_of"
+  },
+  {
+   "certainty": "census_confirmed",
+   "evidence_text": "Confirmed in 1940 US Federal Census as Son of household head (Sussex, Delaware)",
+   "id": 28833,
+   "person_a_id": 9564,
+   "person_b_id": 11663,
+   "relationship_type": "child_of"
+  }
+ ],
+ "relationships_deleted_superseded": [
+  {
+   "certainty": "confirmed",
+   "evidence_text": "GEDCOM Family tree linkage",
+   "id": 2443,
+   "person_a_id": 9965,
+   "person_b_id": 9964,
+   "reason": "Superseded by the census_confirmed child_of row 28837 (1950 census) for the same child-mother link; this GEDCOM tree-linkage duplicate is deleted so the census row can be re-pointed to 9964 under UNIQUE(person_a_id, person_b_id, relationship_type). The GEDCOM parent_of rows 31502-31507 stay untouched.",
+   "relationship_type": "child_of",
+   "superseded_by": 28837
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "GEDCOM Family tree linkage",
+   "id": 2445,
+   "person_a_id": 10727,
+   "person_b_id": 9964,
+   "reason": "Superseded by the census_confirmed child_of row 28838 (1950 census) for the same child-mother link; this GEDCOM tree-linkage duplicate is deleted so the census row can be re-pointed to 9964 under UNIQUE(person_a_id, person_b_id, relationship_type). The GEDCOM parent_of rows 31502-31507 stay untouched.",
+   "relationship_type": "child_of",
+   "superseded_by": 28838
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "GEDCOM Family tree linkage",
+   "id": 2447,
+   "person_a_id": 9374,
+   "person_b_id": 9964,
+   "reason": "Superseded by the census_confirmed child_of row 28839 (1950 census) for the same child-mother link; this GEDCOM tree-linkage duplicate is deleted so the census row can be re-pointed to 9964 under UNIQUE(person_a_id, person_b_id, relationship_type). The GEDCOM parent_of rows 31502-31507 stay untouched.",
+   "relationship_type": "child_of",
+   "superseded_by": 28839
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "GEDCOM Family tree linkage",
+   "id": 2449,
+   "person_a_id": 10728,
+   "person_b_id": 9964,
+   "reason": "Superseded by the census_confirmed child_of row 28840 (1950 census) for the same child-mother link; this GEDCOM tree-linkage duplicate is deleted so the census row can be re-pointed to 9964 under UNIQUE(person_a_id, person_b_id, relationship_type). The GEDCOM parent_of rows 31502-31507 stay untouched.",
+   "relationship_type": "child_of",
+   "superseded_by": 28840
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "GEDCOM Family tree linkage",
+   "id": 2451,
+   "person_a_id": 10729,
+   "person_b_id": 9964,
+   "reason": "Superseded by the census_confirmed child_of row 28841 (1950 census) for the same child-mother link; this GEDCOM tree-linkage duplicate is deleted so the census row can be re-pointed to 9964 under UNIQUE(person_a_id, person_b_id, relationship_type). The GEDCOM parent_of rows 31502-31507 stay untouched.",
+   "relationship_type": "child_of",
+   "superseded_by": 28841
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "GEDCOM Family tree linkage",
+   "id": 2453,
+   "person_a_id": 10730,
+   "person_b_id": 9964,
+   "reason": "Superseded by the census_confirmed child_of row 28842 (1950 census) for the same child-mother link; this GEDCOM tree-linkage duplicate is deleted so the census row can be re-pointed to 9964 under UNIQUE(person_a_id, person_b_id, relationship_type). The GEDCOM parent_of rows 31502-31507 stay untouched.",
+   "relationship_type": "child_of",
+   "superseded_by": 28842
+  }
+ ],
+ "relationships_repointed": [
+  {
+   "after": {
+    "id": 28837,
+    "person_a_id": 9965,
+    "person_b_id": 9964,
+    "relationship_type": "child_of"
+   },
+   "before": {
+    "certainty": "census_confirmed",
+    "evidence_text": "Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)",
+    "id": 28837,
+    "person_a_id": 9965,
+    "person_b_id": 11663,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "after": {
+    "id": 28838,
+    "person_a_id": 10727,
+    "person_b_id": 9964,
+    "relationship_type": "child_of"
+   },
+   "before": {
+    "certainty": "census_confirmed",
+    "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+    "id": 28838,
+    "person_a_id": 10727,
+    "person_b_id": 11663,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "after": {
+    "id": 28839,
+    "person_a_id": 9374,
+    "person_b_id": 9964,
+    "relationship_type": "child_of"
+   },
+   "before": {
+    "certainty": "census_confirmed",
+    "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+    "id": 28839,
+    "person_a_id": 9374,
+    "person_b_id": 11663,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "after": {
+    "id": 28840,
+    "person_a_id": 10728,
+    "person_b_id": 9964,
+    "relationship_type": "child_of"
+   },
+   "before": {
+    "certainty": "census_confirmed",
+    "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+    "id": 28840,
+    "person_a_id": 10728,
+    "person_b_id": 11663,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "after": {
+    "id": 28841,
+    "person_a_id": 10729,
+    "person_b_id": 9964,
+    "relationship_type": "child_of"
+   },
+   "before": {
+    "certainty": "census_confirmed",
+    "evidence_text": "Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)",
+    "id": 28841,
+    "person_a_id": 10729,
+    "person_b_id": 11663,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "after": {
+    "id": 28842,
+    "person_a_id": 10730,
+    "person_b_id": 9964,
+    "relationship_type": "child_of"
+   },
+   "before": {
+    "certainty": "census_confirmed",
+    "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+    "id": 28842,
+    "person_a_id": 10730,
+    "person_b_id": 11663,
+    "relationship_type": "child_of"
+   }
+  }
+ ]
+}
