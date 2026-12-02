@@ -4,13 +4,13 @@
     "name": "Agnes Beatrice Wright",
     "first_name": "Agnes",
     "middle_name": "Beatrice",
-    "maiden_name": "",
-    "married_last_name": "Wright",
+    "maiden_name": "Wright",
+    "married_last_name": "Jackson",
     "evidence_level": 3,
     "source_page": "Davis Family Tree.ged",
     "birth_info": "14 September 1913 Delaware",
     "death_info": "23 Aug 2000 Millsboro, Sussex, Delaware, USA",
-    "notes": "[Horace Wright package 2026-11-29] Father link added: Horace E. Wright (b. 17 Nov 1892, d. 1994), whose profile was created by the Horace Wright package, per the Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295), which name her as the daughter of Horace E. Wright and Arabella B. Morris. Her existing link to her mother (profile 9963) is unchanged. Compiled-source level, not primary-record proof; settling records: Horace E. Wright's 1994 Delaware death certificate and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris.",
+    "notes": "[Horace Wright package 2026-11-29] Father link added: Horace E. Wright (b. 17 Nov 1892, d. 1994), whose profile was created by the Horace Wright package, per the Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295), which name her as the daughter of Horace E. Wright and Arabella B. Morris. Her existing link to her mother (profile 9963) is unchanged. Compiled-source level, not primary-record proof; settling records: Horace E. Wright's 1994 Delaware death certificate and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris. [Agnes disentangle package 2026-12-02: the 1940 and 1950 census facts and the census mother rows for Samuel Jackson's children were moved here from profile 11663 (Agnes Jackson, b. 1772), whose profile layered the two women. See the package register.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "14 September 1913 Delaware",
     "birth_place": null,
@@ -94,6 +94,44 @@
       ]
     },
     {
+      "fact_id": 16087,
+      "person_id": 9964,
+      "fact_type": "Census",
+      "date_string": "1940",
+      "place_string": "Sussex County, Delaware",
+      "value_string": "1940 US Federal Census: Wife, age 26. Household: Samuel Jackson (Head, age 30), Agnes Jackson (Wife, age 26), William E Jackson (Son, age 9), Bettis Jackson (Daughter, age 7), Robert Jackson (Son, age 5), Benson Jackson (Son, age 4), Bendel Jackson (Son, age 2)",
+      "citations": [
+        {
+          "citation_id": 14897,
+          "fact_id": 16087,
+          "source_id": 861,
+          "evidence_text": "1940 United States Federal Census, Delaware, Sussex, Delaware. Dwelling record #254599",
+          "source_title": "1940 United States Federal Census",
+          "source_url": "m-t0627-00548-00373.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 16107,
+      "person_id": 9964,
+      "fact_type": "Census",
+      "date_string": "1950",
+      "place_string": "Sussex County, Delaware",
+      "value_string": "1950 US Federal Census: Wife, age 36. Household: Samuel Jackson (Head, age 41), Agnes Jackson (Wife, age 36), Wm Edward Jackson (Son, age 19), Betty Jackson (Daughter, age 18), Robert W Jackson (Son, age 16), Samuel B Jackson (Son, age 14), George Jackson (Son, age 13), Blenda Jackson (Daughter, age 10), Bruce Jackson (Son, age 7)",
+      "citations": [
+        {
+          "citation_id": 14917,
+          "fact_id": 16107,
+          "source_id": 862,
+          "evidence_text": "1950 United States Federal Census, Delaware, Sussex, Delaware, USA. Dwelling record #1211860",
+          "source_title": "1950 United States Federal Census",
+          "source_url": "43290879-Delaware-072502-0017.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
       "fact_id": 25705,
       "person_id": 9964,
       "fact_type": "Census",
@@ -108,15 +146,6 @@
           "evidence_text": "1920 United States Federal Census Schedule; Population schedule enumeration record for Agnes Beatrice Wright in Delmarva.",
           "source_title": "1920 United States Federal Census",
           "source_url": "4295769-00352.jpg",
-          "source_dataset": "Delaware Federal Census"
-        },
-        {
-          "citation_id": 33133,
-          "fact_id": 25705,
-          "source_id": 862,
-          "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Agnes Beatrice Wright in Delmarva.",
-          "source_title": "1950 United States Federal Census",
-          "source_url": "43290879-Delaware-072502-0017.jpg",
           "source_dataset": "Delaware Federal Census"
         }
       ]
@@ -170,60 +199,60 @@
       "rel_name": "Samuel Jackson"
     },
     {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 9965,
-      "rel_name": "Betty Bernice Jackson"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 10727,
-      "rel_name": "Robert Winston Jackson"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 9374,
-      "rel_name": "Samuel Benson Jackson Jr"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 10728,
-      "rel_name": "George Bendell Jackson"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 10729,
-      "rel_name": "Blenda A. Jackson"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 10730,
-      "rel_name": "Bruce L. Jackson"
-    },
-    {
       "relationship_type": "child_of",
       "role": "parent",
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 9963,
       "rel_name": "Arabella B. Wright"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)",
+      "certainty": "census_confirmed",
+      "rel_id": 9965,
+      "rel_name": "Betty Bernice Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+      "certainty": "census_confirmed",
+      "rel_id": 10727,
+      "rel_name": "Robert Winston Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+      "certainty": "census_confirmed",
+      "rel_id": 9374,
+      "rel_name": "Samuel Benson Jackson Jr"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+      "certainty": "census_confirmed",
+      "rel_id": 10728,
+      "rel_name": "George Bendell Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Confirmed in 1950 US Federal Census as Daughter of household head (Sussex, Delaware, USA)",
+      "certainty": "census_confirmed",
+      "rel_id": 10729,
+      "rel_name": "Blenda A. Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Confirmed in 1950 US Federal Census as Son of household head (Sussex, Delaware, USA)",
+      "certainty": "census_confirmed",
+      "rel_id": 10730,
+      "rel_name": "Bruce L. Jackson"
     },
     {
       "relationship_type": "parent_of",

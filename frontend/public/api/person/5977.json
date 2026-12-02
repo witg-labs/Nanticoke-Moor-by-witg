@@ -167,7 +167,7 @@
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 5921,
-      "rel_name": "Isaac W. Harmon"
+      "rel_name": "Isaac Wilson Willie Harmon"
     },
     {
       "relationship_type": "child_of",
@@ -184,14 +184,6 @@
       "certainty": "confirmed",
       "rel_id": 11872,
       "rel_name": "Lillie White"
-    },
-    {
-      "relationship_type": "child_of",
-      "role": "parent",
-      "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed",
-      "rel_id": 5920,
-      "rel_name": "Sarah Jane Sockum Harmon"
     }
   ],
   "photos": [],
@@ -214,7 +206,7 @@
     "children": [
       {
         "id": 5921,
-        "name": "Isaac W. Harmon",
+        "name": "Isaac Wilson Willie Harmon",
         "children": [
           {
             "id": 5808,
