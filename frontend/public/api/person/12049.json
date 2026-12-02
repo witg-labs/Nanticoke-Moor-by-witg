@@ -1,0 +1,116 @@
+{
+  "person": {
+    "person_id": 12049,
+    "name": "John A. Jackson (1869-1939)",
+    "first_name": "John",
+    "middle_name": "A.",
+    "maiden_name": "",
+    "married_last_name": "Jackson",
+    "evidence_level": 1,
+    "source_page": "jacksnja.htm",
+    "birth_info": "2 April 1869 Sussex County, Delaware",
+    "death_info": "8 January 1939",
+    "notes": "[Created by john-a-jackson-creation package 2026-12-02. Son of Robert B. Jackson (409) and Lydia Ann Wright (410) per jacksnja.htm (source 67). Compiled-source level; no primary record has been read for this man yet.]",
+    "dataset_source": "lynncjackson",
+    "birth_date": "2 April 1869 Sussex County, Delaware",
+    "birth_place": null,
+    "death_date": "8 January 1939",
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28396,
+      "person_id": 12049,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "John A. Jackson",
+      "citations": [
+        {
+          "citation_id": 37897,
+          "fact_id": 28396,
+          "source_id": 67,
+          "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+          "source_title": "Record: jacksnja.htm",
+          "source_url": "jacksnja.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28397,
+      "person_id": 12049,
+      "fact_type": "Birth",
+      "date_string": "2 April 1869",
+      "place_string": "Sussex County, Delaware",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37898,
+          "fact_id": 28397,
+          "source_id": 67,
+          "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+          "source_title": "Record: jacksnja.htm",
+          "source_url": "jacksnja.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 28398,
+      "person_id": 12049,
+      "fact_type": "Death",
+      "date_string": "8 January 1939",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37899,
+          "fact_id": 28398,
+          "source_id": 67,
+          "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+          "source_title": "Record: jacksnja.htm",
+          "source_url": "jacksnja.htm",
+          "source_dataset": "lynncjackson"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per jacksnja.htm (source 67): John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright.",
+      "certainty": "confirmed",
+      "rel_id": 409,
+      "rel_name": "Robert B. Jackson"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Per jacksnja.htm (source 67): John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright.",
+      "certainty": "confirmed",
+      "rel_id": 410,
+      "rel_name": "Lydia Ann Wright"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12049,
+    "name": "John A. Jackson (1869-1939)",
+    "children": [
+      {
+        "id": 409,
+        "name": "Robert B. Jackson",
+        "children": []
+      },
+      {
+        "id": 410,
+        "name": "Lydia Ann Wright",
+        "children": []
+      }
+    ]
+  }
+}

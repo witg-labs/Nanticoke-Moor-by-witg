@@ -2967,7 +2967,7 @@
     "primary_photo": "assets/archive_media/people/Robert_B_Jackson.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 3
   },
   {
     "id": 410,
@@ -2985,7 +2985,7 @@
     "primary_photo": "assets/archive_media/people/Jackson_Lydia_Ann_Wright.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 0
+    "connections_count": 1
   },
   {
     "id": 411,
@@ -68884,5 +68884,23 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
+  },
+  {
+    "id": 12049,
+    "name": "John A. Jackson (1869-1939)",
+    "surname": "1869-1939",
+    "birth": "2 April 1869 Sussex County, Delaware",
+    "death": "8 January 1939",
+    "birth_year": 1869,
+    "death_year": 1939,
+    "state": "Delaware",
+    "birth_place": "2 April 1869 Sussex County, Delaware",
+    "death_place": "8 January 1939",
+    "dataset": "lynncjackson",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 2
   }
 ]

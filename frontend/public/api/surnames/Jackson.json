@@ -1,6 +1,6 @@
 {
   "surname": "Jackson",
-  "individual_count": 121,
+  "individual_count": 122,
   "photo_count": 101,
   "category_counts": {
     "documents": 5,
@@ -2010,6 +2010,18 @@
       "photo_count": 1
     },
     {
+      "person_id": 12049,
+      "name": "John A. Jackson (1869-1939)",
+      "first_name": "John",
+      "middle_name": "A.",
+      "maiden_name": "",
+      "married_last_name": "Jackson",
+      "birth_info": "2 April 1869 Sussex County, Delaware",
+      "death_info": "8 January 1939",
+      "notes": "[Created by john-a-jackson-creation package 2026-12-02. Son of Robert B. Jackson (409) and Lydia Ann Wright (410) per jacksnja.htm (source 67). Compiled-source level; no primary record has been read for this man yet.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 18,
       "name": "John Jackson",
       "first_name": "John",
@@ -2582,7 +2594,7 @@
       "married_last_name": "Jackson",
       "birth_info": "15 Feb 1842",
       "death_info": "29 Dec 1915",
-      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3).",
+      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3). [John A. Jackson creation package 2026-12-02: the two fenced 8 Jan 1939 death facts were detached to the package register and a profile for John A. Jackson was created from the jacksnja.htm evidence.]",
       "photo_count": 1
     },
     {

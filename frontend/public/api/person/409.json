@@ -10,7 +10,7 @@
     "source_page": "jacksnja.htm",
     "birth_info": "15 Feb 1842",
     "death_info": "29 Dec 1915",
-    "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3).",
+    "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3). [John A. Jackson creation package 2026-12-02: the two fenced 8 Jan 1939 death facts were detached to the package register and a profile for John A. Jackson was created from the jacksnja.htm evidence.]",
     "dataset_source": "lynncjackson",
     "birth_date": "15 Feb 1842",
     "birth_place": null,
@@ -34,44 +34,6 @@
           "source_title": "Record: jacksnja.htm",
           "source_url": "jacksnja.htm",
           "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 11742,
-      "person_id": 409,
-      "fact_type": "Death",
-      "date_string": "8 January, 1939",
-      "place_string": null,
-      "value_string": "died 8 January, 1939",
-      "citations": [
-        {
-          "citation_id": 15452,
-          "fact_id": 11742,
-          "source_id": 982,
-          "evidence_text": "Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.",
-          "source_title": "Record: FindAGrave Memorial 197860963",
-          "source_url": "https://www.findagrave.com/memorial/197860963/robert-jackson",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
-      "fact_id": 11743,
-      "person_id": 409,
-      "fact_type": "Death",
-      "date_string": "8 January, 1939",
-      "place_string": null,
-      "value_string": "died 8 January, 1939",
-      "citations": [
-        {
-          "citation_id": 15453,
-          "fact_id": 11743,
-          "source_id": 982,
-          "evidence_text": "Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.",
-          "source_title": "Record: FindAGrave Memorial 197860963",
-          "source_url": "https://www.findagrave.com/memorial/197860963/robert-jackson",
-          "source_dataset": "findagrave"
         }
       ]
     },
@@ -168,6 +130,14 @@
       "certainty": "confirmed",
       "rel_id": 8791,
       "rel_name": "Mary E Jackson"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per jacksnja.htm (source 67): John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright.",
+      "certainty": "confirmed",
+      "rel_id": 12049,
+      "rel_name": "John A. Jackson (1869-1939)"
     }
   ],
   "photos": [

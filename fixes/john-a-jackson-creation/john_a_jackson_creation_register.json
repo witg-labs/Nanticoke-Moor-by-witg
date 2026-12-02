@@ -1,0 +1,232 @@
+{
+ "applied_at": "2026-12-02T07:59:52Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-025951",
+ "detached_facts": [
+  {
+   "citations": [
+    {
+     "citation_id": 15452,
+     "evidence_text": "Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.",
+     "fact_id": 11742,
+     "source_id": 982
+    }
+   ],
+   "fact": {
+    "date_string": "8 January, 1939",
+    "fact_id": 11742,
+    "fact_type": "Death",
+    "person_id": 409,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "died 8 January, 1939"
+   }
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 15453,
+     "evidence_text": "Memorial assertion: Robert B. Jackson documented in FindAGrave Memorial #197860963.",
+     "fact_id": 11743,
+     "source_id": 982
+    }
+   ],
+   "fact": {
+    "date_string": "8 January, 1939",
+    "fact_id": 11743,
+    "fact_type": "Death",
+    "person_id": 409,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "died 8 January, 1939"
+   }
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 15454,
+     "evidence_text": "Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.",
+     "fact_id": 11744,
+     "source_id": 983
+    }
+   ],
+   "fact": {
+    "date_string": "8 January, 1939",
+    "fact_id": 11744,
+    "fact_type": "Death",
+    "person_id": 410,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "died 8 January, 1939"
+   }
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 15455,
+     "evidence_text": "Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.",
+     "fact_id": 11745,
+     "source_id": 983
+    }
+   ],
+   "fact": {
+    "date_string": "8 January, 1939",
+    "fact_id": 11745,
+    "fact_type": "Death",
+    "person_id": 410,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "died 8 January, 1939"
+   }
+  }
+ ],
+ "new_citations": [
+  {
+   "citation_id": 37897,
+   "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+   "fact_id": 28396,
+   "source_id": 67
+  },
+  {
+   "citation_id": 37898,
+   "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+   "fact_id": 28397,
+   "source_id": 67
+  },
+  {
+   "citation_id": 37899,
+   "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+   "fact_id": 28398,
+   "source_id": 67
+  }
+ ],
+ "new_facts": [
+  {
+   "date_string": null,
+   "fact_id": 28396,
+   "fact_type": "Name",
+   "person_id": 12049,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "John A. Jackson"
+  },
+  {
+   "date_string": "2 April 1869",
+   "fact_id": 28397,
+   "fact_type": "Birth",
+   "person_id": 12049,
+   "place_id": null,
+   "place_string": "Sussex County, Delaware",
+   "value_string": null
+  },
+  {
+   "date_string": "8 January 1939",
+   "fact_id": 28398,
+   "fact_type": "Death",
+   "person_id": 12049,
+   "place_id": null,
+   "place_string": null,
+   "value_string": null
+  }
+ ],
+ "new_person": {
+  "birth_info": "2 April 1869 Sussex County, Delaware",
+  "dataset_source": "lynncjackson",
+  "death_info": "8 January 1939",
+  "evidence_level": 1,
+  "first_name": "John",
+  "maiden_name": "",
+  "married_last_name": "Jackson",
+  "middle_name": "A.",
+  "name": "John A. Jackson (1869-1939)",
+  "notes": "[Created by john-a-jackson-creation package 2026-12-02. Son of Robert B. Jackson (409) and Lydia Ann Wright (410) per jacksnja.htm (source 67). Compiled-source level; no primary record has been read for this man yet.]",
+  "person_id": 12049,
+  "source_page": "jacksnja.htm",
+  "suffix": null
+ },
+ "new_person_id": 12049,
+ "new_persona": {
+  "citation_id": 37897,
+  "created_at": "2026-12-02T07:59:52Z",
+  "created_by": "john-a-jackson-creation package 2026-12-02",
+  "name_as_recorded": "John A. Jackson",
+  "persona_id": 23459,
+  "recorded_text": "{\"cluster_citation_ids\": [37897, 37898, 37899], \"evidence_text\": \"John A. Jackson Preserved Primary Document \\u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...\", \"name_from\": \"record\"}",
+  "source_id": 67
+ },
+ "new_persona_link": {
+  "decided_at": "2026-12-02T07:59:52Z",
+  "decided_in": "john-a-jackson-creation package 2026-12-02",
+  "link_id": 23459,
+  "person_id": 12049,
+  "persona_id": 23459,
+  "rationale": "Created with the profile from jacksnja.htm (source 67), which names him as the son of Robert B. Jackson and Lydia Ann Wright.",
+  "status": "accepted"
+ },
+ "new_relationships": [
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Per jacksnja.htm (source 67): John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright.",
+   "id": 32252,
+   "person_a_id": 12049,
+   "person_b_id": 409,
+   "relationship_type": "child_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Per jacksnja.htm (source 67): John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright.",
+   "id": 32253,
+   "person_a_id": 12049,
+   "person_b_id": 410,
+   "relationship_type": "child_of"
+  }
+ ],
+ "notes_appended": {
+  "409": {
+   "after": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3). [John A. Jackson creation package 2026-12-02: the two fenced 8 Jan 1939 death facts were detached to the package register and a profile for John A. Jackson was created from the jacksnja.htm evidence.]",
+   "before": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3)."
+  },
+  "410": {
+   "after": "Linked to wright-l.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/108017060/lydia-wright\nBulk batch3: Racial Classification fact 15813 flagged generic_unverified (the 1860 census entry is a 10-year-old Lydia; this woman was born 1827). Death facts 11744/11745 (8 Jan 1939) are left in place, fenced pending the John A. Jackson profile decision. [Bulk batch3 package 2026-11-29] [John A. Jackson creation package 2026-12-02: the Batch 3 fencing is resolved. The two fenced 8 Jan 1939 death facts were detached to the package register and a profile for John A. Jackson was created, linked as the son of this profile and Robert B. Jackson (409). Spotted follow-up, not acted on: profile 7978, Lydia Ann Wright Jackson, may duplicate this profile.]",
+   "before": "Linked to wright-l.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/108017060/lydia-wright\nBulk batch3: Racial Classification fact 15813 flagged generic_unverified (the 1860 census entry is a 10-year-old Lydia; this woman was born 1827). Death facts 11744/11745 (8 Jan 1939) are left in place, fenced pending the John A. Jackson profile decision. [Bulk batch3 package 2026-11-29]"
+  }
+ },
+ "package": "john-a-jackson-creation",
+ "post_counts": {
+  "citations": 35494,
+  "facts": 25906,
+  "person_obituaries": 122,
+  "person_persona_links": 23459,
+  "person_photos": 3209,
+  "personas": 23459,
+  "persons": 3828,
+  "relationships": 3917,
+  "sources": 2714
+ },
+ "pre_counts": {
+  "citations": 35495,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3915,
+  "sources": 2714
+ },
+ "source_citation": {
+  "citation_id": 658,
+  "evidence_text": "John A. Jackson Preserved Primary Document \u2022 jacksnja.htm John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright. He was born in Sussex Co., DE. on 2 April, 1869 and died 8 January, 1939 . His photo appears in...",
+  "fact_id": 658,
+  "source_id": 67
+ },
+ "spotted_followups": [
+  {
+   "note": "Profile 7978, 'Lydia Ann Wright Jackson', may duplicate profile 410, 'Lydia Ann Wright'. Profile 409's stored spouse row (rel 882) points to 7978, while 410 carries no relationship rows; the jacksnja.htm evidence names 410 as John A. Jackson's mother, and this package's parent links follow that evidence. Not acted on by this package.",
+   "profiles": [
+    410,
+    7978
+   ],
+   "type": "possible_duplicate"
+  }
+ ]
+}
