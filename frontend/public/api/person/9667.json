@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "29 June 1857 Indian River Hundred, Sussex County, Delaware, United States of America",
     "death_info": "13 July 1890 Indian River Hundred, Sussex County, Delaware, United States of America",
-    "notes": "[Suffix 'Sr' realigned from surname field]",
+    "notes": "[Suffix 'Sr' realigned from surname field] [Harmon 1039 cleanup package 2026-12-02: the 1918 marriage to Lillie White was removed; it is dated 28 years after this man's death in 1890 and belongs to a later John Harmon. Five generic John Harmon document mentions cross-attached from profile 1039 were detached to the package register.]",
     "dataset_source": "davis_family_gedcom",
     "suffix": "Sr",
     "birth_date": "29 June 1857 Indian River Hundred, Sussex County, Delaware, United States of America",
@@ -95,129 +95,6 @@
       ]
     },
     {
-      "fact_id": 12419,
-      "person_id": 9667,
-      "fact_type": "Marriage",
-      "date_string": "1918",
-      "place_string": null,
-      "value_string": "married Lillie White in 1918",
-      "citations": [
-        {
-          "citation_id": 16129,
-          "fact_id": 12419,
-          "source_id": 622,
-          "evidence_text": "Archival assertion: married Lillie White in 1918 (1918) documented in primary lineage manifest.",
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
-        },
-        {
-          "citation_id": 32584,
-          "fact_id": 12419,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for John Wesley Harmon Sr.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 12735,
-      "person_id": 9667,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Census-Sussex County",
-      "citations": [
-        {
-          "citation_id": 11537,
-          "fact_id": 12735,
-          "source_id": 682,
-          "evidence_text": "...Harmon Dagsboro Hd. \"free colored\" 2 1 0 1 0 0 0 1 392 Ephraim Harmon Dagsboro Hd. \"free colored\" 1 0 1 0 ? ? ? ? 230 John Harmon Nanticoke Hd. \"free colored\" 1 1 1 0 1 0 1 1 376 Jonathan Harmon Dagsboro Hd. \"free colored\" 0 0 0 1 1 1 1 0 218...",
-          "source_title": "Preserved Document: Census-Sussex County",
-          "source_url": "census08.htm",
-          "source_dataset": "mitsawokett_primary"
-        }
-      ]
-    },
-    {
-      "fact_id": 13584,
-      "person_id": 9667,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Cornelius Hansor",
-      "citations": [
-        {
-          "citation_id": 12386,
-          "fact_id": 13584,
-          "source_id": 63,
-          "evidence_text": "...Nehemiah and Henrietta: Emily L. Hansley ( 1885 - 1943 ) married William Nutter Harmon Lena Hansley ( 1885 - ) married John Harmon Clara Hansley (c. 1888 - 1965 ) married Levi Mosley Clara is buried at Fork Branch Cemetery Jennie Hansley (b.c. 1890...",
-          "source_title": "Record: hansr-c2.htm",
-          "source_url": "hansr-c2.htm",
-          "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 15183,
-      "person_id": 9667,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: taxlist1.htm",
-      "citations": [
-        {
-          "citation_id": 13985,
-          "fact_id": 15183,
-          "source_id": 835,
-          "evidence_text": "...Hundred Delinquents 608 John Harman 4 Joseph Lathron 3 Additonal Delinquents 1786 Miller Durham 4 Jonathan Clark 2 John Harmon 4 609 Benja. Cambridge do Delinquents of Dover Hundred 1785 Jonathan Clark Additional Delinquents 1785 B? ill Miller...",
-          "source_title": "Preserved Document: taxlist1.htm",
-          "source_url": "taxlist1.htm",
-          "source_dataset": "mitsawokett_primary"
-        }
-      ]
-    },
-    {
-      "fact_id": 15442,
-      "person_id": 9667,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware",
-      "citations": [
-        {
-          "citation_id": 14244,
-          "fact_id": 15442,
-          "source_id": 843,
-          "evidence_text": "...1814 in Delaware; died abt 1862 in Delaware. Children of Emmanuel Harmon Jr. and Eunice Street were as follows: \u00a0 i John Harmon, born abt 1832 . ii George W. Harmon, born abt 19 Mar 1840 in Delaware; died 26 Aug 1913 in near Ellendale, Sussex,...",
-          "source_title": "Preserved Document: Mitsawokett: A 17th Century Native American Community in Central Delaware",
-          "source_url": "HarmonEmmanuelProbate.htm",
-          "source_dataset": "mitsawokett_primary"
-        }
-      ]
-    },
-    {
-      "fact_id": 15537,
-      "person_id": 9667,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware",
-      "citations": [
-        {
-          "citation_id": 14339,
-          "fact_id": 15537,
-          "source_id": 662,
-          "evidence_text": "...Wright, Selema Wright, Nicholas Wright, James H. Kimmey, Robert Clark, Thomas H. Clark, Myers B. Clark, Isaac Harmon, John Harmon, James H. Clark, William R. Clark, Ann Johnson, Robert B. Johnson, John Thompson, Theodore Harmon, Stephen M. Norwood,...",
-          "source_title": "Record: LegislativeActs.htm",
-          "source_url": "LegislativeActs.htm",
-          "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
       "fact_id": 25448,
       "person_id": 9667,
       "fact_type": "Census",
@@ -253,7 +130,7 @@
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 5921,
-      "rel_name": "Isaac W. Harmon"
+      "rel_name": "Isaac Wilson Willie Harmon"
     },
     {
       "relationship_type": "child_of",
@@ -262,14 +139,6 @@
       "certainty": "confirmed",
       "rel_id": 10214,
       "rel_name": "Sarah Jane Sockum"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: John Wesley Harmon Sr married Lillie White (married Lillie White in 1918)",
-      "certainty": "confirmed",
-      "rel_id": 11872,
-      "rel_name": "Lillie White"
     }
   ],
   "photos": [],
@@ -292,7 +161,7 @@
     "children": [
       {
         "id": 5921,
-        "name": "Isaac W. Harmon",
+        "name": "Isaac Wilson Willie Harmon",
         "children": [
           {
             "id": 5808,
