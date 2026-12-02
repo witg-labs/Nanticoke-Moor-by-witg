@@ -30348,24 +30348,6 @@
     "connections_count": 2
   },
   {
-    "id": 5814,
-    "name": "Isaac Wilson Willie Harmon",
-    "surname": "Harmon",
-    "birth": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
-    "death": "6 Sept. 1889",
-    "birth_year": 1862,
-    "death_year": 1889,
-    "state": "Delaware",
-    "birth_place": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
-    "death_place": "6 Sept. 1889",
-    "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Isaac.jpg",
-    "has_obituary": false,
-    "has_citations": true,
-    "connections_count": 0
-  },
-  {
     "id": 5828,
     "name": "Isaac Wilson Willie Harman",
     "surname": "Harman",
@@ -30993,11 +30975,11 @@
     "primary_photo": "assets/archive_media/people/Harmon_Sarah_Jane_Sockum.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 16
+    "connections_count": 0
   },
   {
     "id": 5921,
-    "name": "Isaac W. Harmon",
+    "name": "Isaac Wilson Willie Harmon",
     "surname": "Harmon",
     "birth": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
     "death": "16 Jul 1930 (aged 62)",
@@ -31011,7 +30993,7 @@
     "primary_photo": "assets/archive_media/people/Harmon_Isaac.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 28
+    "connections_count": 26
   },
   {
     "id": 5923,
@@ -31245,7 +31227,7 @@
     "primary_photo": "assets/archive_media/people/Harmon_Levin_T.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 3
   },
   {
     "id": 5967,
@@ -31317,7 +31299,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 7
+    "connections_count": 5
   },
   {
     "id": 5978,
@@ -54951,7 +54933,7 @@
     "primary_photo": "assets/archive_media/people/Harmon_Sarah_Jane_Sockum.jpg",
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 13
+    "connections_count": 23
   },
   {
     "id": 10249,

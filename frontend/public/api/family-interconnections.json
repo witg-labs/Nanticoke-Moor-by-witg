@@ -98,6 +98,13 @@
     "description": "Documented spouse kinship connection between James Dean and William Thomas"
   },
   {
+    "family_a": "Harmon",
+    "family_b": "Sockum",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 18,
+    "description": "Documented spouse kinship connection between Isaac Wilson Willie Harmon and Sarah Jane Sockum"
+  },
+  {
     "family_a": "Clark",
     "family_b": "Morris",
     "tie_type": "Marriage & Kinship Link",
@@ -313,13 +320,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 8,
     "description": "Documented spouse kinship connection between Leroy Durham and Thelma Carney"
-  },
-  {
-    "family_a": "Harmon",
-    "family_b": "Sockum",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 8,
-    "description": "Documented spouse kinship connection between Isaac W. Harmon and Sarah Jane Sockum"
   },
   {
     "family_a": "Handsor",
@@ -725,7 +725,7 @@
     "family_b": "Harmon",
     "tie_type": "Marriage & Kinship Link",
     "count": 3,
-    "description": "Documented child_of kinship connection between Ephram Lincoln Harman and Isaac W. Harmon"
+    "description": "Documented child_of kinship connection between Ephram Lincoln Harman and Isaac Wilson Willie Harmon"
   },
   {
     "family_a": "Harman",

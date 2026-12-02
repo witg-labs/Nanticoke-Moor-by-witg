@@ -138,8 +138,8 @@
       "role": "parent",
       "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
       "certainty": "confirmed",
-      "rel_id": 5920,
-      "rel_name": "Sarah Jane Sockum Harmon"
+      "rel_id": 10214,
+      "rel_name": "Sarah Jane Sockum"
     },
     {
       "relationship_type": "child_of",
@@ -147,7 +147,7 @@
       "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
       "certainty": "confirmed",
       "rel_id": 5921,
-      "rel_name": "Isaac W. Harmon"
+      "rel_name": "Isaac Wilson Willie Harmon"
     }
   ],
   "photos": [
@@ -188,14 +188,48 @@
     "name": "Ralph B. Harmon",
     "children": [
       {
-        "id": 5920,
-        "name": "Sarah Jane Sockum Harmon",
-        "children": []
+        "id": 10214,
+        "name": "Sarah Jane Sockum",
+        "children": [
+          {
+            "id": 9666,
+            "name": "Eunice White Ridgeway",
+            "children": [
+              {
+                "id": 10354,
+                "name": "Jacob Ridgeway",
+                "children": []
+              },
+              {
+                "id": 10354,
+                "name": "Jacob Ridgeway",
+                "children": []
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": 5920,
-        "name": "Sarah Jane Sockum Harmon",
-        "children": []
+        "id": 10214,
+        "name": "Sarah Jane Sockum",
+        "children": [
+          {
+            "id": 9666,
+            "name": "Eunice White Ridgeway",
+            "children": [
+              {
+                "id": 10354,
+                "name": "Jacob Ridgeway",
+                "children": []
+              },
+              {
+                "id": 10354,
+                "name": "Jacob Ridgeway",
+                "children": []
+              }
+            ]
+          }
+        ]
       }
     ]
   }
