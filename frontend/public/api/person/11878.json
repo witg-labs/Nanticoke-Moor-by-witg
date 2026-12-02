@@ -260,22 +260,6 @@
     {
       "relationship_type": "spouse_of",
       "role": "spouse",
-      "evidence_text": "Documented Marriage: James Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
-      "certainty": "confirmed",
-      "rel_id": 9336,
-      "rel_name": "James Clark"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: Levin Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
-      "certainty": "confirmed",
-      "rel_id": 9350,
-      "rel_name": "Levin Clark"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
       "evidence_text": "Documented Marriage: Mary Mosley married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
       "certainty": "confirmed",
       "rel_id": 9497,
@@ -344,14 +328,6 @@
       "certainty": "confirmed",
       "rel_id": 10391,
       "rel_name": "William Dupont Mosley"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: James H Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
-      "certainty": "confirmed",
-      "rel_id": 10421,
-      "rel_name": "James H Clark"
     },
     {
       "relationship_type": "spouse_of",

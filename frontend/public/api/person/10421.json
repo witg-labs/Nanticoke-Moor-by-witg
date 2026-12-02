@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "22 Jan 1831",
     "death_info": "1907 (aged 75\u201376)",
-    "notes": "Buried at Indian Mission Cemetery, Millsboro, Sussex County, DE. Son of Boen/Bowen Clark & Ann Clark; Grandson of James Clark (#9336) & Lydia Nau-Gwa-Ok-Wa Norwood Clark (#11251). Married Nancy Harmon Clark. | WikiTree: https://www.wikitree.com/wiki/Clark-93419 (Clark-93419)",
+    "notes": "Buried at Indian Mission Cemetery, Millsboro, Sussex County, DE. Son of Boen/Bowen Clark & Ann Clark; Grandson of James Clark (#9336) & Lydia Nau-Gwa-Ok-Wa Norwood Clark (#11251). Married Nancy Harmon Clark. | WikiTree: https://www.wikitree.com/wiki/Clark-93419 (Clark-93419) [Clark 9336 disentangle package 2026-12-02: the 1900 Cassius Mosley marriage fact and spouse rows were template contamination shared with profiles 9336 and 9350 and were removed. See the package register.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "22 Jan 1831",
     "birth_place": null,
@@ -87,34 +87,6 @@
           "fact_id": 9717,
           "source_id": 1270,
           "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording James H Clark, deceased 1907 (aged 75\u201376).",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 12451,
-      "person_id": 10421,
-      "fact_type": "Marriage",
-      "date_string": "23 September, 1900",
-      "place_string": null,
-      "value_string": "married Cassius MOSLEY on 23 September, 1900",
-      "citations": [
-        {
-          "citation_id": 16161,
-          "fact_id": 12451,
-          "source_id": 1250,
-          "evidence_text": "WikiTree assertion: James H Clark documented in WikiTree lineage profile Clark-93419.",
-          "source_title": "Record: WikiTree Profile Clark-93419",
-          "source_url": "https://www.wikitree.com/wiki/Clark-93419",
-          "source_dataset": "wikitree"
-        },
-        {
-          "citation_id": 33772,
-          "fact_id": 12451,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James H Clark.",
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
@@ -217,14 +189,6 @@
       "certainty": "confirmed",
       "rel_id": 10334,
       "rel_name": "William Russell Wyniaco Clark"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: James H Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
-      "certainty": "confirmed",
-      "rel_id": 11878,
-      "rel_name": "Cassius Mosley"
     }
   ],
   "photos": [],
@@ -287,33 +251,6 @@
                     "id": 10335,
                     "name": "Jane Clark",
                     "children": []
-                  }
-                ]
-              },
-              {
-                "id": 9334,
-                "name": "Lydia E Norwood",
-                "children": [
-                  {
-                    "id": 10542,
-                    "name": "Nathaniel Nathan Norwood",
-                    "children": []
-                  },
-                  {
-                    "id": 10374,
-                    "name": "Jemima Harmon",
-                    "children": [
-                      {
-                        "id": 10540,
-                        "name": "Job Harmon",
-                        "children": []
-                      },
-                      {
-                        "id": 10540,
-                        "name": "Job Harmon",
-                        "children": []
-                      }
-                    ]
                   }
                 ]
               }

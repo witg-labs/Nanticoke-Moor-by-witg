@@ -3,7 +3,7 @@
     "family_a": "Harmon",
     "family_b": "White",
     "tie_type": "Marriage & Kinship Link",
-    "count": 36,
+    "count": 34,
     "description": "Documented spouse kinship connection between John Harmon and Lillie White"
   },
   {
@@ -70,13 +70,6 @@
     "description": "Documented child_of kinship connection between Luther Mosley Sammons and Rosella Mosley"
   },
   {
-    "family_a": "Clark",
-    "family_b": "Mosley",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 22,
-    "description": "Documented spouse kinship connection between Albeda Clark and Cassius Mosley"
-  },
-  {
     "family_a": "Bookram",
     "family_b": "Scott",
     "tie_type": "Marriage & Kinship Link",
@@ -96,6 +89,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 20,
     "description": "Documented spouse kinship connection between James Dean and William Thomas"
+  },
+  {
+    "family_a": "Harmon",
+    "family_b": "Sockum",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 18,
+    "description": "Documented spouse kinship connection between Isaac Wilson Willie Harmon and Sarah Jane Sockum"
   },
   {
     "family_a": "Clark",
@@ -124,6 +124,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 16,
     "description": "Documented spouse kinship connection between Lethia Harriett Coker and Burt Schroeder"
+  },
+  {
+    "family_a": "Clark",
+    "family_b": "Mosley",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 16,
+    "description": "Documented spouse kinship connection between Albeda Clark and Cassius Mosley"
   },
   {
     "family_a": "Carney",
@@ -313,13 +320,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 8,
     "description": "Documented spouse kinship connection between Leroy Durham and Thelma Carney"
-  },
-  {
-    "family_a": "Harmon",
-    "family_b": "Sockum",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 8,
-    "description": "Documented spouse kinship connection between Isaac W. Harmon and Sarah Jane Sockum"
   },
   {
     "family_a": "Handsor",
@@ -553,13 +553,6 @@
     "description": "Documented spouse kinship connection between Ann Wright and Paynter Harman Nicey Harmon"
   },
   {
-    "family_a": "Clark",
-    "family_b": "Norwood",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 4,
-    "description": "Documented spouse kinship connection between Lydia E Norwood and James Clark"
-  },
-  {
     "family_a": "Morris",
     "family_b": "Sammons",
     "tie_type": "Marriage & Kinship Link",
@@ -714,6 +707,13 @@
     "description": "Documented cross_dataset_match kinship connection between Margaret Harmon and Margaret Durham"
   },
   {
+    "family_a": "Clark",
+    "family_b": "Norwood",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 3,
+    "description": "Documented spouse kinship connection between Lydia E Norwood and James Clark"
+  },
+  {
     "family_a": "Johnson",
     "family_b": "Ridgeway",
     "tie_type": "Marriage & Kinship Link",
@@ -725,7 +725,7 @@
     "family_b": "Harmon",
     "tie_type": "Marriage & Kinship Link",
     "count": 3,
-    "description": "Documented child_of kinship connection between Ephram Lincoln Harman and Isaac W. Harmon"
+    "description": "Documented child_of kinship connection between Ephram Lincoln Harman and Isaac Wilson Willie Harmon"
   },
   {
     "family_a": "Harman",

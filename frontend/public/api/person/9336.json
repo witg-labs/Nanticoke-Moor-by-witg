@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "22 Jan 1831",
     "death_info": "1834 Delaware, USA",
-    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93419 (Clark-93419)",
+    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93419 (Clark-93419) [Clark 9336 disentangle package 2026-12-02: the 1900 Cassius Mosley marriage fact and spouse rows were template contamination shared with profiles 10421 and 9350 and were removed; the row making Lydia E Norwood (9334) this man's parent was removed as contradictory to their spouse row. See the package register.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "22 Jan 1831",
     "birth_place": null,
@@ -92,34 +92,6 @@
           "source_dataset": "colonial_vital_records"
         }
       ]
-    },
-    {
-      "fact_id": 12397,
-      "person_id": 9336,
-      "fact_type": "Marriage",
-      "date_string": "23 September, 1900",
-      "place_string": null,
-      "value_string": "married Cassius MOSLEY on 23 September, 1900",
-      "citations": [
-        {
-          "citation_id": 16107,
-          "fact_id": 12397,
-          "source_id": 1250,
-          "evidence_text": "WikiTree assertion: James Clark documented in WikiTree lineage profile Clark-93419.",
-          "source_title": "Record: WikiTree Profile Clark-93419",
-          "source_url": "https://www.wikitree.com/wiki/Clark-93419",
-          "source_dataset": "wikitree"
-        },
-        {
-          "citation_id": 32079,
-          "fact_id": 12397,
-          "source_id": 1270,
-          "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James Clark.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
     }
   ],
   "relationships": [
@@ -154,22 +126,6 @@
       "certainty": "confirmed",
       "rel_id": 11249,
       "rel_name": "Boen Clark"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: James Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
-      "certainty": "confirmed",
-      "rel_id": 11878,
-      "rel_name": "Cassius Mosley"
-    },
-    {
-      "relationship_type": "child_of",
-      "role": "parent",
-      "evidence_text": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed",
-      "rel_id": 9334,
-      "rel_name": "Lydia E Norwood"
     }
   ],
   "photos": [],
@@ -252,77 +208,6 @@
             "id": 10335,
             "name": "Jane Clark",
             "children": []
-          }
-        ]
-      },
-      {
-        "id": 9334,
-        "name": "Lydia E Norwood",
-        "children": [
-          {
-            "id": 10542,
-            "name": "Nathaniel Nathan Norwood",
-            "children": []
-          },
-          {
-            "id": 10374,
-            "name": "Jemima Harmon",
-            "children": [
-              {
-                "id": 10540,
-                "name": "Job Harmon",
-                "children": [
-                  {
-                    "id": 2098,
-                    "name": "Edward Harmon",
-                    "children": [
-                      {
-                        "id": 8862,
-                        "name": "William Harmon",
-                        "children": []
-                      },
-                      {
-                        "id": 8862,
-                        "name": "William Harmon",
-                        "children": []
-                      }
-                    ]
-                  },
-                  {
-                    "id": 10554,
-                    "name": "Patience Harmon",
-                    "children": []
-                  }
-                ]
-              },
-              {
-                "id": 10540,
-                "name": "Job Harmon",
-                "children": [
-                  {
-                    "id": 2098,
-                    "name": "Edward Harmon",
-                    "children": [
-                      {
-                        "id": 8862,
-                        "name": "William Harmon",
-                        "children": []
-                      },
-                      {
-                        "id": 8862,
-                        "name": "William Harmon",
-                        "children": []
-                      }
-                    ]
-                  },
-                  {
-                    "id": 10554,
-                    "name": "Patience Harmon",
-                    "children": []
-                  }
-                ]
-              }
-            ]
           }
         ]
       }
