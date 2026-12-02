@@ -20,7 +20,7 @@ SCHEMA = [
     "CREATE TABLE persons (person_id INTEGER PRIMARY KEY, name TEXT UNIQUE, first_name TEXT, middle_name TEXT, maiden_name TEXT, married_last_name TEXT, suffix TEXT, birth_info TEXT, death_info TEXT, notes TEXT, dataset_source TEXT, source_page TEXT, evidence_level INTEGER)",
     "CREATE TABLE facts (fact_id INTEGER PRIMARY KEY, person_id INTEGER, fact_type TEXT, date_string TEXT, place_string TEXT, value_string TEXT, place_id INTEGER)",
     "CREATE TABLE citations (citation_id INTEGER PRIMARY KEY, fact_id INTEGER, source_id INTEGER, evidence_text TEXT)",
-    "CREATE TABLE relationships (id INTEGER PRIMARY KEY, person_a_id INTEGER, person_b_id INTEGER, relationship_type TEXT, evidence_text TEXT, certainty TEXT)",
+    "CREATE TABLE relationships (id INTEGER PRIMARY KEY, person_a_id INTEGER, person_b_id INTEGER, relationship_type TEXT, evidence_text TEXT, certainty TEXT, UNIQUE(person_a_id, person_b_id, relationship_type))",
     "CREATE TABLE sources (source_id INTEGER PRIMARY KEY, title TEXT, url TEXT, dataset TEXT)",
     "CREATE TABLE person_photos (id INTEGER PRIMARY KEY, person_id INTEGER, photo_id INTEGER, confidence_score REAL, is_primary INTEGER)",
     "CREATE TABLE person_obituaries (id INTEGER PRIMARY KEY, person_id INTEGER, obituary_id INTEGER, role TEXT, confidence_score REAL)",
@@ -130,7 +130,7 @@ def main():
     mspec["baseline"] = base
     post = dict(base)
     post["citations"] = base["citations"] - 3
-    post["relationships"] = base["relationships"] - 3
+    post["relationships"] = base["relationships"] - len(spec["relationships_delete"]) - len(spec["relationships_delete_superseded"])
     mspec["post"] = post
     for pid_s in mspec["fingerprints"]:
         mspec["fingerprints"][pid_s] = fingerprint(cur, int(pid_s))
@@ -150,9 +150,9 @@ def main():
     check("fact citation sets exact after detach (16087 keeps 14897, 16107 keeps 14917, 25705 keeps 33132)", cit_ok and cur.execute("SELECT COUNT(*) FROM citations WHERE citation_id IN (36950, 36951, 33133)").fetchone()[0] == 0)
     check("NULL-source citation survives on fact 9322", cur.execute("SELECT COUNT(*) FROM citations WHERE citation_id=990001 AND fact_id=9322 AND source_id IS NULL").fetchone()[0] == 1)
     rels11663 = sorted(x[0] for x in cur.execute("SELECT id FROM relationships WHERE person_a_id=11663 OR person_b_id=11663"))
-    n9964 = cur.execute("SELECT COUNT(*) FROM relationships WHERE person_a_id=9964 OR person_b_id=9964").fetchone()[0]
+    rels9964 = sorted(x[0] for x in cur.execute("SELECT id FROM relationships WHERE person_a_id=9964 OR person_b_id=9964"))
     repointed = cur.execute("SELECT COUNT(*) FROM relationships WHERE id IN (28837, 28838, 28839, 28840, 28841, 28842) AND person_b_id=9964").fetchone()[0]
-    check("rows re-pointed and deleted; 11663 keeps only 26698/32230; 9964 has 24 rows", repointed == 6 and rels11663 == [26698, 32230] and n9964 == 24 and cur.execute("SELECT COUNT(*) FROM relationships WHERE id IN (28830, 28831, 28833)").fetchone()[0] == 0)
+    check("rows re-pointed and deleted; 11663 keeps only 26698/32230; 9964 has exactly the expected 18 rows", repointed == 6 and rels11663 == [26698, 32230] and rels9964 == sorted(spec["after"]["9964"]["relationship_rows"]) and len(rels9964) == 18 and cur.execute("SELECT COUNT(*) FROM relationships WHERE id IN (28830, 28831, 28833)").fetchone()[0] == 0)
     check("9964 name fields un-swapped", cur.execute("SELECT maiden_name, married_last_name FROM persons WHERE person_id=9964").fetchone() == ("Wright", "Jackson"))
     check("notes markers present on both profiles", all("[Agnes disentangle package 2026-12-02" in (cur.execute("SELECT notes FROM persons WHERE person_id=?", (pid,)).fetchone()[0] or "") for pid in (9964, 11663)))
     check("photo row 207413 untouched (photo 157 primary on 11663)", cur.execute("SELECT person_id, photo_id, is_primary FROM person_photos WHERE id=207413").fetchone() == (11663, 157, 1))
@@ -160,6 +160,8 @@ def main():
     reg_path = sdir / "agnes_disentangle_register.json"
     reg = json.loads(reg_path.read_text()) if reg_path.exists() else {}
     check("register records 2 moved facts, 3 detached citations, 6 re-pointed and 3 deleted rows in full", len(reg.get("facts_moved", [])) == 2 and sorted(c["citation_id"] for c in reg.get("citations_detached", [])) == [33133, 36950, 36951] and len(reg.get("relationships_repointed", [])) == 6 and sorted(x["id"] for x in reg.get("relationships_deleted", [])) == [28830, 28831, 28833])
+    sup = reg.get("relationships_deleted_superseded", [])
+    check("register records the 6 superseded GEDCOM child_of rows in full with reason; rows gone from DB", sorted(x["id"] for x in sup) == [2443, 2445, 2447, 2449, 2451, 2453] and all(x.get("relationship_type") == "child_of" and x.get("person_b_id") == 9964 and x.get("reason") and x.get("superseded_by") for x in sup) and cur.execute("SELECT COUNT(*) FROM relationships WHERE id IN (2443, 2445, 2447, 2449, 2451, 2453)").fetchone()[0] == 0)
     con.close()
     r2 = run_apply(sdir, db)
     check("second run is idempotent (ALREADY APPLIED, exit 0)", r2.returncode == 0 and "ALREADY APPLIED" in r2.stdout)

@@ -57,7 +57,7 @@ def main():
     pre = counts(cur)
     moved = spec["facts_move"]
     facts_on_target = all(cur.execute("SELECT 1 FROM facts WHERE fact_id=? AND person_id=?", (mv["fact_id"], mv["to"])).fetchone() for mv in moved)
-    deleted_absent = all(not cur.execute("SELECT 1 FROM relationships WHERE id=?", (rid,)).fetchone() for rid in spec["relationships_delete"])
+    deleted_absent = all(not cur.execute("SELECT 1 FROM relationships WHERE id=?", (rid,)).fetchone() for rid in spec["relationships_delete"]) and all(not cur.execute("SELECT 1 FROM relationships WHERE id=?", (d["id"],)).fetchone() for d in spec["relationships_delete_superseded"])
     detached_absent = all(not cur.execute("SELECT 1 FROM citations WHERE citation_id=?", (cid,)).fetchone() for mv in moved for cid in mv["citations_detach"]) and all(not cur.execute("SELECT 1 FROM citations WHERE citation_id=?", (d["citation_id"],)).fetchone() for d in spec["citations_detach"])
     if pre == spec["post"] and facts_on_target and deleted_absent and detached_absent:
         print("ALREADY APPLIED: post-state counts match, census facts are on 9964, and the deleted rows are absent. Nothing done.")
@@ -69,7 +69,7 @@ def main():
     backup = db.with_name(db.name + ".backup-" + stamp)
     shutil.copyfile(str(db), str(backup))
     print("backup: " + str(backup))
-    register = {"package": spec["package"], "applied_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "backup": str(backup), "pre_counts": pre, "facts_moved": [], "citations_detached": [], "relationships_repointed": [], "relationships_deleted": [], "name_field_changes": {}, "notes_appended": []}
+    register = {"package": spec["package"], "applied_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "backup": str(backup), "pre_counts": pre, "facts_moved": [], "citations_detached": [], "relationships_repointed": [], "relationships_deleted": [], "relationships_deleted_superseded": [], "name_field_changes": {}, "notes_appended": []}
     try:
         cur.execute("BEGIN IMMEDIATE")
         for pid_s, fp in spec["fingerprints"].items():
@@ -114,24 +114,38 @@ def main():
                 raise RuntimeError("citation detach gate failed on citation " + str(d["citation_id"]))
             register["citations_detached"].append(c)
             cur.execute("DELETE FROM citations WHERE citation_id=?", (d["citation_id"],))
-        # Operation 3: re-point the census child_of rows from 11663 to 9964.
+        # Operation 3: delete the six GEDCOM child_of rows on 9964 that duplicate the census
+        # child_of rows about to be re-pointed. The live relationships table carries
+        # UNIQUE(person_a_id, person_b_id, relationship_type), so re-pointing 28837-28842
+        # onto 9964 while 2443-2453 stand would abort (and did, on the first live run).
+        # Each row is recorded in full in the register, with its reason, before deletion.
+        for d in spec["relationships_delete_superseded"]:
+            r = rowdict(cur, "SELECT * FROM relationships WHERE id=?", (d["id"],))
+            if not r or r["person_a_id"] != d["person_a_id"] or r["person_b_id"] != d["person_b_id"] or r["relationship_type"] != d["relationship_type"]:
+                raise RuntimeError("superseded-delete gate failed on rel " + str(d["id"]))
+            entry = dict(r)
+            entry["reason"] = d["reason"]
+            entry["superseded_by"] = d["superseded_by"]
+            register["relationships_deleted_superseded"].append(entry)
+            cur.execute("DELETE FROM relationships WHERE id=?", (d["id"],))
+        # Operation 4: re-point the census child_of rows from 11663 to 9964.
         for rp in spec["relationships_repoint"]:
             r = rowdict(cur, "SELECT * FROM relationships WHERE id=?", (rp["id"],))
             if not r or r["person_a_id"] != rp["person_a_id"] or r["person_b_id"] != rp["from_b"]:
                 raise RuntimeError("relationship repoint gate failed on rel " + str(rp["id"]))
             cur.execute("UPDATE relationships SET person_b_id=? WHERE id=?", (rp["to_b"], rp["id"]))
             register["relationships_repointed"].append({"before": r, "after": {"id": r["id"], "person_a_id": r["person_a_id"], "person_b_id": rp["to_b"], "relationship_type": r["relationship_type"]}})
-        # Operation 4: delete the three rows, recorded in full above the delete.
+        # Operation 5: delete the three rows, recorded in full above the delete.
         for rid in spec["relationships_delete"]:
             r = rowdict(cur, "SELECT * FROM relationships WHERE id=?", (rid,))
             if not r or (r["person_a_id"] != 11663 and r["person_b_id"] != 11663):
                 raise RuntimeError("relationship delete gate failed on rel " + str(rid))
             register["relationships_deleted"].append(r)
             cur.execute("DELETE FROM relationships WHERE id=?", (rid,))
-        # Operation 5: name-field fix on 9964.
+        # Operation 6: name-field fix on 9964.
         for field in ("maiden_name", "married_last_name"):
             cur.execute("UPDATE persons SET " + field + "=? WHERE person_id=?", (nfc[field][1], nfc["person_id"]))
-        # Operation 6: notes, idempotent on the marker.
+        # Operation 7: notes, idempotent on the marker.
         for n in spec["notes"]:
             cur_notes = cur.execute("SELECT notes FROM persons WHERE person_id=?", (n["person_id"],)).fetchone()[0] or ""
             if n["marker"] not in cur_notes:
