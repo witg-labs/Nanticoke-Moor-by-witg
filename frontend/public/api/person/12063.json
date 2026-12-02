@@ -1,0 +1,50 @@
+{
+  "person": {
+    "person_id": 12063,
+    "name": "Liza/Eliza Morris",
+    "first_name": "Liza",
+    "middle_name": "",
+    "maiden_name": "",
+    "married_last_name": "Morris",
+    "evidence_level": 1,
+    "source_page": "",
+    "birth_info": "",
+    "death_info": "",
+    "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Liza/Eliza Morris'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+    "dataset_source": "mitsawokett_photos",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28412,
+      "person_id": 12063,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Liza/Eliza Morris",
+      "citations": [
+        {
+          "citation_id": 37913,
+          "fact_id": 28412,
+          "source_id": 2736,
+          "evidence_text": "Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'",
+          "source_title": "Immanuel Union choir portrait caption (portrait with Rev. Harry R. Snead; believed Mitsawokett, unconfirmed)",
+          "source_url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir_snead.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed.",
+          "source_dataset": "mitsawokett_photos"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12063,
+    "name": "Liza/Eliza Morris",
+    "children": []
+  }
+}

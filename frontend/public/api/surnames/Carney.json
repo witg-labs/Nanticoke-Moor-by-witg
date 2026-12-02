@@ -1,6 +1,6 @@
 {
   "surname": "Carney",
-  "individual_count": 106,
+  "individual_count": 111,
   "photo_count": 154,
   "category_counts": {
     "documents": 7,
@@ -2136,6 +2136,18 @@
       "photo_count": 1
     },
     {
+      "person_id": 12062,
+      "name": "Betty (Carney) Seeney",
+      "first_name": "Betty",
+      "middle_name": "",
+      "maiden_name": "Carney",
+      "married_last_name": "Seeney",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Betty (Carney) Seeney'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 3397,
       "name": "Blanche Sammons Carney",
       "first_name": "Blanche",
@@ -2268,6 +2280,18 @@
       "photo_count": 1
     },
     {
+      "person_id": 12054,
+      "name": "Cordelia (Carney) Rockford",
+      "first_name": "Cordelia",
+      "middle_name": "",
+      "maiden_name": "Carney",
+      "married_last_name": "Rockford",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Cordelia (Carney) Rockford'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 3904,
       "name": "Cordelia Mosley Carney",
       "first_name": "Cordelia",
@@ -2338,6 +2362,18 @@
       "death_info": "4 Mar 1992",
       "notes": "Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/168763784/dorothy-carney | Ingested from CarneyNorace&Dot.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/168763784/dorothy-carney",
       "photo_count": 3
+    },
+    {
+      "person_id": 12052,
+      "name": "Edna Mae (Carney) Grigsby Carney",
+      "first_name": "Edna",
+      "middle_name": "Mae",
+      "maiden_name": "Carney",
+      "married_last_name": "Carney",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Edna Mae (Carney) Grigsby Carney'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
     },
     {
       "person_id": 11182,
@@ -2553,6 +2589,18 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from CarneyIsaiahZed.htm | FindAGrave: no match",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12065,
+      "name": "Harriet \"Sissy\" (Carney) Street",
+      "first_name": "Harriet",
+      "middle_name": "",
+      "maiden_name": "Carney",
+      "married_last_name": "Street",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Harriet \"Sissy\" (Carney) Street'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
       "photo_count": 0
     },
     {
@@ -3081,6 +3129,18 @@
       "birth_info": null,
       "death_info": "1969",
       "notes": "Ingested from CarneyRobertJamesSr&Family.htm | FindAGrave: no match",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12058,
+      "name": "Ruth Lee (Carney) Sowell",
+      "first_name": "Ruth",
+      "middle_name": "Lee",
+      "maiden_name": "Carney",
+      "married_last_name": "Sowell",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Ruth Lee (Carney) Sowell'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
       "photo_count": 0
     },
     {

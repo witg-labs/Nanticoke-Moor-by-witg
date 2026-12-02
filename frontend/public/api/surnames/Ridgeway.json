@@ -1,6 +1,6 @@
 {
   "surname": "Ridgeway",
-  "individual_count": 108,
+  "individual_count": 110,
   "photo_count": 82,
   "category_counts": {
     "documents": 1,
@@ -1176,6 +1176,18 @@
       "photo_count": 0
     },
     {
+      "person_id": 12061,
+      "name": "Beatrice (Clark) Ridgway",
+      "first_name": "Beatrice",
+      "middle_name": "",
+      "maiden_name": "Clark",
+      "married_last_name": "Ridgway",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Beatrice (Clark) Ridgway'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 5562,
       "name": "Billy Ridgway",
       "first_name": "Billy",
@@ -1905,6 +1917,18 @@
       "birth_info": "Sep 1841 Millsboro, Sussex County, Delaware, USA",
       "death_info": "29 Jul 1913 Cheswold, Kent, Delaware, USA",
       "notes": "",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12056,
+      "name": "Naomi (Mosley) Ridgeway",
+      "first_name": "Naomi",
+      "middle_name": "",
+      "maiden_name": "Mosley",
+      "married_last_name": "Ridgeway",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Naomi (Mosley) Ridgeway'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
       "photo_count": 0
     },
     {

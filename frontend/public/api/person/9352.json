@@ -8,11 +8,11 @@
     "married_last_name": "Clark",
     "evidence_level": 3,
     "source_page": "Davis Family Tree.ged",
-    "birth_info": "30 Nov 1855",
+    "birth_info": "",
     "death_info": "1837 Knox Co IN",
-    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421)",
+    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421) [Clark cluster strip package 2026-12-02: the shared 30 Nov 1855 birth layer and the generic 'William Clark' Document Mention facts were removed to the package register per Jequan's 2026-12-02 ruling. All three cluster profiles (9352 William Aydelott Clark, 10336 William Vine Clark Jr, 10337 William CLARKE Esq) rest on the single WikiTree profile Clark-93421, and no citation on the removed layer names this profile's distinctive full name. Birth is unknown. The death layer shown is this profile's own, as recorded. The existing WikiTree note is retained as the cluster's source assertion, not as proof of this man's birth.]",
     "dataset_source": "davis_family_gedcom",
-    "birth_date": "30 Nov 1855",
+    "birth_date": null,
     "birth_place": null,
     "death_date": "1837 Knox Co IN",
     "death_place": null
@@ -62,148 +62,6 @@
           "source_title": "Colonial Delmarva Church and Civil Vital Register (Pre-1860)",
           "source_url": "https://archives.delaware.gov/historical-records/",
           "source_dataset": "colonial_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 12399,
-      "person_id": 9352,
-      "fact_type": "Birth",
-      "date_string": "30 Nov 1855",
-      "place_string": null,
-      "value_string": "30 Nov 1855 None",
-      "citations": [
-        {
-          "citation_id": 16109,
-          "fact_id": 12399,
-          "source_id": 1251,
-          "evidence_text": "WikiTree assertion: William Aydelott Clark documented in WikiTree lineage profile Clark-93421.",
-          "source_title": "Record: WikiTree Profile Clark-93421",
-          "source_url": "https://www.wikitree.com/wiki/Clark-93421",
-          "source_dataset": "wikitree"
-        },
-        {
-          "citation_id": 32085,
-          "fact_id": 12399,
-          "source_id": 1271,
-          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William Aydelott Clark, born 30 Nov 1855.",
-          "source_title": "Colonial Delmarva Church and Civil Vital Register (Pre-1860)",
-          "source_url": "https://archives.delaware.gov/historical-records/",
-          "source_dataset": "colonial_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 12848,
-      "person_id": 9352,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Albeda Coker",
-      "citations": [
-        {
-          "citation_id": 11650,
-          "fact_id": 12848,
-          "source_id": 18,
-          "evidence_text": "...Cassius MOSLEY and then to Calvin CLARK. Calvin was born in Millsboro, Sussex Co., DE on 22 October, 1887 , the son of William Clark and Flornece Drain. He became the undertaker for the Kent Co. community. Calvin and Albeda had at least one child :...",
-          "source_title": "Record: coker-a4.htm",
-          "source_url": "coker-a4.htm",
-          "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 14919,
-      "person_id": 9352,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Probate-Morgan",
-      "citations": [
-        {
-          "citation_id": 13721,
-          "fact_id": 14919,
-          "source_id": 817,
-          "evidence_text": "...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, the widow renounced her right of administration on the estate of her deceasedhusband in...",
-          "source_title": "Preserved Document: Probate-Morgan",
-          "source_url": "probt-m3.htm",
-          "source_dataset": "mitsawokett_primary"
-        }
-      ]
-    },
-    {
-      "fact_id": 15181,
-      "person_id": 9352,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: taxlist1.htm",
-      "citations": [
-        {
-          "citation_id": 13983,
-          "fact_id": 15181,
-          "source_id": 835,
-          "evidence_text": "...Little Creek Hundred 1778 Clear complete list Robert Butcher 12 Jacob Butcher 4 Selow Butcher 2 William Coursey 15 William Clark 4 John Cott 6 Willm Consalor 8 Willm Concealor Jur. 6 Thos Concealor 3 Danl Durham 12 James Dean 10 John Durham 30...",
-          "source_title": "Preserved Document: taxlist1.htm",
-          "source_url": "taxlist1.htm",
-          "source_dataset": "mitsawokett_primary"
-        }
-      ]
-    },
-    {
-      "fact_id": 15227,
-      "person_id": 9352,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Tax Lists",
-      "citations": [
-        {
-          "citation_id": 14029,
-          "fact_id": 15227,
-          "source_id": 836,
-          "evidence_text": "...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd 6-1-86 David Coursey..Spooners Corner..300 acres...survy'd 16-10-87 Cornelius...",
-          "source_title": "Preserved Document: Tax Lists",
-          "source_url": "taxlist2.htm",
-          "source_dataset": "mitsawokett_primary"
-        }
-      ]
-    },
-    {
-      "fact_id": 15270,
-      "person_id": 9352,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: David Wright",
-      "citations": [
-        {
-          "citation_id": 14072,
-          "fact_id": 15270,
-          "source_id": 112,
-          "evidence_text": "...1889 - ) who married Winona J. Harmon Beth (died as an infant) Ward Wright (never married) Louise Wright who married William Clark They had the following children: William Clark Linford Clark Anna Clark Edna Clark In the 1870 census records, David...",
-          "source_title": "Record: wright-d.htm",
-          "source_url": "wright-d.htm",
-          "source_dataset": "lynncjackson"
-        }
-      ]
-    },
-    {
-      "fact_id": 15534,
-      "person_id": 9352,
-      "fact_type": "Document Mention",
-      "date_string": null,
-      "place_string": "Delmarva Peninsula",
-      "value_string": "Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware",
-      "citations": [
-        {
-          "citation_id": 14336,
-          "fact_id": 15534,
-          "source_id": 662,
-          "evidence_text": "...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents of Indian River Hundred and Sussex County of this state are hereby and shall be hereafter...",
-          "source_title": "Record: LegislativeActs.htm",
-          "source_url": "LegislativeActs.htm",
-          "source_dataset": "lynncjackson"
         }
       ]
     },
