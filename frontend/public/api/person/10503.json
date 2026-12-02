@@ -234,14 +234,6 @@
       "rel_name": "Sophia J. Hanzer"
     },
     {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "GEDCOM Family @F133@ marriage",
-      "certainty": "confirmed",
-      "rel_id": 10709,
-      "rel_name": "Maria E Hanzer"
-    },
-    {
       "relationship_type": "parent_of",
       "role": "child",
       "evidence_text": "GEDCOM Family tree linkage",

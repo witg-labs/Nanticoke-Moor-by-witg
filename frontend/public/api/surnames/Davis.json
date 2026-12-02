@@ -1,6 +1,6 @@
 {
   "surname": "Davis",
-  "individual_count": 153,
+  "individual_count": 152,
   "photo_count": 365,
   "category_counts": {
     "documents": 266,
@@ -6234,18 +6234,6 @@
       "photo_count": 11
     },
     {
-      "person_id": 4984,
-      "name": "Robert Nehemiah Davis",
-      "first_name": ".",
-      "middle_name": "Robert Nehemiah",
-      "maiden_name": "",
-      "married_last_name": "Davis",
-      "birth_info": null,
-      "death_info": null,
-      "notes": "Ingested from DavisWilliamHenry.htm",
-      "photo_count": 0
-    },
-    {
       "person_id": 4960,
       "name": "Robert Nehemiah Davis Sr",
       "first_name": "Robert",
@@ -6254,7 +6242,7 @@
       "married_last_name": "Davis",
       "birth_info": "1874",
       "death_info": "19 December, 1940 (Wilmington on 19 December, 1940)",
-      "notes": "Ingested from DavisWilliamHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/287947066/robert-davis [Suffix 'Sr' realigned from surname field]",
+      "notes": "Ingested from DavisWilliamHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/287947066/robert-davis [Suffix 'Sr' realigned from surname field]\n[Merged profile 4984 'Robert Nehemiah Davis' into this profile by the set1-merges package 2026-11-30: a bare duplicate from the same source page (DavisWilliamHenry.htm) with no relationships, photos, or person-row dates; its five template facts (including a Birth dated 1880 from the census template, against this profile's 1874) were retired to the package register.]",
       "photo_count": 11
     },
     {
