@@ -4,13 +4,13 @@
     "name": "Maria Elizabeth Morris",
     "first_name": "Maria",
     "middle_name": "Elizabeth",
-    "maiden_name": "",
-    "married_last_name": "Morris",
+    "maiden_name": "Morris",
+    "married_last_name": "Hanzer",
     "evidence_level": 3,
     "source_page": "Davis Family Tree.ged",
     "birth_info": "13 Oct 1877 Delaware",
     "death_info": "04 Aug 1949 Milton, Sussex, Delaware",
-    "notes": "",
+    "notes": "[Merged profile 10709 'Maria E Hanzer' into this profile by the set1-merges package 2026-11-30: the same woman under her married name (identical death, 4 Aug 1949 at Milton; same spouse, William E Hanzer; overlapping children). Her Name fact was kept on this profile; her duplicate Birth (1880), Death, Census, Social Security and Marriage facts and four duplicate relationship rows were retired to the package register.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "13 Oct 1877 Delaware",
     "birth_place": null,
@@ -94,6 +94,25 @@
       ]
     },
     {
+      "fact_id": 10095,
+      "person_id": 9721,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Maria E Hanzer",
+      "citations": [
+        {
+          "citation_id": 10089,
+          "fact_id": 10095,
+          "source_id": 622,
+          "evidence_text": null,
+          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
+          "source_url": "Davis Family Tree.ged",
+          "source_dataset": "davis_family_gedcom"
+        }
+      ]
+    },
+    {
       "fact_id": 25482,
       "person_id": 9721,
       "fact_type": "Census",
@@ -162,6 +181,62 @@
   ],
   "relationships": [
     {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 10710,
+      "rel_name": "Lenis H Hanzer"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 10508,
+      "rel_name": "William O Hanzer"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 9722,
+      "rel_name": "James Walter Hanzer"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 10509,
+      "rel_name": "Ernest Everett Hanzer"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 10713,
+      "rel_name": "Weldon Lyston Hanzer"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 10512,
+      "rel_name": "Lester Melvin Hanzer"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "GEDCOM Family tree linkage",
+      "certainty": "confirmed",
+      "rel_id": 10714,
+      "rel_name": "Charles Harold Hanzer"
+    },
+    {
       "relationship_type": "spouse_of",
       "role": "spouse",
       "evidence_text": "GEDCOM Family @F297@ marriage | GEDCOM Family @F298@ marriage",
@@ -208,38 +283,6 @@
       "certainty": "confirmed",
       "rel_id": 8718,
       "rel_name": "Hester A Jackson"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed",
-      "rel_id": 10508,
-      "rel_name": "William O Hanzer"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed",
-      "rel_id": 9722,
-      "rel_name": "James Walter Hanzer"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed",
-      "rel_id": 10509,
-      "rel_name": "Ernest Everett Hanzer"
-    },
-    {
-      "relationship_type": "parent_of",
-      "role": "child",
-      "evidence_text": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed",
-      "rel_id": 10512,
-      "rel_name": "Lester Melvin Hanzer"
     }
   ],
   "photos": [],

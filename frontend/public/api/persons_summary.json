@@ -25974,24 +25974,6 @@
     "connections_count": 0
   },
   {
-    "id": 4984,
-    "name": "Robert Nehemiah Davis",
-    "surname": "Davis",
-    "birth": "",
-    "death": "",
-    "birth_year": null,
-    "death_year": null,
-    "state": "Delaware",
-    "birth_place": "",
-    "death_place": "",
-    "dataset": "mitsawokett_delaware",
-    "has_photo": false,
-    "primary_photo": null,
-    "has_obituary": false,
-    "has_citations": true,
-    "connections_count": 0
-  },
-  {
     "id": 4988,
     "name": "Warren McKinley Davis",
     "surname": "Davis",
@@ -51909,7 +51891,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 14
+    "connections_count": 24
   },
   {
     "id": 9722,
@@ -56661,7 +56643,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 22
+    "connections_count": 21
   },
   {
     "id": 10504,
@@ -56715,7 +56697,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 4
   },
   {
     "id": 10509,
@@ -56733,7 +56715,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 5
+    "connections_count": 4
   },
   {
     "id": 10511,
@@ -56769,7 +56751,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 6
+    "connections_count": 5
   },
   {
     "id": 10513,
@@ -58102,24 +58084,6 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
-  },
-  {
-    "id": 10709,
-    "name": "Maria E Hanzer",
-    "surname": "Hanzer",
-    "birth": "1880 Delaware",
-    "death": "4 Aug 1949 Milton, Sussex, Delaware, USA",
-    "birth_year": 1880,
-    "death_year": 1949,
-    "state": "Delaware",
-    "birth_place": "1880 Delaware",
-    "death_place": "4 Aug 1949 Milton, Sussex, Delaware, USA",
-    "dataset": "davis_family_gedcom",
-    "has_photo": false,
-    "primary_photo": null,
-    "has_obituary": false,
-    "has_citations": true,
-    "connections_count": 14
   },
   {
     "id": 10710,

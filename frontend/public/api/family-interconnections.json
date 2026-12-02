@@ -56,6 +56,13 @@
     "description": "Documented spouse kinship connection between Levin Jackson and Cassius Mosley"
   },
   {
+    "family_a": "Hanzer",
+    "family_b": "Morris",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 23,
+    "description": "Documented child_of kinship connection between Lenis H Hanzer and Maria Elizabeth Morris"
+  },
+  {
     "family_a": "Mosley",
     "family_b": "Sammons",
     "tie_type": "Marriage & Kinship Link",
@@ -166,13 +173,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 13,
     "description": "Documented spouse kinship connection between George Harvey Morris and Agnes V Wright"
-  },
-  {
-    "family_a": "Hanzer",
-    "family_b": "Morris",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 13,
-    "description": "Documented spouse kinship connection between William E Hanzer and Manoir Elizabeth Morris"
   },
   {
     "family_a": "Harmon",
