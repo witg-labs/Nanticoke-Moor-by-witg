@@ -1,0 +1,172 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+persona baseline OK
+== PROFILE 5920 ==
+PERSON 5920 | name: Sarah Jane Sockum Harmon | first: Sarah | middle: Jane Sockum | maiden:  | married: Harmon | suffix: None | level: 3 | dataset: mitsawokett_delaware | source_page: HarmonIsaacW&SarahSockum.htm
+  birth_info: 5 Jun 1923
+  death_info: 12 Apr 2011 (aged 87)
+  notes: Ingested from HarmonIsaacW&SarahSockum.htm | Buried at Harmony Cemetery (Verified via FindAGrave https://www.findagrave.com/memorial/41176418/sarah-c-harmon)
+  fingerprint: 32a71112dd9c20701edfb65c6efc360025959b8476a4f4b0b9827d4464e40dc0
+  FACTS (9):
+    fact 5148 | Name | date: NULL | place: NULL | value: Sarah Jane Sockum Harmon
+      cit 5142 | source: 360 | NULL
+    fact 5149 | Birth | date: 5 Jun 1923 | place: NULL | value: NULL
+      cit 5143 | source: 360 | NULL
+      cit 26028 | source: 1270 | Civil & Vital Birth Registration; Official vital return recording Sarah Jane Sockum Harmon, born 5 Jun 1923.
+    fact 5150 | Death | date: 12 Apr 2011 (aged 87) | place: NULL | value: NULL
+      cit 5144 | source: 360 | NULL
+      cit 26029 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Sarah Jane Sockum Harmon, deceased 12 Apr 2011 (aged 87).
+    fact 12182 | Burial | date: 1 Aug 1931 | place: Bethel AME Cemetery, Smyrna, Kent County, Delaware | value: buried 1 Aug 1931 in Bethel Cemetery
+      cit 15892 | source: 1148 | Memorial assertion: Sarah Jane Sockum Harmon documented in FindAGrave Memorial #41176418.
+    fact 14431 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Obits- Mosley
+      cit 13233 | source: 751 | ...illness. He was a bachelor and a retired farmer. Survivors include two sisters, Mrs. Ella White of Frederica and Mrs. Sarah Harmon of Bridgeton, N.J. Service...
+    fact 15435 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware
+      cit 14237 | source: 843 | ...H. or K. or B. Harmon, born abt 1853 in Delaware; died in (no record). He married Jane Catherine (Jackson) Harmon. ix Sarah Harmon. x Nicey Harmon.     4 vie...
+    fact 21964 | Census | date: 1930 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1930 US Federal Census
+      cit 26030 | source: 860 | 1930 United States Federal Census Schedule; Population schedule enumeration record for Sarah Jane Sockum Harmon in Delmarva.
+      cit 26031 | source: 862 | 1950 United States Federal Census Schedule; Population schedule enumeration record for Sarah Jane Sockum Harmon in Delmarva.
+    fact 21965 | Social Security Application | date: 1923 | place: United States | value: Social Security Account Application (Form SS-5) on file for Sarah Jane Sockum Harmon
+      cit 26032 | source: 1281 | Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Sarah Jane Sockum Harmon.
+    fact 21966 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Sarah Jane Sockum Harmon
+      cit 26033 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Sarah Jane Sockum Harmon.
+  RELATIONSHIPS (16):
+    rel 30748 | a 5920 -> b 5921 | spouse | confirmed | other: 5921 Isaac W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30749 | a 5921 -> b 5920 | spouse | confirmed | other: 5921 Isaac W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30750 | a 5963 -> b 5920 | child_of | confirmed | other: 5963 Thomas W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30751 | a 5920 -> b 5963 | parent_of | confirmed | other: 5963 Thomas W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30752 | a 5964 -> b 5920 | child_of | confirmed | other: 5964 Levin T. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30753 | a 5920 -> b 5964 | parent_of | confirmed | other: 5964 Levin T. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30754 | a 5971 -> b 5920 | child_of | confirmed | other: 5971 Noah C. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30755 | a 5920 -> b 5971 | parent_of | confirmed | other: 5971 Noah C. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30756 | a 5973 -> b 5920 | child_of | confirmed | other: 5973 Lillie Mae Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30757 | a 5920 -> b 5973 | parent_of | confirmed | other: 5973 Lillie Mae Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30758 | a 5977 -> b 5920 | child_of | confirmed | other: 5977 Eunice W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30759 | a 5920 -> b 5977 | parent_of | confirmed | other: 5977 Eunice W. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30760 | a 5978 -> b 5920 | child_of | confirmed | other: 5978 Nancy Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30761 | a 5920 -> b 5978 | parent_of | confirmed | other: 5978 Nancy Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30762 | a 5979 -> b 5920 | child_of | confirmed | other: 5979 Ralph B. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+    rel 30763 | a 5920 -> b 5979 | parent_of | confirmed | other: 5979 Ralph B. Harmon | Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm
+  PERSON_PHOTOS (1): [{"id": 207176, "photo_id": 1221, "confidence_score": 1.0, "is_primary": 1}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (8):
+    link 11646 | persona 11646 | accepted | source: 360 | Sarah Jane Sockum Harmon
+    link 11647 | persona 11647 | accepted | source: 751 | Sarah Jane Sockum Harmon
+    link 11648 | persona 11648 | accepted | source: 843 | Sarah Jane Sockum Harmon
+    link 11649 | persona 11649 | accepted | source: 860 | Sarah Jane Sockum Harmon
+    link 11650 | persona 11650 | accepted | source: 862 | Sarah Jane Sockum Harmon
+    link 11651 | persona 11651 | accepted | source: 1148 | Sarah Jane Sockum Harmon
+    link 11652 | persona 11652 | accepted | source: 1270 | Sarah Jane Sockum Harmon
+    link 11653 | persona 11653 | accepted | source: 1281 | Sarah Jane Sockum Harmon
+== PROFILE 10214 ==
+PERSON 10214 | name: Sarah Jane Sockum | first: Sarah | middle: Jane | maiden:  | married: Sockum | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 1837 Sussex Co, Delaware
+  death_info: 19 February 1908 Millsboro, Delaware, USA
+  notes: 
+  fingerprint: b6d5792176c862152ec67b31f8fbf2bdf424183504fb5a2b26a1064cfb387947
+  FACTS (9):
+    fact 9563 | Name | date: NULL | place: NULL | value: Sarah Jane Sockum
+      cit 9557 | source: 622 | NULL
+    fact 9564 | Birth | date: 1837 Sussex Co, Delaware | place: NULL | value: NULL
+      cit 9558 | source: 622 | NULL
+      cit 33537 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording Sarah Jane Sockum, born 1837 Sussex Co, Delaware.
+    fact 9565 | Death | date: 19 February 1908 Millsboro, Delaware, USA | place: NULL | value: NULL
+      cit 9559 | source: 622 | NULL
+      cit 33538 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Sarah Jane Sockum, deceased 19 February 1908 Millsboro, Delaw...
+    fact 13844 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Rebecca Jackson
+      cit 12646 | source: 644 | ...Co., DE in 1944 . She died in Sussex Co., DE in 1944 . Rebecca married Levin T. HARMON , the son of Isaac Harmon and Sarah Sockum. Levin was born in Sussex C...
+    fact 14548 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Main Page
+      cit 13350 | source: 569 | ...1913 ) Araminta Sisco (11/ 1814 - 10/1/ 1902 ) Levin Sockum & Eunice Ridgeway : Frederick Seeney & Hester Dean Seeney Sarah Sockum Elwood Wright : married to...
+    fact 15087 | Document Mention | date: NULL | place: Delmarva Peninsula | value: Documented in primary record: Sockum
+      cit 13889 | source: 111 | ...the result of a trial in which he was accused of selling gun powder to a negro. For an account of the story, see Moors Sarah Sockum daughter of Levin Sockum ...
+    fact 15705 | Racial Classification | date: 1850 | place: Sussex County, Delaware | value: Enumerated as 'M' (Mulatto), age 13
+      cit 14507 | source: 15 | 1850 Census: Sockum, Sarah — Sarah | 13 | F | M | Rebecca | 11
+    fact 25894 | Census | date: 1840 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1840 US Federal Census
+      cit 33539 | source: 1280 | 1840 United States Federal Census Schedule; Population schedule enumeration record for Sarah Jane Sockum in Delmarva.
+      cit 33540 | source: 857 | 1900 United States Federal Census Schedule; Population schedule enumeration record for Sarah Jane Sockum in Delmarva.
+    fact 25895 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Sarah Jane Sockum
+      cit 33541 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Sarah Jane Sockum.
+  RELATIONSHIPS (13):
+    rel 516 | a 10214 -> b 9666 | child_of | confirmed | other: 9666 Eunice White Ridgeway | GEDCOM Family tree linkage
+    rel 1026 | a 5921 -> b 10214 | spouse | confirmed | other: 5921 Isaac W. Harmon | GEDCOM Family @F94@ marriage
+    rel 1028 | a 9667 -> b 10214 | child_of | confirmed | other: 9667 John Wesley Harmon Sr | GEDCOM Family tree linkage
+    rel 1030 | a 5977 -> b 10214 | child_of | confirmed | other: 5977 Eunice W. Harmon | GEDCOM Family tree linkage
+    rel 1034 | a 5964 -> b 10214 | child_of | confirmed | other: 5964 Levin T. Harmon | GEDCOM Family tree linkage
+    rel 1036 | a 5839 -> b 10214 | child_of | confirmed | other: 5839 Isaac Wilson Harmon | GEDCOM Family tree linkage
+    rel 1038 | a 10254 -> b 10214 | child_of | confirmed | other: 10254 Ephram Lincoln Harman | GEDCOM Family tree linkage
+    rel 1040 | a 10251 -> b 10214 | child_of | confirmed | other: 10251 Nancy T. Harmon | GEDCOM Family tree linkage
+    rel 1044 | a 9669 -> b 10214 | child_of | confirmed | other: 9669 Lillie Mae Jackson | GEDCOM Family tree linkage
+    rel 1046 | a 10253 -> b 10214 | child_of | confirmed | other: 10253 David Harman | GEDCOM Family tree linkage
+    rel 1048 | a 10252 -> b 10214 | child_of | confirmed | other: 10252 Daniel Harman | GEDCOM Family tree linkage
+    rel 1050 | a 9270 -> b 10214 | child_of | confirmed | other: 9270 Elizabeth Anne Harmon | GEDCOM Family tree linkage
+    rel 1052 | a 9668 -> b 10214 | child_of | confirmed | other: 9668 Ceathew Harmon | GEDCOM Family tree linkage
+  PERSON_PHOTOS (2): [{"id": 205015, "photo_id": 3270, "confidence_score": 1.0, "is_primary": 0}, {"id": 205275, "photo_id": 1221, "confidence_score": 1.0, "is_primary": 1}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (9):
+    link 19175 | persona 19175 | accepted | source: 15 | Sarah Jane Sockum
+    link 19176 | persona 19176 | accepted | source: 111 | Sarah Jane Sockum
+    link 19177 | persona 19177 | accepted | source: 569 | Sarah Jane Sockum
+    link 19178 | persona 19178 | accepted | source: 622 | Sarah Jane Sockum
+    link 19179 | persona 19179 | accepted | source: 644 | Sarah Jane Sockum
+    link 19180 | persona 19180 | accepted | source: 857 | Sarah Jane Sockum
+    link 19181 | persona 19181 | accepted | source: 1270 | Sarah Jane Sockum
+    link 19182 | persona 19182 | accepted | source: 1271 | Sarah Jane Sockum
+    link 19183 | persona 19183 | accepted | source: 1280 | Sarah Jane Sockum
+== SECTION 2: ROWS GROUPED BY OTHER ENDPOINT ==
+OTHER 5839 Isaac Wilson Harmon | b: 7 Jan 1847 | d: 8 Mar 1923 (aged 76) |       
+    on 10214: rel 1036 | a 5839 -> b 10214 | child_of | confirmed
+OTHER 5921 Isaac W. Harmon | b: about 1862 — Millsboro, Sussex, Delaware... | d: 16 Jul 1930 (aged 62) | SHARED
+    on 5920: rel 30748 | a 5920 -> b 5921 | spouse | confirmed
+    on 5920: rel 30749 | a 5921 -> b 5920 | spouse | confirmed
+    on 10214: rel 1026 | a 5921 -> b 10214 | spouse | confirmed
+OTHER 5963 Thomas W. Harmon | b: NULL | d: January 6th, 1896 |       
+    on 5920: rel 30750 | a 5963 -> b 5920 | child_of | confirmed
+    on 5920: rel 30751 | a 5920 -> b 5963 | parent_of | confirmed
+OTHER 5964 Levin T. Harmon | b: 17 Jul 1860 | d: January 6th, 1896 | SHARED
+    on 5920: rel 30752 | a 5964 -> b 5920 | child_of | confirmed
+    on 5920: rel 30753 | a 5920 -> b 5964 | parent_of | confirmed
+    on 10214: rel 1034 | a 5964 -> b 10214 | child_of | confirmed
+OTHER 5971 Noah C. Harmon | b: 8 May 1882 | d: 2 Jan 1949 (aged 66) |       
+    on 5920: rel 30754 | a 5971 -> b 5920 | child_of | confirmed
+    on 5920: rel 30755 | a 5920 -> b 5971 | parent_of | confirmed
+OTHER 5973 Lillie Mae Harmon | b: 28 Dec 1890 | d: 20 Feb 1967 (aged 76) |       
+    on 5920: rel 30756 | a 5973 -> b 5920 | child_of | confirmed
+    on 5920: rel 30757 | a 5920 -> b 5973 | parent_of | confirmed
+OTHER 5977 Eunice W. Harmon | b: 10 Aug 1909 | d: 23 Apr 1910 (aged 8 months) | SHARED
+    on 5920: rel 30758 | a 5977 -> b 5920 | child_of | confirmed
+    on 5920: rel 30759 | a 5920 -> b 5977 | parent_of | confirmed
+    on 10214: rel 1030 | a 5977 -> b 10214 | child_of | confirmed
+OTHER 5978 Nancy Harmon | b: Oct 1873 | d: 2 Jul 1877 |       
+    on 5920: rel 30760 | a 5978 -> b 5920 | child_of | confirmed
+    on 5920: rel 30761 | a 5920 -> b 5978 | parent_of | confirmed
+OTHER 5979 Ralph B. Harmon | b: NULL | d: January 6th, 1896 |       
+    on 5920: rel 30762 | a 5979 -> b 5920 | child_of | confirmed
+    on 5920: rel 30763 | a 5920 -> b 5979 | parent_of | confirmed
+OTHER 9270 Elizabeth Anne Harmon | b: 3 Oct 1878 Millsboro, Indian, River, Hun... | d: 21 Jan 1929 Georgetown, Sussex County, D... |       
+    on 10214: rel 1050 | a 9270 -> b 10214 | child_of | confirmed
+OTHER 9666 Eunice White Ridgeway | b: 13 October 1813 Sussex County, Delaware,... | d: 16 April 1896 Gloucester City, Camden Co... |       
+    on 10214: rel 516 | a 10214 -> b 9666 | child_of | confirmed
+OTHER 9667 John Wesley Harmon Sr | b: 29 June 1857 Indian River Hundred, Susse... | d: 13 July 1890 Indian River Hundred, Susse... |       
+    on 10214: rel 1028 | a 9667 -> b 10214 | child_of | confirmed
+OTHER 9668 Ceathew Harmon | b: 1879 | d: 27 January 1882 Delaware, United States ... |       
+    on 10214: rel 1052 | a 9668 -> b 10214 | child_of | confirmed
+OTHER 9669 Lillie Mae Jackson | b: 8 February 1875 Sussex County, Delaware,... | d: 23 April 1893 Sussex County, Delaware, U... |       
+    on 10214: rel 1044 | a 9669 -> b 10214 | child_of | confirmed
+OTHER 10251 Nancy T. Harmon | b: 15 January 1866 | d: 2 March 1869 |       
+    on 10214: rel 1040 | a 10251 -> b 10214 | child_of | confirmed
+OTHER 10252 Daniel Harman | b: 1876 | d: 22 September 1877 |       
+    on 10214: rel 1048 | a 10252 -> b 10214 | child_of | confirmed
+OTHER 10253 David Harman | b: 1876 | d: 4 August 1877 |       
+    on 10214: rel 1046 | a 10253 -> b 10214 | child_of | confirmed
+OTHER 10254 Ephram Lincoln Harman | b: 1864 | d: 17 March 1890 |       
+    on 10214: rel 1038 | a 10254 -> b 10214 | child_of | confirmed
+DIRECT ROWS BETWEEN THE PAIR (0): []
+PERSONAS LINKED TO BOTH (0): []
+AUDIT COMPLETE
