@@ -1,6 +1,6 @@
 {
   "surname": "Morgan",
-  "individual_count": 63,
+  "individual_count": 65,
   "photo_count": 66,
   "category_counts": {
     "documents": 5,
@@ -1040,6 +1040,18 @@
       "photo_count": 3
     },
     {
+      "person_id": 12055,
+      "name": "Clarissa (Morgan) Mosley",
+      "first_name": "Clarissa",
+      "middle_name": "",
+      "maiden_name": "Morgan",
+      "married_last_name": "Mosley",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Clarissa (Morgan) Mosley'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 519,
       "name": "Creed Morgan",
       "first_name": "Creed",
@@ -1109,6 +1121,18 @@
       "birth_info": null,
       "death_info": "1 Sept. 1888",
       "notes": "Ingested from CarneyLeroy&Millie.htm | FindAGrave: no match",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12051,
+      "name": "Gloria Morgan",
+      "first_name": "Gloria",
+      "middle_name": "",
+      "maiden_name": "",
+      "married_last_name": "Morgan",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Gloria Morgan'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
       "photo_count": 0
     },
     {

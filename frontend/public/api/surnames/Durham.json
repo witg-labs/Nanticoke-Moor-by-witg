@@ -1,6 +1,6 @@
 {
   "surname": "Durham",
-  "individual_count": 273,
+  "individual_count": 275,
   "photo_count": 263,
   "category_counts": {
     "documents": 17,
@@ -3577,6 +3577,18 @@
       "photo_count": 1
     },
     {
+      "person_id": 12060,
+      "name": "Amiel Lee Durham Sr",
+      "first_name": "Amiel",
+      "middle_name": "Lee",
+      "maiden_name": "",
+      "married_last_name": "Durham",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Amiel Lee Durham Sr'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 2656,
       "name": "Angelica Songo Durham",
       "first_name": "Angelica",
@@ -6539,6 +6551,18 @@
       "death_info": "26 Oct 2001 (aged 92)",
       "notes": "Ingested from DurhamWilliamH&Verna.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/59178951/verna-durham",
       "photo_count": 2
+    },
+    {
+      "person_id": 12057,
+      "name": "Victorine (Coker) Durham",
+      "first_name": "Victorine",
+      "middle_name": "",
+      "maiden_name": "Coker",
+      "married_last_name": "Durham",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Victorine (Coker) Durham'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
     },
     {
       "person_id": 5995,

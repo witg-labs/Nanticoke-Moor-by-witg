@@ -16282,5 +16282,17 @@
     "title": "Obituary of Agnes G. Jackson (Mitsawokett obituary collection)",
     "url": null,
     "dataset": "funeral_home_obituary"
+  },
+  {
+    "source_id": 2735,
+    "title": "Immanuel Union choir portrait caption (17-person portrait; believed Mitsawokett, unconfirmed)",
+    "url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed.",
+    "dataset": "mitsawokett_photos"
+  },
+  {
+    "source_id": 2736,
+    "title": "Immanuel Union choir portrait caption (portrait with Rev. Harry R. Snead; believed Mitsawokett, unconfirmed)",
+    "url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir_snead.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed.",
+    "dataset": "mitsawokett_photos"
   }
 ]
