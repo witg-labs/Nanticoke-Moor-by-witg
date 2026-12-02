@@ -1,0 +1,353 @@
+{
+ "after": {
+  "10336": {
+   "facts": [
+    9635,
+    9637,
+    25940
+   ],
+   "relationship_rows": [
+    3641,
+    3647
+   ]
+  },
+  "10337": {
+   "facts": [
+    9638,
+    9640,
+    25941
+   ],
+   "relationship_rows": [
+    3641
+   ]
+  },
+  "9352": {
+   "facts": [
+    8716,
+    8718,
+    25223
+   ],
+   "relationship_rows": [
+    3435
+   ]
+  },
+  "fact_citations": {
+   "25223": [
+    32087
+   ],
+   "25940": [
+    33655
+   ],
+   "25941": [
+    33658
+   ],
+   "8716": [
+    8710
+   ],
+   "8718": [
+    8712,
+    32086
+   ],
+   "9635": [
+    9629
+   ],
+   "9637": [
+    9631,
+    33654
+   ],
+   "9638": [
+    9632
+   ],
+   "9640": [
+    9634,
+    33657
+   ]
+  }
+ },
+ "baseline": {
+  "citations": 35510,
+  "facts": 25922,
+  "person_obituaries": 122,
+  "person_persona_links": 23475,
+  "person_photos": 3209,
+  "personas": 23475,
+  "persons": 3844,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "date": "2026-12-02",
+ "detach_reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge).",
+ "facts_detach": [
+  {
+   "citations": [
+    16109,
+    32085
+   ],
+   "fact_id": 12399,
+   "fact_type": "Birth",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    11650
+   ],
+   "fact_id": 12848,
+   "fact_type": "Document Mention",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    13721
+   ],
+   "fact_id": 14919,
+   "fact_type": "Document Mention",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    13983
+   ],
+   "fact_id": 15181,
+   "fact_type": "Document Mention",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    14029
+   ],
+   "fact_id": 15227,
+   "fact_type": "Document Mention",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    14072
+   ],
+   "fact_id": 15270,
+   "fact_type": "Document Mention",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    14336
+   ],
+   "fact_id": 15534,
+   "fact_type": "Document Mention",
+   "person_id": 9352
+  },
+  {
+   "citations": [
+    16155,
+    33653
+   ],
+   "fact_id": 12445,
+   "fact_type": "Birth",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    11652
+   ],
+   "fact_id": 12850,
+   "fact_type": "Document Mention",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    13723
+   ],
+   "fact_id": 14921,
+   "fact_type": "Document Mention",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    13990
+   ],
+   "fact_id": 15188,
+   "fact_type": "Document Mention",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    14039
+   ],
+   "fact_id": 15237,
+   "fact_type": "Document Mention",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    14073
+   ],
+   "fact_id": 15271,
+   "fact_type": "Document Mention",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    14345
+   ],
+   "fact_id": 15543,
+   "fact_type": "Document Mention",
+   "person_id": 10336
+  },
+  {
+   "citations": [
+    16156,
+    33656
+   ],
+   "fact_id": 12446,
+   "fact_type": "Birth",
+   "person_id": 10337
+  },
+  {
+   "citations": [
+    13724
+   ],
+   "fact_id": 14922,
+   "fact_type": "Document Mention",
+   "person_id": 10337
+  },
+  {
+   "citations": [
+    14040
+   ],
+   "fact_id": 15238,
+   "fact_type": "Document Mention",
+   "person_id": 10337
+  },
+  {
+   "citations": [
+    14346
+   ],
+   "fact_id": 15544,
+   "fact_type": "Document Mention",
+   "person_id": 10337
+  }
+ ],
+ "fingerprints": {
+  "10336": "ba3d092ac73e1b7e6d36541333002d43e868415a5b5baf13d81a48668e5cb640",
+  "10337": "cfeae0f76fdb0217b82c8267725f5eb4b6eaef04dbe84aafe0aa34c07f09ccca",
+  "9352": "dc5acd681b9d29e87c7ccbf6194d2e540e9cd6b2c802d2af61028f72fe6a7801"
+ },
+ "notes": [
+  {
+   "marker": "[Clark cluster strip package 2026-12-02",
+   "note": " [Clark cluster strip package 2026-12-02: the shared 30 Nov 1855 birth layer and the generic 'William Clark' Document Mention facts were removed to the package register per Jequan's 2026-12-02 ruling. All three cluster profiles (9352 William Aydelott Clark, 10336 William Vine Clark Jr, 10337 William CLARKE Esq) rest on the single WikiTree profile Clark-93421, and no citation on the removed layer names this profile's distinctive full name. Birth is unknown. The death layer shown is this profile's own, as recorded. The existing WikiTree note is retained as the cluster's source assertion, not as proof of this man's birth.]",
+   "person_id": 9352
+  },
+  {
+   "marker": "[Clark cluster strip package 2026-12-02",
+   "note": " [Clark cluster strip package 2026-12-02: the shared 30 Nov 1855 birth layer and the generic 'William Clark' Document Mention facts were removed to the package register per Jequan's 2026-12-02 ruling. All three cluster profiles (9352 William Aydelott Clark, 10336 William Vine Clark Jr, 10337 William CLARKE Esq) rest on the single WikiTree profile Clark-93421, and no citation on the removed layer names this profile's distinctive full name. Birth is unknown. The death layer shown is this profile's own, as recorded. The existing WikiTree note is retained as the cluster's source assertion, not as proof of this man's birth.]",
+   "person_id": 10336
+  },
+  {
+   "marker": "[Clark cluster strip package 2026-12-02",
+   "note": " [Clark cluster strip package 2026-12-02: the shared 30 Nov 1855 birth layer and the generic 'William Clark' Document Mention facts were removed to the package register per Jequan's 2026-12-02 ruling. All three cluster profiles (9352 William Aydelott Clark, 10336 William Vine Clark Jr, 10337 William CLARKE Esq) rest on the single WikiTree profile Clark-93421, and no citation on the removed layer names this profile's distinctive full name. Birth is unknown. The death layer shown is this profile's own, as recorded. The existing WikiTree note is retained as the cluster's source assertion, not as proof of this man's birth.]",
+   "person_id": 10337
+  }
+ ],
+ "package": "clark-cluster-strip",
+ "person_row_changes": [
+  {
+   "birth_info_from": "30 Nov 1855",
+   "birth_info_to": "",
+   "death_info": "1837 Knox Co IN",
+   "name": "William Aydelott Clark",
+   "person_id": 9352
+  },
+  {
+   "birth_info_from": "30 Nov 1855",
+   "birth_info_to": "",
+   "death_info": "1743 Sussex, Delaware, USA",
+   "name": "William Vine Clark Jr",
+   "person_id": 10336
+  },
+  {
+   "birth_info_from": "30 Nov 1855",
+   "birth_info_to": "",
+   "death_info": "24 April 1705 Lewes Hundred, Sussex, Delaware, USA",
+   "name": "William CLARKE Esq",
+   "person_id": 10337
+  }
+ ],
+ "persona_link_counts": {
+  "10336": 10,
+  "10337": 7,
+  "9352": 10
+ },
+ "photos_untouched": [
+  {
+   "is_primary": 1,
+   "person_id": 9352,
+   "photo_id": 776,
+   "row_id": 204985
+  },
+  {
+   "is_primary": 0,
+   "person_id": 9352,
+   "photo_id": 1918,
+   "row_id": 205896
+  },
+  {
+   "is_primary": 0,
+   "person_id": 10336,
+   "photo_id": 1918,
+   "row_id": 206624
+  },
+  {
+   "is_primary": 1,
+   "person_id": 10336,
+   "photo_id": 776,
+   "row_id": 207675
+  },
+  {
+   "is_primary": 1,
+   "person_id": 10337,
+   "photo_id": 776,
+   "row_id": 205662
+  },
+  {
+   "is_primary": 0,
+   "person_id": 10337,
+   "photo_id": 1918,
+   "row_id": 207633
+  }
+ ],
+ "post": {
+  "citations": 35489,
+  "facts": 25904,
+  "person_obituaries": 122,
+  "person_persona_links": 23475,
+  "person_photos": 3209,
+  "personas": 23475,
+  "persons": 3844,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "row_gates": {
+  "10336": [
+   3641,
+   3647
+  ],
+  "10337": [
+   3641
+  ],
+  "9352": [
+   3435
+  ]
+ },
+ "spotted_followups": [
+  {
+   "action": "none in this package",
+   "detail": "Photo 776 is primary on 9352 (person_photos row 204985), on 10336 (row 207675), and on 10337 (row 205662); photo 1918 is attached to all three as well (rows 205896, 206624, 207633). One photograph cannot depict three different men. Attachments left unchanged by this package pending identification.",
+   "item": "Photos 776 and 1918 are attached to all three cluster profiles"
+  },
+  {
+   "action": "none in this package",
+   "detail": "Profile 10336 William Vine Clark Jr carries maiden_name 'Clark', a name-parser artifact (his own surname in the maiden-name field). Left unchanged by this package.",
+   "item": "Profile 10336 maiden_name artifact"
+  }
+ ]
+}
