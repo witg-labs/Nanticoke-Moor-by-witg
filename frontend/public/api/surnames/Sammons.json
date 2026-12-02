@@ -1,6 +1,6 @@
 {
   "surname": "Sammons",
-  "individual_count": 96,
+  "individual_count": 97,
   "photo_count": 93,
   "category_counts": {
     "documents": 10,
@@ -1425,6 +1425,18 @@
       "death_info": "1970 (aged 64\u201365)",
       "notes": "Ingested from SammonsChildrenOfBenjamin&Sarah.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/99964521/c-spike-sammons",
       "photo_count": 1
+    },
+    {
+      "person_id": 12053,
+      "name": "Corrine (Sammons) Christiansen",
+      "first_name": "Corrine",
+      "middle_name": "",
+      "maiden_name": "Sammons",
+      "married_last_name": "Christiansen",
+      "birth_info": "",
+      "death_info": "",
+      "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Corrine (Sammons) Christiansen'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+      "photo_count": 0
     },
     {
       "person_id": 7465,

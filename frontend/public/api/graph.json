@@ -7199,12 +7199,6 @@
       "label": "Paul L. Thompson Sr",
       "group": "Thompson",
       "source_page": "Davis Family Tree.ged"
-    },
-    {
-      "id": 9563,
-      "label": "Temperance Jackson",
-      "group": "Jackson",
-      "source_page": "Davis Family Tree.ged"
     }
   ],
   "edges": [
@@ -11979,14 +11973,6 @@
     {
       "from": 2492,
       "to": 8514,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9563,
-      "to": 6480,
       "label": "child_of",
       "type": "child_of",
       "evidence": "GEDCOM Family tree linkage",
@@ -22723,14 +22709,6 @@
     {
       "from": 8514,
       "to": 2492,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 6480,
-      "to": 9563,
       "label": "parent_of",
       "type": "parent_of",
       "evidence": "Davis Family Tree GEDCOM parent-child record",

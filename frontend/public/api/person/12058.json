@@ -1,0 +1,50 @@
+{
+  "person": {
+    "person_id": 12058,
+    "name": "Ruth Lee (Carney) Sowell",
+    "first_name": "Ruth",
+    "middle_name": "Lee",
+    "maiden_name": "Carney",
+    "married_last_name": "Sowell",
+    "evidence_level": 1,
+    "source_page": "",
+    "birth_info": "",
+    "death_info": "",
+    "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Ruth Lee (Carney) Sowell'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+    "dataset_source": "mitsawokett_photos",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28407,
+      "person_id": 12058,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Ruth Lee (Carney) Sowell",
+      "citations": [
+        {
+          "citation_id": 37908,
+          "fact_id": 28407,
+          "source_id": 2735,
+          "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+          "source_title": "Immanuel Union choir portrait caption (17-person portrait; believed Mitsawokett, unconfirmed)",
+          "source_url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed.",
+          "source_dataset": "mitsawokett_photos"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12058,
+    "name": "Ruth Lee (Carney) Sowell",
+    "children": []
+  }
+}

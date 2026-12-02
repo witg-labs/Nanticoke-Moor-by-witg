@@ -1,0 +1,51 @@
+{
+  "person": {
+    "person_id": 12060,
+    "name": "Amiel Lee Durham Sr",
+    "first_name": "Amiel",
+    "middle_name": "Lee",
+    "maiden_name": "",
+    "married_last_name": "Durham",
+    "evidence_level": 1,
+    "source_page": "",
+    "birth_info": "",
+    "death_info": "",
+    "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Amiel Lee Durham Sr'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+    "dataset_source": "mitsawokett_photos",
+    "suffix": "Sr",
+    "birth_date": null,
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28409,
+      "person_id": 12060,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Amiel Lee Durham Sr",
+      "citations": [
+        {
+          "citation_id": 37910,
+          "fact_id": 28409,
+          "source_id": 2735,
+          "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Glendon Mosley, Donald Durham, Glendon Carney, Amiel Lee Durham Sr, James \"Shimmy\" Carter.'",
+          "source_title": "Immanuel Union choir portrait caption (17-person portrait; believed Mitsawokett, unconfirmed)",
+          "source_url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed.",
+          "source_dataset": "mitsawokett_photos"
+        }
+      ]
+    }
+  ],
+  "relationships": [],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12060,
+    "name": "Amiel Lee Durham Sr",
+    "children": []
+  }
+}
