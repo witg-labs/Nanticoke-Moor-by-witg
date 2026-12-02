@@ -255,14 +255,6 @@
     {
       "relationship_type": "spouse_of",
       "role": "spouse",
-      "evidence_text": "Documented Marriage: John Wesley Harmon Sr married Lillie White (married Lillie White in 1918)",
-      "certainty": "confirmed",
-      "rel_id": 9667,
-      "rel_name": "John Wesley Harmon Sr"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
       "evidence_text": "Documented Marriage: John Robert Walter Harmon married Lillie White (married Lillie White in 1918)",
       "certainty": "confirmed",
       "rel_id": 9891,

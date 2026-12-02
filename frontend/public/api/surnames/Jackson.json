@@ -1,6 +1,6 @@
 {
   "surname": "Jackson",
-  "individual_count": 120,
+  "individual_count": 122,
   "photo_count": 101,
   "category_counts": {
     "documents": 5,
@@ -1326,6 +1326,18 @@
   ],
   "individuals": [
     {
+      "person_id": 9964,
+      "name": "Agnes Beatrice Wright",
+      "first_name": "Agnes",
+      "middle_name": "Beatrice",
+      "maiden_name": "Wright",
+      "married_last_name": "Jackson",
+      "birth_info": "14 September 1913 Delaware",
+      "death_info": "23 Aug 2000 Millsboro, Sussex, Delaware, USA",
+      "notes": "[Horace Wright package 2026-11-29] Father link added: Horace E. Wright (b. 17 Nov 1892, d. 1994), whose profile was created by the Horace Wright package, per the Mitsawokett compiled genealogies (Aminidab Handsor PAF, entry 2802; Nicholas Wright PAF, gen. 4, entry 295), which name her as the daughter of Horace E. Wright and Arabella B. Morris. Her existing link to her mother (profile 9963) is unchanged. Compiled-source level, not primary-record proof; settling records: Horace E. Wright's 1994 Delaware death certificate and the 26 Feb 1913 Sussex County marriage record of Horace E. Wright and Arabella B. Morris. [Agnes disentangle package 2026-12-02: the 1940 and 1950 census facts and the census mother rows for Samuel Jackson's children were moved here from profile 11663 (Agnes Jackson, b. 1772), whose profile layered the two women. See the package register.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 11663,
       "name": "Agnes Jackson",
       "first_name": "Agnes",
@@ -1334,7 +1346,7 @@
       "married_last_name": "Jackson",
       "birth_info": "18 Feb. 1772",
       "death_info": null,
-      "notes": "[Harmon lineage package 2026-11-28] Her 27 Nov 1788 marriage to Edward Harmon belongs to Edward I Harmon (10546, b. abt 1758), and the spouse link now points to him. This profile also carries 1940 and 1950 census facts for a later Agnes Jackson, wife of Samuel Jackson (10725): the profile layers two women and needs its own split review.",
+      "notes": "[Harmon lineage package 2026-11-28] Her 27 Nov 1788 marriage to Edward Harmon belongs to Edward I Harmon (10546, b. abt 1758), and the spouse link now points to him. This profile also carries 1940 and 1950 census facts for a later Agnes Jackson, wife of Samuel Jackson (10725): the profile layers two women and needs its own split review. [Agnes disentangle package 2026-12-02: the 1940/1950 census layer (wife of Samuel Jackson 10725) was moved to Agnes Beatrice Wright (9964), Samuel's wife. This profile keeps the 1772 layer and the 1788 marriage to Edward I Harmon (10546). Photo 157 remains on this profile, flagged: which Agnes it depicts is unverified. See the package register.]",
       "photo_count": 1
     },
     {
@@ -1998,6 +2010,18 @@
       "photo_count": 1
     },
     {
+      "person_id": 12049,
+      "name": "John A. Jackson (1869-1939)",
+      "first_name": "John",
+      "middle_name": "A.",
+      "maiden_name": "",
+      "married_last_name": "Jackson",
+      "birth_info": "2 April 1869 Sussex County, Delaware",
+      "death_info": "8 January 1939",
+      "notes": "[Created by john-a-jackson-creation package 2026-12-02. Son of Robert B. Jackson (409) and Lydia Ann Wright (410) per jacksnja.htm (source 67). Compiled-source level; no primary record has been read for this man yet.]",
+      "photo_count": 0
+    },
+    {
       "person_id": 18,
       "name": "John Jackson",
       "first_name": "John",
@@ -2570,7 +2594,7 @@
       "married_last_name": "Jackson",
       "birth_info": "15 Feb 1842",
       "death_info": "29 Dec 1915",
-      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3).",
+      "notes": "Linked to jacksnr2.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197860963/robert-jackson\n[Bulk batch2 split package 2026-11-29] Per the Bulk Accuracy Ruling Sheet (Section 1, approved 2026-11-28), the infant Robert B. Jackson (b. Nov 1883, d. 23 Aug 1886) was split off to his own profile, 'Robert B. Jackson (1883-1886)', taking facts 659, 660, 16662, and this profile's person row was rebuilt to the adult's dates (b. 15 Feb 1842, d. 29 Dec 1915). This profile keeps the adult: the census facts, the Lydia Ann Wright spouse link, the Mary E Jackson child link, and portrait photo 3248. Death facts 11742 and 11743 ('8 January, 1939') are his son John A. Jackson's death, not his; they are ruled in Section 3 of the ruling sheet and are deliberately NOT touched by this package (Batch 3). [John A. Jackson creation package 2026-12-02: the two fenced 8 Jan 1939 death facts were detached to the package register and a profile for John A. Jackson was created from the jacksnja.htm evidence.]",
       "photo_count": 1
     },
     {

@@ -10,7 +10,7 @@
     "source_page": "jacksnja.htm",
     "birth_info": "1827",
     "death_info": "1902 (aged 74\u201375)",
-    "notes": "Linked to wright-l.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/108017060/lydia-wright\nBulk batch3: Racial Classification fact 15813 flagged generic_unverified (the 1860 census entry is a 10-year-old Lydia; this woman was born 1827). Death facts 11744/11745 (8 Jan 1939) are left in place, fenced pending the John A. Jackson profile decision. [Bulk batch3 package 2026-11-29]",
+    "notes": "Linked to wright-l.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/108017060/lydia-wright\nBulk batch3: Racial Classification fact 15813 flagged generic_unverified (the 1860 census entry is a 10-year-old Lydia; this woman was born 1827). Death facts 11744/11745 (8 Jan 1939) are left in place, fenced pending the John A. Jackson profile decision. [Bulk batch3 package 2026-11-29] [John A. Jackson creation package 2026-12-02: the Batch 3 fencing is resolved. The two fenced 8 Jan 1939 death facts were detached to the package register and a profile for John A. Jackson was created, linked as the son of this profile and Robert B. Jackson (409). Spotted follow-up, not acted on: profile 7978, Lydia Ann Wright Jackson, may duplicate this profile.]",
     "dataset_source": "lynncjackson",
     "birth_date": "1827",
     "birth_place": null,
@@ -151,44 +151,6 @@
       ]
     },
     {
-      "fact_id": 11744,
-      "person_id": 410,
-      "fact_type": "Death",
-      "date_string": "8 January, 1939",
-      "place_string": null,
-      "value_string": "died 8 January, 1939",
-      "citations": [
-        {
-          "citation_id": 15454,
-          "fact_id": 11744,
-          "source_id": 983,
-          "evidence_text": "Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.",
-          "source_title": "Record: FindAGrave Memorial 108017060",
-          "source_url": "https://www.findagrave.com/memorial/108017060/lydia-wright",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
-      "fact_id": 11745,
-      "person_id": 410,
-      "fact_type": "Death",
-      "date_string": "8 January, 1939",
-      "place_string": null,
-      "value_string": "died 8 January, 1939",
-      "citations": [
-        {
-          "citation_id": 15455,
-          "fact_id": 11745,
-          "source_id": 983,
-          "evidence_text": "Memorial assertion: Lydia Ann Wright documented in FindAGrave Memorial #108017060.",
-          "source_title": "Record: FindAGrave Memorial 108017060",
-          "source_url": "https://www.findagrave.com/memorial/108017060/lydia-wright",
-          "source_dataset": "findagrave"
-        }
-      ]
-    },
-    {
       "fact_id": 15813,
       "person_id": 410,
       "fact_type": "Racial Classification",
@@ -274,7 +236,16 @@
       ]
     }
   ],
-  "relationships": [],
+  "relationships": [
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Per jacksnja.htm (source 67): John A. Jackson was the son of Robert B. Jackson and Lydia Ann Wright.",
+      "certainty": "confirmed",
+      "rel_id": 12049,
+      "rel_name": "John A. Jackson (1869-1939)"
+    }
+  ],
   "photos": [
     {
       "person_id": 410,

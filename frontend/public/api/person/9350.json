@@ -222,14 +222,6 @@
       "certainty": "confirmed",
       "rel_id": 10335,
       "rel_name": "Jane Clark"
-    },
-    {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "Documented Marriage: Levin Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)",
-      "certainty": "confirmed",
-      "rel_id": 11878,
-      "rel_name": "Cassius Mosley"
     }
   ],
   "photos": [],
@@ -280,11 +272,6 @@
                       {
                         "id": 9350,
                         "name": "Levin Clark",
-                        "children": []
-                      },
-                      {
-                        "id": 9334,
-                        "name": "Lydia E Norwood",
                         "children": []
                       }
                     ]

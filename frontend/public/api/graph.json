@@ -631,6 +631,12 @@
       "source_page": "jacksnja.htm"
     },
     {
+      "id": 410,
+      "label": "Lydia Ann Wright",
+      "group": "Wright",
+      "source_page": "jacksnja.htm"
+    },
+    {
       "id": 411,
       "label": "John",
       "group": "John",
@@ -3379,14 +3385,8 @@
       "source_page": "HarmanWilbur&Madgie&JHarman.htm"
     },
     {
-      "id": 5920,
-      "label": "Sarah Jane Sockum Harmon",
-      "group": "Harmon",
-      "source_page": "HarmonIsaacW&SarahSockum.htm"
-    },
-    {
       "id": 5921,
-      "label": "Isaac W. Harmon",
+      "label": "Isaac Wilson Willie Harmon",
       "group": "Harmon",
       "source_page": "HarmonIsaacW&SarahSockum.htm"
     },
@@ -18411,134 +18411,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 5920,
-      "to": 5921,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5921,
-      "to": 5920,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5963,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5963,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5964,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5964,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5971,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5971,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5973,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5973,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5977,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5977,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5978,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5978,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5979,
-      "to": 5920,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 5920,
-      "to": 5979,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
-      "certainty": "confirmed"
-    },
-    {
       "from": 5963,
       "to": 5921,
       "label": "child_of",
@@ -21517,14 +21389,6 @@
     {
       "from": 8825,
       "to": 8827,
-      "label": "parent_of",
-      "type": "parent_of",
-      "evidence": "Davis Family Tree GEDCOM parent-child record",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 9334,
-      "to": 9336,
       "label": "parent_of",
       "type": "parent_of",
       "evidence": "Davis Family Tree GEDCOM parent-child record",
