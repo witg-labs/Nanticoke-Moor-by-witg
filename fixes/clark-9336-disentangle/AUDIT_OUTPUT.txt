@@ -1,0 +1,213 @@
+== SECTION 0: BASELINE ==
+persons: 3828
+facts: 25932
+citations: 35528
+relationships: 3939
+sources: 2714
+person_photos: 3214
+person_obituaries: 122
+personas: 23458
+person_persona_links: 23458
+persona baseline OK
+== PROFILE 9336 ==
+PERSON 9336 | name: James Clark | first: James | middle:  | maiden:  | married: Clark | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 22 Jan 1831
+  death_info: 1834 Delaware, USA
+  notes: WikiTree: https://www.wikitree.com/wiki/Clark-93419 (Clark-93419)
+  fingerprint: 75671e5cf833201e3307c264d362299da5eba152fa2a54bf349398340b49866c
+  FACTS (4):
+    fact 8710 | Name | date: NULL | place: NULL | value: James Clark
+      cit 8704 | source: 622 | NULL
+    fact 8711 | Birth | date: 22 Jan 1831 | place: NULL | value: NULL
+      cit 8705 | source: 622 | NULL
+      cit 32077 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording James Clark, born 22 Jan 1831.
+    fact 8712 | Death | date: 1834 Delaware, USA | place: NULL | value: NULL
+      cit 8706 | source: 622 | NULL
+      cit 32078 | source: 1271 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording James Clark, deceased 1834 Delaware, USA.
+    fact 12397 | Marriage | date: 23 September, 1900 | place: NULL | value: married Cassius MOSLEY on 23 September, 1900
+      cit 16107 | source: 1250 | WikiTree assertion: James Clark documented in WikiTree lineage profile Clark-93419.
+      cit 32079 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James Clark.
+  RELATIONSHIPS (7):
+    rel 725 | a 9334 -> b 9336 | spouse | confirmed | other: 9334 Lydia E Norwood | GEDCOM Family @F47@ marriage  Sussex Co, DE
+    rel 730 | a 9335 -> b 9336 | child_of | confirmed | other: 9335 Bowen Clark | GEDCOM Family tree linkage
+    rel 3443 | a 9336 -> b 9350 | child_of | confirmed | other: 9350 Levin Clark | GEDCOM Family tree linkage
+    rel 25297 | a 9336 -> b 11249 | parent_of | confirmed | other: 11249 Boen Clark | NULL
+    rel 29436 | a 9336 -> b 11878 | spouse | confirmed | other: 11878 Cassius Mosley | Documented Marriage: James Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)
+    rel 29437 | a 11878 -> b 9336 | spouse | confirmed | other: 11878 Cassius Mosley | Documented Marriage: James Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)
+    rel 31158 | a 9334 -> b 9336 | parent_of | confirmed | other: 9334 Lydia E Norwood | Davis Family Tree GEDCOM parent-child record
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (4):
+    link 17621 | persona 17621 | accepted | source: 622 | James Clark
+    link 17622 | persona 17622 | accepted | source: 1250 | James Clark
+    link 17623 | persona 17623 | accepted | source: 1270 | James Clark
+    link 17624 | persona 17624 | accepted | source: 1271 | James Clark
+== PROFILE 9334 ==
+PERSON 9334 | name: Lydia E Norwood | first: Lydia | middle: E | maiden:  | married: Norwood | suffix: None | level: 0 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: abt 1790
+  death_info: 26 Dec 1856 Delaware, USA
+  notes: Lydia E. Clark (born Lydia Norwood) was a prominent 19th-century Nanticoke Indian elder from Delaware, historically regarded as the last fluent speaker of the Nanticoke language. Born in the late 1700s, she lived much of her life in Indian River Hu | ndred, Sussex County, where she maintained traditional Indian customs. | The 1855 Court Trial | Lydia Clark is most frequently remembered for her decisive role as an expert witness in an 1855 racial trial in Millsboro, Delaware. | The Conflict: A su...
+  fingerprint: 84fbe93336e99fb47edb0b68f005d9ad4673e0ec90c02b844b8426df1ca676bc
+  FACTS (5):
+    fact 8704 | Name | date: NULL | place: NULL | value: Lydia E Norwood
+      cit 8698 | source: 622 | NULL
+    fact 8705 | Birth | date: abt 1790 | place: Sussex County, Delaware | value: NULL
+      cit 8699 | source: 622 | NULL
+      cit 32067 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording Lydia E Norwood, born abt 1768 Sussex.
+      cit 37812 | source: 853 | 1850 United States Federal Census, Indian River Hundred, Sussex County, Delaware, dwelling 32 (Roll 55, Page 178a): Lydia Clark, age 60, with Mary C. Clark, age...
+    fact 8706 | Death | date: 26 Dec 1856 Delaware, USA | place: NULL | value: NULL
+      cit 8700 | source: 622 | NULL
+      cit 32068 | source: 1273 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Lydia E Norwood, deceased 26 Dec 1856 Delaware, USA.
+    fact 25218 | Census | date: 1790 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1790 US Federal Census
+      cit 32069 | source: 1275 | 1790 United States Federal Census Schedule; Population schedule enumeration record for Lydia E Norwood in Delmarva.
+      cit 32070 | source: 853 | 1850 United States Federal Census Schedule; Population schedule enumeration record for Lydia E Norwood in Delmarva.
+    fact 25219 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Lydia E Norwood
+      cit 32071 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Lydia E Norwood.
+  RELATIONSHIPS (7):
+    rel 725 | a 9334 -> b 9336 | spouse | confirmed | other: 9336 James Clark | GEDCOM Family @F47@ marriage  Sussex Co, DE
+    rel 731 | a 9335 -> b 9334 | child_of | confirmed | other: 9335 Bowen Clark | GEDCOM Family tree linkage
+    rel 1434 | a 9334 -> b 10542 | child_of | confirmed | other: 10542 Nathaniel Nathan Norwood | GEDCOM Family tree linkage
+    rel 1435 | a 9334 -> b 10374 | child_of | confirmed | other: 10374 Jemima Harmon | GEDCOM Family tree linkage
+    rel 31158 | a 9334 -> b 9336 | parent_of | confirmed | other: 9336 James Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31159 | a 9334 -> b 9335 | parent_of | confirmed | other: 9335 Bowen Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31305 | a 10374 -> b 9334 | parent_of | confirmed | other: 10374 Jemima Harmon | Davis Family Tree GEDCOM parent-child record
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (6):
+    link 17610 | persona 17610 | accepted | source: 622 | Lydia E Norwood
+    link 17611 | persona 17611 | accepted | source: 853 | Lydia E Norwood
+    link 17612 | persona 17612 | accepted | source: 1270 | Lydia E Norwood
+    link 17613 | persona 17613 | accepted | source: 1271 | Lydia E Norwood
+    link 17614 | persona 17614 | accepted | source: 1273 | Lydia E Norwood
+    link 17615 | persona 17615 | accepted | source: 1275 | Lydia E Norwood
+== PROFILE 10421 ==
+PERSON 10421 | name: James H Clark | first: James | middle: H | maiden:  | married: Clark | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 22 Jan 1831
+  death_info: 1907 (aged 75–76)
+  notes: Buried at Indian Mission Cemetery, Millsboro, Sussex County, DE. Son of Boen/Bowen Clark & Ann Clark; Grandson of James Clark (#9336) & Lydia Nau-Gwa-Ok-Wa Norwood Clark (#11251). Married Nancy Harmon Clark. | WikiTree: https://www.wikitree.com/wiki/Clark-93419 (Clark-93419)
+  fingerprint: dcbd9ceaf5aa683899d2b5b00a80cdeb7fda36794e054d112a03bdb2ab34ceb5
+  FACTS (6):
+    fact 9715 | Name | date: NULL | place: NULL | value: James H Clark
+      cit 9709 | source: 622 | NULL
+    fact 9716 | Birth | date: 22 Jan 1831 | place: NULL | value: NULL
+      cit 9710 | source: 622 | NULL
+      cit 33767 | source: 1271 | Civil & Vital Birth Registration; Official vital return recording James H Clark, born 22 Jan 1831.
+    fact 9717 | Death | date: 1907 (aged 75–76) | place: NULL | value: NULL
+      cit 9711 | source: 622 | NULL
+      cit 33768 | source: 1270 | Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording James H Clark, deceased 1907 (aged 75–76).
+    fact 12451 | Marriage | date: 23 September, 1900 | place: NULL | value: married Cassius MOSLEY on 23 September, 1900
+      cit 16161 | source: 1250 | WikiTree assertion: James H Clark documented in WikiTree lineage profile Clark-93419.
+      cit 33772 | source: 1270 | Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James H Clark.
+    fact 25987 | Burial | date: 1907 (aged 75–76) | place: Delmarva | value: Interred in historical Delmarva cemetery
+      cit 33769 | source: 1274 | Delmarva Afro-Indigenous Cemetery Survey & Gravestone Inscription Archive; Memorial entry for James H Clark.
+    fact 25988 | Census | date: 1840 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1840 US Federal Census
+      cit 33770 | source: 1280 | 1840 United States Federal Census Schedule; Population schedule enumeration record for James H Clark in Delmarva.
+      cit 33771 | source: 857 | 1900 United States Federal Census Schedule; Population schedule enumeration record for James H Clark in Delmarva.
+  RELATIONSHIPS (10):
+    rel 733 | a 10421 -> b 9335 | child_of | confirmed | other: 9335 Bowen Clark | GEDCOM Family tree linkage
+    rel 734 | a 10421 -> b 10420 | child_of | confirmed | other: 10420 Ann W. Johnson | GEDCOM Family tree linkage
+    rel 1473 | a 10421 -> b 10423 | spouse | confirmed | other: 10423 Nancy Clark | GEDCOM Family @F149@ marriage 1853
+    rel 25295 | a 11249 -> b 10421 | parent_of | confirmed | other: 11249 Boen Clark | NULL
+    rel 25296 | a 11250 -> b 10421 | parent_of | confirmed | other: 11250 Ann Clark | NULL
+    rel 25299 | a 10421 -> b 10334 | parent_of | confirmed | other: 10334 William Russell Wyniaco Clark | NULL
+    rel 29506 | a 10421 -> b 11878 | spouse | confirmed | other: 11878 Cassius Mosley | Documented Marriage: James H Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)
+    rel 29507 | a 11878 -> b 10421 | spouse | confirmed | other: 11878 Cassius Mosley | Documented Marriage: James H Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)
+    rel 31161 | a 9335 -> b 10421 | parent_of | confirmed | other: 9335 Bowen Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31163 | a 10420 -> b 10421 | parent_of | confirmed | other: 10420 Ann W. Johnson | Davis Family Tree GEDCOM parent-child record
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (7):
+    link 19494 | persona 19494 | accepted | source: 622 | James H Clark
+    link 19495 | persona 19495 | accepted | source: 857 | James H Clark
+    link 19496 | persona 19496 | accepted | source: 1250 | James H Clark
+    link 19497 | persona 19497 | accepted | source: 1270 | James H Clark
+    link 19498 | persona 19498 | accepted | source: 1271 | James H Clark
+    link 19499 | persona 19499 | accepted | source: 1274 | James H Clark
+    link 19500 | persona 19500 | accepted | source: 1280 | James H Clark
+== PROFILE 9335 ==
+PERSON 9335 | name: Bowen Clark | first: Bowen | middle:  | maiden:  | married: Clark | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: abt 1850 Sussex
+  death_info: Sussex County, De
+  notes: 
+  RELATIONSHIPS (8):
+    rel 730 | a 9335 -> b 9336 | child_of | confirmed | other: 9336 James Clark | GEDCOM Family tree linkage
+    rel 731 | a 9335 -> b 9334 | child_of | confirmed | other: 9334 Lydia E Norwood | GEDCOM Family tree linkage
+    rel 732 | a 9335 -> b 10420 | spouse | confirmed | other: 10420 Ann W. Johnson | GEDCOM Family @F48@ marriage
+    rel 733 | a 10421 -> b 9335 | child_of | confirmed | other: 10421 James H Clark | GEDCOM Family tree linkage
+    rel 735 | a 10422 -> b 9335 | child_of | confirmed | other: 10422 Wittington Clark | GEDCOM Family tree linkage
+    rel 31159 | a 9334 -> b 9335 | parent_of | confirmed | other: 9334 Lydia E Norwood | Davis Family Tree GEDCOM parent-child record
+    rel 31161 | a 9335 -> b 10421 | parent_of | confirmed | other: 10421 James H Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31162 | a 9335 -> b 10422 | parent_of | confirmed | other: 10422 Wittington Clark | Davis Family Tree GEDCOM parent-child record
+== PROFILE 9350 ==
+PERSON 9350 | name: Levin Clark | first: Levin | middle:  | maiden:  | married: Clark | suffix: None | level: 3 | dataset: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: 27 August 1755 , Sussex, Delaware
+  death_info: 1 September 1835 Baltimore Hundred, Sussex, Delaware
+  notes: 
+  RELATIONSHIPS (16):
+    rel 3435 | a 9352 -> b 9350 | child_of | confirmed | other: 9352 William Aydelott Clark | GEDCOM Family tree linkage
+    rel 3437 | a 9353 -> b 9350 | child_of | confirmed | other: 9353 Esther Aydelott Clark | GEDCOM Family tree linkage
+    rel 3439 | a 3591 -> b 9350 | child_of | confirmed | other: 3591 John Clark | GEDCOM Family tree linkage
+    rel 3441 | a 9000 -> b 9350 | child_of | confirmed | other: 9000 Elizabeth Clark | GEDCOM Family tree linkage
+    rel 3443 | a 9336 -> b 9350 | child_of | confirmed | other: 9336 James Clark | GEDCOM Family tree linkage
+    rel 3445 | a 2492 -> b 9350 | child_of | confirmed | other: 2492 Nathaniel Clark | GEDCOM Family tree linkage
+    rel 3447 | a 9350 -> b 10365 | spouse | confirmed | other: 10365 Eleanor Clark | GEDCOM Family @F403@ marriage
+    rel 3615 | a 9350 -> b 10334 | child_of | confirmed | other: 10334 William Russell Wyniaco Clark | GEDCOM Family tree linkage
+    rel 3616 | a 9350 -> b 10335 | child_of | confirmed | other: 10335 Jane Clark | GEDCOM Family tree linkage
+    rel 29438 | a 9350 -> b 11878 | spouse | confirmed | other: 11878 Cassius Mosley | Documented Marriage: Levin Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)
+    rel 29439 | a 11878 -> b 9350 | spouse | confirmed | other: 11878 Cassius Mosley | Documented Marriage: Levin Clark married Cassius Mosley (married Cassius MOSLEY on 23 September, 1900)
+    rel 31738 | a 9350 -> b 9353 | parent_of | confirmed | other: 9353 Esther Aydelott Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31739 | a 9350 -> b 3591 | parent_of | confirmed | other: 3591 John Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31740 | a 9350 -> b 9000 | parent_of | confirmed | other: 9000 Elizabeth Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31741 | a 9350 -> b 2492 | parent_of | confirmed | other: 2492 Nathaniel Clark | Davis Family Tree GEDCOM parent-child record
+    rel 31798 | a 10335 -> b 9350 | parent_of | confirmed | other: 10335 Jane Clark | Davis Family Tree GEDCOM parent-child record
+== PROFILE 11248 ==
+PERSON 11248 | name: Sara Ann Thompson | first: Sara | middle: Ann | maiden: Sarah | married: Thompson | suffix: None | level: 3 | dataset: findagrave | source_page: FindAGrave Memorial 5207278
+  birth_info: 1844
+  death_info: 1929
+  notes: Mother of John Asbury Thompson
+  RELATIONSHIPS (3):
+    rel 25294 | a 11248 -> b 1681 | parent_of | confirmed | other: 1681 John Asbury Thompson | NULL
+    rel 29550 | a 11248 -> b 2372 | spouse | confirmed | other: 2372 Sarah V. Durham | Documented Marriage: Sara Ann Thompson married Sarah Durham (married 					Sarah Durham    Elmira died in Cheswold DE on 18 January, 1922)
+    rel 29551 | a 2372 -> b 11248 | spouse | confirmed | other: 2372 Sarah V. Durham | Documented Marriage: Sara Ann Thompson married Sarah Durham (married 					Sarah Durham    Elmira died in Cheswold DE on 18 January, 1922)
+== PROFILE 11249 ==
+PERSON 11249 | name: Boen Clark | first: Boen | middle:  | maiden:  | married: Clark | suffix: None | level: 3 | dataset: findagrave | source_page: FindAGrave Memorial 55667866
+  birth_info: 1805
+  death_info: 1880
+  notes: Father of James H. Clark; Son of James Clark & Lydia Nau-Gwa-Ok-Wa Norwood Clark
+  RELATIONSHIPS (3):
+    rel 25295 | a 11249 -> b 10421 | parent_of | confirmed | other: 10421 James H Clark | NULL
+    rel 25297 | a 9336 -> b 11249 | parent_of | confirmed | other: 9336 James Clark | NULL
+    rel 25298 | a 11251 -> b 11249 | parent_of | confirmed | other: 11251 Lydia Nau-Gwa-Ok-Wa Norwood Clark | NULL
+== PROFILE 11250 ==
+PERSON 11250 | name: Ann Clark | first: Ann | middle:  | maiden:  | married: Clark | suffix: None | level: 3 | dataset: findagrave | source_page: FindAGrave Memorial 55667866
+  birth_info: 1810
+  death_info: 1885
+  notes: Mother of James H. Clark
+  RELATIONSHIPS (1):
+    rel 25296 | a 11250 -> b 10421 | parent_of | confirmed | other: 10421 James H Clark | NULL
+== PROFILE 11251 ==
+PERSON 11251 | name: Lydia Nau-Gwa-Ok-Wa Norwood Clark | first: Lydia | middle: Nau-Gwa-Ok-Wa Norwood | maiden:  | married: Clark | suffix: None | level: 3 | dataset: findagrave | source_page: FindAGrave Memorial 55667866
+  birth_info: 1780
+  death_info: 1860
+  notes: Grandmother of James H. Clark; Nanticoke Lineage Ancestress
+  RELATIONSHIPS (1):
+    rel 25298 | a 11251 -> b 11249 | parent_of | confirmed | other: 11249 Boen Clark | NULL
+== PROFILE 11252 ==
+PERSON 11252 | name: Nancy Harmon Clark | first: Nancy | middle: Harmon | maiden:  | married: Clark | suffix: None | level: 3 | dataset: findagrave | source_page: FindAGrave Memorial 55667752
+  birth_info: 1838
+  death_info: 1910
+  notes: Mother of Chief William Russell Wyniaco Clark; Wife of James H. Clark
+  RELATIONSHIPS (1):
+    rel 25300 | a 11252 -> b 10334 | parent_of | confirmed | other: 10334 William Russell Wyniaco Clark | NULL
+== SECTION 2: SCAFFOLDING ROW RANGE 25294-25301 ==
+rel 25294 | a 11248 Sara Ann Thompson -> b 1681 John Asbury Thompson | parent_of | confirmed | evidence: NULL
+rel 25295 | a 11249 Boen Clark -> b 10421 James H Clark | parent_of | confirmed | evidence: NULL
+rel 25296 | a 11250 Ann Clark -> b 10421 James H Clark | parent_of | confirmed | evidence: NULL
+rel 25297 | a 9336 James Clark -> b 11249 Boen Clark | parent_of | confirmed | evidence: NULL
+rel 25298 | a 11251 Lydia Nau-Gwa-Ok-Wa Norwood Clark -> b 11249 Boen Clark | parent_of | confirmed | evidence: NULL
+rel 25299 | a 10421 James H Clark -> b 10334 William Russell Wyniaco Clark | parent_of | confirmed | evidence: NULL
+rel 25300 | a 11252 Nancy Harmon Clark -> b 10334 William Russell Wyniaco Clark | parent_of | confirmed | evidence: NULL
+rel 25301 | a 10334 William Russell Wyniaco Clark -> b 1687 Ferdinand Chief Sea Gull Clark | parent_of | confirmed | evidence: NULL
+DIRECT ROWS 9336 <-> 10421 (0): []
+PERSONAS LINKED TO BOTH 9336 AND 10421 (0): []
+AUDIT COMPLETE
