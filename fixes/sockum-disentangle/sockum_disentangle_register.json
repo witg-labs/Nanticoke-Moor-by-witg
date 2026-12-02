@@ -1,0 +1,287 @@
+{
+ "applied_at": "2026-12-02T06:30:32Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-013031",
+ "disentangle": {
+  "citations_deleted": [
+   {
+    "citation_id": 15892,
+    "evidence_text": "Memorial assertion: Sarah Jane Sockum Harmon documented in FindAGrave Memorial #41176418.",
+    "fact_id": 12182,
+    "source_id": 1148
+   },
+   {
+    "citation_id": 13233,
+    "evidence_text": "...illness. He was a bachelor and a retired farmer. Survivors include two sisters, Mrs. Ella White of Frederica and Mrs. Sarah Harmon of Bridgeton, N.J. Services will be Wednesday afternoon at 1 at John Wesley A.M.E. Church near Frederica. Interment...",
+    "fact_id": 14431,
+    "source_id": 751
+   }
+  ],
+  "facts_deleted": [
+   {
+    "date_string": "1 Aug 1931",
+    "fact_id": 12182,
+    "fact_type": "Burial",
+    "person_id": 5920,
+    "place_id": 81,
+    "place_string": "Bethel AME Cemetery, Smyrna, Kent County, Delaware",
+    "value_string": "buried 1 Aug 1931 in Bethel Cemetery"
+   },
+   {
+    "date_string": null,
+    "fact_id": 14431,
+    "fact_type": "Document Mention",
+    "person_id": 5920,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Obits- Mosley"
+   }
+  ],
+  "notes_appended": [
+   {
+    "note": "[Sockum disentangle package 2026-12-02: the spouse and child rows formerly on this profile belonged to Sarah Jane Sockum (10214, 1837-1908), wife of Isaac W. Harmon, and were attached wholesale from the Mitsawokett family dossier HarmonIsaacW&SarahSockum.htm; they are generationally impossible for a woman born in 1923. Rows were re-pointed to 10214 or removed where her links already existed. See the package register.]",
+    "person": 5920
+   },
+   {
+    "note": "[Sockum disentangle package 2026-12-02: child rows for Thomas W. Harmon, Noah C. Harmon, Lillie Mae Harmon, Nancy Harmon, and Ralph B. Harmon were re-pointed here from profile 5920, where the family dossier layer had been cross-attached. See the package register.]",
+    "person": 10214
+   }
+  ],
+  "profile_a": 5920,
+  "profile_b": 10214,
+  "relationships_deleted": [
+   {
+    "certainty": "confirmed",
+    "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+    "id": 30748,
+    "person_a_id": 5920,
+    "person_b_id": 5921,
+    "relationship_type": "spouse"
+   },
+   {
+    "certainty": "confirmed",
+    "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+    "id": 30749,
+    "person_a_id": 5921,
+    "person_b_id": 5920,
+    "relationship_type": "spouse"
+   },
+   {
+    "certainty": "confirmed",
+    "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+    "id": 30752,
+    "person_a_id": 5964,
+    "person_b_id": 5920,
+    "relationship_type": "child_of"
+   },
+   {
+    "certainty": "confirmed",
+    "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+    "id": 30753,
+    "person_a_id": 5920,
+    "person_b_id": 5964,
+    "relationship_type": "parent_of"
+   },
+   {
+    "certainty": "confirmed",
+    "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+    "id": 30758,
+    "person_a_id": 5977,
+    "person_b_id": 5920,
+    "relationship_type": "child_of"
+   },
+   {
+    "certainty": "confirmed",
+    "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+    "id": 30759,
+    "person_a_id": 5920,
+    "person_b_id": 5977,
+    "relationship_type": "parent_of"
+   }
+  ],
+  "relationships_repointed": [
+   {
+    "after": {
+     "id": 30750,
+     "person_a_id": 5963,
+     "person_b_id": 10214,
+     "relationship_type": "child_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30750,
+     "person_a_id": 5963,
+     "person_b_id": 5920,
+     "relationship_type": "child_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30751,
+     "person_a_id": 10214,
+     "person_b_id": 5963,
+     "relationship_type": "parent_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30751,
+     "person_a_id": 5920,
+     "person_b_id": 5963,
+     "relationship_type": "parent_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30754,
+     "person_a_id": 5971,
+     "person_b_id": 10214,
+     "relationship_type": "child_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30754,
+     "person_a_id": 5971,
+     "person_b_id": 5920,
+     "relationship_type": "child_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30755,
+     "person_a_id": 10214,
+     "person_b_id": 5971,
+     "relationship_type": "parent_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30755,
+     "person_a_id": 5920,
+     "person_b_id": 5971,
+     "relationship_type": "parent_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30756,
+     "person_a_id": 5973,
+     "person_b_id": 10214,
+     "relationship_type": "child_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30756,
+     "person_a_id": 5973,
+     "person_b_id": 5920,
+     "relationship_type": "child_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30757,
+     "person_a_id": 10214,
+     "person_b_id": 5973,
+     "relationship_type": "parent_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30757,
+     "person_a_id": 5920,
+     "person_b_id": 5973,
+     "relationship_type": "parent_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30760,
+     "person_a_id": 5978,
+     "person_b_id": 10214,
+     "relationship_type": "child_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30760,
+     "person_a_id": 5978,
+     "person_b_id": 5920,
+     "relationship_type": "child_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30761,
+     "person_a_id": 10214,
+     "person_b_id": 5978,
+     "relationship_type": "parent_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30761,
+     "person_a_id": 5920,
+     "person_b_id": 5978,
+     "relationship_type": "parent_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30762,
+     "person_a_id": 5979,
+     "person_b_id": 10214,
+     "relationship_type": "child_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30762,
+     "person_a_id": 5979,
+     "person_b_id": 5920,
+     "relationship_type": "child_of"
+    }
+   },
+   {
+    "after": {
+     "id": 30763,
+     "person_a_id": 10214,
+     "person_b_id": 5979,
+     "relationship_type": "parent_of"
+    },
+    "before": {
+     "certainty": "confirmed",
+     "evidence_text": "Family Group Record: Enumerated in family dossier HarmonIsaacW&SarahSockum.htm",
+     "id": 30763,
+     "person_a_id": 5920,
+     "person_b_id": 5979,
+     "relationship_type": "parent_of"
+    }
+   }
+  ]
+ },
+ "package": "sockum-disentangle",
+ "post_counts": {
+  "citations": 35515,
+  "facts": 25921,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3933,
+  "sources": 2714
+ },
+ "pre_counts": {
+  "citations": 35517,
+  "facts": 25923,
+  "person_obituaries": 122,
+  "person_persona_links": 23458,
+  "person_photos": 3209,
+  "personas": 23458,
+  "persons": 3827,
+  "relationships": 3939,
+  "sources": 2714
+ }
+}
