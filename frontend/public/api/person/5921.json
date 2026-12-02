@@ -1,16 +1,16 @@
 {
   "person": {
     "person_id": 5921,
-    "name": "Isaac W. Harmon",
+    "name": "Isaac Wilson Willie Harmon",
     "first_name": "Isaac",
-    "middle_name": "W.",
+    "middle_name": "Wilson",
     "maiden_name": "",
     "married_last_name": "Harmon",
     "evidence_level": 3,
     "source_page": "HarmonIsaacW&SarahSockum.htm",
     "birth_info": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
     "death_info": "16 Jul 1930 (aged 62)",
-    "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Parent links to Ephraim Charles Harmon (5808) and Eunice Carmean added per GMike Harmon's lineage post (2026-11-28). This profile's stored vitals (b. about 1862, d. 1930) are his son Isaac Wilson's generation, it carries a second spouse link to profile 5920, and its notes cite the same WikiTree ID (Harmon-10342) as profile 5839: the profile is a known conflation and needs its own rebuild, not done here.",
+    "notes": "Ingested from HarmonIsaacW&SarahSockum.htm | WikiTree: https://www.wikitree.com/wiki/Harmon-10342 (Harmon-10342) | FindAGrave: no match\n[Harmon lineage package 2026-11-28] Parent links to Ephraim Charles Harmon (5808) and Eunice Carmean added per GMike Harmon's lineage post (2026-11-28). This profile's stored vitals (b. about 1862, d. 1930) are his son Isaac Wilson's generation, it carries a second spouse link to profile 5920, and its notes cite the same WikiTree ID (Harmon-10342) as profile 5839: the profile is a known conflation and needs its own rebuild, not done here. [Isaac merge package 2026-12-02: profile 5814, Isaac Wilson Willie Harmon, merged into this profile. Same WikiTree profile Harmon-10342 and identical birth (about 1862, Millsboro). Profile 5814's death claim of 6 Sept. 1889 conflicts with this profile's 16 Jul 1930 death and is held unresolved in the package register.]",
     "dataset_source": "mitsawokett_delaware",
     "birth_date": "about 1862 \u2014 Millsboro, Sussex, Delaware, United States",
     "birth_place": null,
@@ -18,6 +18,25 @@
     "death_place": null
   },
   "facts": [
+    {
+      "fact_id": 5034,
+      "person_id": 5921,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Isaac Wilson Willie Harmon",
+      "citations": [
+        {
+          "citation_id": 5028,
+          "fact_id": 5034,
+          "source_id": 351,
+          "evidence_text": null,
+          "source_title": "Record: HarmanIsaacWillie.htm",
+          "source_url": "HarmanIsaacWillie.htm",
+          "source_dataset": "mitsawokett_delaware"
+        }
+      ]
+    },
     {
       "fact_id": 5151,
       "person_id": 5921,
@@ -242,6 +261,34 @@
           "source_title": "Record: LegislativeActs.htm",
           "source_url": "LegislativeActs.htm",
           "source_dataset": "lynncjackson"
+        }
+      ]
+    },
+    {
+      "fact_id": 21843,
+      "person_id": 5921,
+      "fact_type": "Census",
+      "date_string": "1870",
+      "place_string": "Delaware / Delmarva Peninsula",
+      "value_string": "Enumerated in 1870 US Federal Census",
+      "citations": [
+        {
+          "citation_id": 25831,
+          "fact_id": 21843,
+          "source_id": 855,
+          "evidence_text": "1870 United States Federal Census Schedule; Population schedule enumeration record for Isaac Wilson Willie Harmon in Delmarva.",
+          "source_title": "1870 United States Federal Census",
+          "source_url": "4263346_00449.jpg",
+          "source_dataset": "Delaware Federal Census"
+        },
+        {
+          "citation_id": 25832,
+          "fact_id": 21843,
+          "source_id": 856,
+          "evidence_text": "1880 United States Federal Census Schedule; Population schedule enumeration record for Isaac Wilson Willie Harmon in Delmarva.",
+          "source_title": "1880 United States Federal Census",
+          "source_url": "4240109-00724.jpg",
+          "source_dataset": "Delaware Federal Census"
         }
       ]
     },
@@ -562,7 +609,7 @@
   ],
   "ancestry": {
     "id": 5921,
-    "name": "Isaac W. Harmon",
+    "name": "Isaac Wilson Willie Harmon",
     "children": [
       {
         "id": 5808,
