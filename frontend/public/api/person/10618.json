@@ -10,7 +10,7 @@
     "source_page": "Davis Family Tree.ged",
     "birth_info": "abt 1768",
     "death_info": "unknown",
-    "notes": "",
+    "notes": "[10618 disentangle package 2026-12-02: this profile carried the William H Davis layer twice over plus a third, distinctly named layer. The duplicate third triple (facts 9984, 9985, 9986) was detached to the package register and deleted. The William A Davis triple (facts 8591, 8592, 8593) was split out to a new profile, William A Davis. What remains here is the William H Davis layer: facts 8200, 8201, 8202, 26196, 26197, with all seven relationship rows and both photo attachments unchanged. The probable-duplicate question between this profile and 4997 (William Henry Davis) stays open pending a record. See the package register.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "abt 1768",
     "birth_place": null,
@@ -90,138 +90,6 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 8591,
-      "person_id": 10618,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "William A Davis",
-      "citations": [
-        {
-          "citation_id": 8585,
-          "fact_id": 8591,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
-        }
-      ]
-    },
-    {
-      "fact_id": 8592,
-      "person_id": 10618,
-      "fact_type": "Birth",
-      "date_string": "abt 1768",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 8586,
-          "fact_id": 8592,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
-        },
-        {
-          "citation_id": 37701,
-          "fact_id": 8592,
-          "source_id": 1271,
-          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.",
-          "source_title": "Colonial Delmarva Church and Civil Vital Register (Pre-1860)",
-          "source_url": "https://archives.delaware.gov/historical-records/",
-          "source_dataset": "colonial_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 8593,
-      "person_id": 10618,
-      "fact_type": "Death",
-      "date_string": "unknown",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 8587,
-          "fact_id": 8593,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
-        }
-      ]
-    },
-    {
-      "fact_id": 9984,
-      "person_id": 10618,
-      "fact_type": "Name",
-      "date_string": null,
-      "place_string": null,
-      "value_string": "William H Davis",
-      "citations": [
-        {
-          "citation_id": 9978,
-          "fact_id": 9984,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
-        }
-      ]
-    },
-    {
-      "fact_id": 9985,
-      "person_id": 10618,
-      "fact_type": "Birth",
-      "date_string": "abt 1768",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 9979,
-          "fact_id": 9985,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
-        },
-        {
-          "citation_id": 37702,
-          "fact_id": 9985,
-          "source_id": 1271,
-          "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.",
-          "source_title": "Colonial Delmarva Church and Civil Vital Register (Pre-1860)",
-          "source_url": "https://archives.delaware.gov/historical-records/",
-          "source_dataset": "colonial_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 9986,
-      "person_id": 10618,
-      "fact_type": "Death",
-      "date_string": "unknown",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 9980,
-          "fact_id": 9986,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
         }
       ]
     },
