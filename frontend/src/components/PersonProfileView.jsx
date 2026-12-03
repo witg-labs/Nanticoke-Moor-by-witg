@@ -18,6 +18,7 @@ import CitationModal from './CitationModal';
 import NarrativeBioGenerator from './NarrativeBioGenerator';
 import GenerationalTreeView from './GenerationalTreeView';
 import { fetchCachedJson } from '../utils/apiCache';
+import { visiblePhotos } from '../utils/photoVisibility';
 
 export default function PersonProfileView({ personId, onClose, onSelectPerson }) {
   const [profile, setProfile] = useState(null);
@@ -78,14 +79,14 @@ export default function PersonProfileView({ personId, onClose, onSelectPerson })
 
   if (!personId) return null;
 
-  const primaryPhoto = profile?.photos?.[0];
+  const photos = visiblePhotos(profile?.photos);
+  const primaryPhoto = photos[0];
   const parents = profile?.relationships?.filter(r => r.role === 'parent' || r.relationship_type === 'parent' || r.relationship_type === 'child_of') || [];
   const spouses = profile?.relationships?.filter(r => r.role === 'spouse' || r.relationship_type === 'spouse' || r.relationship_type === 'spouse_of') || [];
   const children = profile?.relationships?.filter(r => r.role === 'child' || r.relationship_type === 'child' || r.relationship_type === 'parent_of') || [];
 
   const person = profile?.person || {};
   const facts = profile?.facts || [];
-  const photos = profile?.photos || [];
   const obituaries = profile?.obituaries || [];
   const auditFlags = profile?.audit_flags || [];
 

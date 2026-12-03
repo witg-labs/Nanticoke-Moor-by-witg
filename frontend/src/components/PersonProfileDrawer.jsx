@@ -4,6 +4,7 @@ import { User, Users, Camera, HeartHandshake, FileText, ExternalLink, Calendar, 
 import FanChart from './FanChart';
 import CitationModal from './CitationModal';
 import { fetchCachedJson } from '../utils/apiCache';
+import { visiblePhotos } from '../utils/photoVisibility';
 
 export default function PersonProfileDrawer({ personId, onClose, onSelectPerson }) {
   const [profile, setProfile] = useState(null);
@@ -39,6 +40,8 @@ export default function PersonProfileDrawer({ personId, onClose, onSelectPerson 
   }, [lightboxPhoto, onClose]);
 
   if (!personId) return null;
+
+  const visibleProfilePhotos = visiblePhotos(profile?.photos);
 
   return (
     <div
@@ -194,13 +197,13 @@ export default function PersonProfileDrawer({ personId, onClose, onSelectPerson 
             <div>
               <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3 flex items-center gap-1.5">
                 <Camera className="w-4 h-4 text-purple-400" />
-                Preserved Photographs ({profile.photos.length})
+                Preserved Photographs ({visibleProfilePhotos.length})
               </h3>
-              {profile.photos.length === 0 ? (
+              {visibleProfilePhotos.length === 0 ? (
                 <p className="text-xs text-slate-500 italic">No photos cataloged for this individual.</p>
               ) : (
                 <div className="grid grid-cols-2 gap-3">
-                  {profile.photos.map(photo => (
+                  {visibleProfilePhotos.map(photo => (
                     <div
                       key={photo.photo_id}
                       onClick={() => setLightboxPhoto(photo)}

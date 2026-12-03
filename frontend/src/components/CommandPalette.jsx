@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Search, Users, Image as ImageIcon, HeartHandshake, FileText, X, ArrowRight, CornerDownLeft } from 'lucide-react';
 import { fetchCachedJson } from '../utils/apiCache';
+import { isHiddenTreePhoto } from '../utils/photoVisibility';
 
 export default function CommandPalette({ isOpen, onClose, onSelectPerson, onSelectSurname, onOpenRecord }) {
   const [query, setQuery] = useState('');
@@ -31,13 +32,20 @@ export default function CommandPalette({ isOpen, onClose, onSelectPerson, onSele
     if (query.trim().length > 1) {
       setLoading(true);
       const timer = setTimeout(() => {
-        fetchCachedJson('/api/search_index.json')
-          .then(data => {
+        Promise.all([
+          fetchCachedJson('/api/search_index.json'),
+          fetchCachedJson('/api/photos.json').catch(() => [])
+        ])
+          .then(([data, allPhotos]) => {
+            // Pedigree-chart records never surface in search; persons are
+            // never dropped, and direct record access stays in RecordDrawer.
+            const hiddenIds = new Set((allPhotos || []).filter(isHiddenTreePhoto).map(p => p.photo_id));
             const list = data?.index || (Array.isArray(data) ? data : []);
             const lowerQ = query.toLowerCase();
-            const filtered = list.filter(item => 
-              (item.title && item.title.toLowerCase().includes(lowerQ)) || 
-              (item.snippet && item.snippet.toLowerCase().includes(lowerQ))
+            const filtered = list.filter(item =>
+              (item.doc_type === 'person' || !hiddenIds.has(item.source_id)) &&
+              ((item.title && item.title.toLowerCase().includes(lowerQ)) ||
+              (item.snippet && item.snippet.toLowerCase().includes(lowerQ)))
             ).slice(0, 50);
             setResults(filtered);
             setLoading(false);

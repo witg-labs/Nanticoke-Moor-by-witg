@@ -7,6 +7,7 @@ import {
 import TranscribedDocumentView from './TranscribedDocumentView';
 import GenerationalTreeView from './GenerationalTreeView';
 import { fetchCachedJson } from '../utils/apiCache';
+import { isHiddenTreePhoto } from '../utils/photoVisibility';
 
 const PHOTOGRAPHIC_TYPES = ['portrait', 'group_photo', 'photograph_other', 'composite'];
 const DOCUMENT_TYPES = ['funeral_program', 'document_page', 'historical_document', 'newspaper_item', 'marriage_certificate', 'marriage_bond', 'marriage_license', 'marriage_record', 'death_certificate', 'death_record', 'birth_certificate', 'birth_record', 'birth_index', 'census_record', 'ssdi_record', 'will_index', 'last_will_testament', 'land_deed', 'Tax List', 'draft_registration_card', 'diploma', 'discharge_certificate', 'military_pension', 'bible_record', 'funeral_record', 'Scholarly Book Excerpt'];
@@ -21,6 +22,7 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
   const [transcribedDocId, setTranscribedDocId] = useState(null);
   const [expandedNotes, setExpandedNotes] = useState({});
   const [graphData, setGraphData] = useState(null);
+  const [hiddenTreeIds, setHiddenTreeIds] = useState(null);
   const [treeViewMode, setTreeViewMode] = useState('interactive'); // 'interactive' or 'scanned'
 
   const toggleNote = (id) => {
@@ -30,8 +32,15 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
   useEffect(() => {
     if (!surname) return;
     setLoading(true);
-    fetchCachedJson(`/api/surnames/${surname}.json`)
-      .then(res => {
+    // The surname payload carries no subtype field, so the pedigree-chart
+    // ids come from the full catalog; both fetches land together so tree
+    // images never render before the filter is ready.
+    Promise.all([
+      fetchCachedJson(`/api/surnames/${surname}.json`),
+      fetchCachedJson('/api/photos.json').catch(() => [])
+    ])
+      .then(([res, allPhotos]) => {
+        setHiddenTreeIds(new Set((allPhotos || []).filter(isHiddenTreePhoto).map(p => p.photo_id)));
         setData(res);
         setLoading(false);
       })
@@ -72,7 +81,7 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
     }
   }, [activeTab, graphData]);
 
-  const photos = data?.photos || [];
+  const photos = (data?.photos || []).filter(p => !hiddenTreeIds || !hiddenTreeIds.has(p.photo_id));
   const individuals = data?.individuals || [];
   const obituaries = data?.obituaries || [];
   const categoryCounts = data?.category_counts || {};
