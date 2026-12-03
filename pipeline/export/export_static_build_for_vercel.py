@@ -281,7 +281,7 @@ def export_all():
         shutil.rmtree(person_dir)
     os.makedirs(person_dir, exist_ok=True)
 
-    c.execute("SELECT person_id, name, first_name, middle_name, maiden_name, married_last_name, evidence_level, source_page, birth_info, death_info, notes, dataset_source, suffix FROM persons")
+    c.execute("SELECT person_id, name, first_name, middle_name, maiden_name, married_last_name, evidence_level, source_page, birth_info, death_info, notes, dataset_source FROM persons")
     all_persons = [dict(r) for r in c.fetchall()]
     
     # Pre-fetch all relationships
@@ -329,7 +329,6 @@ def export_all():
                 WHEN upc.contains_face = 1 THEN 3
                 ELSE 4 
             END ASC,
-            COALESCE(pp.is_primary, 0) DESC,
             upc.photo_id ASC
     """)
     photos_map = {}
@@ -400,8 +399,6 @@ def export_all():
             f['citations'] = citations_map.get(f['fact_id'], [])
 
         person_record = dict(p)
-        if not person_record.get("suffix"):
-            person_record.pop("suffix", None)
         b_date, b_place = parse_date_and_place(person_record.get("birth_info"))
         d_date, d_place = parse_date_and_place(person_record.get("death_info"))
         person_record["birth_date"] = b_date
@@ -739,6 +736,7 @@ def export_all():
         json.dump({"nodes": nodes, "edges": edges}, f, indent=2)
 
     print("Step 8: Exporting /api/family-interconnections.json...")
+    NON_SURNAME_FAMILIES = {'Biggie', 'Tinnie', 'Whittington', 'Elizabeth'}
     # A. Photo Catalog Ties
     c.execute("""
         SELECT maiden_name, married_surname, COUNT(*) AS cnt
@@ -766,6 +764,8 @@ def export_all():
 
     for m, ms, cnt in photo_ties:
         fam_a, fam_b = sorted([get_clean_surname(m), get_clean_surname(ms)])
+        if fam_a in NON_SURNAME_FAMILIES or fam_b in NON_SURNAME_FAMILIES:
+            continue
         key = (fam_a, fam_b)
         tie_counts[key] += cnt
         tie_samples[key] = f"{cnt} cataloged preserved photographs linking the {fam_a} and {fam_b} lineages"
@@ -775,6 +775,8 @@ def export_all():
         s2 = get_clean_surname(r['n2'])
         if len(s1) > 2 and len(s2) > 2 and s1.lower() != s2.lower() and not any(w in s1.lower() for w in ['unknown', 'inc', 'page']) and not any(w in s2.lower() for w in ['unknown', 'inc', 'page']):
             fam_a, fam_b = sorted([s1, s2])
+            if fam_a in NON_SURNAME_FAMILIES or fam_b in NON_SURNAME_FAMILIES:
+                continue
             key = (fam_a, fam_b)
             tie_counts[key] += 1
             if key not in tie_samples:

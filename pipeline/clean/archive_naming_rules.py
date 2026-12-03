@@ -3,6 +3,8 @@
 # and file-organization rules used by the archive pipeline.
 # See: genealogy_file_organization_system_prompt_v2.md for full documentation.
 
+import re
+
 SUFFIXES = {'sr', 'sr.', 'jr', 'jr.', 'ii', 'iii', 'iv', 'v', 'vi', 'esq', 'esq.', 'md', 'phd'}
 
 HONORIFICS = {'dr', 'dr.', 'mr', 'mr.', 'mrs', 'mrs.', 'miss', 'ms', 'ms.', 'rev', 'rev.',
@@ -62,6 +64,7 @@ def get_clean_surname(name):
     """
     if not name:
         return "Unknown"
+    name = re.sub(r"\([^)]*\)", "", name)
     parts = [p.strip(' .,;:/()"\'\t\r\n') for p in name.strip().split() if p.strip(' .,;:/()"\'\t\r\n')]
     if not parts:
         return "Unknown"
