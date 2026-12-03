@@ -11,22 +11,11 @@
   "citation": "\"Record Federal Census - Eli Norwood Household.\" Historical Document Record (Record). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/discoveryui-content/view/370353:7613.",
   "source_url": "https://www.ancestry.com/discoveryui-content/view/370353:7613",
   "local_image_path": "assets/archive_media/documents/4433194_00220.jpg",
-  "line_count": 12,
-  "word_count": 82,
+  "line_count": 1,
+  "word_count": 39,
   "lines": [
-    "## Record United States Federal Census - Eli Norwood Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "**Archival Citation**: Year: 1810; Census Place: Baltimore, Dagsboro, Indian River, Lewis, Rehoboth, and Broadkill, Sussex, Delaware; Roll: 4; Page: 412; Image: Dem252_4-0218; FHL Roll: 0224381",
-    "### Individual Classification",
-    "- **Primary Name**: Eli Norwood",
-    "- **Age in Record**: N/A",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `Not Specified`",
-    "- **Marital Status**: N/A",
-    "- **Relation to Head of House**: N/A",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "Eli Norwood, head of family: free white males \u2014 none (dashes across all five age columns); free white females \u2014 none (dashes across all five age columns); all other free persons, except Indians not taxed: 5; slaves: none (dash)."
   ],
-  "full_text": "## Record United States Federal Census - Eli Norwood Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Year: 1810; Census Place: Baltimore, Dagsboro, Indian River, Lewis, Rehoboth, and Broadkill, Sussex, Delaware; Roll: 4; Page: 412; Image: Dem252_4-0218; FHL Roll: 0224381\n### Individual Classification\n- **Primary Name**: Eli Norwood\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "Eli Norwood, head of family: free white males \u2014 none (dashes across all five age columns); free white females \u2014 none (dashes across all five age columns); all other free persons, except Indians not taxed: 5; slaves: none (dash).",
   "clean_html": null
 }

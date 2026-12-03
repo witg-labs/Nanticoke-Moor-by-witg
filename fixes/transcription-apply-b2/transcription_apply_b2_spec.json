@@ -1,0 +1,1531 @@
+{
+ "package": "transcription-apply-b2",
+ "slug": "transcription-apply-b2",
+ "built": "2026-12-03",
+ "source_verdicts": "document-sweep/BATCH2a_census.md + BATCH2b_census.md + BATCH2c_census.md + BATCH2d_census.md (2026-12-03 sweep)",
+ "source_audit": "chore/transcription-apply-audit @ bac57508723f8ef3431e1219a2b2a28de96674f4 (per-record pre-states); global baseline re-armed post-b1 (upc non-empty 613)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 613
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 627
+ },
+ "records": [
+  {
+   "photo_id": 8,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Year: 1910; Census Place: Philadelphia Ward 26, Philadelphia, Pennsylvania. Household Members: Handy H Dix, 43, head, MD-MD-MD; Margaret Dix, 30, wife, MD-MD-MD; Ethel Dix, 19, dau, MD-MD-MD; David Merrick, 23, ldgr, NC-NC-NC, marr 4 yrs; Estella Merrick, 21, ldgr, NC-NC-N, marr 4 yrs, # child not stated; Edgar Harris, 25, ldgr, NC-NC-NC.\n1920; Census Place: Philadelphia Ward 20, Philadelphia, Pennsylvania. Household Members: David Merrick, 34, head, NC-NC-NC; Estella Merrick, 31, wife, NC-NC-NC; Vivian I Merrick, 11, dau, PA-NC-NC; David W Merrick, 9, son, PA-NC-NC; Emily Emmett, 35, sis-i-l, NC-NC-NC.\n1930 United States Federal Census, Philadelphia, Pennsylvania. Household Members: David Merrick, 43; Estelle Merrick, 41; David Merrick, 19; Vivian Langford, 21; Loretta Langford, 7/12; Joseph White, 29.\n1940 United States Federal Census, Philadelphia, Pennsylvania. Household Members: Harry Kalodner, 44; Sillie Kalodner, 32; Phillip Kalodner, 9; Howard Kalodner, 6; David Kalodner, 81; Estelle Merrick, 52 (Estelle mother, daughter Vivian, granddaughter Loretta); Vivian Langford, 32; Loretta Langford, 10.",
+   "new_md5": "57d752e6e1218d904783abd2984537e8"
+  },
+  {
+   "photo_id": 10,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Wilson, Howard L. — Head — R (rented), radio R — M, Neg, 47, married, age at first marriage 23 (row partially cut at the top edge of the crop).\n—, Mabel — Wife — F, Neg, 32, married, age at first marriage 22.\n—, Grace D. — Daughter — F, Neg, 20, single.\n—, Howard L. Jr. — Son — M, Neg, 19, single.\n—, Anna E. — Daughter — F, Neg, 7, single.\n—, Lillian M. — Daughter — F, Neg, 2, single.\n—, Clarence W. — Son — M, Neg, 6/12, single.\n—, Bessie D. — Daughter — F, Neg, 3/12, single.",
+   "new_md5": "f483e71c0361a36be88f02ab8f9465ad"
+  },
+  {
+   "photo_id": 1107,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[line/dwelling numbers] 47 / 105 — Celestine Hansley — 35 — B.",
+   "new_md5": "60234d3e12fac4380142cbf536b7e522"
+  },
+  {
+   "photo_id": 1109,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "F — [illegible] house wife [the final word reads \"wife\"; the preceding words cannot be made out] — [illegible] — 14. — [illegible] 16.",
+   "new_md5": "00762777087af4a16e8b76acf08b21be"
+  },
+  {
+   "photo_id": 1111,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "S. ch. W. [letterforms as they appear; the fragment is too small to establish what the abbreviation belongs to]",
+   "new_md5": "2e230ab1690fbe1e9656a2c4ccb0ba76"
+  },
+  {
+   "photo_id": 2119,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Ridgway, Brady — Head.\n—, Roland — Son.\n—, Annie E — Daughter (highlighted row).\n—, Florence — Daughte[r] (bottom row cut off at the edge of the crop).",
+   "new_md5": "725c9b0221aa756705b35794c15df6f0"
+  },
+  {
+   "photo_id": 2624,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "374ac20a8b355b74ef8044b876c9f199",
+   "new_text": "Enoch Miller, 29, M, color M, Farmer, b. Del.\nPhebe Miller, 26, F, color M, b. Del.\nDelorix Miller, 7, M, color M, b. Del.\nThomas Miller, 5, M, color M, b. Del.\nElizabeth Miller, 1, F, color M, b. Del.",
+   "new_md5": "5ee8d5720a7bb256175f736dfb5e7dc9"
+  },
+  {
+   "photo_id": 2625,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c246a38c6e6a3ccf592599d7d9b9c3d2",
+   "new_text": "John Miller, 47, M, color M, Farmer, b. Del. (marked in the \"cannot read or write\" column).\nAnn Miller, 46, F, color M, b. Md.\nDebrix Miller, 19, M, color M, Laborer, b. Del.\nMartha Miller, 17, F, color M, b. Del.\nAlfred Miller, 15, M, color M, b. Del.\nMary Miller, 13, F, color M, b. Del.\nGeorge Miller, 10, M, color M, b. Del.\nMargaret Miller, 7, F, color M, b. Del.\nJosiah Miller, 4, M, color M, b. Del.\nEnoch Farmer [surname as written], 9, M, color M, b. Del. (a child of a different surname enumerated in the same household).",
+   "new_md5": "036e3a65a3f9063135f07c62a21d175c"
+  },
+  {
+   "photo_id": 2626,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0d9774c5d6830a3f05074c732637bb65",
+   "new_text": "Enoch Miller, 43, M, color M, Farmer (personal estate $350; marked in the cannot-read-or-write column), b. Del.\nPhoeby Miller, 36, F, color M (also marked in the cannot-read-or-write column), b. Del.\nDelbrick Miller [name as written], 17, M, color M, b. Del.\nThomas Miller, 13, M, color M, b. Del.\nElizabeth Miller, 11, F, color M, b. Del.\nEnoch Miller, 9, M, color M, b. Del.\nMorris Miller, 7, M, color M, b. Del.\nAugustus Miller, 5, M, color M, b. Del.\nEliza Miller, 8/12, F, color M, b. Del.",
+   "new_md5": "de768b401f9abecc4d810db64b0db0d9"
+  },
+  {
+   "photo_id": 2627,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e4a4d4f958f26c64b82b468bfa0fa1c3",
+   "new_text": "Deverix Miller, 30, M, color M, Farmer (personal estate $425), b. \"Deleware\" [as written].\nSarah Miller, 30, F, color M, House Keeper, b. Delaware (ditto).\nJohn Miller, 5, M, color M, b. Delaware (ditto).\nMaria Miller, 11/12, F, color M, b. Mich.\nJohn Keys, 14, M, color M, b. Delaware (a boy of a different surname enumerated in the same household).",
+   "new_md5": "6b83ea8ee3ad6cb715d5bd43e8958a5f"
+  },
+  {
+   "photo_id": 2628,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[line 33, partial] [illegible], 57, M, I, [occupation illegible], b. Delaware.\nEphraim Harman, 38, M, I, Capt. [illegible] Boat (real estate $3,000, personal estate $1,600), b. Delaware. (dwelling 595, family 614)\nEunice Harman, 36, F, I, Keeping House, b. Delaware.\nAnne M Harman, 11, F, I, b. Penna.\nIsaac Harman, 8, M, I, b. Penna.\nEphraim Harman, 6, M, I, b. Penna.\nFerdinand Harman, 4, M, I, b. Penna.\nPocohontas Harman, 2, F, I, b. Penna.\nNathan [no surname written], 39, M, I, Drives [illegible] Car (personal estate $400), b. Delaware. (family 615)\nPage tally at the foot of the sheet: No. of dwellings 10; No. of families 10; No. of white males 14; No. of white females 18; No. of colored males 5; No. of colored females 9; No. of males, foreign born, 2; No. of females, foreign born, 6 [tallies as written].",
+   "new_md5": "8d41ebf74ae2cabd13a4d9efad692f48"
+  },
+  {
+   "photo_id": 2629,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c9687925b6958f0d9f6998671abd0b00",
+   "new_text": "Debrix Miller, 27, M, W, Farmer, b. New Jersey.\nKate Miller, 28, F, W, Keeping House, b. Michigan.\nHeiman Miller [name as written], 1, M, W, b. Michigan.",
+   "new_md5": "15e30b98202bd8eeb435cdbd270bc944"
+  },
+  {
+   "photo_id": 2630,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2f0e3b2500a9345365a546460107e853",
+   "new_text": "Debarix Miller, 39, M, Mu, Farmer (real estate $1,600, personal estate $450), b. Delaware.\nSarah A Miller, 39, F, Mu, Keeping House, b. Delaware (ditto).\nJohn Miller, 14, M, Mu, at School, b. Delaware (ditto).\nMaria Miller, 11, F, Mu, at School, b. Michigan.\nMorris Miller, 8, M, Mu, at School, b. Michigan (ditto).\nWalter Miller, 2, M, Mu, b. Michigan (ditto).",
+   "new_md5": "d280fc7d7a90e53b1eb600382057c903"
+  },
+  {
+   "photo_id": 2631,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a778e5eddfbd1c41731ca2f2bddb2207",
+   "new_text": "Debarix Miller, I, M, 49, married, Farmer (marked in one of the cannot-read/cannot-write columns), b. Delaware / Delaware / Delaware.\nSarah A Miller, I, F, 50, Wife, married, Keeping House (marked cannot read and cannot write), b. Delaware / Delaware / Delaware.\nJohn H Miller, I, M, 24, Son, single, Farm Laborer (4 months unemployed), b. Delaware / Delaware / Delaware.\nMariah A Miller, I, F, 20, Daughter, single, Domestic Servant, b. Michigan / Delaware / Delaware.\nMorris Miller, I, M, 18, Son, single, Farm Laborer, attended school, b. Michigan / Delaware / Delaware.\nCharles W Miller, I, M, 13, Son, single, Farm Laborer, attended school, b. Michigan / Delaware / Delaware.\nRebecca Miller, I, F, 9, Daughter, single, attended school, b. Michigan / Delaware / Delaware.\nMary E Miller, I, F, 5, Daughter, single, attended school, b. Michigan / Delaware / Delaware.",
+   "new_md5": "44ba1333ef347048f74ecdde559543a3"
+  },
+  {
+   "photo_id": 2632,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d45ed09891be2679ba434bcab81ad376",
+   "new_text": "David Miller, W, M, 39, married.\nMina J Miller, W, F, 20, Wife, married.\nHomer D Miller, W, M, 11, Son, single.\nAmy B Miller, W, F, 7, Daughter, single.\nMinnie Miller, W, F, 2, Daughter, single.",
+   "new_md5": "054ce684107596ebd8b7807d214b8d2c"
+  },
+  {
+   "photo_id": 2633,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c29419934ff4b7ff780d3cf7150762eb",
+   "new_text": "Debrix Miller, Head (dwelling 297, family 303), M, W, 67, married, occupation none, b. New Jersey; father b. Delaware; mother b. Pennsylvania.\nHomer D. Miller, Head (dwelling 298, family 304), M, W, 40, married, Carpenter (house), b. Michigan; father b. New Jersey; mother b. Michigan.\nThomas L. Miller, Son (of Homer D.), M, W, 16, single, Painter (house), b. Michigan; father b. Michigan; mother b. Michigan.",
+   "new_md5": "736c89e61d254f00d3e0a5a5dc89854f"
+  },
+  {
+   "photo_id": 2634,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0e3c82a50d7431e5c6b50b5604e2c1c2",
+   "new_text": "[line 92] Helen M [surname above the crop], Daughter, F, 6, single, b. Delaware.\nAugustus Wright, Head (dwelling 392, family 395), M, 50, married, Farmer (general farm), b. Delaware.\nLaura E Wright, Wife, F, 45, married, b. Delaware.\nRuth A Wright, [relationship entry overwritten and illegible], F, 70, widowed, b. Delaware.\nMartin Walls, Head (dwelling 393, family 396), M, 37, married, b. Delaware.",
+   "new_md5": "39e3cd4f4043f489db20aecdbf3a326c"
+  },
+  {
+   "photo_id": 2635,
+   "verdict": "CORRECTED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "David H. Ciarn [as written], Head (owns home, $2,000), M, 57, single, Farmer, b. Delaware.\nWalter B. Ciarn, Brother, M, 51, single, Laborer, b. Delaware.\nHorace Ciarn, Brother, M, 41, married (age at first marriage 34), Laborer, b. Delaware.\nSusie Ciarn, Wife-H [as written], F, 24, married (age at first marriage 18), b. Delaware.\nPauline Ciarn, Daughter, F, 4, single, b. Delaware.\nDorothy Ciarn, Daughter, F, 1 6/12, single, b. Delaware.",
+   "new_md5": "4a38f0d29fabb7825abe4a44cb9441d3"
+  },
+  {
+   "photo_id": 2636,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dd9f5ca4943270f224efaed0f888847f",
+   "new_text": "Curtis H. Johnson, Head-H (dwelling 109, family 110; rents, $5), M, race entry overwritten, 39, single, Farmer (grain farm), b. Delaware (1935 residence entry overwritten with \"Nanticoke\").",
+   "new_md5": "079f61d28d1fbf7144e36616a502789d"
+  },
+  {
+   "photo_id": 2637,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "A. Elwood Wright, Head (owns home; radio), M, 57, married (age at first marriage 25), b. Delaware.\nCaroline Wright, Wife-H, F, 52, married (age at first marriage 20), b. Delaware.\nCharles A. Wright, Son, M, 12, single, b. Delaware.",
+   "new_md5": "e7f0f2e4c2013eaf89bccec6f4c4bd61"
+  },
+  {
+   "photo_id": 2638,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4ed6018bb819ed519a50fae326500316",
+   "new_text": "Dwelling 234, family 237 (head on the preceding page): Winnie M. Davis, Wife-H, F, In, 26, married; Charles L. P. Davis, Son, 9; Taylor S. Davis, Son, 8; Clarence D. Davis, Son, 4; Walter A. Davis, Son, infant (age in months).\nDwelling 235, family 238: Isaac W. Harmon, Head, M, In, 67, married; Alva A. Harmon, Wife-H, F, In, 62, married; Helen H. Harmon, Stepdaughter, F, In, 18, single; Anna D. Harmon, [relationship illegible], F, In, 14, single; Richard H. Wright, Boarder, M, In, 19, single.\nDwelling 236, family 239: Garrison L. Harmon, Head, M, In, 38, married; Elizabeth P. Harmon, Wife-H, F, In, 34, married; Jake B. Harmon, Son, 12; Fannie E. Harmon, Daughter, 9; Thelma E. Harmon, Daughter, 6; Ephraim L. E. Harmon, Son, 4; Miquitta E. Harmon, Daughter, 2.\nDwelling 237, family 240: Samuel H. Jackson, Head, M, In, 39, married; Mary E. Jackson, Wife-H, F, In, 39, married (father b. Pennsylvania); Hersel E. Jackson, Son, 19; Helen A. Jackson, Daughter, 14; Samuel H. E. Jackson, Son, 9; Ariel H. Jackson, Daughter, 7; Preston L. Jackson, Son, 6; Garner H. Jackson, Son, 3.\nDwelling 238, family 241: J. Asbury Thompson, Head, M, In, 48, married; William D. H. Pierce, Boarder, M, In, 28, married; Othuna M. Pierce, Boarder, F, In, 24, married; Edison E. Pierce, Boarder, 3; Arzeal E. Pierce, Boarder, 1.\nDwelling 239, family 242: Ferdinand Clark, Head, M, In, 32, single; Florence A. Clark, Mother, F, In, 68, widowed; Leathur Clark, Brother, M, In, 31, single; Mabel J. Drummond, Servant, F, In, 24, married; Robert W. [Drummond?], Boarder, 5.\nDwelling 240, family 243: John T. Rogers, Head, M, In, 20, married; Mahle J. Rogers, Wife-H, F, In, 20, married; John T. B. Rogers, Son, 1.\nDwelling 241, family 244: Theodore Harmon, Head, M, In, 53, married; Annie W. Harmon, Wife-H, F, In, 42, married; Robert B. Harmon, Son, 17; Thelma A. Harmon, Daughter, 9; Frederick Harmon, Brother, M, In, 47.\nDwelling 242, family 245: Isaac T. Harmon, Head, M, In, 51, married; Sarah E. Harmon, Wife-H, F, In, 47, married, b. Pennsylvania; Raymond J. Harmon, Son, 22; Stacy H. Harmon, Son, 17; Clarice V. Harmon, Daughter, 12; Phoebe E. Harmon, Daughter, 9.\nDwelling 243, family 246: William Mosley, Head, M, In, 47, married.",
+   "new_md5": "153565029bdf42ff6d6311dbaf25314f"
+  },
+  {
+   "photo_id": 2639,
+   "verdict": "CORRECTED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Luther C. Norwood, Head (owns home), M, 51, married (age at first marriage 22), b. Delaware.\nLena V. Norwood, Wife-H, F, 46, married, b. Delaware.\nRichard L. Norwood, Son, M, 18, single, b. Delaware.\nSylvester P. Norwood, Son, M, 16, single, b. Delaware.",
+   "new_md5": "67bed77d413b4aca93ee21eed4f77945"
+  },
+  {
+   "photo_id": 2640,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ebaf4dbd0c7e8687b12c5489efbe3451",
+   "new_text": "Oscar W. Wright, Head (owns home), M, 40, married (age at first marriage 20), b. Delaware.\nWinona C. Wright, Wife-H, F, 37, married, b. Delaware.\nA. Warren Wright, Son, M, 17, single, b. Delaware.",
+   "new_md5": "0d1df12b89d25b9807eeb28405ec2df3"
+  },
+  {
+   "photo_id": 2641,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Phillip H. Jackson, Head (owns home; radio), M, 41, married (age at first marriage 28), b. Delaware.\nBertha M. Jackson, Wife-H, F, 30, married (age at first marriage 17), b. Delaware.\nHazel T. Jackson, Daughter, F, 16, single, b. Delaware.\nHerman R. Jackson, Son, M, 14, single, b. Delaware.\nLouise R. Jackson, Daughter, F, 12, single, b. Delaware.\nClifford R. Jackson, Son, M, 10, single, b. Delaware.\nPhillip A. Jackson, Son, M, 8, single, b. Delaware.\nHarlan O. Jackson, Son, M, 6, single, b. Delaware.\nNorman H. Jackson, Son, M, 4, single, b. Delaware.",
+   "new_md5": "2ba0d30cd4cb1b989da78cc0a129d12e"
+  },
+  {
+   "photo_id": 2642,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Dwelling 118, family 120: Gardner R. Street Sr., Head (owns home), M, In, 53, married, Farmer (general farm); Lilla A. Street, Wife-H, F, In, 45, married; Anita M. Street, Daughter, 15; Gardner L. Street Jr., Son, 14.\nDwelling 119, family 121: Burton C. Street, Head (owns home), M, In, 44, married, Farmer (grain farm); Clara E. Street, Wife-H, F, In, 44, married; Leon H. Street, Son, 19; Lena N. Street, Daughter, 17; Harvey B. Street, Son, 17; Howard L. Street, Son, 12; Clara L. Townsend, Step-Daughter, 15 (father b. Virginia); Hattie A. Townsend, Step-Daughter, 12 (father b. Virginia); Isaac A. Townsend, Step-Son, 10 (father b. Virginia); Bertha H. Street, Granddaughter, 2.\nDwelling 120, family 122: Robert P. Street, Head (owns home, $2,500), M, In, 61, married, Carpenter (house); A. Burton Street, Son, 19, Laborer (odd jobs); Clemence Street, Granddaughter, 13.",
+   "new_md5": "eca25a51d84eacd8230c43c463a2027d"
+  },
+  {
+   "photo_id": 2643,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "413ceffa63d6050a1233cee069a24687",
+   "new_text": "Dwelling 231, family 234: Walter B. Wright Sr., Head (rents; radio), M, In, 48, married; Annie L. Wright, Wife-H, F, In, 38, married; Gertrude L. Wright, Daughter, 20; Walter T. Wright Jr., Son, 18; Clarence H. Wright, Son, 16; P. Valerie Wright, Daughter, 10.\nDwelling 232, family 235: William A. Wright Sr., Head (rents), M, In, 39, married; Lottie E. Wright, Wife-H, F, In, 29, married; Joseph H. Wright, Son, 11; William E. Wright Jr., Son, 8; Ella M. Wright, Daughter, 6; Wilson S. Wright, Son, 3; Francis A. Wright, Son, 1.",
+   "new_md5": "674b4f82926d8ecc0793bfd5021da103"
+  },
+  {
+   "photo_id": 2644,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Warren T. Wright, Head (owns home; radio), M, In, 60, married (age at first marriage 22), b. Delaware.\nBertha D. Wright, Wife-H, F, In, 55, married (age at first marriage 19), b. Delaware.\nRobert L. Wright, Son, M, In, 17, single, b. Delaware.",
+   "new_md5": "9b50796420efebc2fd163cc847a5188e"
+  },
+  {
+   "photo_id": 2645,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Wildon D. Harmon, Head (rents, $5), M, In, 25, married (age at first marriage 22), b. Delaware.\nMyrtle E. Harmon, Wife-H, F, In, 19, married (age at first marriage 16), b. Delaware.\nBettie B. Harmon, Daughter, F, In, 11/12, single, b. Delaware.",
+   "new_md5": "97e218fa06e6866467639e941132b0bb"
+  },
+  {
+   "photo_id": 2810,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ad7b57097e9f8ffa5d413287d787bd78",
+   "new_text": "PG 28B, LN 24: Durham, James R., 40, N. Jersey\nPG 28B, LN 25: Durham, Sarah, 35, N. Jersey\nPG 28B, LN 26: Durham, Charles, 14, N. Jersey\nPG 28B, LN 27: Durham, Ann Eliza, 12, N. Jersey\nPG 28B, LN 29: Durham, Jane, 7, N. Jersey\nPG 87B, LN 8: Durham, John, 46, N. Jersey\nPG 87B, LN 9: Durham, Ann, 49, N. Jersey\nPG 87B, LN 10: Durham, Benjamin, 23, N. Jersey\nPG 87B, LN 11: Durham, John, 20, N. Jersey\nPG 87B, LN 12: Durham, Alfred, 18, N. Jersey\nPG 87B, LN 16: Durham, Sarah, 25, N. Jersey\nPG 87B, LN 17: Durham, Charles E., 9/12, N. Jersey\nPG 87B, LN 18: Durham, Hannah, 18, N. Jersey\nPG 87B, LN 19: Durham, Louisa, 4/12, N. Jersey\nPG 171B, LN 25: Durham, Elisha, 24, Delaware\nPG 171B, LN 26: Durham, John, 22, Delaware\nPG 191A, LN 6: Durham, Reuben, 7, England",
+   "new_md5": "b4b87dadb79f0e23374077e483b2b32b"
+  },
+  {
+   "photo_id": 3118,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "27751985d0569a9da00d7bcfdb9ecfa6",
+   "new_text": "Salmons / Sammons in the Sussex DE census\n\n1800 Broadkiln Hundred: Isaac Sammons, 4 other (Ancestry image 10 – all other together). Joseph Sammons, 7 other (Ancestry image 10 – all other together). Frances Samons, 0 0 1 0 0 | 0 0 1 0 0 (Ancestry image 8 – alpha listing). Thomas Sammons, 1 1 0 1 0 | 2 1 0 1 0 (Ancestry image 8 – alpha listing).\n\n1800 Dagboro Hundred: Benjm Sammons, 0 0 2 0 1 | 1 0 1 0 0 (image 4 – alpha listing). Diery Sammons, 3 other (image 5 – all other together). John Sammons, 7 other (image 5 – all other together).\n\n1800 Indiana River: Isaac Sammons, 1 0 0 1 0 | 2 0 0 1 0 (image 5).\n\n1800 Nanticoke Hundred: Benjr Sammons, 4 other (image 8). Frank Sammons, 0 0 1 0 0 | 0 0 1 0 0 (image 6 – alpha listing). Maunt Sammons, 0 0 2 0 1 | 0 0 1 0 1 (image 6 – alpha listing). Peter Sammons, 2 0 0 1 0 | 1 0 1 0 0 (image 6 – alpha listing). Solomon Sammons, 5 other (image 8). William Sammons, 2 0 0 1 0 | 2 0 0 1 0 (image 6 – alpha listing).\n\n1810 Baltimore, Dagsboro, Indian River, Lewis, Rehoboth, and Broadkill: Tho Salman, 1 0 0 1 0 | 0 0 1 0 0 (image 38). Henry Salmons, 6 other (image 24). Robt Salmons, 0 0 0 1 0 | 3 0 0 1 0 (image 2). Benjm Salmon, 0 0 0 0 1 | 1 1 1 0 1 (image 2). James Solmon, 0 0 1 0 0 | 1 0 1 0 0 (image 3). John Solmon, 4 other (image 14). Henry Solomon, 6 other (image 31). Isaac Solmon, 3 other (image 21). Solomon Salmon, 1 other (image 28). Solomon (Negro), 5 other (image 13). Solomon (Negro), 4 other (image 2). Peter Sammons, 0 2 0 1 0 | 0 2 0 1 0 (image 30).\n\n1810 Nanticoke Hundred: Benj Salmon, 11 other (image 2). Francis Salmon, 1 0 0 1 0 | 1 0 1 0 0 (image 3). Isaac Salmon, 8 other (image 8). Isaac Salman, 8 other (image 8 – twice on page). Thos Salmon, 1 1 0 1 0 | 2 0 1 1 0 (image 1). Thos Salmon, 0 0 0 0 1 | 1 1 0 0 1 (image 1). Wingate Salmon, 2 0 0 1 0 | 1 0 0 1 0 (image 5). Wm Salmon, 2 1 0 1 1 | 1 2 1 1 0 (image 8 – once as white, once other). Wm Salmon, 10 other (image 8 – twice on page). Ben Salmons, 10 other (image 1). Sol Salmons, 5 other (image 3).",
+   "new_md5": "ad89d54c4ff67cd282d7542dee8cefed"
+  },
+  {
+   "photo_id": 3119,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1b23f1c1162973aeb461c24e53c77205",
+   "new_text": "1820 Broadkill Hundred: Peter Salmons, 0 0 2 2 0 0 | 0 1 2 0 1 (image 10). Thomas Salmons, 3 1 0 0 0 0 | 1 1 0 0 1 (image 11).\n\n1820 Dagsboro Hundred: James Salmons, other no count (image 2 – other). Benjamin Salmons, 0 0 0 0 0 1 | 1 1 1 0 1 (image 5). John Salmons, other no count (image 6 – other).\n\n1820 Indian River Hundred: Benjamin Salmons, 0 0 1 0 | 4 0 1 0 (image 4 – other). Benjamin Salmons, 2 0 1 0 | 2 1 0 0? (image 8 – other). James Salmons, 2 0 1 0 | 0 0 1 0 (image 2 – other).\n\n1820 Nanticoke: Hance Salmons, 2 2 0 0 1 0 | 2 1 0 1 0 (image 9). Wingate Salmons, 1 2 0 1 0 1 | 1 0 0 0 1 (image 6). Zachariah Salmons, 1 0 1 0 0 0 1 0 (image 5 – other).\n\n1830 Broadkill: John Salmons, 1 0 0 0 1... | none (image 7). Wm Salmons, Mul, 2 0 0 1 0 0 | 0 1 1 0 0 0 (image 6 mulatto). James Salmons, Mul, 0 2 1 0 0 0 | 0 0 1 0 0 0 (image 6 mulatto).\n\n1830 Cedar Creek: James Salmans, 0 1 0 0 1... | 0 0 0 0 1.. (image 13). William Salmans, 2 2 0 0 1... | 0 0 0 0 1.. (image 21).\n\n1830 Little Creek: John Sammons Neg, 0 1 0 1 0 0 | 0 0 0 1 0 0 (image 18 Negro).\n\n1830 Nanticoke: Joseph Salman, 1 0 1 0 0 0 | 0 0 1 0 0 0 (image 28 – mulatto). Solomon Salman, 2 0 1 0 0 0 | 0 1 0 0 0 0 (image 28 – mulatto). Belitha Salmons, 0 0 0 0 1... | 1 0 0 0 1... (image 13). Nehemiah Salmons, 0 1 0 0 0 0 | 1 1 0 0 0 0 (image 30 mulatto). Thomas Salmons, 0 0 1 1 2 0 0 1.. | 0 0 1 0 0 0 0 1 (image 23). Wingate Salmons Jr, 0 0 0 0 1... | 0 0 0 1 1 0 0 1.. (image 15). Wingate Salmons Sr, 1 0 1 0 0 0 0 1.. | 0 1 1 0 0 1.. (image 23). Zachariah Salmons, 0 1 0 1 0 0 | 1 0 0 1 0 0 (image 30 – mulatto).\n\n1830 Sussex: Wm Sammons, 2 0 0 1 0 0 | 2 1 1 0 0 0 (image 37 – colored).\n\n1840 Broadkill Hundred: James Salmons, 0 0 0 0 1.. | 1 0 0 1 0.. (image 35). William Salmons, 1 1 0 1 0 0 | 2 1 0 1 0 0 (image 37 – mulatto). William Salmons, 1 0 0 1 0 0 0 1.. | 0 1 2 0 0 0 1.. (image 39). Wingate Salmons, 0 0 0 0 1.. | 0 0 0 0 1.. (image 17).\n\n1840 Dagsboro Hundred: William Sammons, 1 0 0 0 1 0 | 2 0 1 0 0 0 (image 15 – colored).",
+   "new_md5": "73370e9c47c5f83af2a7e7444c15a8cd"
+  },
+  {
+   "photo_id": 3120,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c8b9a11c463a128ed6ae485a457a6832",
+   "new_text": "lohnSalmons\n1840 Indian River Hundred\n1001001.\n031001.\nimage1\nlohn Samons\nSay Sammons\n1001001.\n000010\n0001011\nnone\nimage1\nimage7\n1840 Nanticoke Hundred\n300001.\n020001.\nimage5\nJohn Sammons\nBelithaLSammons\nRichardSammons\n000001.\n30001..\n010001.\n01001..\nimage7\nimage11\nSoomon.Sammons\nTheon.bilus.Sammons\n020100\n11001.",
+   "new_md5": "c8b9a11c463a128ed6ae485a457a6832"
+  },
+  {
+   "photo_id": 3166,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "79b82abee99baa0d2f866787ba6495d4",
+   "new_text": "Frank Wright, B, M, 36, Farm Laborer.\nHannah Wright, B, F, 31, Wife, Keeping house.\nCasper Wright, B, M, 13, Son.\nMary Wright, B, F, 11, Daughter.\nFrank Wright, B, M, 9, Son.\nAlbert Wright, B, M, 8, Son.\nAustie Wright [name as written], B, M, 6, Son.\nWillie Wright, B, M, 2, Son.\nHattie Wright, B, F, 9/12 (born Mar.), Daughter.",
+   "new_md5": "764eea17f789e59fa14ba5cdb113c72d"
+  },
+  {
+   "photo_id": 3382,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9fd47c23dbf37de8659f47a7f901277f",
+   "new_text": "Morris Davis, Head, M, Mu, 52, married (second marriage, 18 years), b. Delaware.\nHester A. Davis, Wife, F, Mu, 32, married (first marriage, 18 years; mother of 9 children, 6 living), b. Delaware.\nBertha M. Davis, Daughter, F, Mu, 17, single, b. Delaware.\nStephen F. Davis, Son, M, Mu, 16, single, b. Delaware.\nCharles M. Davis, Son, M, Mu, 13, single, b. Delaware.\nElsie R. Davis, Daughter, F, Mu, 7, single, b. Delaware.\nWilliam W. Davis, Son, M, Mu, 3, single, b. Delaware.\nGeorge L. Davis, Son, M, Mu, 1 6/12, single, b. Delaware.",
+   "new_md5": "c6298de520c8880604190c9dfbcce828"
+  },
+  {
+   "photo_id": 3383,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5e79aa46b8735af98a3f9def36e8640c",
+   "new_text": "Stephen Davis, Head (rents), M, Mu, 23 [age overwritten on the sheet], single, b. Delaware.\nHester Davis, Mother, F, Mu, 44, widowed, b. Delaware.\nCharles Davis, Brother, M, Mu, 22, single, b. Delaware.\nElsie Davis, Sister, F, Mu, 16, single, b. Delaware.\nWilliam Davis, Brother, M, Mu, 14, single, b. Delaware.\nGeorge Davis, Brother, M, Mu, 11, single, b. Delaware.\nHershel Davis, Brother, M, Mu, 6, single, b. Delaware.\nHarry Davis, Brother, M, Mu, 4 6/12, single, b. Delaware.",
+   "new_md5": "9b140f0ffad0f3c8d86c82bcf62f5eba"
+  },
+  {
+   "photo_id": 3385,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a5ae02c22564a4bd5fb4553941375b65",
+   "new_text": "Charles Davis, Head, M, neg, 38.\nMinnie Davis, Wife, F, neg, 35.\nTester Davis, Son, M, neg, 19.\nLayton Davis, Son, M, neg, 16.\nClarence Davis, Son, M, neg, 15.\nWalter Davis, Son, M, neg, 14.\nReginald Davis, Son, M, neg, 10.\nAugustus Davis, Son, M, neg, 5.\nCarmenthis Davis [as written], Son, M, neg, 2.",
+   "new_md5": "1bd45958c91512e7e70f64342b43d05f"
+  },
+  {
+   "photo_id": 3386,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0759c71aa9e8b7590a9e415cac562f43",
+   "new_text": "George Davis, Head, M, neg, 28, married, b. Delaware.\nPearl Davis, Wife, F, neg, 23, married, b. Delaware.\nAlonzo Davis, Son, M, neg, 3, single, b. Delaware.\nDelphina Davis, Daughter, F, neg, 5, single, b. Delaware.\nMildred Clark, Niece, F, neg, 13, single, b. Delaware.",
+   "new_md5": "c4a118fc80743bb729107c008e58348b"
+  },
+  {
+   "photo_id": 3387,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "cfd6fdc39f3433e85680771a5c6475f7",
+   "new_text": "Dwelling 167: Stephen Davis, Head, M, Neg, 52, widowed, b. Delaware.\nDwelling 168: Minnie Davis, Head, F, Neg, 46, widowed, b. Delaware; Lester Davis, Son, M, 27, never married; Layton Davis, Son, M, 26, never married; Clarence Davis, Son, M, 25, never married; Walter Davis, Son, M, 23, never married; Reginald Davis, Son, M, 20, never married; Augustus Davis, Son, M, 15, never married; Carmenthus Davis, Son, M, 11, never married; Annie Davis, Daughter, F, 9, never married; Cherita Davis, Daughter, F, 3, never married.\nDwelling 169: Herschel Davis, Head, M, Neg, 36, never married, b. Delaware; Myrtle Davis, Wife, F, Neg, 36, married; Maurice Davis, Son, M, 15, never married; William Davis, Nephew, M, 12, never married.",
+   "new_md5": "0ebfb94340cf8a274323991f4c19933e"
+  },
+  {
+   "photo_id": 3388,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b55afd1555fc39a82a3003bf817411b5",
+   "new_text": "George A. Davis, Head, M, Neg, 35, married, b. Delaware.\nPearl Davis, Wife, F, Neg, 28, married, b. Delaware.\nAlonzo Davis, Son, M, Neg, 13, never married, b. Delaware.\nDelphine Davis, Daughter, F, Neg, 10, never married, b. Delaware.\nMarguerite Davis, Daughter, F, Neg, 8, never married, b. Delaware.",
+   "new_md5": "888d2b45c7c015b14e187ff236e4d9f8"
+  },
+  {
+   "photo_id": 3392,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c48afa24eb828ce35f3bf2edaf26d882",
+   "new_text": "Heads of household actually on the sheet, for the record: Anna L. Gould (310); Horace O. Pierce (311); Ruben W. Custis (312); Peter P. Custis (313); Ward R. Gould (314); Fenwick Wright (315); Anthony G. Pierce (316); Vinanda H. Harris (317); Noah Goldsboro (318); Benjamin Murphree (319); Lewis Hansom (320); Clarence Plummer (321); Leslie A. Coombs (322).",
+   "new_md5": "c60b8e8be48e9b08402c1c3072c3807b"
+  },
+  {
+   "photo_id": 3393,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "aa24809e36d1d81d7825233e9271c601",
+   "new_text": "Heads of household actually on the sheet, for the record: Lewis M. Riley (50); Clarence S. Hoofnagle (51); Raymond C. Fox (52); William T. Hoover (53); Erminio Maddalena (54); Clarence Jones (55); Louis A. Harmon (56); Walter Cook (57); William Bard (58); Charles H. Williams (59); Frank Grasic (60); Samuel Rudolph (61).",
+   "new_md5": "8db8021f6912019cf2060f8cf2ffe6a5"
+  },
+  {
+   "photo_id": 3394,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "742f4de71b43b1fc6e9fabe06eae2480",
+   "new_text": "Heads of household actually on the sheet, for the record: Elizabeth Lively (78); Eli E. Lee Sr. (79); Nelson Gould (80); Carl A. Pierce (81); Lessie A. Harmon (82); Charles L. Bryant Sr. (83); John W. King (84); dwellings 85 and 86 marked \"Not at home.\"",
+   "new_md5": "c38259a56be8f600c51df3d81934c223"
+  },
+  {
+   "photo_id": 3396,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8db2e0a9b851a138e6a02db111db3cda",
+   "new_text": "Winnie M. Davis, Wife-H, F, In, 26, married, b. Delaware.\nCharles L. P. Davis, Son, M, In, 9, single, b. Delaware.\nTaylor S. Davis, Son, M, In, 8, single, b. Delaware.\nClarence D. Davis, Son, M, In, 4, single, b. Delaware.\nWalter A. Davis, Son, M, In, infant (age in months), b. Delaware.",
+   "new_md5": "a8e20b37a376574996a42727cd29cdbe"
+  },
+  {
+   "photo_id": 3397,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b56eeee3dbc9c8f098411bc0ad5054e5",
+   "new_text": "Hester A. Thompson, Head (owns home), F, Neg, 51, married (age at first marriage 14), b. Delaware.\nElsie R. Davis, Daughter, F, Neg, 26, single, b. Delaware.\nWilliam W. Davis, Son, M, Neg, 20, single, b. Delaware.\nGeorge L. Davis, Son, M, Neg, 18, single, b. Delaware.\nHersell R. Davis, Son, M, Neg, 14, single, b. Delaware.\nHarry E. Davis, Son, M, Neg, 12, single, b. Delaware.\nMildred V. Davis, Granddaughter, F, Neg, 2 9/12, single, b. Delaware.",
+   "new_md5": "58e6ace120e601eb8d9a115b6f618007"
+  },
+  {
+   "photo_id": 3401,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "12b3781925e760f9a76f2721c134fb32",
+   "new_text": "Dwelling 193, family 200:\nSylvester H. Johnson — color Mu, male, 33, head, married, Farmer, born Delaware, father born Delaware, mother born Delaware.\nMary A. Johnson — Mu, female, 30, Wife, married, Keeping house, born Delaware, father born Delaware, mother born Delaware.\nBurton Johnson — Mu, male, 11, Son, single, Laborer, born Delaware, father born Delaware, mother born Delaware.\nEliza A. Johnson — Mu, female, 9, Daughter, single, born Delaware, father born Delaware, mother born Delaware.\nNicy E. Johnson — Mu, female, 7, Daughter, single, born Delaware, father born Delaware, mother born Delaware.\nFanny M. Johnson — Mu, female, 5, Daughter, single, born Delaware, father born Delaware, mother born Delaware.\nMinerva E. Johnson — Mu, female, 2, Daughter, single, born Delaware, father born Delaware, mother born Delaware.",
+   "new_md5": "6c822e9295ce61aedf194e37a31a8db5"
+  },
+  {
+   "photo_id": 3419,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b2d4a0c67078a348d2e559f4e6c6fb99",
+   "new_text": "Dwelling 34 (3/4 mile on left):\nSamuel Thompson — Head, Neg, male, 54, married, born Delaware; occupation: takes logs to saw (wording partly overwritten), industry: saw mill, 40 hours.\nMartha Thompson — Wife, Neg, female, 50, married, born Delaware; occupation: housework, private home, 40 hours.\nSamuel Thompson Jr. — Son, Neg, male, 18, never married, born Delaware; occupation: takes logs to saw, saw mill, 40 hours.\nPrimrose Thompson — Daughter, Neg, female, 15, never married, born Delaware.\nHowda Thompson — Son, Neg, male, 11, never married, born Delaware.\nNelson Thompson — Son, Neg, male, 9, never married, born Delaware.\nPhoebe Davis — Daughter, Neg, female, 30, married, born Delaware.\nJoan Ellen Davis — Granddaughter, Neg, female, 3, never married, born Delaware.\nMaryland Davis — Granddaughter, Neg, female, 9, never married, born Delaware.",
+   "new_md5": "17a8fe64fe07a1e70594492498e30dc8"
+  },
+  {
+   "photo_id": 3457,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "856c1dcd6928a1e279160cdfc61134e5",
+   "new_text": "Dwelling 236, family 245:\nJacob Davis — 39, male, White, Mail Carrier.\nElizabeth Davis — 36, female, White, Keeping House.\nMartha A Davis — 12, female, White, At Home (attended school).\nMary E Davis — 9, female, White, At Home (attended school).\nAdlade Davis — 7, female, White, At Home.\nCatharine Davis — 5, female, White, At Home.\nLilly Davis — 1, female, White, At Home.",
+   "new_md5": "9cb568554e4ab1295164ee3f9ed62ad1"
+  },
+  {
+   "photo_id": 3464,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "77231c4a396a8ae4f6d690beb175c03c",
+   "new_text": "1617 (dwelling 61, family 106):\nJohn Davis — Head, rents $40, male, Negro, 41, divorced, born Delaware, father born Delaware, mother born Delaware; Engineer, industry [illegible] Boiler.\nElla Gale — Lodger, female, Negro, 35, married (age at first marriage 17), born Virginia, father born Virginia, mother born Virginia; no occupation.\nFloyd Bryant — Lodger, male, Negro, 23, single, born Georgia, father born Georgia, mother born Georgia; Bus Boy, yacht [club].\nCalvin Bryant — Lodger, male, Negro, 28, single, born Georgia, father born Georgia, mother born Georgia; Porter, Railroad.\nRoberta Bryant — Lodger, female, Negro, 25, single, born Georgia, father born Georgia, mother born Georgia; Servant, Domestic.\nLula Wilson — Lodger, female, Negro, 36, married, born Maryland, father born Maryland, mother born Maryland; Servant, Domestic.\nRussel Nussome — Lodger, male, Negro, 27, single, born North Carolina, father born District of Columbia, mother born Pennsylvania; Valet, Physician.",
+   "new_md5": "3cf8a1d4b33e31ce923232c6bf424d9b"
+  },
+  {
+   "photo_id": 3483,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d09893382b169687ec4f2bdfa035e93a",
+   "new_text": "Dwelling 32, family 32:\nLydia Clark — 60, female, Mulatto, born Sussex County (ditto).\nMary C. Clark — 20, female, Mulatto, born Sussex County (ditto).\nBoen Clark — 4/12, male, Mulatto, born Sussex County (ditto).",
+   "new_md5": "58a79a8e7ef5712dd31c4e383d627803"
+  },
+  {
+   "photo_id": 3484,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "37319fcc181e8d3bc9544ab8c628d542",
+   "new_text": "Dwelling 335, family 342 (farm):\nHarry Mosley — Head, male, Black, 47, married; Farmer, general farm.\nMaggie Mosley — Wife, female, Black, 36, married.\nLillie Mosley — Daughter, female, Black, 21, single.\nMamie Mosley — Daughter, female, Black, 17, single.\nRaymond Mosley — Son, male, Black, 15, single.\nElla Mosley — Daughter, female, Black, 13, single.\nCarllord Mosley — Son, male, Black, 11, single.\nDuhout W. Mosley — Son, male, Black, 8, single.\nMyrtle Mosley — Daughter, female, Black, 6, single.\nJona Johnson — Granddaughter, female, Black, 5, single.\nEdith Johnson — Granddaughter, female, Black, 2 1/12, single.",
+   "new_md5": "9b805cb6a7769ffaf002c6bfd06a13e1"
+  },
+  {
+   "photo_id": 3486,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "faed343931c2c2daa82d00be094de869",
+   "new_text": "Eli Norowood, head of family: Males — under 5 years: 3. Females — under 5 years: 2; of ten and under fifteen: 1. (6 persons in all; no person is ticked in any other column of this schedule.)",
+   "new_md5": "4f5729772b6e2c6664ac3351ed33fa6d"
+  },
+  {
+   "photo_id": 3488,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2e138cc2a274d7cca9179dc7c8e6bf90",
+   "new_text": "Eli Norwood, head of family: free white males — none (dashes across all five age columns); free white females — none (dashes across all five age columns); all other free persons, except Indians not taxed: 5; slaves: none (dash).",
+   "new_md5": "4b56e93bb3648cada7980bc1216c7966"
+  },
+  {
+   "photo_id": 3489,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "abaa9307cc3f8253091d802607c38615",
+   "new_text": "Eli Norwood, head of family: free white males — none in any age column; free white females — none in any age column; slaves — none. Free colored persons: 2 males and 1 male in the two oldest male age columns (26-45 and 45 and upwards, by the standard 1820 column order), 1 female of 14-26, 2 females of 26-45, and 1 more person in the final column of the form — 7 persons in all. A \"2\" also stands against his name in the last column of the left leaf (the occupation block; its heading is not legible in this image). Note: the form is hand-ruled and its column headings are not printed on the surviving image, so the free-colored age-bracket attribution follows the standard 1820 column order and the bracket boundaries should be treated as approximate; the counts themselves (2, 1, 1, 2, 1) and the total of 7 are as written.",
+   "new_md5": "631a28e0a298d8baccebba039f96e048"
+  },
+  {
+   "photo_id": 3490,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c5d6bf248ff56f22fa70b2e5baf494aa",
+   "new_text": "Lydia Clark, head of family: Males — 36-55: 2 (the mark sits near the 24-36 boundary); 55-100: 1. Females — under 10: 1 (the mark sits on the boundary with the last male column); 10-24: 1; 36-55: 1; 100 and upwards: 1. Seven persons in all. The page is hand-ruled and its columns drift slightly against the printed headings, so two bracket attributions are approximate as noted; the counts (2, 1, 1, 1, 1, 1) and the total are as written.",
+   "new_md5": "cbad9e3b45492b0450bb734c23966a25"
+  },
+  {
+   "photo_id": 3491,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3a4f6f2ea313bccd8aded3a46118d633",
+   "new_text": "Noble Narwood, head of family: no person is ticked in any Free White Persons column on this page. His household, if counted, stands in the Free Colored Persons columns of the form, which are not part of this image, so no household count can be transcribed from this image.",
+   "new_md5": "4715406dfdb9eb68678cb720db8da8c9"
+  },
+  {
+   "photo_id": 3492,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "07be5bfdd3b99a3644d210682ebdbdfd",
+   "new_text": "Noble Norwood, head of family: free white males — none (dashes across all five age columns); free white females — none (dashes across all five age columns); all other free persons, except Indians not taxed: 10; slaves: none (dash).",
+   "new_md5": "39be0111aafbb25f668bdd6b84b729b3"
+  },
+  {
+   "photo_id": 3493,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "68f998225e60baa110eeb97bd5b4f91e",
+   "new_text": "Noble Norwood, head of family: free white males — none in any age column; free white females — none in any age column. A \"2\" stands against his name in the last column of the left leaf (the occupation block, i.e. persons engaged in agriculture by the standard 1820 column order; the heading is not legible in this image). On the right side of the sheet his row carries a \"1\" in each of three adjacent columns at the junction of the slave and free colored blocks. The form is hand-ruled, its column headings are not printed on the surviving image, and the sheet's own totals do not resolve which block those three columns belong to, so the three persons (one per column) cannot be assigned to the slave or the free colored columns with confidence from this image alone.",
+   "new_md5": "224df06320f9eae7332042ef887b954c"
+  },
+  {
+   "photo_id": 3494,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bd97d47798a8f608f97edb448da4a3b3",
+   "new_text": "Boen Harmoney, 40, M, Mulatto, Farmer. Lydia Harmoney, 35, F, Mulatto. Simion Harmoney, 15, M, Mulatto. Minta Harmoney, 13, F, Mulatto. Ann Harmoney, 6, F, Mulatto. Nathaniel Harmoney, 5, M, Mulatto. Lydia J. Harmoney, 3, F, Mulatto. Boen and Lydia are both checked in the column \"Persons over 20 years of age who cannot read and write.\"",
+   "new_md5": "0709f0c4936dc15788de3b5b290e49bd"
+  },
+  {
+   "photo_id": 3495,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3500942e2fb74c6f132c2474a03d21fb",
+   "new_text": "Bowman Harman, 50, M, Farmer, value of real estate $150. Lydia Harman, 35, F. Nathaniel Harman, 15, M (checked in the attended-school column). Jane Harman, 9, F. Daniel Harman, 7, M. Ellen Harman, 6, F. Eliza Harman, 3, F. Simon Harman, 25, M, Sailor (also checked in the attended-school column).",
+   "new_md5": "dec6e1db22dc45333e0b2741b8ab5932"
+  },
+  {
+   "photo_id": 3496,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1d4f56f6f907790a80867e8c8149df60",
+   "new_text": "## 1870 United States Federal Census - Alfred Harmon Household\n**Jurisdiction**: Indian River Hundred, Sussex, Delaware\n**Archival Citation**: Year: 1870; Census Place: Indian River Hundred, Sussex, Delaware; Roll: M593_122; Page: 612A\n\n### Individual Classification\n- **Primary Name**: Alfred Harmon\n- **Age in 1870**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n- **Occupation**: Farm Laborer\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Member |\n| John Harmon | 61 | Member |\n| Jane Harmon | 26 | Member |\n| Alfred Harmon | 17 | Member |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "1d4f56f6f907790a80867e8c8149df60"
+  },
+  {
+   "photo_id": 3497,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e8357a426257f830784aa3deb8575232",
+   "new_text": "Dwelling 118, family 118:\nLine 13: Bowing Harmon — age 60, male, Black, occupation \"Com Laborer\" (common laborer), born Delaware.\nLine 14: Lizza Harmon — age 15, female, Black, occupation House Keeper, born Delaware.\nLine 15: Daniel Harmon — age 20, male, Black, occupation Sailor, born Delaware.\n(1870 schedule has no relationship column.)",
+   "new_md5": "84b8802588f27d23daf765c57daf0a16"
+  },
+  {
+   "photo_id": 3498,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3a3ed7604896be3863baad7599e6803f",
+   "new_text": "## 1880 United States Federal Census - Elizabeth Moseley Household\n**Jurisdiction**: Philadelphia, Philadelphia, Pennsylvania, USA\n**Archival Citation**: Year: 1880; Census Place: Philadelphia, Philadelphia, Pennsylvania; Roll: 1166; Page: 116a; Enumeration District: 008\n\n### Individual Classification\n- **Primary Name**: Elizabeth Moseley\n- **Age in 1880**: 55\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: Widowed\n- **Relation to Head of House**: Mother\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Return Johnson | 36 | Self (Head) |\n| Chas. Edw. Johnson | 1 | Son |\n| Elizabeth Moseley | 55 | Mother |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "3a3ed7604896be3863baad7599e6803f"
+  },
+  {
+   "photo_id": 3499,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "14bba5c069a7f0222c07fda969223c57",
+   "new_text": "## 1900 United States Federal Census - Anna M Harmon Household\n**Jurisdiction**: Indian River, Sussex, Delaware\n**Archival Citation**: Year: 1900; Census Place: Indian River, Sussex, Delaware; Roll: 157; Page: 4; Enumeration District: 0095\n\n### Individual Classification\n- **Primary Name**: Anna M Harmon\n- **Age in 1900**: 56\n- **Birthplace**: Delaware, USA\n- **Racial Designation**: `Black`\n- **Marital Status**: Married\n- **Relation to Head of House**: Mother\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Charles S Harmon | 37 | Head |\n| Anna M Harmon | 56 | Mother |\n| Harriet A Harmon | 35 | Sister |\n| Cora B Harmon | 16 | Niece |\n| Neva M Harmon | 3 | Niece |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "14bba5c069a7f0222c07fda969223c57"
+  },
+  {
+   "photo_id": 3500,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "228dd1f4fb0cdd5f82738240c598c06d",
+   "new_text": "Line 38: Elias Hammond — head, Black, male, born Feb. 1830, age 70, married 39 years, occupation Farmer.\nLine 39: L. Jane Hammond — wife, Black, female, born Jan. 1849, age 51, married 39 years, 11 children born, 10 living.\nLine 40: Mary Ann Street — daughter, Black, female, born May 1869, age 31, married 14 years, children born overwritten [illegible], 4 living, occupation Berry Picker.\nLine 41: Emily C. Hammond — daughter, Black, female, born Jan. 1871, age 29, single, occupation Berry Picker.\nLine 42: James Hammond — son, Black, male, born Oct. 1884, age 15, single, At School.\nLine 43: William Hammond — son, Black, male, born Sept. 1886, age 13, single, At School.\nLine 44: Ollie Hammond — daughter, Black, female, born July 1887, age 12, single, occupation Berry picker.\nLine 45: Fred Hammond — son, Black, male, born Dec. 1889, age 10, single.\nLine 46: Bertha Hammond — daughter, Black, female, born May 1891, age 9, single.\nLine 47: Harry Hammond — son, Black, male, born Jan. 1893, age 7, single.",
+   "new_md5": "54cf4ba6cda054d2be39ff27025e0815"
+  },
+  {
+   "photo_id": 3501,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "246d69c04a9370b0eb2869030d058116",
+   "new_text": "## 1910 United States Federal Census - Albert Harman Household\n**Jurisdiction**: Egg Harbor, Atlantic, New Jersey, USA\n**Archival Citation**: Year: 1910; Census Place: Egg Harbor, Atlantic, New Jersey; Roll: T624_867; Page: 6b; Enumeration District: 0131; FHL microfilm: 1374880\n\n### Individual Classification\n- **Primary Name**: Albert Harman\n- **Age in 1910**: N/A\n- **Birthplace**: New Jersey\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: Single\n- **Relation to Head of House**: Son\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Harvey H Harman | 44 | Head |\n| Sallie Harman | 29 | Wife |\n| Elsa Harman | 8 | Daughter |\n| Harvey Harman Jr | 6 | Son |\n| Marie Harman | 3 | Daughter |\n| Albert Harman | 0 | Son |\n| William Street | 18 | Boarder |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "246d69c04a9370b0eb2869030d058116"
+  },
+  {
+   "photo_id": 3502,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2560d4fdb2137438c52f6625dcab1baa",
+   "new_text": "## 1910 United States Federal Census - Annie Harmen Household\n**Jurisdiction**: Representative District 8, Sussex, Delaware, USA\n**Archival Citation**: Year: 1910; Census Place: Representative District 8, Sussex, Delaware; Roll: T624_148; Page: 14a; Enumeration District: 0120; FHL microfilm: 1374161\n\n### Individual Classification\n- **Primary Name**: Annie Harmen\n- **Age in 1910**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: Widowed\n- **Relation to Head of House**: Mother-in-law\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Robert M Hanzer | 35 | Head |\n| Harriet A Hanzer | 45 | Wife |\n| Elmer Hanzer | 20 | Son |\n| Nora Hanzer | 13 | Daughter |\n| Marshall ? Hanzer | 4 | Son |\n| John W Hanzer | 28 | Brother |\n| Annie Harmen | 68 | Mother-in-law |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "2560d4fdb2137438c52f6625dcab1baa"
+  },
+  {
+   "photo_id": 3503,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a3d61153073355409493e6405ecb61e4",
+   "new_text": "## 1910 United States Federal Census - Annie M Harmen Household\n**Jurisdiction**: Representative District 8, Sussex, Delaware, USA\n**Archival Citation**: Year: 1910; Census Place: Representative District 8, Sussex, Delaware; Roll: T624_148; Page: 14b; Enumeration District: 0120; FHL microfilm: 1374161\n\n### Individual Classification\n- **Primary Name**: Annie M Harmen\n- **Age in 1910**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: Single\n- **Relation to Head of House**: Daughter\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Noah Harmen | 39 | Head |\n| Eunice E Harmen | 37 | Wife |\n| Herbert Harmen | 17 | Son |\n| Sarah J Harmen | 15 | Daughter |\n| Wilber Harmen | 13 | Son |\n| Alberta G Harmen | 10 | Daughter |\n| Annie M Harmen | 3 | Daughter |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "a3d61153073355409493e6405ecb61e4"
+  },
+  {
+   "photo_id": 3504,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "969f129b70818d6c0c795f96346607b6",
+   "new_text": "## 1910 United States Federal Census - Bertha Harmon Household\n**Jurisdiction**: Philadelphia Ward 39, Philadelphia, Pennsylvania, USA\n**Archival Citation**: Year: 1910; Census Place: Philadelphia Ward 39, Philadelphia, Pennsylvania; Roll: T624_1409; Page: 5a; Enumeration District: 0979; FHL microfilm: 1375422\n\n### Individual Classification\n- **Primary Name**: Bertha Harmon\n- **Age in 1910**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Black`\n- **Marital Status**: Single\n- **Relation to Head of House**: Daughter\n- **Occupation**: Houseworker\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Jane Harmon | 63 | Head |\n| Sallie Harmon | 22 | Daughter |\n| James H Harmon | 24 | Son |\n| Bertha Harmon | 20 | Daughter |\n| William A Wright | 23 | Grandson |\n| Frederick Wright | 19 | Grandson |\n| Harry Wright | 18 | Grandson |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "969f129b70818d6c0c795f96346607b6"
+  },
+  {
+   "photo_id": 3505,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "21cda0814932052c06bb2e80b0e38e52",
+   "new_text": "## 1920 United States Federal Census - Anna Harmon Household\n**Jurisdiction**: Representative District 8, Sussex, Delaware\n**Archival Citation**: Year: 1920; Census Place: Representative District 8, Sussex, Delaware; Roll: T625_201; Page: 18B; Enumeration District: 198\n\n### Individual Classification\n- **Primary Name**: Anna Harmon\n- **Age in 1920**: 12\n- **Birthplace**: Delaware\n- **Racial Designation**: `Indian (Native American)`\n- **Marital Status**: Single\n- **Relation to Head of House**: Daughter\n- **Father's Name**: Noah Harmon\n- **Mother's Name**: Eunice I Harmon\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Noah Harmon | 50 | Head |\n| Eunice I Harmon | 48 | Wife |\n| Anna Harmon | 12 | Daughter |\n| Noah S Harmon | 9 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "21cda0814932052c06bb2e80b0e38e52"
+  },
+  {
+   "photo_id": 3506,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "06f99f5cadd1315eb49775b8a83d4f91",
+   "new_text": "## 1920 United States Federal Census - Bertha Harrison Household\n**Jurisdiction**: Philadelphia Ward 36, Philadelphia, Pennsylvania\n**Archival Citation**: Year: 1920; Census Place: Philadelphia Ward 36, Philadelphia, Pennsylvania; Roll: T625_1638; Page: 8A; Enumeration District: 1250\n\n### Individual Classification\n- **Primary Name**: Bertha Harrison\n- **Age in 1920**: 30\n- **Birthplace**: Delaware\n- **Racial Designation**: `Black`\n- **Marital Status**: Single\n- **Relation to Head of House**: Daughter\n- **Mother's Name**: Jane Harrison\n- **Occupation**: Waitress\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Jane Harrison | 72 | Head |\n| Sally Harrison | 37 | Daughter |\n| Bertha Harrison | 30 | Daughter |\n| Clarence Harrison | 17 | Nephew |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "06f99f5cadd1315eb49775b8a83d4f91"
+  },
+  {
+   "photo_id": 3507,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9551c5c46e5fcf6ef6f03c03b05ef4f4",
+   "new_text": "## 1920 United States Federal Census - Bertha M Harmon Household\n**Jurisdiction**: Pleasantville Ward 2, Atlantic, New Jersey\n**Archival Citation**: Year: 1920; Census Place: Pleasantville Ward 2, Atlantic, New Jersey; Roll: T625_1016; Page: 23B; Enumeration District: 55\n\n### Individual Classification\n- **Primary Name**: Bertha M Harmon\n- **Age in 1920**: 10\n- **Birthplace**: New Jersey\n- **Racial Designation**: `Black`\n- **Marital Status**: Single\n- **Relation to Head of House**: [Daughter]\n- **Father's Name**: George Harmon\n- **Mother's Name**: Johanna Harmon\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| George Harmon | 32 | Head |\n| Johanna Harmon | 34 | Wife |\n| Bertha M Harmon | 10 | Daughter |\n| Leon G Harmon | 7 | Son |\n| William P Harmon | 3 | Son |\n| George Harmon | 1 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "9551c5c46e5fcf6ef6f03c03b05ef4f4"
+  },
+  {
+   "photo_id": 3508,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5766a849e030c538e41886e183f2fdc6",
+   "new_text": "## 1930 United States Federal Census - Bertha Simon Household\n**Jurisdiction**: Philadelphia, Philadelphia, Pennsylvania, USA\n**Archival Citation**: Year: 1930; Census Place: Philadelphia, Philadelphia, Pennsylvania; Page: 8A; Enumeration District: 0248; FHL microfilm: 2341876\n\n### Individual Classification\n- **Primary Name**: Bertha Simon\n- **Age in 1930**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Married\n- **Relation to Head of House**: Boarder\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Lenwood King | 40 | Head |\n| Bertha Simon | 39 | Boarder |\n| Clarence Harmon | 26 | Boarder |\n| Mildred Simon | 21 | Boarder |\n| Louis Simon | 4 | Boarder |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "5766a849e030c538e41886e183f2fdc6"
+  },
+  {
+   "photo_id": 3509,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e5f9ec9a5c74c7096ce25cf17e1ac795",
+   "new_text": "## 1940 United States Federal Census - Anna Harmon Household\n**Jurisdiction**: Pleasantville, Atlantic, New Jersey\n**Archival Citation**: Year: 1940; Census Place: Pleasantville, Atlantic, New Jersey; Roll: m-t0627-02303; Page: 2A; Enumeration District: 1-130\n\n### Individual Classification\n- **Primary Name**: Anna Harmon\n- **Age in 1940**: 32\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: [Married]\n- **Relation to Head of House**: [Wife]\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Albert Harmon | 30 | Head |\n| Anna Harmon | 32 | Wife |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "e5f9ec9a5c74c7096ce25cf17e1ac795"
+  },
+  {
+   "photo_id": 3510,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "80ac1644221077d6883b4689558a8255",
+   "new_text": "Line 12: Albert Harmon — head, Negro, male, age 40, married, born New Jersey; worked 70 hours, occupation Farmer, industry Farm, own business.\nLine 13: Anna M. Harmon — wife, Negro, female, age 42, married, born Delaware; keeping house.\nLine 14: Eunice Harmon — mother-in-law, Negro, female, age 78, widowed, born Delaware.",
+   "new_md5": "590dbdbe3f6d09997ad4f9cccbc10ac5"
+  },
+  {
+   "photo_id": 3512,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c8157aa6b5ea1231d15fe990f719c924",
+   "new_text": "## 1950 United States Federal Census - Bertha R Simon Household\n**Jurisdiction**: Philadelphia, Philadelphia, Pennsylvania, USA\n**Archival Citation**: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Philadelphia, Philadelphia, Pennsylvania; Roll: 5826; Page: 18; Enumeration District: 51-1783\n\n### Individual Classification\n- **Primary Name**: Bertha R Simon\n- **Age in 1950**: 60\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Never Married (Single)\n- **Relation to Head of House**: Head\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Bertha R Simon | 60 | Head |\n| Sally L Harmon | 66 | Sister |\n| Clarence J Harmon | 47 | Nephew |\n| Lewis R Simon | 24 | Gradn |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "c8157aa6b5ea1231d15fe990f719c924"
+  },
+  {
+   "photo_id": 3522,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ee0a3531709663b6bafaec948dc5d351",
+   "new_text": "Head of family: **Rowen Harmon** — tallies in the Free Colored Persons columns only: males, 2 under 10 years, 1 aged 24 to 36; females, 1 under 10 years, 1 aged 24 to 36. (Total 5 free colored persons; no free white or enslaved tallies on his line.)",
+   "new_md5": "446d9a41c8cb2711985a5013bcc01c5b"
+  },
+  {
+   "photo_id": 3524,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dfd52c90d26e8ff1eaaf2285c90bcbb0",
+   "new_text": "## 1850 United States Federal Census - Charles Jackson Household\n**Jurisdiction**: Dover Hundred, Kent, Delaware, USA\n**Archival Citation**: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Dover Hundred, Kent, Delaware; Roll: 52; Page: 201b\n\n### Individual Classification\n- **Primary Name**: Charles Jackson\n- **Age in 1850**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Black`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Member |\n| Temperance Jackson | 5 | Member |\n| Charles Jackson | 2 | Member |\n| Robert Jackson | 26 | Member |\n| Mary Jackson | 24 | Member |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "dfd52c90d26e8ff1eaaf2285c90bcbb0"
+  },
+  {
+   "photo_id": 3525,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "40bac7e8f709cf99f0480419fadec332",
+   "new_text": "Line 6: John A. Brown — 60, male, White, Farmer (real estate $20,000, personal $1,500), born Massachusetts.\nLine 7: Nancy Brown — 57, female, White, Keeping House, born Massachusetts.\nLine 8: Agustus Brown — 30, male, White, born Massachusetts.\nLine 9: Mary Brown — 30, female, White, born Delaware.\nLine 10: Sarah M. Brown — 26, female, White, born Rhode Island.\nLine 11: George H. Brown — 22, male, White, born New York.\nLine 12: Frank E. Brown — 18, male, White, born Delaware.\nLine 13: Arthur Brown — 15, male, White, born Delaware.\nLine 14: Herbert J. Brown — 12, male, White, born Delaware.\nLine 15: Charles Jackson — 20, male, White, born Delaware.\nLine 16: Allen Jackson — 21, male, Black, born Massachusetts.\nLine 17: William Dowling — 110 (as written on the sheet), male, White, born Maryland.\nLine 18: Joseph Partz — 19, male, White, born Pennsylvania; column 18 marked \"Idiotic.\"",
+   "new_md5": "f8876f069dfc9fe08e678f67ea92bd9d"
+  },
+  {
+   "photo_id": 3526,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "02a8557512fade67d9b273913d002ff0",
+   "new_text": "## 1880 United States Federal Census - Charles Jackson Household\n**Jurisdiction**: Harbeson, Sussex, Delaware, USA\n**Archival Citation**: Year: 1880; Census Place: Harbeson, Sussex, Delaware; Roll: 117; Page: 433c; Enumeration District: 046\n\n### Individual Classification\n- **Primary Name**: Charles Jackson\n- **Age in 1880**: 30\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: Married\n- **Relation to Head of House**: Self (Head)\n- **Occupation**: Laborer\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Charles Jackson | 30 | Self (Head) |\n| Mary A. Jackson | 28 | Wife |\n| Emma Jackson | 7 | Daughter |\n| May L. Jackson | 1 | Daughter |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "02a8557512fade67d9b273913d002ff0"
+  },
+  {
+   "photo_id": 3527,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e530d760e2b1b3ff25783bc3055522c3",
+   "new_text": "Line 78: Harry Jackson — head, Black, male, born Apr. 1880, age 20, married, occupation Brick Mason.\nLine 79: Elizabeth Jackson — wife, Black, female (sex column written \"M\" in error on the sheet), born Apr. 1877, age 23, married; the children-born/living columns appear to read 0 and 0, inconsistent with the four children listed below.\nLine 80: Mary Jackson — daughter, Black, female, born Apr. 1893, age 7, single.\nLine 81: Martha Jackson — daughter, Black, female, born Aug. 1895, age 4, single.\nLine 82: Raymond Jackson — son, Black, male, born Aug. 1894, age 6, single.\nLine 83: Bessie Jackson — daughter, Black, female, born May 1900, age 0 (0/12), single.\nLine 84: Eliza Jackson — sister (of head), Black, female, born Feb. 1883, age 17, single, occupation House maid.",
+   "new_md5": "f369110c57c5e97ccf2bec0722602153"
+  },
+  {
+   "photo_id": 3533,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "78fd43911632e9201385f73412c357ca",
+   "new_text": "Line 27: Samuel Jackson — head, male, age 31, married.\nLine 28: Agnes Jackson — wife, female, age 26, married.\nLine 29: William E. Jackson — son, male, age 9, single.\nLine 30: Bettis Jackson — daughter, female, age 7, single.\nLine 31: Robert Jackson — son, male, age 5, single.\nLine 32: Benson Jackson — son, male, age 4, single.\nLine 33: Bendel Jackson — son, male, age 2, single.",
+   "new_md5": "add48ad3cc5fbc8109201d96fda29145"
+  },
+  {
+   "photo_id": 3535,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7951a9ea6afc10d1396dc13346f98c99",
+   "new_text": "## 1950 United States Federal Census - Agnes Jackson Household\n**Jurisdiction**: Sussex, Delaware, USA\n**Archival Citation**: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Sussex, Delaware; Roll: 1866; Page: 16; Enumeration District: 3-58\n\n### Individual Classification\n- **Primary Name**: Agnes Jackson\n- **Age in 1950**: 36\n- **Birthplace**: Delaware\n- **Racial Designation**: `Indian (Native American)`\n- **Marital Status**: Married\n- **Relation to Head of House**: Wife\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| Samuel Jackson | 41 | Head |\n| Agnes Jackson | 36 | Wife |\n| Wm Edward Jackson | 19 | Son |\n| Betty Jackson | 18 | Daughter |\n| Robert W Jackson | 16 | Son |\n| Samuel B Jackson | 14 | Son |\n| George Jackson | 13 | Son |\n| Blenda Jackson | 10 | Daughter |\n| Bruce Jackson | 7 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "7951a9ea6afc10d1396dc13346f98c99"
+  },
+  {
+   "photo_id": 3550,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d28db545e311012ba3b5c30ac700683e",
+   "new_text": "Line 28: George W. Clark — male, 42, married, Farmer.\nLine 29: Hetty A. Clark — female, 40, wife, Keeping House.\nLine 30: Rufus M. Clark — male, 18, son, Works on Farm.\nLine 31: George E. Clark — male, 16, son, Works on Farm.\nLine 32: Ella M. Clark — female, 15, daughter, At Home.\nLine 33: Linia L. Clark — female, 14, daughter, At Home.\nLine 34: Sydora J. Clark — male, 11, son, At Home.\nLine 35: Joseph L. Clark — male, 9, son.\nLine 36: Faunse H. Clark — male, 7, son.\nLine 37: Albert P. Clark — male, 6, son.\nLine 38: Charles C. Clark — male, 3, son.\nLine 39: Ruth A. Clark — female, 7/12, daughter (born October 1879).",
+   "new_md5": "7ef5d4f8c105f39c8e65d2646807b31e"
+  },
+  {
+   "photo_id": 3553,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "679f6511725fc7995cec5f9a0af1cc58",
+   "new_text": "## 1910 United States Federal Census - Caroline Clark Household\n**Jurisdiction**: Representative District 8, Sussex, Delaware, USA\n**Archival Citation**: Year: 1910; Census Place: Representative District 8, Sussex, Delaware; Roll: T624_148; Page: 7a; Enumeration District: 0120; FHL microfilm: 1374161\n\n### Individual Classification\n- **Primary Name**: Caroline Clark\n- **Age in 1910**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: Married\n- **Relation to Head of House**: Wife\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| George E Clark | 47 | Head |\n| Caroline Clark | 45 | Wife |\n| Hester Clark | 19 | Daughter |\n| Elizabeth Clark | 14 | Daughter |\n| Joseph L Clark | 9 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "679f6511725fc7995cec5f9a0af1cc58"
+  },
+  {
+   "photo_id": 3555,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2d013e677ca5dbe1d75f4b2b3a5815ae",
+   "new_text": "## 1920 United States Federal Census - Caroline Clark Household\n**Jurisdiction**: Representative District 8, Sussex, Delaware\n**Archival Citation**: Year: 1920; Census Place: Representative District 8, Sussex, Delaware; Roll: T625_201; Page: 14B; Enumeration District: 198\n\n### Individual Classification\n- **Primary Name**: Caroline Clark\n- **Age in 1920**: 53\n- **Birthplace**: Delaware\n- **Racial Designation**: `Black`\n- **Marital Status**: Married\n- **Relation to Head of House**: Wife\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| George E Clark | 54 | Head |\n| Caroline Clark | 53 | Wife |\n| Joseph T Clark | 18 | Son |\n| James Tingle | 19 |  |\n| George Ricketts | 28 |  |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "2d013e677ca5dbe1d75f4b2b3a5815ae"
+  },
+  {
+   "photo_id": 3556,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "81329ac31cfa5eedd88e68cb3824be77",
+   "new_text": "## 1930 United States Federal Census - Arlie Clark Household\n**Jurisdiction**: Milton, Sussex, Delaware, USA\n**Archival Citation**: Year: 1930; Census Place: Milton, Sussex, Delaware; Page: 5B; Enumeration District: 0040; FHL microfilm: 2340026\n\n### Individual Classification\n- **Primary Name**: Arlie Clark\n- **Age in 1930**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Single\n- **Relation to Head of House**: Son\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| John Clark | 37 | Head |\n| Lulu Clark | 35 | Wife |\n| Ethel Clark | 12 | Daughter |\n| Carlisie Clark | 11 | Daughter |\n| Millie Clark | 10 | Daughter |\n| Wilfred Clark | 9 | Son |\n| Arlie Clark | 4 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "81329ac31cfa5eedd88e68cb3824be77"
+  },
+  {
+   "photo_id": 3557,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "af4d163424885986dd9d38bfa68db07d",
+   "new_text": "## 1930 United States Federal Census - Bessie E Morris Household\n**Jurisdiction**: District 8, Sussex, Delaware, USA\n**Archival Citation**: Year: 1930; Census Place: District 8, Sussex, Delaware; Page: 17B; Enumeration District: 0036; FHL microfilm: 2340026\n\n### Individual Classification\n- **Primary Name**: Bessie E Morris\n- **Age in 1930**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Single\n- **Relation to Head of House**: Daughter\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| David W Morris | 31 | Head |\n| Eliza J Morris | 24 | Wife |\n| Leon W Morris | 7 | Son |\n| Bessie E Morris | 5 | Daughter |\n| W Thomas Morris | 4 | Son |\n| Willis D Morris | 1 | Son |\n| Joseph Clark | 16 | Boarder |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "af4d163424885986dd9d38bfa68db07d"
+  },
+  {
+   "photo_id": 3559,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "457fb85e856e079e2bbf797c5aa4d671",
+   "new_text": "Line 97: George E. Clark — head, male, age 66, married, farmer.\nLine 98: Caroline Clark — wife, female, age 64, married.\nLine 99: Joseph Clark — son, male, age 30, single, laborer.\nLine 100: Edward Ricketts — boarder, male, age 22, single, laborer.\nThe card's remaining two members (Eva Johnson, 17, niece, and Alvin Johnson, 27, nephew) fall on the following sheet 17A and are not visible in this image, so those two rows could not be checked here.",
+   "new_md5": "2135e988c987c4d2751f5984c739497c"
+  },
+  {
+   "photo_id": 3562,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dcb5d5c6aa6093435d644aa2aa6ba234",
+   "new_text": "## 1940 United States Federal Census - John W Clark Jr Household\n**Jurisdiction**: Milton, Sussex, Delaware\n**Archival Citation**: Year: 1940; Census Place: Milton, Sussex, Delaware; Roll: m-t0627-00548; Page: 15A; Enumeration District: 3-48\n\n### Individual Classification\n- **Primary Name**: John W Clark Jr\n- **Age in 1940**: 46\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Married\n- **Relation to Head of House**: Head\n- **Occupation**: Laborer\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| John W Clark | 46 | Head |\n| Lulu R Clark | 43 | Wife |\n| Wilfred T Clark | 17 | Son |\n| Arlie B Clark | 15 | Son |\n| Ray W Clark | 9 | Son |\n| Joan E Clark | 5 | Daughter |\n| John W Clark | 2 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "dcb5d5c6aa6093435d644aa2aa6ba234"
+  },
+  {
+   "photo_id": 3565,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3187e1fecec0f8e9ec03e8b38ece129c",
+   "new_text": "## 1950 United States Federal Census - John W Clark Jr Household\n**Jurisdiction**: Milton, Sussex, Delaware, USA\n**Archival Citation**: National Archives at Washington, DC; Washington, D.C.; Seventeenth Census of the United States, 1950; Year: 1950; Census Place: Milton, Sussex, Delaware; Roll: 1867; Page: 14; Enumeration District: 3-69\n\n### Individual Classification\n- **Primary Name**: John W Clark Jr\n- **Age in 1950**: 53\n- **Birthplace**: Delaware\n- **Racial Designation**: `Negro (Black)`\n- **Marital Status**: Married\n- **Relation to Head of House**: Head\n- **Occupation**: Farm Hand\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Relationship |\n| John W Clark Jr | 53 | Head |\n| Lulu R Clark | 52 | Wife |\n| Arlie B Clark | 25 | Son |\n| Ray W Clark | 19 | Son |\n| Joan E Clark | 15 | Daughter |\n| John W Clark III | 12 | Son |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "3187e1fecec0f8e9ec03e8b38ece129c"
+  },
+  {
+   "photo_id": 3573,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "aa89e8c4c06978e6081fbfb4b497fd2c",
+   "new_text": "Cameron Clark — age 55, male, born Montague, occupation Farming.\n[first name illegible] J. Clark — age 52, female, born York State (New York), occupation Housekeeping.\nJames H. Clark — age 29, male, born Frankford, occupation Assistant Farmer.\n[first name illegible] W. Clark — age 24, male, birthplace blank on the sheet, occupation Assistant Farmer.\n[first name illegible] A. Clark — age 19, female, occupation Assistant Housekeeper.\n[first name illegible] W. Clark — age 15, male, occupation Pupil.",
+   "new_md5": "c49128e9d00817e7804a49cbc12ca8eb"
+  },
+  {
+   "photo_id": 3579,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "028b342178aa7d099c856ac9ddc0c04c",
+   "new_text": "## 1850 United States Federal Census - Jeremiah Street Household\n**Jurisdiction**: Indian River Hundred, Sussex, Delaware, USA\n**Archival Citation**: The National Archives in Washington, DC; Record Group: Records of the Bureau of the Census; Record Group Number: 29; Series Number: M432; Residence Date: 1850; Home in 1850: Indian River Hundred, Sussex, Delaware; Roll: 55; Page: 177b\n\n### Individual Classification\n- **Primary Name**: Jeremiah Street\n- **Age in 1850**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Mulatto`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n- **Occupation**: None\n\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Age | Member |\n| Mancy Street | 50 | Member |\n| Jeremiah Street | 97 | Member |\n| John Thompson | 15 | Member |\n| Winget Street | 68 | Member |\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+   "new_md5": "028b342178aa7d099c856ac9ddc0c04c"
+  },
+  {
+   "photo_id": 3581,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bc140316023859c055d42dcc789853a8",
+   "new_text": "Line 8: Morris, T. Charles — Head; Black; male; born Oct. 1867; age 32; married 10 years; born Delaware; father born Delaware; mother born Delaware; occupation: Porter, Hotel; can read, write, and speak English; home rented, a house.\nLine 9: Isabella — Wife; Black; female; born May 1866; age 34; married 10 years; mother of 0 children, 0 living; born Delaware; father born Delaware; mother born Delaware; no occupation; can read, write, and speak English.\nLine 10: B. Noble — Brother; Black; male; born Oct. 1877; age 23; single; born Delaware; father born Delaware; mother born Delaware; occupation: Porter, Store; can read, write, and speak English.\nLine 11: Emma — Cousin; Black; female; born Feb. 1877; age 23; single; born Delaware; father born Delaware; mother born Delaware; occupation: Cigar Maker; can read, write, and speak English.\nLine 12: Street, T. Ollie — Sister-in-law; Black; female; born Apr. 1881; age 19; single; born Delaware; father born Delaware; mother born Delaware; occupation: Chamber Maid; can read, write, and speak English.\nLine 13: Street, Isabella — Niece; Black; female; born Apr. 1897; age 3; single; born Delaware; father born Delaware; mother born Delaware; education columns marked No/No/No.\nLine 14: Harmon, Wesley — Nephew; Black; male; born [illegible month] 1881; age 19; single; born Delaware; father born Delaware; mother born Delaware; occupation: At School (10 months attended); can read, write, and speak English.",
+   "new_md5": "86d2f9479d6ba78f6bea66a9e5e1fcf7"
+  },
+  {
+   "photo_id": 3582,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e4b9b377413b63ab060d0ca8d6472787",
+   "new_text": "Line 45: Morris, Charles T — Head; male; Mulatto; age 43; married (first marriage) 20 years; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: Farmer, general farm; can read and write; farm schedule 213.\nLine 46: Isabell — Wife; female; Mulatto; age 44; married (first marriage) 20 years; mother of 0 children, 0 living; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none; can read and write.\nLine 47: Street, Isabell — Adopted; female; Mulatto; age 13; single; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none; education columns faint, [illegible].\nLine 48: Hilda — Adopted; female; Mulatto; age 8; single; born Delaware; father born Delaware; mother born Delaware; occupation: none.",
+   "new_md5": "26a6eba53bfd76bd2edbda6727400abe"
+  },
+  {
+   "photo_id": 3583,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "42df591de3d1678fb3f0ac5943cfa4b7",
+   "new_text": "Line 29: Thompson, John W — Head; male; Mulatto; age 32; married (first marriage) 8 years; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: Farmer, general farm; can read and write; farm schedule 251.\nLine 30: Mary E — Wife; female; Mulatto; age 26; married (first marriage) 8 years; mother of 2 children, 2 living; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none; can read and write.\nLine 31: Charles L — Son; male; Mulatto; age 7; single; born Delaware; father born Delaware; mother born Delaware; occupation: none; attended school.\nLine 32: Sarah E — Daughter; female; Mulatto; age 1 7/12; single; born Delaware; father born Delaware; mother born Delaware; occupation: none.",
+   "new_md5": "8154584a64f0bba8fb309ffbfe4c5474"
+  },
+  {
+   "photo_id": 3584,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "6c91317c7b71adf15a2a43aab65a6a8a",
+   "new_text": "Line 56: Thompson, John — Head; home owned, a farm; male; Black; age 41; married; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: Farmer, general farm, working on own account; farm schedule 78.\nLine 57: Mary — Wife; female; Black; age 36; married; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none.\nLine 58: Sarah — Daughter; female; Black; age 11; single; attended school; can read and write; born Delaware; father born Delaware; mother born Delaware; occupation: none.\nLine 59: Dorothy — Daughter; female; Black; age 7; single; attended school; born Delaware; father born Delaware; mother born Delaware; occupation: none.\nLine 60: Jeremiah — Son; male; Black; age 5; single; born Delaware; father born Delaware; mother born Delaware; occupation: none.\nLine 61: Amanda — Daughter; female; Black; age 4/12; single; born Delaware; father born Delaware; mother born Delaware; occupation: none.",
+   "new_md5": "782ecc0934a02de9179d704e911e5434"
+  },
+  {
+   "photo_id": 3585,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "71e5530720c3e36cb6a3a15193ba9493",
+   "new_text": "Line 3: Thompson, John W. — Head; home owned; lives on a farm; male; Negro; age 52; married, age at first marriage 24; did not attend school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: Farmer (industry written \"Grainstown\" [as read]); farm schedule 66.\nLine 4: Mary E. — Wife-H; female; Negro; age 46; married, age at first marriage 18; did not attend school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none.\nLine 5: Dorothy M. — Daughter; female; Negro; age 17; single; did not attend school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none.\nLine 6: Jerry M. — Son; male; Negro; age 15; single; did not attend school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: Laborer, father's farm.\nLine 7: Amanda A. — Daughter; female; Negro; age 12; single; attended school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none.\nLine 8: Mary E. — Granddaughter; female; Negro; age 6; single; attended school; born Delaware; father born Delaware; mother born Delaware; occupation: none.\nLine 9: Stanley M. — Grandson; male; Negro; age 7/12; single; born Delaware; father born Delaware; mother born Delaware; occupation: none.",
+   "new_md5": "c465b24019d098b7f206020cf2968e8e"
+  },
+  {
+   "photo_id": 3586,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3c8c6ca650e76afe986eb35463bf686b",
+   "new_text": "Line 90: Morris, Charles T. — Head; home owned; lives on a farm; male; Negro; age 60; married, age at first marriage 23; did not attend school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: Farmer, grain farm; farm schedule 117.\nLine 91: Isabelle — Wife-H; female; Negro; age 61; married, age at first marriage 24; did not attend school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none.\nLine 92: Jackson, William M. — Nephew; male; Negro; age 13; single; attended school; can read and write; born Delaware; father born Delaware; mother born Delaware; speaks English; occupation: none.",
+   "new_md5": "9837fe75edd307701ad33cfe613cf1d6"
+  },
+  {
+   "photo_id": 3588,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "732a7b08b3854db9be1251255138004a",
+   "new_text": "Line 41: Thompson, Mary (informant) — Wife; female; Negro; age 60; married; did not attend school; highest grade completed 8 [as read]; born Virginia; residence on 1 April 1935: same house; not at work, not on emergency work, not seeking work; engaged in housework; no occupation; income from other sources over $50: yes.\nLine 42: R. Adele — Daughter; female; Negro; age 19; single; did not attend school; highest grade completed H-4 (four years of high school); born Pennsylvania; residence on 1 April 1935: same house; not at work; seeking work: yes; occupation: Office helper, industry: Recreation Center, private worker; weeks-worked and income entries partly overwritten, [illegible]; a figure \"72\" appears in the hours/unemployment columns.",
+   "new_md5": "07fb0ccd21a290d902ddc16e5dcc19d4"
+  },
+  {
+   "photo_id": 3590,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "68d021b706ca3712895a241a2499bd3c",
+   "new_text": "Line 13: Street, Richard — head; White; male; age 30; married; born Pennsylvania; working; 15 hours worked; occupation: driving school bus.\nLine 14: Delema — wife; White; female; age 24; married; born Delaware; keeping house; not employed, not seeking work, no unpaid family work.\nLine 15: Richard Jr — son; White; male; age 6; never married (the enumerator first wrote \"Mar,\" struck it through, and wrote \"Nev.\"); born Delaware.\nLine 16: Vondalyn — daughter; White; female; born Sept. (1949, under one year); never married; born Delaware.",
+   "new_md5": "8715cbd3a7192756c8965abcf8a92026"
+  },
+  {
+   "photo_id": 3591,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "85315163877da7b9d13ec3306dd66e21",
+   "new_text": "Line 25: Johnson, Sarah — Head; Negro; female; age 41; separated; born Delaware; working; occupation: Hair dressing, industry: Beauty Parlor, own business.\nLine 26: Thompson, Mary — mother; Negro; female; age 66; widowed; born Delaware; unable to work.\nLine 27: Dorman, Christine — lodger; Negro; female; age 50; widowed; born Maryland; working; occupation: Hair dressing, industry: Beauty Parlor, private worker.",
+   "new_md5": "254a9bd240deb7082da99185be588a4d"
+  },
+  {
+   "photo_id": 3598,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "538642616d3e275029959ddda2cad877",
+   "new_text": "Street, Jeremiah — head of family (name struck through on the sheet). The ten free-white age/sex tally columns carry ditto marks, as they do for every name on these pages; the \"all other free persons except Indians not taxed\" column reads 8; the slaves column is blank.",
+   "new_md5": "ec95bbec868f1001d8e36a23229f7ce5"
+  },
+  {
+   "photo_id": 3599,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "93338b4b97c5594af65a083488379807",
+   "new_text": "Street, Jeremiah — head of family (name struck through on the sheet). The free-white tally columns carry ditto marks. A figure \"2\" stands in the first column of the right-hand leaf (the column heading is lost in the gutter damage), and single tally marks stand in three of the free colored persons columns; the specific age/sex columns for those tallies are [illegible] because of the gutter damage and the sheet's worn state.",
+   "new_md5": "d96e39583a4acb436641bb3c9359b12c"
+  },
+  {
+   "photo_id": 3600,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3ab6df1a3e6e0212458d26a9260e08e2",
+   "new_text": "Street, Jerry — head of family. In the free white persons columns his row carries a single ditto mark in the first column (free white males under five years) and the remaining free white columns are blank, the same treatment the enumerator gave the other free Black heads on this page. His household's free colored persons tallies stand on the schedule's second page, which is not part of this image.",
+   "new_md5": "530e4544aeeaac64a3ff7a812c1a35d6"
+  },
+  {
+   "photo_id": 3608,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b3853ba660288832db0f2d8356d1c549",
+   "new_text": "Line 15: Moseley, Benjamin — age 28; male; Mulatto; occupation: Laborer; born Delaware; person over 20 who cannot read and write: marked (1).\nLine 16: Moseley, Eleanor — age 24; female; Mulatto; born Delaware; person over 20 who cannot read and write: marked (1).\nLine 17: Moseley, Purnel — age 2; male; Mulatto; born Delaware.\nLine 18: Moseley, Amanda — age 2/12; female; Mulatto; born Delaware.",
+   "new_md5": "fe8ce922cc0f76c2b8d74a255f2081e5"
+  },
+  {
+   "photo_id": 3609,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "02d8ce0c6d9410f483930be85a969245",
+   "new_text": "Dwelling 112, lines 1-9 (all born Delaware; all color Mulatto):\nLine 1: Ridway, Tilghman (name faint) — male; age [illegible, faint]; occupation: Farmer.\nLine 2: [illegible given name] — female; age [illegible]; occupation: Keeping House. (The index names this woman Sinai Ridway, age 44.)\nLine 3: [illegible] — male; age [illegible]; occupation: Farm laborer.\nLine 4: [illegible] — age 19; female; occupation: At Home.\nLine 5: [illegible] — age 15; male.\nLine 6: [illegible] — female; age [illegible]; occupation: At Home.\nLine 7: [illegible] — male; age [illegible]; occupation: At Home.\nLine 8: [illegible] — male; age [illegible].\nLine 9: [illegible] — male; age [illegible].\nThe index card names the remaining members, in order, as Francis (21), Latitia (19), Sylvester (15), Sinai (10), Jehew (7), Henry (5), and Greensbury (4); the sheet's legible ages (19 at line 4, 15 at line 5) agree with that sequence, but the names and remaining ages cannot be verified letter by letter from this scan.",
+   "new_md5": "1a7f86cd2ca445b6e8a74181a61dc7f0"
+  },
+  {
+   "photo_id": 3610,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0ba406dfa28a5a78fd1634a06751ed73",
+   "new_text": "Line 51: Mosley, Purnell P. — Head; male; born May 1844; age 56; married 29 years; occupation: Farmer; cannot read or write; speaks English; home rented, a farm (farm schedule 18).\nLine 52: Eliza — Wife; female; born Mch. 1848; age 52; married 29 years; mother of 11 children, 11 living; cannot read or write; speaks English.\nLine 53: Levi — Son; male; born Oct. 1879; age 20; single; occupation: Farm Laborer; can read and write.\nLine 54: Ellen — Daughter; female; born Aug. 1880; age 19; single; can read and write.\nLine 55: Rebecca — Daughter; female; born June 1883; age 16; single; can read and write.\nLine 56: Wingate — Son; male; born May 1886; age 14; single; cannot read or write.\nLine 57: Emma — Daughter; female; born June 1887; age entered as 12, corrected on the sheet to 13; single; cannot read or write.\nLine 58: Thomas — Son; male; born July 1890; age appears corrected on the sheet from 9 to 10; single; cannot read or write.\nLine 59: Alfred — Son; male; born Aug. 1891; age 8; single; cannot read or write.\nLine 60: Annie — Mother-in-law (surname dittoed \"Mosley\" on the sheet); female; born Dec. 1813; age 86; widowed; mother of 1 child, 1 living; born Pennsylvania; father born Delaware; mother born Maryland; cannot read or write.",
+   "new_md5": "c35305e8eb93ff9780c3489b6d3b040f"
+  },
+  {
+   "photo_id": 3618,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4b5f8af63d66b2af37b7085cc4c20ea3",
+   "new_text": "Line 41: Mosley, Harry C. — Head; owns home; lives on a farm; male; age 43; married, age at first marriage 22; can read and write; occupation: Farmer, industry: General farm, employer; at work; not a veteran (farm schedule 187).\nLine 42: Ella — Wife (homemaker); female; age 50; married, age at first marriage 29; cannot read or write; occupation: None.\nLine 43: Howard Ab [as written] — Son; male; age 17; single; can read and write; occupation: None.\nLine 44: Douglas — Son; male; age 10; single; attended school; can read and write; occupation: None.\nLine 45: Annie — Daughter; female; age 9; single; attended school; occupation: None.\nLine 46: Walter — Grandson; male; age 4; single; occupation: None.",
+   "new_md5": "a79c974ebb693b9a377e6bc82e98a19e"
+  },
+  {
+   "photo_id": 3622,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "016545bc38ab560fcce49be73d1845e1",
+   "new_text": "Line 65: Mosley, John H — Head; rents home, $12; not a farm; male; age 30; married, age at first marriage 21; can read and write; born Delaware; father born Delaware; mother born Delaware; occupation: Laborer, industry: Garden, wage worker; at work; not a veteran.\nLine 66: Anna — Wife (homemaker); female; age 29; married, age at first marriage 19; can read and write; born Delaware; father born Delaware; mother born Delaware; occupation: None.\nLine 67: William C — Son; male; age 7; single; attended school; born Delaware; father born Delaware; mother born Delaware; occupation: None.\nLine 68: Ida M — Daughter; female; age 2 9/12; single; born New Jersey; father born Delaware; mother born Delaware; occupation: None.",
+   "new_md5": "bbe71faa65e8940b3ab99d66d7bc01d0"
+  },
+  {
+   "photo_id": 3623,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "25a0ea2a731190b67d03fa5121685f4a",
+   "new_text": "Line 65: Mosley, Harry — Head; owns home; lives on a farm; male; age 58; married, age at first marriage 27; can read and write; occupation: Farmer, industry: General Farm, own account; at work; not a veteran (farm schedule 188).\nLine 66: Margaret M. — Wife (homemaker); female; age 47; married, age at first marriage 16; can read and write; occupation: None.\nLine 67: J. Carlton — Son; male; age 20; single; can read and write; occupation: Laborer, industry: Farm odd jobs, wage worker; at work.\nLine 68: William D. — Son; male; age 18; single; can read and write; occupation: Laborer, industry: Father's Farm, unpaid family worker; at work.\nLine 69: Myrtle P. — Daughter; female; age 16; single; can read and write; occupation: None.",
+   "new_md5": "435a81e1f1a89ad2ef07edc40996364a"
+  },
+  {
+   "photo_id": 3624,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "fff70a98d30dcfac7ec4bdd072b30abd",
+   "new_text": "Line 6: Mosley, Harry — Head; owns home, value $300; lives on a farm; male; age 66; married; highest grade completed 6; at work, 40 hours; occupation: Farmer, industry: Farm, own account; 52 weeks worked in 1939; wage income $0; received income from other sources (farm schedule 233).\nLine 7: Maggie — Wife (the household informant); female; age 56; married; highest grade completed 6; engaged in home housework.\nLine 8: Dupont W. — Son; male; age 27; single; highest grade completed 5; at work, 40 hours; occupation: Farmer, industry: Farm, unpaid family worker; 52 weeks worked in 1939; wage income $0; received income from other sources.\nLine 9: Myrtle — Daughter; female; age 26; single; highest grade completed 7; engaged in home housework.\nLine 10: Hanzor, Elick — Uncle; male; age 65; single; highest grade completed 3; unable to work.\nLine 11: Hooper, Dolores — Granddaughter; female; age 12; single; attended school; highest grade completed 7.\nLine 12: Maurice — Grandson; male; age 5; single.",
+   "new_md5": "1234d22190a1a1fd0e664f3274d8aa32"
+  },
+  {
+   "photo_id": 3626,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e36db63bfffd018a02f32c6ee5628d2e",
+   "new_text": "Line 2: Mosley, John — Head; male; age 50; married; working, 50 hours; occupation: Farm hand, industry: Farm, private worker.\nLine 3: Anne — Wife; female; age 45; married; working, 45 hours; occupation: Housework, industry: Private Home, private worker.\nLine 4: Ida — Daughter; female; age 25; never married; not at work and not seeking work.\nLine 5: Horace — Son; male; age 19; never married; working, 45 hours; occupation: Farmhand, industry: Farm, private worker.\nLine 6: Betty — Daughter; female; age 16; never married.\nLine 7: Dorothy — Daughter; female; age 11; never married.\nLine 8: Doris Ann — Daughter; female; age 5; never married.\nLine 9: Carleton — Son; male; age 25; married; working, 44 hours; occupation: Street work [as written], industry: Contractor, private worker.\nLine 10: Bertha — Daughter-in-law; female; age 23; married; keeping house.\nLine 11: Evelyn — Daughter; female; born Nov. (1949, under one year); never married.\nLine 12: Perry — Son; male; age 2; never married.",
+   "new_md5": "a16f22e0a3fbd761bfa7079ace7f918c"
+  },
+  {
+   "photo_id": 3638,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1b56fe5b0c5ff96291685bc51bb826ab",
+   "new_text": "Line 86: Coersey, Charles — Head; owns home, value $3,000; not a farm; male; age 27; married, age at first marriage 21; can read and write; born Delaware; father born Delaware; mother born Delaware; occupation: Laborer, industry: Oil Works, wage worker; at work; not a veteran.\nLine 87: Ceillie — Wife (homemaker); female; age 25; married, age at first marriage 19; can read and write; born Delaware; father born Massachusetts; mother born Delaware; occupation: None.\nLine 88: Helen — Daughter; female; age 2 11/12; single; born Pennsylvania; father born Delaware; mother born Delaware; occupation: None.",
+   "new_md5": "47b9e4f64ecf506cfb15a4e487b4e5fe"
+  },
+  {
+   "photo_id": 3667,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f56329963f67bfb6022c0e16d1348c46",
+   "new_text": "Dwelling 259, family 245 (household continued from the preceding page; head not on this sheet): John Thomas, 17, M; Robert, 15, M; Clara, 7, F; Henry Willis, 4, M; Joshua E., 1, M.\nDwelling 260, family 246: Daniel Timmons, 59, M, Farmer, personal estate $200; Sarah, 34, F; William, 22, M; Henry S., 17, M; George L., 14, M; Hannah W., 12, F; Beshaba W., 20, F; Leizza C., 1, F; Gardner H. S., 7, M.\nDwelling 261, family 247: James Baker, 59, M, Coach Maker, personal estate $10; Nancy, 48, F; Eliza M., 25, F; John H., 4, M; James R., 1, M, and Sarah E. H. E., 1, F (the two infants are bracketed together and marked \"Twins\").\nDwelling 262, family 248 (all Mulatto): W. H. Divin, 30, M, Labourer; Nancy, 22, F; James H., 5, M; Morris, 2, M; George F., 1, M; Rachel, 65, F.\nDwelling 263, family 249 (all Black): Peter Meeray, 55, M, Labourer, personal estate $20; Harriott, 54, F; William H., 25, M; Caroline, 21, F; Louisa, 18, F; Mary, 16, F; John, 14, M; Matilda, 12, F; James, 10, M; Caroline, 3, F.\nDwelling 264, family 250 (all Black): James Hopkins, 38, M, personal estate $10; Eliza, 29, F; George, 14, M; Edward, 8, M (marked \"twin\").",
+   "new_md5": "bc0dd40bec34f3f808aa58e9b66c9286"
+  },
+  {
+   "photo_id": 3668,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f701101d1892d4f4071707649d8e93e9",
+   "new_text": "Lines 1-2 (household continued from the preceding sheet): Waples, W. Hurley — grandson, 1, M, Neg; Short, Robt — father-in-law, 70, M, Neg, widowed.\nLines 3-4, household 171: Marsh, Lillian — head (informant), 75, F, W, widowed; Lyndall, Kathryn — niece, 61, F, W, widowed.\nLine 5, household 172: Lynch, Marlous [as written] — head, 35, M, W, married; occupation: laborer, WPA.\nLines 6-11, household 173: Dodd, Wm. A. B. — head, 55, M, W, single, farmer; Eleanor C. — sister, 48, F, W, single; Davis, James — hired hand, 45, M, Neg, single; Chase, Chas — hired hand, 38, M, Neg, single; Chase, Wm — hired hand, 34, M, Neg, single; Cannon, Celie — hired hand, 68, F, Neg, single.\nLines 12-20, household 174: Waples, Augustus — head, 38, M, Neg, married, farmer; Alverta [as written] — wife, 36, F, Neg, married; Gertrude — daughter, 18, F, Neg, single; Clifford — son, 16, M, Neg, single; Elizabeth — daughter, 13, F, Neg, single; George — son, 10, M, Neg, single; Lillie Mae — daughter, 9, F, Neg, single; Edward — son-in-law [as written], 7, M, Neg, single; Jackson, Harry — father, 57, M, Neg, widowed.\nLines 21-32, household 175: Miller, Wm A. — head, 61, M, Neg, married, farmer; Helen V. — wife, 58, F, Neg, married; David — son, 35, M, Neg, single, laborer (du Pont); Edith Mae — daughter, 39, F, Neg, single; Harry W. — son, 33, M, Neg, single, laborer (du Pont); Theodore — son, 29, M, Neg, single, laborer (du Pont); Henry R. — son, 27, M, Neg, single, laborer (du Pont); Fred — son, 23, M, Neg, single, farmer; Edna — daughter, 21, F, Neg, single; Blanche — daughter, 16, F, Neg, single; Beatrice — daughter, 14, F, Neg, single; Herman — son, 18, M, Neg, single.\nLines 33-35, household 176: Harmon, Herman B. J. — head, 45, M, Neg, married, farmer; Edna — wife (informant), 44, F, Neg, married; Thos. J. — father, 78, M, Neg, widowed.\nLines 36-39, household 177: Johnson, John B. — head, 69, M, W, married, farmer; Lucy W. — wife (informant), 66, F, W, married; Mitchell, Walter — hired hand, 21, M, W, single; Burch, John — lodger, 69, M, W, widowed, born Virginia.\nLine 40, household 178 (begins here, continues on the next sheet): Ayers, Emory L. — head, 66, M, W, married, born New Jersey, farmer.",
+   "new_md5": "0fc652b54299cfb3a984971b9f0a739d"
+  },
+  {
+   "photo_id": 3669,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "aa076fd78784e69915a253aa8e4a55bd",
+   "new_text": "Lines 1-6 (household continued from the preceding page; head not on this sheet): Joseph, Lillie — 29, F, W, Keeping House; Lillie, 7, F, W, At School; Annie, 4, F, W, At Home; Frank W., 2, M, W, At Home; Ida H., 1/12, F, W, At Home; Ellie C., 13, F, W, At Home.\nDwelling 130, family 127 (all W): Collins, Stephen S. — 42, M, Farmer, real estate $1,900, personal estate $200; Lidia, 46, F, Keeping House; Horatio, 11, M, At School.\nDwelling 131, family 128 (all W): Coffin, Samuel S. — 30, M, Farmer, real estate $350, personal estate $600; Arcadia, 38, F, At Home; Mary E., 16, F, At Home; William S., 14, M, At School; George E., 8, M, At School; James H., 6, M, At School; Annie T., 3, F, At Home; Emma S., 1, F, At Home.\nDwelling 132, family 129 (all W): Thoroughgood, William — 55, M, Farmer, real estate $2,610, personal estate $600; Sarah, 30, F, Keeping House; Burton W., 19, M, Farm Laborer; Charles H., 19, M, Farm Laborer; Lemuel O., 16, M, Farm Laborer; Ellie C., 10, F, Attending School.\nDwelling 133, family 130 (all W): Thoroughgood, John E. — 29, M, Farmer, personal estate $400; Margaret E., 22, F, Keeping House; Frank, 1, M, At Home.\nDwelling 134, family 131 (all Mulatto): Davis, Henry — 41, M, Farmer, personal estate $200; Nancy, 33, F, Keeping House; James A., 14, M, Farm Laborer; Morris, 12, M, Farm Laborer; George T., 10, M, Farm Laborer; Sarah S., 8, F, At Home; John M., 7, M, At Home; Mary C., 5, F, At Home; Mitchell, 3, M, At Home; Annie C., 8/12, F, At Home; Rachel, 25, F, Without Occupation.\nDwelling 135, family 132 (all Black): Pettitine [as read], Elis — 30, M, Seaman; Mary, 37, F, Keeping House; Eliza A., 20, F, Domestic.",
+   "new_md5": "c9e81ca9cec5b0113dc3931ba7b5d800"
+  },
+  {
+   "photo_id": 3670,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "04348d122260a58e9b85c453aa28c4af",
+   "new_text": "Line 51 (household continued from Sheet 5A): Bertha L. — daughter, 20, F, Mu, single.\nJackson, Solum E. [as written] — head, 43, M, B, married, laborer (farm); Josephine — wife, 36, F, B, married; Robert L. — son, 19, M, B, single; Marie — daughter, 14, F, B, single.\nJackson, Charles S. — head, 32, M, B, married, laborer (farm); Sarah F. — wife, 35, F, B, married.\nJackson, Mary A. — head, 65, F, Mu, widowed; William J. — son, 30, M, Mu, single; Edward M. — grandson, 5, M, Mu, single.\nWhite, George E. — head, 52, M, B, married, laborer (farm); Martha M. — wife, 52, F, B, married, born Virginia (parents born Virginia); Alice M. — stepdaughter, 34, F, B, widowed, born Virginia; Maud E. — granddaughter, 14, F, B, single.\nBurton, Lizzie J. — head, 57, F, B, widowed; Mable A. — daughter, 24, F, B, single; Lahah G. [as read] — daughter, 20, F, B, single; Roger A. — son, 39, M, B, single.\nMarvel, [given name overwritten, illegible] — head, 63, M, W, married, farmer; Minnie — wife, 52, F, W, married, born Maryland (parents born Maryland).\nMarsh, Charles E. — head, 57, M, W, married, farmer; Lillian F. — wife, 55, F, W, married; Charles F. — son, 21, M, W, single; Peter R. — son, 17, M, W, single; Ruhland, Charles F. — boarder, 60, M, W, widowed.\nJackson, Harry — head, 40, M, Mu, married, laborer (farm); Manda [as read] — daughter, 14, F, Mu, single; Margaret — daughter, 12, F, Mu, single; Rachel — daughter, 7, F, Mu, single; May — daughter, 5, F, Mu, single.\nSalmon, Willard F. — head, 44, M, W, married, laborer (factory); Callie S. — wife, 36, F, W, married, born Virginia (parents born Virginia); Helen A. — daughter, 15, F, W, single; Margaret N. — daughter, 13, F, W, single; Wesley T. — son, 10, M, W, single.\nClark, Charles H. — head, 40, M, Mu, married, laborer (farm); Eliza — wife, 36, F, Mu, married; Laddie M. — daughter, 17, F, Mu, single; Fred W. — son, 11, M, Mu, single; Mary E. — daughter, 9, F, Mu, single; Nettie F. — daughter, 2, F, Mu, single.\nAllen, John T. — head, 27, M, B, married, laborer (farm); Bessie — wife, 28, F, B, married; Pauline — daughter, 1 1/12, F, B, single; William H. — stepson, 8, M, B, single.\nMeforman [as read], Fred — head, 40, M, Mu, married, laborer (factory); Eliza — wife, 40, F, Mu, married; Spelcey F. [as read] — son, 6, M, Mu, single; Beather P. — daughter, 15, F, Mu, single.\nWaples, Casher — head, 52, M, B, married, laborer (farm) (household continues on the next sheet).",
+   "new_md5": "32ae2d2b2e40098a4d9454c6f52b2ddc"
+  },
+  {
+   "photo_id": 3671,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5b499329187d936b90fd90f133267251",
+   "new_text": "Lines 51-52 (household continued from Sheet 20A): Burton, Joseph — son, B, M, b. Sept. 1882, 17, single, day laborer; Lizzie B. — niece, B, F, b. Sept. 1886, 13, single, at school.\nTingle, William — head, B, M, b. Sept. 1872, 27, married 5 years, day laborer; Mary A. — wife, B, F, b. May 1870, 30, married 5 years, 2 children born, 2 living; Addaline — daughter, B, F, b. Mar. 1893, 7, single; Agnes — daughter, B, F, b. Feb. 1894, 6, single.\nBurton, Wilbert — nephew, B, M, b. Mar. 1897, 3, single (single-person entry).\nJoseph, Cornelius F. — head, W, M, b. Feb. 1859, 41, married 15 years, farmer; Amanda P. — wife, W, F, b. July 1867, 32, married 15 years, 8 children born; Rachel A. — daughter, W, F, b. Dec. 1885, 14, single; Arthur F. — son, W, M, b. Mar. 1888, 12, single; Albert H. — son, W, M, b. Nov. 1890, 9, single; Amanda P. — daughter, W, F, b. Jan. 1893, 7, single; Sarah B. — daughter, W, F, b. Sept. 1894, 6, single; Naomi E. — daughter, W, F, b. Oct. 1896, 3, single; Sarah B. — mother, W, F, b. Jan. 1824, 76, widowed; George E. — brother, W, M, b. Dec. 1856, 43, single, farm laborer.\nMarvel, William L. — head, W, M, b. June 1826, 73, married 46 years, farmer; Louisa — wife, W, F, b. Oct. 1833, 66, married 46 years.\nJones, Charley B. — head, W, M, b. Jan. 1870, 30, married 5 years, first mate on a boat; Elnora E. — wife, W, F, b. May 1873, 25, married 5 years, 2 children born, 1 living, born New York (parents born New York); Mildred E. — daughter, W, F, b. Dec. 1898, 1, single, born New Jersey.\nCollins, Charles E. — head, W, M, b. June 1851, 48, married 16 years, farmer; Lavinia E. — wife, W, F, b. Nov. 1864, 35, married 16 years, 8 children born, 3 living; Egerton D. — son, W, M, b. Dec. 1886, 13, single; Emma L. — daughter, W, F, b. Aug. 1895, 4, single; Alvin L. — son, W, M, b. Aug. 1898, 1, single.\nDavis, Maurice — head, B, M, b. Mar. 1857, 43, married 8 years, day laborer; Hester A. — wife, B, F, b. Sept. 1877, 22, married 8 years, 4 children born, 3 living; Bertha M. — daughter, B, F, b. Jan. 1893, 7, single; Stephen L. — son, B, M, b. Aug. 1894, 5, single; Charley M. — son, B, M, b. Oct. 1897, 2, single; John H. — son, B, M, b. June 1888, 11, single, farm laborer; George — nephew, B, M, b. Apr. 1896, 4, single.\nPhillips, John B. — head, W, M, b. Nov. 1842, 57, married 28 years, farmer; Charlotte — wife, W, F, b. June 1845, 59, married 28 years, 6 children born, 5 living; James H. — son, W, M, b. Nov. 1876, 23, single, farm laborer; Isa B. — son, W, M, b. Jan. 1881, 19, single, farm laborer; Emory — son, W, M, b. May 1883, 17, single, farm laborer.\nPhillips, George — head, W, M, b. May 1874, 26, married 1 year, farmer; Margaret H. — wife, W, F, b. Sept. 1878, 21, married 1 year, 0 children.\nMoore, John H. — head, W, M, b. Mar. 1857, 43, married 4 years, day laborer; Virginia — wife, W, F, b. Aug. 1879, 20, married 4 years, 2 children born, 1 living; Roy S. — son, W, M, b. Sept. 1897, 2, single.\nWells, John W. — head, W, M, b. Aug. 1854, 45, married 17 years, farmer; Sarah J. — wife, W, F, b. Feb. 1867, 33, married 17 years, 6 children born, 6 living; Hannah P. — daughter, W, F, b. Oct. 1884, 15, single; Mary A. — daughter, W, F, b. Feb. 1887, 13, single; Katharine — daughter, W, F, b. Aug. 1888, 11, single, at school; Maggie E. — daughter, W, F, b. June 1891, 9, single, at school.",
+   "new_md5": "80de05c07ef23d4c6de354bafe08f11f"
+  },
+  {
+   "photo_id": 3672,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "aae42c78e4a4642d8701dc8c35ceeda7",
+   "new_text": "Lines 1-2 (household continued from the preceding sheet): Warrington, Dennis A. — son, W, M, 7, never married; Arthur D. — son, W, M, 4, never married.\nHousehold 302: Burton, Thomas C. — head, Neg, M, 35, married, working 25 hours, farming (farm); Bertie D. — wife, Neg, F, 35, married, keeping house.\nHousehold 303: Burton, Harry C. Jr. — head, Neg, M, 40, married, working 21 hours, caretaker (broilers); Donalde [as read] — wife, Neg, F, 29, married, keeping house; Harry C. — son, Neg, M, 17, never married, working 35 hours, truck driver (chicken factory); Kenneth N. — son, Neg, M, 14, never married.\nHousehold 304: Davis, Harry E. — head, Neg, M, 33, married, working 65 hours, manager (store); Ethel G. — wife, Neg, F, 30, married, keeping house; Sheila N. — daughter, Neg, F, 11, never married.\nHousehold 305: Stevenson, Robert O. — head, W, M, 29, married, working 40 hours, helper (garage); Agnes M. — wife, W, F, 22, married, keeping house; Susan L. [as read] — daughter, W, F, 3, never married.\nHousehold 306: no one home (see lines 28-29, Sheet 24). Household 307: vacant.\nHousehold 308: Norwood, Emory — head, Ind, M, 50, married, working 45 hours, carpentering (carpenter); Sarah — wife, Ind, F, 51, married, keeping house; Earl — son, Ind, M, 20, never married, working 40 hours, helper (poultry plant).\nHousehold 309 (continues on the next sheet): Norwood, Samuel — head, Ind, M, 42, married, working 50 hours, helper (poultry plant); Thelma — wife, Ind, F, 39, married, keeping house; Alice F. — daughter, Ind, F, 16, never married; Mary E. — daughter, Ind, F, 14, never married; Robert S. — son, Ind, M, 14, never married; Grace C. — daughter, Ind, F, 13, never married; Thelma E. — daughter, Ind, F, 9, never married; Charles F. — son, Ind, M, 8, never married; Daniel W. — son, Ind, M, 6, never married; Christina M. — daughter, Ind, F, 5, never married; Lydia A. — daughter, Ind, F, 3, never married.",
+   "new_md5": "d18c468ab0165685d273dec71787008f"
+  },
+  {
+   "photo_id": 3673,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7a91d0bbb5705707f8c416975f962c32",
+   "new_text": "Dwelling 275, family 285 (household continued from Page 29; head not on this sheet): Lawson, Selby S. — son, W, M, 1, single; Davidson, Curtis L. — son-in-law, W, M, 17, single, farm laborer; Annie E. — daughter-in-law, W, F, 12, single, at home; Ida S. — daughter-in-law, W, F, 10, single, at home.\nDwelling 276, family 286: Hammond, John — head, W, M, 28, married, laborer; Mary — wife, W, F, 30, married, keeping house; William H. — son, W, M, 12, single.\nDwelling 277, family 287: Hanzor, Sophia — head, Mu, F, 40, keeping house.\nDwelling 278, family 288: Wilson, Charles W. — head, W, M, 41, married, farmer; Eliza J. — wife, W, F, 26, married, keeping house; Caroline — daughter, W, F, 10, single, at home; Annie M. — daughter, W, F, 3, single; Harry — son, W, M, 3/12, single.\nDwelling 279, family 289: Thoroughgood, Lemuel W. [as read] — head, W, M, 25, single, farmer; Charles H. — brother, W, M, 28, single, seaman; Burton W. — brother, W, M, 28, single, seaman; Ellie E. — sister, W, F, 20, single, at home; Sarah T. — mother, W, F, 60, keeping house.\nDwelling 280, family 290 (all Mulatto): Davis, Henry — head, M, 52, married, farmer; Nancy — wife, F, 43, married, keeping house; George E. — son, M, 20, single, laborer; Sarah — daughter, F, 18, single, at home; John M. — son, M, 16, single, farm laborer; Catharine — daughter, F, 15, single, at home; Nathaniel M. — son, M, 12, single, farm laborer.\nDwelling 281, family 291: Rust, William T. — head, W, M, 30, married, farmer; Letty L. — wife, W, F, 24, married, keeping house; Katie H. — daughter, W, F, 3, single; Annie V. — daughter, W, F, 1, single.\nDwelling 282, family 292: Marvel, Andrew J. — head, W, M, 51, married, farmer; Sarah E. — wife, W, F, 27, married, keeping house; William J. — son, W, M, 4, single; Mary A. — daughter, W, F, 2, single; Annie — granddaughter, W, F, 5/12, single; Holt [as read], John P. — boarder, W, M, 12, single, farm laborer; Gordy, Elisha B. — boarder, W, M, 7, single.\nDwelling 283, family 293 (all Black): Burton, Moses — head, M, 65, married, farm laborer; Mary — wife, F, 55, married, keeping house; Hopkins, Josephine — sister-in-law, F, 22, single, at home; Cornelius C. — nephew, M, 5, single; John R. — nephew, M, 2, single.\nDwelling 284, family 294: Thoroughgood, James F. — head, W, M, 37, married, farmer; Mary A. — wife, W, F, 27, married, keeping house; George A. — son, W, M, 7, single; Clara M. — daughter, W, F, 4, single; Laura C. — daughter, W, F, 1, single.\nDwelling 285, family 295: Waples, Cornelius — head, W, M, 48, married, farmer.\nDwelling 286, family 296: Shockley, Peter S. — head, W, M, 28, married, farmer; George A. — brother, W, M, 22, single, farm laborer; Mary E. — mother, W, F, 46, keeping house.",
+   "new_md5": "9b513618b5d3ff26683b07b7dd125d8f"
+  },
+  {
+   "photo_id": 3674,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4459628377977d192a84d51ae3903ecb",
+   "new_text": "Dwelling 214: Dodd, Hopie [as written] — head, W, M, 35, widowed, farmer (general farm); Annie — daughter, W, F, 24, married, 1 child born, 0 living; Jim — son, W, M, 17, single, laborer (home farm); Norman — son, W, M, 15, single, laborer (home farm); Frank — son, W, M, 9, single.\nDwelling 215: Robins, Mary — head, B, F, 64, widowed, 7 children born, 3 living; Benjamin — son, B, M, 20, single.\nDwelling 216: Cannon, William J. — head, B, M, 59, widowed, farmer (general farm); John R. — son, B, M, 27, single, laborer (farm); Edward J. — son, B, M, 24, single, laborer (farm); William A. — son, B, M, 33, single; Lizzy M. — granddaughter, B, F, 17, single.\nDwelling 217: Duffey, John — head, B, M, 24, married 3 years, farmer, born Maryland (parents born Maryland); Rebecca L. — wife, B, F, 21, married 3 years, 2 children born, 2 living (father born Maryland, mother born Delaware); William O. — son, B, M, 4, single; Annie M. — daughter, B, F, 2, single.\nDwelling 218: Jackson, Harry — head, Mu, M, 26, married 10 years, farmer (general farm); Lizzie — wife, Mu, F, 38, married (second marriage) 10 years, 8 children born, 8 living; Biria [as read] — daughter, Mu, F, 9, single; Sallie — daughter, Mu, F, 8, single; Manda — daughter, Mu, F, 7, single; Margret — daughter, Mu, F, 4, single; Rachel — daughter, Mu, F, 9, single; Clark, Rayman — son-in-law, Mu, M, 17, single.\nDwelling 219: Dutton, Jonathan L. — head, W, M, 58, married 30 years, farmer (general farm); Sarah E. — wife, W, F, 50, married 30 years, 8 children born, 8 living; Virginia — daughter, W, F, 26, widowed; Cora — daughter, W, F, 13, single; Joseph — son, W, M, 10, single.\nDwelling 220: Dutton, William E. — head, W, M, 33, married 4 years, farmer (general farm); Annie B. — wife, W, F, 27, married 4 years, 1 child born, 1 living; Lila V. — daughter, W, F, 1, single.\nDwelling 221 (all Mulatto): Laman [as written], Daniel W. — head, M, 40, married 20 years, farmer (general farm); Ella F. — wife, F, 36, married 20 years, 12 children born, 10 living; Maggie — daughter, F, 18, single; Clara — daughter, F, 16, single; Harvey — son, M, 14, single, laborer (home farm); Elmer — son, M, 12, single; David — son, M, 10, single; Lelaud [as read] — daughter, F, 8, single; Thomas — son, M, 8, single; Alberta — daughter, F, 4, single; Fannie — daughter, F, 2, single; John — son, M, 3/12, single.\nDwelling 222: Marsh, Nathaniel — head, W, M, 48, widowed, farmer (general farm); Mary — daughter, W, F, 24, married 4 years, 2 children born, 1 living; Chelia [as read] — son-in-law, W, M, 32, married 4 years; Walter — grandson, W, M, 2/12, single; Celia — daughter, W, F, 17, single.\nDwelling 223: Truitt, James H. — head, W, M, 38, married 11 years, farmer (general farm) (household continues on the next sheet).",
+   "new_md5": "3ba24a00fb16f26588c688512ed019b2"
+  },
+  {
+   "photo_id": 3675,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e46dae53d01adcfef185595aab9379c8",
+   "new_text": "Lines 41-47 (household continued from Sheet 21A; all recorded \"Ind\"): Clarice — daughter, F, 16, single; Winfield — son, M, 14, single; Minerva — daughter, F, 12, single; Carl — son, M, 10, single; Vera — daughter, F, 7, single; Kathleen — daughter, F, 5, single; Emory — son, M, 2, single.\nHarmon, Jane — head (informant), Neg, F, 38, married, laborer (chicken factory); Wright, Richard — nephew, Neg, M, 30, single; Wright, Le Roy — lodger, Neg, M, 41, single.\nPhillips, George D. — head, W, M, 66, married, laborer (farm); Margaret H. — wife, W, F, 62, married.\nMoore, Charles W. — head, W, M, 54, married, laborer (farm); Mary — wife, W, F, 44, married; Charles H. — son, W, M, 21, single, laborer (farm); Norman — son, W, M, 17, single; Joseph — son, W, M, 15, single; Raymond — son, W, M, 13, single; Robert L. — son, W, M, 9, single; Gerald J. — son, W, M, 7, single; Shirley P. — daughter, W, F, 5, single; Irvin W. — son, W, M, 3, single.\nPhillips, Charles C. — head, W, M, 61, married, laborer (farm); [surname cut off at the sheet edge, ending \"mber\"], Brady — lodger, W, M, 50, single.\nDavis, Hester D. — head, Neg, F, 63, widowed; Hershel — son, Neg, M, 24, single, laborer (farm); Clark, Bertha — granddaughter, Neg, F, 10, single.\n[surname cut off at the sheet edge, ending \"raine\"], Robert — head, Neg, M, 25, married, laborer (sawmill); Eunice D. — wife, Neg, F, 21, married; Chauncey — son, Neg, M, 1, single; Glenta [as read] — daughter, Neg, F, 10/12, single; Margaret — grandmother, Neg, F, 57, widowed.\nJackson, Samuel — head, Neg, M, 50, married, laborer (farm); Mary — wife, Neg, F, 47, married; Herman — son, Neg, M, 19, single; Arie [as read] — daughter, Neg, F, 18, single; Preston — son, Neg, M, 16, single; Kermit — son, Neg, M, 13, single.\n[surname cut off at the sheet edge, visible portion \"sley\"], Carlton — head, Neg, M, 30, married, laborer (farm) (household continues on the next sheet).",
+   "new_md5": "036fcbcdab4b0209cbb85d910e2e21f9"
+  },
+  {
+   "photo_id": 3676,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "573c62ff2de27e88876f83fc7a827788",
+   "new_text": "Lines 51-52 (household continued from Sheet 20A): Hilda E. — granddaughter, W, F, 18, single; Eva A. — granddaughter, W, F, 14, single.\nDwelling 507: Burton, James — head, Neg, M, 50, married (at 20), farmer (truck farm); Alice — wife, Neg, F, 58, married (at 18).\nDwelling 508: Miller, James L. — head, Neg, M, 57, married (at 20), laborer (truck farm); Annie L. — wife, Neg, F, 54, married (at 17).\nDwelling 509: Cannon, William J. — head, Neg, M, 79, married (at 20), farmer (truck farm), born Virginia (parents born Virginia); Rosa — wife, Neg, F, 58, married (at 42), born Virginia; John — son, Neg, M, 48, married (at 32), laborer (truck farm); Addie — daughter-in-law, Neg, F, 50, married (at 32), born Virginia.\nDwelling 510: Lynch, William F. — head, W, M, 74, married (at 35), farmer (truck farm); Mary L. — wife, W, F, 63, married (at 24); Hindus C. [as read] — son, W, M, 32, single.\nDwelling 511: Walls, Alfred B. — head, W, M, 59, married (at 24), farmer (truck farm); Sallie — wife, W, F, 42, married (at 22); Justice P. [faint] — son, W, M, 18, single; Garland [faint] — son, W, M, 16, single; Winnie M. [faint] — daughter, W, F, 14, single; Harry B. — son, W, M, 11, single; Alfred B. Jr. — son, W, M, 5, single; Laura M. — daughter, W, F, 2, single.\nDwelling 512: Lynch, Thomas L. — head, W, M, 55, married (at 30), farmer (truck farm); Alice M. — wife, W, F, 23, married (at 18).\nDwelling 513: Dodd, William A. B. — head, W, M, 44, single, farmer (truck farm); Eleanor C. — sister, W, F, 38, single; Davis, James — boarder, Neg, M, 38, single, laborer (truck farm); Chase, Charles — boarder, Neg, M, 28, single, laborer (truck farm); Chase, William — boarder, Neg, M, 24, single, laborer (truck farm).\nDwelling 514: Lynch, Marcus — head, W, M, 36, married (at 23), mechanic (garage), born Florida (father born Delaware, mother born Florida); Della M. — wife, W, F, 30, married (at 17); Edward — son, W, M, 10, single; Bessie — daughter, W, F, 5, single.\nDwelling 515: Jackson, Harry — head, Neg, M, 50, widowed, farmer (truck farm); Waples, Augustus — son-in-law, Neg, M, 26, married (at 21), laborer (sawmill); Amanda — daughter, Neg, F, 26, married (at 21); Gertrude — granddaughter, Neg, F, 7, single; Linford [as read] — grandson, Neg, M, 6, single; Elizabeth — granddaughter, Neg, F, 2 1/12, single.\nDwelling 516: Palmer, Ralph — head, W, M, 31, married (at 24), farmer (truck farm); Cara M. — wife, W, F, 35, married (at 28), born Maryland (parents born Maryland); Ralph B. — son, W, M, 2 6/12, single, born Maryland.\nDwelling 517: Miller, William A. — head, Neg, M, 49, married (at 21), farmer (truck farm); Helen V. — wife, Neg, F, 47, married (at 19); Harry W. — son, Neg, M, 22, single, laborer (truck farm); Theodore — son, Neg, M, 20, single; Henry R. — son, Neg, M, 16, single; Fredrick — son, Neg, M, 14, single; Edna — daughter, Neg, F, 10, single; Blanche — daughter, Neg, F, 6, single; Herman — son, Neg, M, 8, single.",
+   "new_md5": "0215813ebea8310e28f67e36437decaa"
+  }
+ ],
+ "untouched": [
+  {
+   "photo_id": 3381,
+   "pre_state": "PRESENT",
+   "pre_md5": "7f3d10401fd3d31831e32cd6c7686c62",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3384,
+   "pre_state": "PRESENT",
+   "pre_md5": "4bbf1ce6ab6a1a186f2214ec9eb439cd",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3389,
+   "pre_state": "PRESENT",
+   "pre_md5": "f4761df50649e33ef0a93b373483121c",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3390,
+   "pre_state": "PRESENT",
+   "pre_md5": "804aad114d7c642af7610eebfad2a937",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3391,
+   "pre_state": "PRESENT",
+   "pre_md5": "6bfbbdb6cc16e0b8078cd8ca5d534c59",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3395,
+   "pre_state": "PRESENT",
+   "pre_md5": "093450df7e3669d64c91bdebbf469a11",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3398,
+   "pre_state": "PRESENT",
+   "pre_md5": "ac236e7da5f2570bb1937a0150a3062b",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3399,
+   "pre_state": "PRESENT",
+   "pre_md5": "1068b6c86def04ac5aebf104deef4523",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3400,
+   "pre_state": "PRESENT",
+   "pre_md5": "6d02032d3b50cc77938477178e1db187",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3402,
+   "pre_state": "PRESENT",
+   "pre_md5": "edd90704dcc446b22a8b9644ca820089",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3403,
+   "pre_state": "PRESENT",
+   "pre_md5": "89237b2111ba4b28c497562509535e4a",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3404,
+   "pre_state": "PRESENT",
+   "pre_md5": "59a5f13ce56d743812d5b99ecb3ce43d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3405,
+   "pre_state": "PRESENT",
+   "pre_md5": "0491f8cff0d31b5d2e5f56bba72997c0",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3406,
+   "pre_state": "PRESENT",
+   "pre_md5": "db4bd492e90cf8c3b886a9b3ad06a392",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3407,
+   "pre_state": "PRESENT",
+   "pre_md5": "5173da947618b302a5c52c7c8662790d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3408,
+   "pre_state": "PRESENT",
+   "pre_md5": "b10f0230ad40d664754509a2f7dfc827",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3409,
+   "pre_state": "PRESENT",
+   "pre_md5": "d0ed304979c5dd16a69fba6deb690a8c",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3410,
+   "pre_state": "PRESENT",
+   "pre_md5": "451eb1551b2d205122903b34d3be707c",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3411,
+   "pre_state": "PRESENT",
+   "pre_md5": "c6c42672a2e82be15b58f7d1a6d1f0ba",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3412,
+   "pre_state": "PRESENT",
+   "pre_md5": "99c5e7293880de40dedbba7746666578",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3413,
+   "pre_state": "PRESENT",
+   "pre_md5": "df2fcb3edc187d87646dc1282e1e6cfd",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3414,
+   "pre_state": "PRESENT",
+   "pre_md5": "d00257f5b02c01c6ebbf0353154cfab8",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3415,
+   "pre_state": "PRESENT",
+   "pre_md5": "b77d9ad648219a02914314ffc75d578c",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3416,
+   "pre_state": "PRESENT",
+   "pre_md5": "8a3cd926a8eac1586443be9e561131c6",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3417,
+   "pre_state": "PRESENT",
+   "pre_md5": "15968a3696a484033d2dfd56c6d77344",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3418,
+   "pre_state": "PRESENT",
+   "pre_md5": "0596bfec96b854fedbab4d633654074e",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3420,
+   "pre_state": "PRESENT",
+   "pre_md5": "6071249f957696680d458a6fefa1d5c5",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3421,
+   "pre_state": "PRESENT",
+   "pre_md5": "ed70669b088be06cbdf11293f88bf3a3",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3422,
+   "pre_state": "PRESENT",
+   "pre_md5": "0b12c9f4bc7e3d24dce7c268b37aaa17",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3423,
+   "pre_state": "PRESENT",
+   "pre_md5": "3bb744e3123ba7f006d0d381655bad1b",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3424,
+   "pre_state": "PRESENT",
+   "pre_md5": "25d91267abb201652044351950b9fbed",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3425,
+   "pre_state": "PRESENT",
+   "pre_md5": "f4e07324bd1cb5d0b83141b7ca91cce8",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3426,
+   "pre_state": "PRESENT",
+   "pre_md5": "4bfa81b9d3619b86e17460f85ce34194",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3458,
+   "pre_state": "PRESENT",
+   "pre_md5": "5bb6ea78137838dd96ac06cbff81b9f2",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3459,
+   "pre_state": "PRESENT",
+   "pre_md5": "f493cafd370cc58f3c6c14de3cfdc843",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3460,
+   "pre_state": "PRESENT",
+   "pre_md5": "adabe32c9b9f8f5809bc93c2939461bd",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3461,
+   "pre_state": "PRESENT",
+   "pre_md5": "c207d8a022d31cc8ed55878a03c800a2",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3462,
+   "pre_state": "PRESENT",
+   "pre_md5": "07e571517295e5fd8d4ef430986d3f93",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3463,
+   "pre_state": "PRESENT",
+   "pre_md5": "255abfd4fe23333689f3fc5899dfe126",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3465,
+   "pre_state": "PRESENT",
+   "pre_md5": "1c39641f3de698ec9968d60d5f61a3fd",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3466,
+   "pre_state": "PRESENT",
+   "pre_md5": "b7f9afb84c8cd775c0a52ff066ada606",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3467,
+   "pre_state": "PRESENT",
+   "pre_md5": "9b23cc153b0b3a73b0fb69f146df2a93",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3468,
+   "pre_state": "PRESENT",
+   "pre_md5": "c6a19aedda04ae1d8fc383aa4267ff52",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3511,
+   "pre_state": "PRESENT",
+   "pre_md5": "3a9458d24bad503c892898170eeab378",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3520,
+   "pre_state": "PRESENT",
+   "pre_md5": "679dbb3809a7f522d9e733e276156d7a",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3528,
+   "pre_state": "PRESENT",
+   "pre_md5": "caa34b5206858398fa2ab8b7814a9a1a",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3529,
+   "pre_state": "PRESENT",
+   "pre_md5": "991bff141ff6c37b188ff5496409f771",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3530,
+   "pre_state": "PRESENT",
+   "pre_md5": "9304e72995bdc27331fdb6f87359c263",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3531,
+   "pre_state": "PRESENT",
+   "pre_md5": "a02be1ade5387e768e167ce4026964be",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3532,
+   "pre_state": "PRESENT",
+   "pre_md5": "4c367f0e04b5069e320d4a836c31d50d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3534,
+   "pre_state": "PRESENT",
+   "pre_md5": "4606a0eec70fcedd6b293e84d0df2354",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3549,
+   "pre_state": "PRESENT",
+   "pre_md5": "2d556f61c340c123734e0906e764d62c",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3551,
+   "pre_state": "PRESENT",
+   "pre_md5": "f16656d463393920ef6cd97e402d08b8",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3552,
+   "pre_state": "PRESENT",
+   "pre_md5": "430a1d6f3e352bb91b246decfa47f6f2",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3554,
+   "pre_state": "PRESENT",
+   "pre_md5": "c0ea2273e8a331de870a56781eeb2a43",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3558,
+   "pre_state": "PRESENT",
+   "pre_md5": "b9e2105500ddccfb7e282ca8b99b4c53",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3560,
+   "pre_state": "PRESENT",
+   "pre_md5": "868ed999760210309e375d0884daa390",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3561,
+   "pre_state": "PRESENT",
+   "pre_md5": "a900e1b42e0ccb833e09fea225884418",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3563,
+   "pre_state": "PRESENT",
+   "pre_md5": "ce5244536957702881846b0ef5608765",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3564,
+   "pre_state": "PRESENT",
+   "pre_md5": "cabbe27ec0a90eb637e5a14410e41205",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3580,
+   "pre_state": "PRESENT",
+   "pre_md5": "edfe1add29f3e3e14988ed72e65ed1c5",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3587,
+   "pre_state": "PRESENT",
+   "pre_md5": "99a042b4d7e3927136457e6598f12140",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3589,
+   "pre_state": "PRESENT",
+   "pre_md5": "3404ebc2690faee02470afaac6c1b41f",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3597,
+   "pre_state": "PRESENT",
+   "pre_md5": "53c648c7a2b56f53ac2b05ee465661ba",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3611,
+   "pre_state": "PRESENT",
+   "pre_md5": "d02b2c2812276bc09b2481c76efcfbdd",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3612,
+   "pre_state": "PRESENT",
+   "pre_md5": "3158f5e3742031dbdef0e71e3054d106",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3613,
+   "pre_state": "PRESENT",
+   "pre_md5": "2cb715bd91d04331cfaa67675dc5191d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3614,
+   "pre_state": "PRESENT",
+   "pre_md5": "994bb6ef9cdafbc75b721a146355c86d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3615,
+   "pre_state": "PRESENT",
+   "pre_md5": "ad04ae8b37e1876271289b6ba691f635",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3616,
+   "pre_state": "PRESENT",
+   "pre_md5": "284a5943d8b822be79e69a7aac076c33",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3617,
+   "pre_state": "PRESENT",
+   "pre_md5": "9de2abc65192c9ae1f5f87860b3c91b1",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3619,
+   "pre_state": "PRESENT",
+   "pre_md5": "8fe22fe301ae998d791b68a576444e23",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3620,
+   "pre_state": "PRESENT",
+   "pre_md5": "4b3d53d19f20f22fd73f178334b5a548",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3621,
+   "pre_state": "PRESENT",
+   "pre_md5": "d8679fb8147df159beec537e81316913",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3625,
+   "pre_state": "PRESENT",
+   "pre_md5": "9908f32c92837cee5edd4bd6236a782a",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3627,
+   "pre_state": "PRESENT",
+   "pre_md5": "6bdb276362cfba72b281b6debd76e8a0",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3654,
+   "pre_state": "PRESENT",
+   "pre_md5": "8185302040f9d5419de3f6a71030b4b5",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3656,
+   "pre_state": "PRESENT",
+   "pre_md5": "1643b908f9d62367d6408c684f662ff6",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3657,
+   "pre_state": "PRESENT",
+   "pre_md5": "58bfab68fef561f99ef9c1065c26699d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  },
+  {
+   "photo_id": 3658,
+   "pre_state": "PRESENT",
+   "pre_md5": "920d79d40bbdc0dda3fd56089b26ffb2",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON stub / no image served)"
+  }
+ ],
+ "title_fixes": [
+  {
+   "photo_id": 3486,
+   "subject": "Eli Norowood (sheet spelling; the title's 'Harowood' is a misreading of the handwriting, per the sweep)",
+   "pre_title_display": "Record Federal Census - Eli Harowood Household",
+   "new_title": "Record Federal Census - Eli Norowood Household"
+  },
+  {
+   "photo_id": 3522,
+   "subject": "Rowen Harmon (1840 census head of family; no 'Rowan Harrison' appears on the sheet, per the sweep)",
+   "pre_title_display": "Record Federal Census - Rowan Harrison Household",
+   "new_title": "Record Federal Census - Rowen Harmon Household"
+  },
+  {
+   "photo_id": 3573,
+   "subject": "Clark household, 1875 New Jersey State Census (catalogued as a U.S. federal census, Delaware; both wrong, per the sweep)",
+   "pre_title_display": "Record Federal Census - Clark Household",
+   "new_title": "Record New Jersey State Census - Clark Household"
+  },
+  {
+   "photo_id": 3599,
+   "subject": "Jeremiah Street (sheet spelling; the title's 'Streit' is wrong, per the sweep)",
+   "pre_title_display": "Record Federal Census - Jeremiah Streit Household",
+   "new_title": "Record Federal Census - Jeremiah Street Household"
+  }
+ ],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}

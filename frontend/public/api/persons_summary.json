@@ -44382,7 +44382,7 @@
     "death_place": "21 Aug 2001 (Millsboro, DE)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Thompson_Annabelle_funeral_program.jpg",
+    "primary_photo": "assets/archive_media/people/Thompson_Annabelle_funeral_program_back.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 9
@@ -54030,7 +54030,7 @@
     "death_place": "16 Jan 2017 Delaware, USA",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Freeman_program_full.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Freeman_memorial_card.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -54048,7 +54048,7 @@
     "death_place": "3 Oct 2002",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Nelson_program_full.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Nelson_program_obituary.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -54434,7 +54434,7 @@
   {
     "id": 10097,
     "name": "Douglas Thompson (Tinnie)",
-    "surname": "Tinnie",
+    "surname": "Thompson",
     "birth": "unknown",
     "death": "unknown",
     "birth_year": null,
@@ -54452,7 +54452,7 @@
   {
     "id": 10098,
     "name": "Donnell Thompson (Biggie)",
-    "surname": "Biggie",
+    "surname": "Thompson",
     "birth": "unknown",
     "death": "unknown",
     "birth_year": null,
@@ -66674,7 +66674,7 @@
   {
     "id": 11926,
     "name": "Nancy Moore (Fltzhugh)",
-    "surname": "Fltzhugh",
+    "surname": "Moore",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -67448,7 +67448,7 @@
   {
     "id": 11969,
     "name": "Betsy Bookram (Wife of William)",
-    "surname": "William",
+    "surname": "Bookram",
     "birth": "c. 1815 North Carolina",
     "death": "bef. 1852 North Carolina",
     "birth_year": 1815,
@@ -68132,7 +68132,7 @@
   {
     "id": 12007,
     "name": "Whittington Clark (1812-1927)",
-    "surname": "1812-1927",
+    "surname": "Clark",
     "birth": "1812",
     "death": "29 Jun 1927",
     "birth_year": 1812,
@@ -68150,7 +68150,7 @@
   {
     "id": 12008,
     "name": "Lydia Clark (Wife of Whittington)",
-    "surname": "Whittington",
+    "surname": "Clark",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -68168,7 +68168,7 @@
   {
     "id": 12009,
     "name": "Nathaniel Clark (Son of Whittington)",
-    "surname": "Whittington",
+    "surname": "Clark",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -68204,7 +68204,7 @@
   {
     "id": 12011,
     "name": "Unknown Clark (Wife of Eli Mosley)",
-    "surname": "Mosley",
+    "surname": "Clark",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -68222,7 +68222,7 @@
   {
     "id": 12012,
     "name": "Unknown Clark (Wife of Bowen Harman)",
-    "surname": "Harman",
+    "surname": "Clark",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -68240,7 +68240,7 @@
   {
     "id": 12013,
     "name": "Unknown Clark (Wife of James Palmer)",
-    "surname": "Palmer",
+    "surname": "Clark",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -68402,7 +68402,7 @@
   {
     "id": 12022,
     "name": "John H Davis (Son of Maurice)",
-    "surname": "Maurice",
+    "surname": "Davis",
     "birth": "abt 1889",
     "death": "unknown",
     "birth_year": 1889,
@@ -68438,7 +68438,7 @@
   {
     "id": 12024,
     "name": "Geraldine Jackson (1925-1985)",
-    "surname": "1925-1985",
+    "surname": "Jackson",
     "birth": "8 Aug 1925",
     "death": "22 Jul 1985 (aged 59)",
     "birth_year": 1925,
@@ -68474,7 +68474,7 @@
   {
     "id": 12026,
     "name": "Debrix Miller (died before 1845)",
-    "surname": "Unknown",
+    "surname": "Miller",
     "birth": "",
     "death": "bef 1845",
     "birth_year": null,
@@ -68582,7 +68582,7 @@
   {
     "id": 12032,
     "name": "Jane Harmon (Wife of William)",
-    "surname": "William",
+    "surname": "Harmon",
     "birth": "",
     "death": "",
     "birth_year": null,
@@ -68618,7 +68618,7 @@
   {
     "id": 12034,
     "name": "Eunice Carmean (b. 1805)",
-    "surname": "Unknown",
+    "surname": "Carmean",
     "birth": "1805",
     "death": "",
     "birth_year": 1805,
@@ -68672,7 +68672,7 @@
   {
     "id": 12037,
     "name": "Donald Coker (1950-2021)",
-    "surname": "1950-2021",
+    "surname": "Coker",
     "birth": "16 Apr 1950",
     "death": "25 Mar 2021 (aged 70)",
     "birth_year": 1950,
@@ -68708,7 +68708,7 @@
   {
     "id": 12039,
     "name": "Donald Marvin Durham (1914-1987)",
-    "surname": "1914-1987",
+    "surname": "Durham",
     "birth": "1914",
     "death": "1987 (aged 72\u201373)",
     "birth_year": 1914,
@@ -68726,7 +68726,7 @@
   {
     "id": 12040,
     "name": "Frederick Seeney (1972-2006)",
-    "surname": "1972-2006",
+    "surname": "Seeney",
     "birth": "2 Mar 1972",
     "death": "9 May 2006 (aged 34)",
     "birth_year": 1972,
@@ -68744,7 +68744,7 @@
   {
     "id": 12041,
     "name": "Obediah Cott (1831-1848)",
-    "surname": "1831-1848",
+    "surname": "Cott",
     "birth": "5 Jan 1831",
     "death": "25 Jul 1848",
     "birth_year": 1831,
@@ -68762,7 +68762,7 @@
   {
     "id": 12042,
     "name": "David W. Wright (1846-1913)",
-    "surname": "1846-1913",
+    "surname": "Wright",
     "birth": "25 May 1846",
     "death": "30 Oct 1913",
     "birth_year": 1846,
@@ -68780,7 +68780,7 @@
   {
     "id": 12043,
     "name": "Hannah Durham (wife of Elijah Concilor)",
-    "surname": "Concilor",
+    "surname": "Durham",
     "birth": "unknown",
     "death": "unknown",
     "birth_year": null,
@@ -68798,7 +68798,7 @@
   {
     "id": 12044,
     "name": "Robert B. Jackson (1883-1886)",
-    "surname": "1883-1886",
+    "surname": "Jackson",
     "birth": "Nov 1883",
     "death": "23 Aug 1886 (aged 2)",
     "birth_year": 1883,
@@ -68816,7 +68816,7 @@
   {
     "id": 12045,
     "name": "Patience Wright (died 1897)",
-    "surname": "Unknown",
+    "surname": "Wright",
     "birth": "unknown",
     "death": "30 Sep 1897",
     "birth_year": null,
@@ -68852,7 +68852,7 @@
   {
     "id": 12047,
     "name": "Robert John (1862-1916)",
-    "surname": "1862-1916",
+    "surname": "John",
     "birth": "1862",
     "death": "1916 (aged 53\u201354)",
     "birth_year": 1862,
@@ -68888,7 +68888,7 @@
   {
     "id": 12049,
     "name": "John A. Jackson (1869-1939)",
-    "surname": "1869-1939",
+    "surname": "Jackson",
     "birth": "2 April 1869 Sussex County, Delaware",
     "death": "8 January 1939",
     "birth_year": 1869,
