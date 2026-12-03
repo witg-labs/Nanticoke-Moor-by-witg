@@ -112,6 +112,13 @@
     "description": "Documented spouse kinship connection between Mary E. Sammons and Mary Elizabeth"
   },
   {
+    "family_a": "Dickerson",
+    "family_b": "Thompson",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 17,
+    "description": "Documented spouse kinship connection between William James Thompson and Mary Elizabeth Dickerson"
+  },
+  {
     "family_a": "Durham",
     "family_b": "Puckham",
     "tie_type": "Marriage & Kinship Link",
@@ -588,13 +595,6 @@
     "description": "Documented child_of kinship connection between Lulu Rae Clark and Della Mae Ridgeway"
   },
   {
-    "family_a": "Conaway",
-    "family_b": "Thompson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 4,
-    "description": "Documented spouse kinship connection between Robert James Conaway and Mary C Thompson"
-  },
-  {
     "family_a": "Harmon",
     "family_b": "Street",
     "tie_type": "Marriage & Kinship Link",
@@ -861,13 +861,6 @@
     "description": "Documented cross_dataset_match kinship connection between William Hanzer and William Sammons"
   },
   {
-    "family_a": "Dickerson",
-    "family_b": "Thompson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented child_of kinship connection between Mary C Thompson and Richard Dickerson"
-  },
-  {
     "family_a": "Hanzer",
     "family_b": "Wright",
     "tie_type": "Marriage & Kinship Link",
@@ -1048,5 +1041,12 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented spouse kinship connection between James Songo and Araminta Sisco"
+  },
+  {
+    "family_a": "Hughes",
+    "family_b": "William",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Beckett William and James Hughes"
   }
 ]

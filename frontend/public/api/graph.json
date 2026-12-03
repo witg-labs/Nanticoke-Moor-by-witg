@@ -5498,8 +5498,8 @@
     },
     {
       "id": 8382,
-      "label": "Mary C Thompson",
-      "group": "Thompson",
+      "label": "Mary Elizabeth Dickerson",
+      "group": "Dickerson",
       "source_page": "Davis Family Tree.ged"
     },
     {
@@ -11091,14 +11091,6 @@
       "certainty": "confirmed"
     },
     {
-      "from": 8378,
-      "to": 8382,
-      "label": "spouse",
-      "type": "spouse",
-      "evidence": "GEDCOM Family @F380@ marriage",
-      "certainty": "confirmed"
-    },
-    {
       "from": 8380,
       "to": 8378,
       "label": "child_of",
@@ -11107,24 +11099,8 @@
       "certainty": "confirmed"
     },
     {
-      "from": 8380,
-      "to": 8382,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
       "from": 8379,
       "to": 8378,
-      "label": "child_of",
-      "type": "child_of",
-      "evidence": "GEDCOM Family tree linkage",
-      "certainty": "confirmed"
-    },
-    {
-      "from": 8379,
-      "to": 8382,
       "label": "child_of",
       "type": "child_of",
       "evidence": "GEDCOM Family tree linkage",

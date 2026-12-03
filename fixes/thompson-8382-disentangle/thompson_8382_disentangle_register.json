@@ -1,0 +1,492 @@
+{
+ "added_citations": [
+  {
+   "citation_id": 37923,
+   "evidence_text": "Delaware Certificate of Death, Registered No. 113: Mary E. Thompson, died 23 Apr 1934, Millsboro, Dagsboro Hundred, Sussex County; husband William J Thompson (informant); father Richard Dickerson; age 63; birth date recorded as not known.",
+   "fact_id": 7884,
+   "source_id": 2739
+  },
+  {
+   "citation_id": 37924,
+   "evidence_text": "Delaware marriage bond, Vol. 38 p. 251: Wm. J. Thompson and Elizabeth Dickerson, bond dated 5 December 1885 (FamilySearch ark Q215-8C7P).",
+   "fact_id": 24588,
+   "source_id": 2738
+  }
+ ],
+ "applied_at": "2026-12-03T14:42:40Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261203-094240",
+ "detached_facts": [
+  {
+   "citations": [
+    {
+     "citation_id": 7879,
+     "evidence_text": null,
+     "fact_id": 7885,
+     "source_id": 622
+    },
+    {
+     "citation_id": 30658,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording Mary C Thompson, born abt 1872 Pennsylvania.",
+     "fact_id": 7885,
+     "source_id": 1270
+    }
+   ],
+   "fact": {
+    "date_string": "abt 1872 Pennsylvania",
+    "fact_id": 7885,
+    "fact_type": "Birth",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   },
+   "quality_flags": [],
+   "reason": "Pennsylvania birth layer of the unidentified second woman (born about 1872 in Pennsylvania). The Delaware wife's birth is re-armed from her death certificate age (about 1871, Delaware)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 7880,
+     "evidence_text": null,
+     "fact_id": 7886,
+     "source_id": 622
+    },
+    {
+     "citation_id": 30659,
+     "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Mary C Thompson, deceased 20 May 1960 Chester, Delaware, Pennsylvania, USA.",
+     "fact_id": 7886,
+     "source_id": 1270
+    }
+   ],
+   "fact": {
+    "date_string": "20 May 1960 Chester, Delaware, Pennsylvania, USA",
+    "fact_id": 7886,
+    "fact_type": "Death",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   },
+   "quality_flags": [],
+   "reason": "Pennsylvania death layer of the unidentified second woman (died 20 May 1960 at Chester, Delaware County, Pennsylvania). The Delaware wife died 23 Apr 1934 at Millsboro on her Delaware death certificate, Registered No. 113."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 30662,
+     "evidence_text": "Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Mary C Thompson.",
+     "fact_id": 24587,
+     "source_id": 1281
+    }
+   ],
+   "fact": {
+    "date_string": "1872",
+    "fact_id": 24587,
+    "fact_type": "Social Security Application",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "United States",
+    "value_string": "Social Security Account Application (Form SS-5) on file for Mary C Thompson"
+   },
+   "quality_flags": [],
+   "reason": "Social Security application (SS-5) fact of the unidentified Pennsylvania woman. An SS-5 cannot belong to the Delaware wife in any case: SS-5 applications begin in late 1936 and she died in April 1934."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 30660,
+     "evidence_text": "1880 United States Federal Census Schedule; Population schedule enumeration record for Mary C Thompson in Delmarva.",
+     "fact_id": 24586,
+     "source_id": 856
+    },
+    {
+     "citation_id": 30661,
+     "evidence_text": "1950 United States Federal Census Schedule; Population schedule enumeration record for Mary C Thompson in Delmarva.",
+     "fact_id": 24586,
+     "source_id": 862
+    }
+   ],
+   "fact": {
+    "date_string": "1880",
+    "fact_id": 24586,
+    "fact_type": "Census",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Delaware / Delmarva Peninsula",
+    "value_string": "Enumerated in 1880 US Federal Census"
+   },
+   "quality_flags": [],
+   "reason": "Generic census fact mixing an 1880 generic citation with a 1950 census citation; a 1950 enumeration is impossible for the Delaware wife (died 1934). Replaced by four specific census facts (1880 Dickerson household; 1900, 1910, 1920 as William James Thompson's wife)."
+  }
+ ],
+ "detached_relationships": [
+  {
+   "reason": "Conaway conflation: Robert James Conaway's wife was Mary Lizzie Conaway (born 1885), who has no profile in this archive; the GEDCOM spouse row to this profile belongs to her layer, not to Mary Elizabeth Dickerson.",
+   "relationship": {
+    "certainty": "confirmed",
+    "evidence_text": "GEDCOM Family @F380@ marriage",
+    "id": 3254,
+    "person_a_id": 8378,
+    "person_b_id": 8382,
+    "relationship_type": "spouse"
+   }
+  },
+  {
+   "reason": "Conaway conflation: William Thomas Conaway's mother was Mary Lizzie Conaway (born 1885), not this profile. He keeps his father rows to 8378 (3255, 31685).",
+   "relationship": {
+    "certainty": "confirmed",
+    "evidence_text": "GEDCOM Family tree linkage",
+    "id": 3256,
+    "person_a_id": 8380,
+    "person_b_id": 8382,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "reason": "Conaway conflation: Sarah Luvenia Conaway's mother was Mary Lizzie Conaway (born 1885), not this profile. She keeps her father rows to 8378 (3257, 31686).",
+   "relationship": {
+    "certainty": "confirmed",
+    "evidence_text": "GEDCOM Family tree linkage",
+    "id": 3258,
+    "person_a_id": 8379,
+    "person_b_id": 8382,
+    "relationship_type": "child_of"
+   }
+  },
+  {
+   "reason": "Conaway conflation: Annie Conaway's mother was Mary Lizzie Conaway (born 1885), not this profile. She keeps her father rows to 8378 (3259, 31687).",
+   "relationship": {
+    "certainty": "confirmed",
+    "evidence_text": "GEDCOM Family tree linkage",
+    "id": 3260,
+    "person_a_id": 10193,
+    "person_b_id": 8382,
+    "relationship_type": "child_of"
+   }
+  }
+ ],
+ "fact_edits": [
+  {
+   "after": {
+    "date_string": null,
+    "fact_id": 7884,
+    "fact_type": "Name",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "Mary Elizabeth Dickerson"
+   },
+   "before": {
+    "date_string": null,
+    "fact_id": 7884,
+    "fact_type": "Name",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "Mary C Thompson"
+   },
+   "existing_citations": [
+    {
+     "citation_id": 7878,
+     "evidence_text": null,
+     "fact_id": 7884,
+     "source_id": 622
+    }
+   ],
+   "fact_id": 7884
+  },
+  {
+   "after": {
+    "date_string": "5 Dec 1885",
+    "fact_id": 24588,
+    "fact_type": "Marriage",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Delaware",
+    "value_string": "Marriage of Mary Elizabeth Dickerson (bride recorded as Elizabeth Dickerson) to William James Thompson, bond dated 5 Dec 1885"
+   },
+   "before": {
+    "date_string": null,
+    "fact_id": 24588,
+    "fact_type": "Marriage",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Delaware",
+    "value_string": "Marriage record documented for Mary C Thompson"
+   },
+   "existing_citations": [
+    {
+     "citation_id": 30663,
+     "evidence_text": "Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Mary C Thompson.",
+     "fact_id": 24588,
+     "source_id": 1270
+    }
+   ],
+   "fact_id": 24588
+  }
+ ],
+ "followups": [
+  {
+   "note": "Robert James Conaway's wife was Mary Lizzie Conaway (born 1885; FamilySearch Tree LVZQ-5V1). She has no profile in this archive (audit-confirmed: no 'Mary Lizzie Conaway' and no plausible Lizzie Conaway profile exists). This package detached the Conaway children's mother rows to the register and left their father rows in place; creating a profile for Mary Lizzie Conaway and linking the children to her is a separate ruling, not made here.",
+   "profiles": [
+    8378,
+    8380,
+    8379,
+    10193
+   ],
+   "type": "conaway_mother_no_profile"
+  },
+  {
+   "note": "The Pennsylvania woman detached from this profile (born about 1872 in Pennsylvania, died 20 May 1960 at Chester, Delaware County, Pennsylvania, with an SS-5 application) remains unidentified. FamilySearch holds no NUMIDENT or SSDI trace of her and Pennsylvania death certificates are not in FamilySearch's collections; identifying her needs her Pennsylvania death certificate through Ancestry or the Pennsylvania state archive. Her facts sit in this package's register, unassigned.",
+   "profiles": [
+    8382
+   ],
+   "type": "pennsylvania_woman_unidentified"
+  },
+  {
+   "note": "Which Dickerson daughter the Delaware wife was is flagged, not settled: Richard Dickerson's 1880 Broad Creek household (wife Minnie, 9071) lists daughters Mary (14) and Jane (10) and no Elizabeth; her married-life records name her Mary E. and the 1885 bond names the bride Elizabeth, while her ages point to a birth about 1871 (Jane's age). A Delaware marriage record or a Dickerson family record naming Elizabeth would close it. The profile carries the working read (Mary Elizabeth) with the flag in its notes.",
+   "profiles": [
+    8382,
+    8606,
+    9071
+   ],
+   "type": "dickerson_daughter_question"
+  },
+  {
+   "note": "Profile 9071 (Minnie Dickerson) carries birth_info 'abt 1784', impossible for the wife in the 1880 Broad Creek household (Minnie, 54, born about 1826) whose children were born in the 1860s and 1870s. Spotted in the 8382 audit dump; not touched by this package.",
+   "profiles": [
+    9071
+   ],
+   "type": "minnie_birth_info_impossible"
+  }
+ ],
+ "new_fact_ids": {
+  "birth": 28421,
+  "census_1880": 28423,
+  "census_1900": 28424,
+  "census_1910": 28425,
+  "census_1920": 28426,
+  "death": 28422,
+  "name_variant": 28420
+ },
+ "new_facts": [
+  {
+   "citations": [
+    {
+     "citation_id": 37925,
+     "evidence_text": "Name as recorded on her Delaware death certificate (Registered No. 113, 1934): Mary E. Thompson.",
+     "fact_id": 28420,
+     "source_id": 2739
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 28420,
+    "fact_type": "Name",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "Mary E. Thompson"
+   },
+   "key": "name_variant"
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 37926,
+     "evidence_text": "Age 63 at death on 23 Apr 1934 (Delaware death certificate, Registered No. 113); the certificate gives her date of birth as not known. Her ages in the 1900, 1910, and 1920 censuses also point to a birth about 1871. The 1880 census of her father's household gives a daughter Mary as 14 (born about 1866); the conflict is flagged in this profile's notes.",
+     "fact_id": 28421,
+     "source_id": 2739
+    }
+   ],
+   "fact": {
+    "date_string": "abt 1871 Delaware",
+    "fact_id": 28421,
+    "fact_type": "Birth",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   },
+   "key": "birth"
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 37927,
+     "evidence_text": "Delaware Certificate of Death, Registered No. 113: Mary E. Thompson died 23 Apr 1934 at 10:30 PM, Millsboro, Dagsboro Hundred, Sussex County; cause chronic interstitial nephritis (onset 1924) with uremia 19 Apr 1934; buried Old Field, 26 Apr 1934; undertaker H. B. Dickerson, Millsboro.",
+     "fact_id": 28422,
+     "source_id": 2739
+    }
+   ],
+   "fact": {
+    "date_string": "23 Apr 1934",
+    "fact_id": 28422,
+    "fact_type": "Death",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Millsboro, Sussex, Delaware",
+    "value_string": null
+   },
+   "key": "death"
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 37928,
+     "evidence_text": "1880 United States Federal Census, Broad Creek Hundred, Sussex County, Delaware (FamilySearch ark MXCX-SJG; image ark 33SQ-GYYN-33LK): household of Richard Dickerson (60) and wife Minnie (54); daughter Mary, 14. Identification of the household's Mary with this woman is the working read; her sister Jane (10) is the age alternative, flagged in this profile's notes.",
+     "fact_id": 28423,
+     "source_id": 856
+    }
+   ],
+   "fact": {
+    "date_string": "1880",
+    "fact_id": 28423,
+    "fact_type": "Census",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Broad Creek Hundred, Sussex, Delaware",
+    "value_string": "Enumerated in the household of her father, Richard Dickerson"
+   },
+   "key": "census_1880"
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 37929,
+     "evidence_text": "1900 United States Federal Census, Dagsboro Hundred, Sussex County, Delaware: Mary E Thompson, wife of William J Thompson, with children Louise, Maggie, Eliza E, Samuel J, Gertrude M, and Elias H.",
+     "fact_id": 28424,
+     "source_id": 857
+    }
+   ],
+   "fact": {
+    "date_string": "1900",
+    "fact_id": 28424,
+    "fact_type": "Census",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Dagsboro Hundred, Sussex, Delaware",
+    "value_string": "Enumerated as wife in the household of William J Thompson"
+   },
+   "key": "census_1900"
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 37930,
+     "evidence_text": "1910 United States Federal Census, Representative District 6, Sussex County, Delaware: Mary C Thompson, 38, wife of James Thompson (enumerated under his middle name); the census gives her birthplace as Maryland, against Delaware on her death certificate; flagged, not settled.",
+     "fact_id": 28425,
+     "source_id": 858
+    }
+   ],
+   "fact": {
+    "date_string": "1910",
+    "fact_id": 28425,
+    "fact_type": "Census",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Representative District 6, Sussex, Delaware",
+    "value_string": "Enumerated as wife in the household of James Thompson"
+   },
+   "key": "census_1910"
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 37931,
+     "evidence_text": "1920 United States Federal Census, Dagsboro Hundred, Sussex County, Delaware: Mary E Thompson, 40, wife of James Thompson, with children Elias, Frank, Sarah H, Joseph, and Helena J.",
+     "fact_id": 28426,
+     "source_id": 859
+    }
+   ],
+   "fact": {
+    "date_string": "1920",
+    "fact_id": 28426,
+    "fact_type": "Census",
+    "person_id": 8382,
+    "place_id": null,
+    "place_string": "Dagsboro Hundred, Sussex, Delaware",
+    "value_string": "Enumerated as wife in the household of James Thompson"
+   },
+   "key": "census_1920"
+  }
+ ],
+ "new_source_ids": {
+  "death_certificate": 2739
+ },
+ "new_sources": [
+  {
+   "dataset": "social_security_administration",
+   "source_id": 2739,
+   "title": "Delaware death certificate, Mary E Thompson, Registered No. 113, died 23 Apr 1934 Millsboro, Sussex County (FamilySearch)",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QGNR-T53J"
+  }
+ ],
+ "notes_appended": {
+  "8382": {
+   "after": "[Thompson 8382 disentangle package 2026-12-03: This profile was recorded in the GEDCOM layer as Mary C Thompson, born about 1872 in Pennsylvania, died 20 May 1960 at Chester, Delaware County, Pennsylvania, with a second husband, Robert James Conaway. Three research waves (2026-12-02 and 2026-12-03) separated three women. (1) The Delaware wife, this profile: Mary E. Thompson, nee Dickerson, bride named Elizabeth Dickerson in the Delaware marriage bond of 5 Dec 1885 (Vol. 38 p. 251); wife of William James Thompson (8381), recorded as Mary E in the 1900 and 1920 censuses and Mary C in 1910; died 23 Apr 1934 at Millsboro, Sussex County, Delaware (Delaware death certificate, Registered No. 113), age 63, buried Old Field 26 Apr 1934; the certificate names her husband as informant and her father as Richard Dickerson, and gives her birth date as not known and her birthplace, as read, as Concord, Delaware. (2) The Pennsylvania woman, unidentified: the Pennsylvania birth and death facts, the Social Security application fact, and the generic census fact formerly on this profile were detached to the unassigned-evidence register; an SS-5 application cannot belong to the Delaware wife in any case, because SS-5 applications begin in late 1936 and she died in April 1934. (3) The Conaway layer: Robert James Conaway's wife was Mary Lizzie Conaway (born 1885), who has no profile in this archive; the spouse row and the Conaway children's mother rows formerly on this profile were detached to the register, and the children keep their father rows. Flagged, not settled: in Richard Dickerson's 1880 Broad Creek household (wife Minnie, profile 9071), the daughters are Mary, 14, and Jane, 10, with no Elizabeth; this woman's ages across 1900, 1910, 1920, and at death point to a birth about 1871, which fits Jane's age better, while her name in every record of her married life is Mary E. and the bond names the bride Elizabeth. Mary Elizabeth is the working read. Her mother is carried as Minnie Dickerson on the 1880 household and GEDCOM linkage; her death certificate leaves her mother's name not known.]",
+   "before": ""
+  }
+ },
+ "package": "thompson-8382-disentangle",
+ "person_update": {
+  "after": {
+   "birth_info": "abt 1871 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "23 Apr 1934 Millsboro, Sussex, Delaware",
+   "evidence_level": 3,
+   "first_name": "Mary",
+   "maiden_name": "Dickerson",
+   "married_last_name": "Thompson",
+   "middle_name": "Elizabeth",
+   "name": "Mary Elizabeth Dickerson",
+   "notes": "",
+   "person_id": 8382,
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "before": {
+   "birth_info": "abt 1872 Pennsylvania",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "20 May 1960 Chester, Delaware, Pennsylvania, USA",
+   "evidence_level": 3,
+   "first_name": "Mary",
+   "maiden_name": "",
+   "married_last_name": "Thompson",
+   "middle_name": "C",
+   "name": "Mary C Thompson",
+   "notes": "",
+   "person_id": 8382,
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "person_id": 8382
+ },
+ "post_counts": {
+  "citations": 35490,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3913,
+  "sources": 2719
+ },
+ "pre_counts": {
+  "citations": 35488,
+  "facts": 25904,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3917,
+  "sources": 2718
+ },
+ "resolved_census_sources": {
+  "28417": 857,
+  "28418": 858,
+  "28419": 859
+ }
+}

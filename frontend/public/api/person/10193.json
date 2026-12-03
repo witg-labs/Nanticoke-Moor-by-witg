@@ -168,14 +168,6 @@
       "certainty": "confirmed",
       "rel_id": 8378,
       "rel_name": "Robert James Conaway"
-    },
-    {
-      "relationship_type": "child_of",
-      "role": "parent",
-      "evidence_text": "GEDCOM Family tree linkage",
-      "certainty": "confirmed",
-      "rel_id": 8382,
-      "rel_name": "Mary C Thompson"
     }
   ],
   "photos": [],
@@ -191,20 +183,9 @@
         "children": []
       },
       {
-        "id": 8382,
-        "name": "Mary C Thompson",
-        "children": [
-          {
-            "id": 8606,
-            "name": "Richard Dickerson",
-            "children": []
-          },
-          {
-            "id": 9071,
-            "name": "Minnie Dickerson",
-            "children": []
-          }
-        ]
+        "id": 8378,
+        "name": "Robert James Conaway",
+        "children": []
       }
     ]
   }

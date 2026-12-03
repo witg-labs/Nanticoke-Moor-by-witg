@@ -213,7 +213,7 @@
       "evidence_text": "GEDCOM Family @F202@ marriage 5 Dec 1885 Delaware, USA",
       "certainty": "confirmed",
       "rel_id": 8382,
-      "rel_name": "Mary C Thompson"
+      "rel_name": "Mary Elizabeth Dickerson"
     },
     {
       "relationship_type": "parent_of",
@@ -387,7 +387,7 @@
             "children": [
               {
                 "id": 8382,
-                "name": "Mary C Thompson",
+                "name": "Mary Elizabeth Dickerson",
                 "children": [
                   {
                     "id": 8606,
