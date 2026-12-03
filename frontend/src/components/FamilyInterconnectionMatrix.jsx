@@ -49,7 +49,8 @@ export default function FamilyInterconnectionMatrix({ onSelectSurname }) {
 
   const INVALID_FAMILY_CHIPS = new Set([
     'their', 'Wilmington', 'Agness', 'Angelina', 'Ann', 'Apole', 'Archer', 
-    'Esther', 'Hannah', 'Bridgeton', 'Delaware', 'Church', 'Friend', 'Tribe'
+    'Esther', 'Hannah', 'Bridgeton', 'Delaware', 'Church', 'Friend', 'Tribe',
+    'Biggie', 'Tinnie', 'Whittington', 'Elizabeth'
   ]);
 
   const familySet = new Set();
@@ -69,6 +70,9 @@ export default function FamilyInterconnectionMatrix({ onSelectSurname }) {
   const allFamilies = Array.from(familySet).sort((a, b) => a.localeCompare(b));
 
   const filteredTies = ties.filter(t => {
+    const isInvalidFamily = INVALID_FAMILY_CHIPS.has(t.family_a) || INVALID_FAMILY_CHIPS.has(t.family_b);
+    if (isInvalidFamily) return false;
+
     const matchesSearch = !searchQuery || 
       t.family_a.toLowerCase().includes(searchQuery.toLowerCase()) || 
       t.family_b.toLowerCase().includes(searchQuery.toLowerCase()) ||
