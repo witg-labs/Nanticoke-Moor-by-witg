@@ -1,6 +1,6 @@
 {
   "surname": "Conaway",
-  "individual_count": 8,
+  "individual_count": 9,
   "photo_count": 0,
   "category_counts": {},
   "obituary_count": 0,
@@ -65,6 +65,18 @@
       "birth_info": "1890",
       "death_info": "21 Dec 1932 (aged 41\u201342)",
       "notes": "Ingested from MunsonCharlesHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/13686463/mary-conaway",
+      "photo_count": 0
+    },
+    {
+      "person_id": 12067,
+      "name": "Mary Lizzie Conaway",
+      "first_name": "Mary",
+      "middle_name": "Lizzie",
+      "maiden_name": "",
+      "married_last_name": "Conaway",
+      "birth_info": "abt 1885",
+      "death_info": "unknown",
+      "notes": "[Created by mary-lizzie-conaway-creation package 2026-12-03. Wife of Robert James Conaway (8378) and mother of William Thomas Conaway (8380), Sarah Luvenia Conaway (8379), and Annie Conaway (10193), per FamilySearch Family Tree person LVZQ-5V1 (compiled tree source, not a primary record); she is also named as Mary E Conaway, mother of William Thomas Conaway, in his 1970 Delaware death record index entry (FamilySearch ark QGNT-ZNB9; index entry, image not yet read). Her maiden name is unknown; Conaway is her married name and is carried in her name because no maiden name is on record. This profile restores the mother link that the Thompson 8382 disentangle detached from profile 8382, where it had been attached in error.]",
       "photo_count": 0
     },
     {

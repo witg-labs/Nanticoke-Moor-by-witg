@@ -1,0 +1,309 @@
+{
+ "baseline": {
+  "citations": 35490,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3913,
+  "sources": 2719
+ },
+ "bystander_person_gates": {
+  "10009": {
+   "birth_info": "1911",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "Jun 1995 (aged 83\u201384)",
+   "evidence_level": 3,
+   "first_name": "Lucy",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "A.",
+   "name": "Lucy A. Conaway",
+   "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/215352305/lucy-conaway",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "10203": {
+   "birth_info": "abt 1908 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": null,
+   "evidence_level": 3,
+   "first_name": "Elizabeth",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "",
+   "name": "Elizabeth Conaway",
+   "notes": " | FindAGrave: no match",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "6674": {
+   "birth_info": "1890",
+   "dataset_source": "mitsawokett_delaware",
+   "death_info": "21 Dec 1932 (aged 41\u201342)",
+   "evidence_level": 3,
+   "first_name": "Mary",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "",
+   "name": "Mary Conaway",
+   "notes": "Ingested from MunsonCharlesHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/13686463/mary-conaway",
+   "source_page": "MunsonCharlesHenry.htm",
+   "suffix": null
+  },
+  "9394": {
+   "birth_info": "6 Oct 1901 Maryland",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "17 Nov 1986 Sussex, Delaware, USA",
+   "evidence_level": 3,
+   "first_name": "Lillie",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "M",
+   "name": "Lillie M Conaway",
+   "notes": "",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  }
+ },
+ "certainty_decision": "Every relationship row printed in the arming audit (Dumps 1 and 4, 27 rows) carries certainty \"confirmed\", and the relationships table default is 'confirmed'. No weaker value (e.g. \"probable\") is evidenced anywhere in the audit output, so the seven new rows use \"confirmed\"; the compiled, index-only basis of the links is stated in each row's evidence_text instead. This choice is recorded here and in SPEC.md, not made silently.",
+ "date": "2026-12-03",
+ "fingerprints": {
+  "10009": "3a95e3b3540793534152ce19bf7a0442d775cae53b31d9a1d7db7cc4bca5dbdb",
+  "10193": "bcdb3c30809aa1be6db4ca382a9fd0551c4d15ca84ba2efe9968380b2af98a2b",
+  "10203": "3f8c302b8db142a065917c7dada1d01c93be2d92147e76e195af3c50376b98d5",
+  "6674": "0ee46f8446a099501790798c1780fc1a2b936148413334dda506bc8188d2dd24",
+  "8378": "2830bae8b8a264411134e6f31550e756a57f1a492d90e79390549ae5892833ad",
+  "8379": "9563bb7f85afef47e6b064bada7f22353e3600376b60635ba75c1e7b2616f970",
+  "8380": "c610673abf32ecd06447971d24aad7db9bc9c257fbf0d972ca65050af749e13e",
+  "9394": "9a5d5e74c58c086da3effc702916acb41d1ecff22904f357a49eb829d3710adc"
+ },
+ "followups": [
+  "Mary Lizzie Conaway's maiden name is unknown; if a marriage record for Robert James Conaway is read, this profile should be renamed to the maiden name under the archive's maiden-name rule.",
+  "William Thomas Conaway's 1970 Delaware death record (ark QGNT-ZNB9) has been read only as an index entry; reading the image would strengthen the mother link for all three children.",
+  "The new source's dataset value \"familysearch_tree\" is new to the sources table; no existing FamilySearch dataset value was found in the arming audit evidence."
+ ],
+ "new_facts": [
+  {
+   "citations": [
+    {
+     "evidence_text": "FamilySearch Family Tree person LVZQ-5V1: Mary Lizzie Conaway, born 1885, wife of Robert James Conaway (Tree spelling Conoway), mother of William Thomas, Sarah Luvenia, and Annie Conaway. Compiled tree source, not a primary record.",
+     "source_key": "tree"
+    }
+   ],
+   "date_string": null,
+   "fact_type": "Name",
+   "key": "name",
+   "place_string": null,
+   "value_string": "Mary Lizzie Conaway"
+  },
+  {
+   "citations": [
+    {
+     "evidence_text": "FamilySearch Family Tree person LVZQ-5V1: Mary Lizzie Conaway, born 1885, wife of Robert James Conaway (Tree spelling Conoway), mother of William Thomas, Sarah Luvenia, and Annie Conaway. Compiled tree source, not a primary record.",
+     "source_key": "tree"
+    }
+   ],
+   "date_string": "abt 1885",
+   "fact_type": "Birth",
+   "key": "birth",
+   "place_string": null,
+   "value_string": null
+  }
+ ],
+ "new_person": {
+  "birth_info": "abt 1885",
+  "dataset_source": "familysearch_tree",
+  "death_info": "unknown",
+  "evidence_level": 1,
+  "first_name": "Mary",
+  "maiden_name": "",
+  "married_last_name": "Conaway",
+  "middle_name": "Lizzie",
+  "name": "Mary Lizzie Conaway",
+  "notes": "[Created by mary-lizzie-conaway-creation package 2026-12-03. Wife of Robert James Conaway (8378) and mother of William Thomas Conaway (8380), Sarah Luvenia Conaway (8379), and Annie Conaway (10193), per FamilySearch Family Tree person LVZQ-5V1 (compiled tree source, not a primary record); she is also named as Mary E Conaway, mother of William Thomas Conaway, in his 1970 Delaware death record index entry (FamilySearch ark QGNT-ZNB9; index entry, image not yet read). Her maiden name is unknown; Conaway is her married name and is carried in her name because no maiden name is on record. This profile restores the mother link that the Thompson 8382 disentangle detached from profile 8382, where it had been attached in error.]",
+  "source_page": "",
+  "suffix": null
+ },
+ "new_persona": {
+  "citation_from_fact_key": "name",
+  "created_by": "mary-lizzie-conaway-creation package 2026-12-03",
+  "decided_in": "mary-lizzie-conaway-creation package 2026-12-03",
+  "link_rationale": "Created with the profile by the mary-lizzie-conaway-creation package 2026-12-03 from FamilySearch Family Tree person LVZQ-5V1, which names Mary Lizzie Conaway as wife of Robert James Conaway and mother of William Thomas, Sarah Luvenia, and Annie Conaway. Compiled tree source; no primary record has been read for her yet.",
+  "link_status": "accepted",
+  "name_as_recorded": "Mary Lizzie Conaway"
+ },
+ "new_relationships": [
+  {
+   "certainty": "confirmed",
+   "evidence_text": "FamilySearch Family Tree (LVZQ-5V1) records Mary Lizzie Conaway as the wife of Robert James Conaway; compiled source, not yet proven on a primary record.",
+   "key": "spouse",
+   "person_a_id": 8378,
+   "person_b_new": true,
+   "relationship_type": "spouse"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+   "key": "child_of_8380",
+   "person_a_id": 8380,
+   "person_b_new": true,
+   "relationship_type": "child_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+   "key": "child_of_8379",
+   "person_a_id": 8379,
+   "person_b_new": true,
+   "relationship_type": "child_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+   "key": "child_of_10193",
+   "person_a_id": 10193,
+   "person_b_new": true,
+   "relationship_type": "child_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+   "key": "parent_of_8380",
+   "person_a_new": true,
+   "person_b_id": 8380,
+   "relationship_type": "parent_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+   "key": "parent_of_8379",
+   "person_a_new": true,
+   "person_b_id": 8379,
+   "relationship_type": "parent_of"
+  },
+  {
+   "certainty": "confirmed",
+   "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+   "key": "parent_of_10193",
+   "person_a_new": true,
+   "person_b_id": 10193,
+   "relationship_type": "parent_of"
+  }
+ ],
+ "new_source": {
+  "dataset": "familysearch_tree",
+  "dataset_decision": "The arming audit evidence shows these dataset values in the sources table: davis_family_gedcom, Delaware Federal Census, delaware_vital_records, social_security_administration (Dump 3), plus mitsawokett_delaware and lynncjackson (Dump 2 / name search). None is a FamilySearch value, so the new source uses \"familysearch_tree\".",
+  "key": "tree",
+  "title": "FamilySearch Family Tree: Mary Lizzie Conaway (LVZQ-5V1)",
+  "url": "https://www.familysearch.org/tree/person/details/LVZQ-5V1"
+ },
+ "package": "mary-lizzie-conaway-creation",
+ "post": {
+  "citations": 35492,
+  "facts": 25909,
+  "person_obituaries": 122,
+  "person_persona_links": 23477,
+  "person_photos": 3209,
+  "personas": 23477,
+  "persons": 3846,
+  "relationships": 3920,
+  "sources": 2720
+ },
+ "preexisting_relationship_rows": [
+  2398,
+  3255,
+  3257,
+  3259,
+  31685,
+  31686,
+  31687
+ ],
+ "row_gates": {
+  "10193": [
+   3259,
+   31687
+  ],
+  "10203": [
+   2398
+  ],
+  "8378": [
+   3255,
+   3257,
+   3259,
+   31685,
+   31686,
+   31687
+  ],
+  "8379": [
+   3257,
+   31686
+  ],
+  "8380": [
+   2398,
+   3255,
+   31685
+  ]
+ },
+ "run_order": "Runs AFTER minnie-dickerson-fix (which is net-zero on every counted table); this package's baseline is armed at the same live counts. If this package ran first, the Minnie package's persons baseline would break.",
+ "subject_person_gates": {
+  "10193": {
+   "birth_info": "18 March 1913 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "17 August 1978",
+   "evidence_level": 3,
+   "first_name": "Annie",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "",
+   "name": "Annie Conaway",
+   "notes": "",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "8378": {
+   "birth_info": "29 apr 1872 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "03 Feb 1961 Millsboro, Delaware, USA",
+   "evidence_level": 3,
+   "first_name": "Robert",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "James",
+   "name": "Robert James Conaway",
+   "notes": "",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "8379": {
+   "birth_info": "11 September 1909 Millsboro, Sussex County, Delaware, United States of America",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "27 November 1944 Dagsboro, Sussex County, Delaware, United States of America",
+   "evidence_level": 3,
+   "first_name": "Sarah",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "Luvenia",
+   "name": "Sarah Luvenia Conaway",
+   "notes": "",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "8380": {
+   "birth_info": "15 Sep 1906 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "27 February 1970 Lewes, Sussex County, Delaware, United States of America",
+   "evidence_level": 3,
+   "first_name": "William",
+   "maiden_name": "",
+   "married_last_name": "Conaway",
+   "middle_name": "Thomas",
+   "name": "William Thomas Conaway",
+   "notes": "",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  }
+ }
+}
