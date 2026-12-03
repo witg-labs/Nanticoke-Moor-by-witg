@@ -1346,8 +1346,8 @@
   {
     "photo_id": 3643,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - John Coursey Household",
-    "subject_names": "Record Federal Census - John Coursey Household",
+    "title_or_caption": "Coursey_Alberta_Marcella_DC_DeathCertificate_1971.jpg",
+    "subject_names": "Coursey_Alberta_Marcella_DC_DeathCertificate_1971.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/5164_03b738e3_0610-00071.jpg",
@@ -1360,7 +1360,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - John Coursey Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Pennsylvania Historical and Museum Commission; Harrisburg, PA, USA; Pennsylvania (State). Death Certificates, 1906-1970; Box Number: 14; Certificate Number Range: 019051-019200\n\n### Individual Classification\n- **Primary Name**: John Coursey\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Vital Statistics. Medical Examiner's Certificate of Death. M.E. Case No. 799. Primary District No. 80 X. File No. 19086-71. Registered No. 2671.\n1. Apparent place of death: Residence, Philadelphia.\n2a. Physician pronouncing death: Dr. D. L. Contostavlos. 2b. Date and time of pronouncement: 2-9-71, 4:35 P.M., M.E.S.T. 2c. Place of pronouncement: Scene, Philadelphia.\n3. Usual residence: a. State: Penna. b. County: Phila. c. City: Phila. d. Street address: 809 W. Cambria Street.\n4. Name of deceased: Alberta Marcella Coursey.\n5. Sex: Female. 6. Race: Indian [as typed]. 7. Date of birth: 3-5-1937. 8. Age: 33. 9. Marital status: Married.\n11. Citizenship: U.S.A. 12. Usual occupation: Housewife.\n14. Birthplace: Delaware.\n15. Full name of spouse: John Coursey.\n17. Father's name: Edgar Morris.\n16. Mother's maiden name: Jane Harman.\n18. Informant's name: Marshall Coursey. 19. Relationship: Brother in Law.\n20. Medical certification: I hereby certify that on the basis of the investigation and examination of the body, in my opinion, death occurred on the date and time stated above and the causes of death were: I(a) Intra [word crossed out in the original] and Post-Partum Hemorrhage. II. Other significant conditions: Unattended Prenatal Period and Delivery; Multiparity.\n21a. Circumstances of significant injury: None.\n22. Was autopsy performed: No.\n23. Manner of death: Natural.\n24. Signature: [signature], M.D., Office of Medical Examiner, 13th and Wood Streets, Phila., Pa. 19107. 25. Date signed: 2-9-71.\n26a. Burial. 26b. Date: Feb. 15, 1971. 26c. Name of cemetery: Indian Mission Church Cem. 26d. Location: Sussex Co., Delaware.\n27. Date rec'd by registrar: Feb. 10, 1971. 28. Registrar's signature: [illegible].\n29. Signature of funeral director: Edward [illegible], 2008 N. Broad St.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -1514,8 +1514,8 @@
   {
     "photo_id": 3635,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Sina Ridgway Household",
-    "subject_names": "Record Federal Census - Sina Ridgway Household",
+    "title_or_caption": "Johnson_Matilda_DC_DeathCertificate_1913.jpg",
+    "subject_names": "Johnson_Matilda_DC_DeathCertificate_1913.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212495-00807.jpg",
@@ -1528,7 +1528,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Sina Ridgway Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Certificates - 4\n\n### Individual Classification\n- **Primary Name**: Sina Ridgway\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Standard Death Certificate, Delaware. Registered No. 31.\n1. Place of death: County: Kent County. Hundred: Kenton. City: Wilmington [as written].\n2. Full name: Matilda Johnson.\n3. Sex: Female. 4. Color or race: Colored. 5. Widow.\n6. Date of birth: not known [as written]. 7. Age: 72 yrs.\n8. Occupation: (a) house work.\n9. Birthplace: Delaware.\n10. Name of father: Tillman Ridgway. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Sina Mosley. 13. Birthplace of mother: Delaware.\n14. Informant: Sarah [illegible], Cheswold, Del.\n15. Filed 6/30, 1913. Registrar: E. R. Steel.\n16. Date of death: June 29, 1913.\n17. I hereby certify that I attended deceased from May 25, 1913, to June 27, 1913, that I last saw her alive on June 27, 1913, and that death occurred on the date stated above, at 7 A.M. The cause of death was as follows: Chronic Nephritis. Contributory (secondary): Uraemic Coma [as read]. Signed: W. L. Vaughan, June 29, 1913, Leipsic, Del.\n19. Place of burial or removal: Fork Branch. Date of burial: July 1, 1913.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -2165,8 +2165,8 @@
   {
     "photo_id": 3604,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Naomi Thompson Household",
-    "subject_names": "Record Federal Census - Naomi Thompson Household",
+    "title_or_caption": "Thompson_John_W_DC_DeathCertificate_1921.jpg",
+    "subject_names": "Thompson_John_W_DC_DeathCertificate_1921.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212510-01694.jpg",
@@ -2179,7 +2179,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Naomi Thompson Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Certificates - 19\n\n### Individual Classification\n- **Primary Name**: Naomi Thompson\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 115.\n1. Place of death: County: Sussex. Hundred: Indian River. Village: Millsboro.\n2. Full name: John W. Thompson.\n3. Sex: M. 4. Color or race: C. 5. Married.\n6. Date of birth: Dec. 18, 1837 [year overwritten in the original]. 7. Age: 84 yrs., 7 mos., 4 ds. [as written].\n8. Occupation: (a) Farmer.\n9. Birthplace: Delaware.\n10. Name of father: Colum[illegible] Thompson. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: [illegible] Street. 13. Birthplace of mother: Delaware.\n14. Informant: [illegible] Thompson, Millsboro, Del.\n15. Filed July 28, 1921. Local Registrar: [signature].\n16. Date of death: July 24, 1921.\n17. I hereby certify that I attended deceased from July 17, 1921, to July 22, 1921, that I last saw him alive on July 17, 1921, and that death occurred on the date stated above, at 3:15 P.M. The cause of death was as follows: Arteriosclerosis (duration 8 mos.). Signed: [illegible], M.D., July 25, 1921, Lewes, Del.\n19. Place of burial or removal: Johnson Chapel. Date of burial: July 26, 1921.\n20. Undertaker: [illegible], Millsboro, Del.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -2228,8 +2228,8 @@
   {
     "photo_id": 3601,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Mary E Household",
-    "subject_names": "Record Federal Census - Mary E Household",
+    "title_or_caption": "Thompson_John_W_DC_DeathCertificate_1945.jpg",
+    "subject_names": "Thompson_John_W_DC_DeathCertificate_1945.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/42410_2321306652_0816-03397.jpg",
@@ -2242,7 +2242,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Mary E Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Pennsylvania Historical and Museum Commission; Harrisburg, PA, USA; Pennsylvania (State). Death Certificates, 1906-1968; Certificate Number Range: 097501-100050\n\n### Individual Classification\n- **Primary Name**: Mary E\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 99901. Registered No. 22169.\n1. Place of death: (a) County: Phila. (b) City or borough or township: Phila. (c) Street address: 4859 Fairmount Ave.\n2. Usual residence of deceased: (a) State: Pa. (b) County: Phila. (c) City or town: Phila. (d) Street No.: 4859 Fairmount Ave.\n3(a). Full name: John W. Thompson.\n4. Sex: M. 5. Color or race: Col. 6(a). Married. 6(b). Name of wife: Mary E.\n7. Birth date of deceased: May 7 [year not stated]. 8. Age: 68 years.\n9. Birthplace: Millsboro, Delaware.\n10. Usual occupation: Farmer.\n12. Father's name: Josiah Thompson. 13. Birthplace: Del.\n14. Mother's maiden name: Mary Ann Thompson. 15. Birthplace: Del.\n16(a). Informant: Sarah Johnson [as read]. (b) Address: 4859 Fairmount Ave.\n17(a). Removal. (b) Date thereof: 11-15-45. (c) Place: Millsboro, Del.\n18(a). Signature of funeral director: C. H. [illegible]. (b) Address: 2125 Christian St.\n19(a). Date received local registrar: 11-15-45. (b) Registrar's signature: Joseph A. Farrell [as read].\nMedical certification. 20. Date of death: Nov. 14th, 1945, hour 2, minute 20 P.M.\n21. I hereby certify that I attended the deceased from Nov. 1, 1945, to Nov. 14, 1945; I last saw him alive on Nov. 13, 1945; and that death occurred on the date and hour stated above. Immediate cause of death: Arteriosclerotic Heart Disease & Chronic Nephritis (duration 2 weeks).\n23. Signature: Earl L. [illegible], M.D., 4714 Woodland [Ave.]. Date signed: 11/14/45.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -2354,8 +2354,8 @@
   {
     "photo_id": 3595,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Armelia Household",
-    "subject_names": "Record Federal Census - Armelia Household",
+    "title_or_caption": "Street_David_P_DC_DeathCertificate_1911.jpg",
+    "subject_names": "Street_David_P_DC_DeathCertificate_1911.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212493-00205.jpg",
@@ -2368,7 +2368,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Armelia Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Certificates - 2\n\n### Individual Classification\n- **Primary Name**: Armelia\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Standard Death Certificate, Delaware. Registered No. 3.\n1. Place of death: County: Sussex Co. Hundred: Indian River.\n2. Full name: David P. Street.\n3. Sex: Man. 4. Color or race: Collard [as written]. 5. Married.\n6. Date of birth: March 10, 1822. 7. Age: 89 yrs., 25 ds.\n8. Occupation: (a) farmer.\n9. Birthplace: Delaware.\n10. Name of father: dont now [as written]. 11. Birthplace of father: dont now.\n12. Maiden name of mother: Armelia Street. 13. Birthplace of mother: Delaware.\n14. Informant: Matilda Street, Millsboro, Del.\n15. Filed April, 1911. Registrar: [signature].\n16. Date of death: April 5th, 1911.\n17. I hereby certify that I attended deceased from April 4, 1911, to April 5, 1911, that I last saw him alive on April 4, 1911, and that death occurred on the date stated above, at 5 P.M. The cause of death was as follows: Senile Debility (duration 1 yr.). Signed: Wm. [illegible] Jones [as read], M.D., April 11, 1911, Millsboro, Del.\n19. Place of burial or removal: Johnson Chapel. Date of burial: April 9, 1911.\n20. Undertaker: Calvin Clark, Millsboro, Del.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -3383,8 +3383,8 @@
   {
     "photo_id": 3546,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Charles Jackson Household",
-    "subject_names": "Record Federal Census - Charles Jackson Household",
+    "title_or_caption": "Clark_Lillie_M_DC_DeathCertificate_1916.jpg",
+    "subject_names": "Clark_Lillie_M_DC_DeathCertificate_1916.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212501-00589.jpg",
@@ -3397,7 +3397,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Charles Jackson Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Certificates - 10\n\n### Individual Classification\n- **Primary Name**: Charles Jackson\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Standard Death Certificate, Delaware. Registered No. 5.\n1. Place of death: County: Sussex. Hundred: Lewes & Rehoboth. Village: Rehoboth.\n2. Full name: Lillie M. Clark.\n3. Sex: Female. 4. Color or race: Black. 5. Married.\n6. Date of birth: Aug. 27, 1869. 7. Age: 37 yrs., 10 mos., 13 ds. [as written].\n8. Occupation: (a) home wife.\n9. Birthplace: Delaware.\n10. Name of father: Charles Jackson. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Mary A. Harmon. 13. Birthplace of mother: Delaware.\n14. Informant: [blank].\n15. Filed July 12, 1916. Registrar: [signature].\n16. Date of death: July 10, 1916.\n17. I hereby certify that I attended deceased from Sept., 1915, to July 10th, 1916, that I last saw her alive on July 8th, 1916, and that death occurred on the date stated above, at 12 Noon. The cause of death was as follows: Chronic Interstitial Nephritis (duration 6 mos.). Contributory (secondary): Chronic endocarditis (duration 6 yrs.). Signed: R. C. Beebe [as read], M.D., July 11th, 1916, Lewes, Del.\n19. Place of burial or removal: Israel M.E. Cemetery [as read]. Date of burial: July 12, 1916.\n20. Undertaker: Wm. J. Atkins [as read], Lewes, Del.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -3446,8 +3446,8 @@
   {
     "photo_id": 3543,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Bessie Hemby Household",
-    "subject_names": "Record Federal Census - Bessie Hemby Household",
+    "title_or_caption": "Hemby_Bessie_DC_DeathCertificate_1964.jpg",
+    "subject_names": "Hemby_Bessie_DC_DeathCertificate_1964.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/46628_520306900_0049-02542.jpg",
@@ -3460,7 +3460,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Bessie Hemby Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Pennsylvania Historical and Museum Commission; Harrisburg, PA, USA; Pennsylvania (State). Death Certificates, 1906-1968; Box Number: 2411; Certificate Number Range: 108401-111250\n\n### Individual Classification\n- **Primary Name**: Bessie Hemby\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Colored (Black)`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Vital Statistics. Medical Examiner's Certificate of Death. M.E. Case No. 4921. Primary District No. 80 X. File No. 110020. Registered No. 26835.\n1. Apparent place of death: Residence, Philadelphia.\n2a. Physician pronouncing death: Dr. Kulin. 2b. Date and time of pronouncement: 11/7/64, 3:40 A.M., M.E.S.T. 2c. Place of pronouncement: St. Lukes Hosp., Philadelphia.\n3. Usual residence: a. State: Pa. b. County: Phila. c. City: Phila. d. Street address: 545 Wendell Court.\n4. Name of deceased: Bessie Hemby.\n5. Apparent date and time of death: 11/7/64, M.E.S.T.\n6. Sex: Female. 7. Race: Colored. 8. Date of birth: 5/19/1906. 9. Age: 58. 10. Marital status: Married.\n11. Citizenship: USA. 12. Usual occupation: Housewife. 13. Social Security Number: None.\n14. Birthplace: Delaware. 15. If veteran: None.\n16. Full name of spouse: Grant Hemby.\n18. Father's name: Harry Jackson.\n17. Mother's maiden name: Elizabeth Frame.\n19. Informant's name and relationship: Grant Hemby, Husband.\n20. Medical certification: I hereby certify that on the basis of the investigation and examination of the body, in my opinion, death occurred on the date and time stated above and the causes of death were: I(a) Presumably Natural Disease.\n21. Autopsy: No.\n23. Manner of death: Natural.\n24. Signature: M. E. Aronson [as read], M.D., Office of Medical Examiner, 13th and Wood Streets, Phila. 7, Pa. 25. Date signed: 11/7/64.\n26a. Burial. 26b. Date: 11-12-64. 26c. Name of cemetery: Israel. 26d. Location: Rehoboth, Delaware.\n27. Date rec'd by registrar: Nov. 10, 1964. 28. Registrar's signature: Joseph C. Farrell [as read].\n29. Signature of funeral director: G. A. Bechtel [as read], 2149 Federal St., Phila., Pa.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -3971,8 +3971,8 @@
   {
     "photo_id": 3518,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Boan Harmon Household",
-    "subject_names": "Record Federal Census - Boan Harmon Household",
+    "title_or_caption": "Harmon_Lillie_Jane_DC_DeathCertificate_1927.jpg",
+    "subject_names": "Harmon_Lillie_Jane_DC_DeathCertificate_1927.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/42342_2421406271_0861-01420.jpg",
@@ -3985,15 +3985,15 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Boan Harmon Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Pennsylvania Historical and Museum Commission; Harrisburg, PA, USA; Pennsylvania (State). Death Certificates, 1906-1968; Certificate Number Range: 090001-093000\n\n### Individual Classification\n- **Primary Name**: Boan Harmon\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 91302. Registered No. 21840. Registration District No. 1. Primary Registration District No. 48.\n1. Place of death: [place entries overwritten in the original; the street entry reads] 1835 Hoffman St., Philadelphia.\n2. Full name: Lillie Jane Harmon.\n3. Sex: F. 4. Color or race: C. 5. Widowed.\n6. Date of birth: July 30, 1848. 7. Age: 79 years, 4 months, 2 days [as written].\n8. Occupation of deceased: (a) none.\n9. Birthplace: [illegible] Co., Delaware.\n10. Name of father: Boan Harmon. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Lydia Clark. 13. Birthplace of mother: Delaware.\n14. Informant: Bertha Simons, 1835 Hoffman St.\n15. Filed Nov. 1, 1927. Registrar: [illegible].\n16. Date of death: Oct. 28th, 1927.\n17. I hereby certify that I attended deceased from Oct. 24th, 1927, to Oct. 28th, 1927, that I last saw her alive on Oct. 28th, 1927, and that death occurred on the date stated above, at 5:05 P.M. The cause of death was as follows: Broncho-Pneumonia (duration 4 ds.). Contributory (secondary): Senility. Did an operation precede death? No. Was there an autopsy? No. Signed: [illegible], M.D., 10/31/1927, 1020 S. 22nd St.\n19. Place of burial, cremation or removal: Millsborough, Del. [as written]. Date of burial: 11/3/27.\n20. Undertaker: Florence A. White, 1412 S. 20th St.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
   {
     "photo_id": 3517,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Berttha Simon Household",
-    "subject_names": "Record Federal Census - Berttha Simon Household",
+    "title_or_caption": "Simon_Beatha_DC_DeathCertificate_1960.jpg",
+    "subject_names": "Simon_Beatha_DC_DeathCertificate_1960.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/42410_2421406260_0767-02907.jpg",
@@ -4006,7 +4006,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Berttha Simon Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Pennsylvania Historical and Museum Commission; Harrisburg, PA, USA; Pennsylvania (State). Death Certificates, 1906-1968; Certificate Number Range: 116701-119400\n\n### Individual Classification\n- **Primary Name**: Berttha Simon\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Colored (Black)`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Division of Vital Statistics. Certificate of Death. File No. 119060-60. Registered No. 23167. Primary Dist. No. 80.\n1. Place of death: a. County: Phila. b. City: Phila. d. Full name of hospital or institution: Bishop White Conv. Home.\n2. Usual residence: a. State: Penna. b. County: Phila. c. City: Phila. d. Street address: 816 N. May St.\n3. Name of deceased: Beatha Simon [as written].\n4. Date of death: Nov. 30, 1960.\n5. Sex: F. 6. Color or race: C. 7. Separated. 10. Full name of spouse: John Simon.\n8. Date of birth: 5-25-1890. 9. Age: 70.\n11. Birthplace: Millsboro, Del. 12. Citizen of what country: USA.\n13. Father's name: Eli Harmon.\n14. Mother's maiden name: Lydia Jane Harmon.\n15. Usual occupation: Housewife. 16. Social Security No.: [dash].\n17. Informant: James Sharpes [as read], 1919 Mountain St.\n18. Cause of death: (a) Coronary Occlusion (interval between onset and death: 10 minutes), due to (b) Coronary Artery Disease, due to (c) Atherosclerosis. Part II, other significant conditions: Degenerative Arthritis.\n20. Autopsy: No.\n22. I hereby certify that I attended the deceased from June 1, 1957, to Nov. 30, 1960, that I last saw the deceased alive on Nov. 30, 1960, and that death occurred at 2:40 P.M., E.S.T., from the causes and on the date stated above.\n23a. Signature: Joseph L. Williams, M.D. 23b. Address: 5513 W. Girard Ave. 23c. Date signed: 11/30/60.\n24a. Removal. 24b. Date: 12-4-60. 24c. Name of cemetery: Harmony Meth. Church Cem. 24d. Location: Millsboro, Del.\nDate rec'd by local reg.: Dec. 2, 1960. Registrar's signature: Joseph C. Harrell [as read].\n25. Funeral director: William [illegible], 1410 So. 20th St., Phila., Pa.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -4034,8 +4034,8 @@
   {
     "photo_id": 3515,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Bane Harmon Household",
-    "subject_names": "Record Federal Census - Bane Harmon Household",
+    "title_or_caption": "Harmon_Daniel_DC_DeathCertificate_1920.jpg",
+    "subject_names": "Harmon_Daniel_DC_DeathCertificate_1920.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212509-01750.jpg",
@@ -4048,7 +4048,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Bane Harmon Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Certificates - 18\n\n### Individual Classification\n- **Primary Name**: Bane Harmon\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 195.\n1. Place of death: County: Sussex. Hundred: Indian River.\n2. Full name: Daniel Harmon.\n3. Sex: Male. 4. Color or race: Black. 5. Widower.\n6. Date of birth: Feb. 18, 1850 [year overwritten in the original]. 7. Age: 70 yrs., 10 mos., 10 ds.\n8. Occupation: (a) Farmer.\n9. Birthplace: Delaware.\n10. Name of father: Bane Harmon [name overwritten in the original]. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Liddy Jane Clark. 13. Birthplace of mother: Delaware.\n14. Informant: Nellie Morris [as read], Lewes, Del.\n15. Filed Dec. 30, 1920. Local Registrar: [signature].\n16. Date of death: Dec. 28, 1920.\n17. I hereby certify that an inquest was held upon the body of the above named deceased on the 29th day of Dec., 1920; that the jury rendered a verdict giving the cause of death as follows: Bright disease (duration 6 mos.). Signed: J. A. Warrington [as read], Coroner, Georgetown, Del.\n19. Place of burial or removal: Laurel. Date of burial: Dec. 31, 1920.\n20. Undertaker: Wm. J. [illegible], Lewes, Del.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -4790,8 +4790,8 @@
   {
     "photo_id": 3479,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Mary Davis Household",
-    "subject_names": "Record Federal Census - Mary Davis Household",
+    "title_or_caption": "Davis_Morris_DC_DeathCertificate_1916.jpg",
+    "subject_names": "Davis_Morris_DC_DeathCertificate_1916.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212501-00664.jpg",
@@ -4804,7 +4804,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Mary Davis Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Certificates - 10\n\n### Individual Classification\n- **Primary Name**: Mary Davis\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "Standard Death Certificate, Delaware. Registered No. 18.\n1. Place of death: County: Sussex. Hundred: Indian River. Village: Millsboro.\n2. Full name: Morris Davis.\n3. Sex: M. 4. Color or race: C. 5. Married.\n6. Date of birth: Mar. 15, 1858. 7. Age: 58 yrs., 8 mos., 27 ds.\n8. Occupation: (a) Farmer.\n9. Birthplace: Delaware.\n10. Name of father: Wm. H. Davis. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Nancy Carmine. 13. Birthplace of mother: Delaware.\n14. Informant: J. W. Harmon [as read], Millsboro.\n15. Filed Dec. 2, 1916. Registrar: [illegible].\n16. Date of death: Nov. 12, 1916.\n17. I hereby certify that I attended deceased from Sept. 1st, 1916, to Nov. 5th, 1916, that I last saw him alive on Nov. 5th, 1916, and that death occurred on the date stated above, at 11 A.M. The cause of death was as follows: Brights disease and [illegible] of the intestines. Signed: [illegible], M.D., Nov. 13th, 1916, Millsboro, Del.\n19. Place of burial or removal: Harmony, Del. Date of burial: Nov. 15, 1916.\n20. Undertaker: [illegible], Millsboro, Del.",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -5651,8 +5651,8 @@
   {
     "photo_id": 3438,
     "category": "documents",
-    "title_or_caption": "Record Federal Census - Eliza Davis Household",
-    "subject_names": "Record Federal Census - Eliza Davis Household",
+    "title_or_caption": "Davis_Eliza_DC_DeathCertificate_1889.jpg",
+    "subject_names": "Davis_Eliza_DC_DeathCertificate_1889.jpg",
     "married_surname": "Davis",
     "approximate_year": "Record",
     "local_image_path": "assets/archive_media/documents/31297_212414-00717.jpg",
@@ -5665,7 +5665,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "## Record United States Federal Census - Eliza Davis Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Delaware Vital Records, 1800-1933; Series Number: Death Records - 34\n\n### Individual Classification\n- **Primary Name**: Eliza Davis\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+    "transcription": "State of Delaware. Certificate of a Death. [Town and hundred blank], Sussex County. (Handwritten at the head: \"Davis, Eliza.\")\nFull name of Deceased: Eliza Davis.\nAge: [blank]. Color: Colord [as written].\nNation or State: Del.\nResidence: Norwich.\nOccupation: Wife.\nSex: Female.\nName and nation of parents: Wesley Johnson & Wife.\nCause of death and complications: Consumption.\nDate of Death: July 3rd, 1889.\nSignature and residence of Reporter: [blank]. The return line at the foot is partly covered in this copy: [obscured].",
     "dates_mentioned": "Record",
     "flag_for_human_review": 0
   },
@@ -9256,7 +9256,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "VS-5H-250M\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENTOFHEALTH\nPrimary\nBUREAU OF VITAL STATISTICS\nDist. No\nCERTIFICATEOFDEATH\nRegistered No\nMPNOeo\n115\nLPLACEOFDEATH\n2.USUAL RESDENCE OF DECEASED\naCounty..A.a...\na State\n.CNO\n(b) County\n(b) City or borough or township\nc) Name of hospital or institution\nc City or town\n.L.1..2\nOnR\n0..2\n...\n(If outside city or town limits, write RURAL)\n(If not in hospital or institution write street number or location)\n(d Street No.\ny",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 2493. Registered No. 2591.\n1. Place of death: (a) County: Philadelphia. (b) City or borough or township: Phila. (c) Name of hospital or institution: Pennsylvania Hosp.\n2. Usual residence of deceased: (a) State: Penna. (b) County: Phila. (c) City or town: Philadelphia. (d) Street No.: 744 Winton St.\n3(a). Full name: Mary C. Wright.\n4. Sex: Female. 5. Color or race: Col. 6(a). Married. 6(b). Name of husband or wife: Charles.\n7. Birth date of deceased: December 7, 1887. 8. Age: 55 years.\n9. Birthplace: Philadelphia, Penna.\n10. Usual occupation: Housewife.\nFather: 12. Name: George Simmons. 13. Birthplace: Rhode Island.\nMother: 14. Maiden name: Mary [surname written as a question mark]. 15. Birthplace: Unknown.\n16. Informant: Charles Wright, 744 Winton St.\n17(a). Burial. (b) Date thereof: 2-4-43. (c) Place: Mt Lawn Cemetery.\n18. Funeral director: Geo. Black [signature as read], 1410-12 S. 20th St.\n19(a). Date received by local registrar: 2-4-43. Registrar: Joseph A. Powell.\nMedical certification: 20. Date of death: Month: Jan., day: 31, year: 1943, hour 4, minute 01 P.M.\n21. I hereby certify that I attended the deceased from 12-27, 1942, to 1-31, 1943, that I last saw her alive on 1-31, 1943, and that death occurred on the date and hour stated above. Immediate cause of death: Pulmonary Emboli, bilateral; due to Thrombophlebitis [illegible], right side. Other conditions: Coronary occlusion.\n23. Signature: [illegible], M.D. Date signed: 1-31-43.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -9298,7 +9298,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "IVS-20008-150M--443\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENT OFHEALTH\nFle No\n10087\nPrimary\nBUREAU OF VITAL STATISLICS\nDist. No.\nReglstered No.\nCERTTFCATEOFDEATH\n35\n.PLACE OF DENT\n2.USUAL RESIDENCE OF DECEASED:\na) County.....\na) State\n(b County\n(b) Township....\n(c Borough\nc)City or town\ndCity........\nIf outside city or town Timits,w\nte RURAL\neName of hospita\nwntn",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 10087. Registered No. 1213.\n1. Place of death: (a) County: Philadelphia. (d) City: Philadelphia. (e) Name of hospital or institution: George [illegible] Free Home for Incurable Cancer. (f) Length of stay in hospital or inst.: 8 mos. 20 days.\n2. Usual residence of deceased: (a) State: Penna. (b) County: Phila. (c) City or town: Philadelphia. (d) Street No.: 744 Winton St.\n3(a). Full name: Charles E. Wright.\n4. Sex: M. 5. Color or race: Col. 6(a). Widowed. 6(b). Name of husband or wife: Mary.\n7. Birth date of deceased: December 26, 1880. 8. Age: 65 years, 0 months, 21 days.\n9. Birthplace: Philadelphia, Penna.\n10. Usual occupation: Retired.\nFather: 12. Name: Joseph Wright. 13. Birthplace: Delaware.\nMother: 14. Maiden name: Sarah Blount. 15. Birthplace: Delaware.\n16. Informant: Luna Russell, 744 Winton St.\n17(a). Burial. (b) Date thereof: 1/21/46. (c) Place: Mt. Lawn, County: Del., State: Pa.\n18. Funeral director: Florence J. White [signature as read], 1410-12 S. 20th St.\n19(a). Date received by local registrar: 1-18-46. Registrar: Joseph G. [illegible].\nMedical certification: 20. Date of death: Month: Jan., day: 17, year: 1946, hour 7, minute 50 A.M.\n21. I hereby certify that I attended the deceased from April 29, 1945, to Jan. 17, 1946, that I last saw him alive on Jan. 11, 1946, and that death occurred on the date and hour stated above. Immediate cause of death: Carcinoma of Rectum.\n23. Signature: [illegible], M.D. Address: 3702 [illegible] Broad. Date signed: 1-17-46.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -10117,7 +10117,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "WM.H.HANCKEBM.D.\nMONDAYS,WEDNESDAYS ANO SATURDAYS.\nVISITINS,DAYS,\nSUPERINTENDENT\nSTATE OF DELAWARE.\n2TO6P.M.\nDELAWARE\nSTATE HOSPITAL AT FARNHURST\nODNESSED TO SUPARIKTENDNT\nIN AGARD\nSHOULO\nVA221\nFARNHURST.\nDEL..\n9\n22\nL\nA\nHgU\nQZ",
+    "transcription": "Wm. H. Hancker, M.D., Superintendent. State of Delaware. Delaware State Hospital at Farnhurst. Visiting days: Mondays, Wednesdays and Saturdays, 2 to 6 P.M. All letters in regard to patients should be addressed to Superintendent. Farnhurst, Del. [stamped: Mar. 22, 1906]\nThis is to Certify that George D. Salmons died in the Delaware State Hospital at Farnhurst of \"Uraemia\" on the 12th day of March, 1906. Wm. H. Hancker, M.D., Medical Superintendent.\nPersonally came before me on the 22nd day of March, 1906, Doctor Wm. H. Hancker, who swore that the above statement is correct. John G. Baughman, Notary Public.",
     "dates_mentioned": "[\"1862\"]",
     "flag_for_human_review": 0
   },
@@ -10537,7 +10537,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "RETURN TO THE PROPER LOCAL REGISTRAR\nSTATE OF DELAWARE\nBUREAU OF VITAL STATISTICS\nPLACE OF DEATH\nCERTIFICATE OF DEATH\nRegistesed No\nial  j.\ndeats eccerod lne\nWad.\nNA\nesd af etrset\nFULL NAME\nMEDICAL CERTIFICATE OF DCATH\nPERSONAL AND STATISTICAL PARTICULAAS\n4CO\nOR OR RACESINGLE\nWIOOWED,\nMARRIEO\nDiisor\nDAFEOF DEAT\nHel\n(Munth)\n13\n(Day)\n199\n(Year)\nDATE OF BIRTH\nWrite the wnd\nOR OIVORCES\nHsgBy CERTFY.That I attesded deceased from",
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death.\n1. Place of death: County: Kent. Hundred: Kenton. Village: Cheswold.\n2. Full name: Allen Reed.\n3. Sex: Male. 4. Color or race: [illegible]. 5. Widower.\n6. Date of birth: March 19, 1854. 7. Age: 74 yrs., 11 mos., 25 ds.\n8. Occupation: (b) Farm work.\n9. Birthplace: M.D.\n10. Name of father: Thomas Reed. 11. Birthplace of father: M.D.\n12. Maiden name of mother: Dont Know [as written]. 13. Birthplace of mother: [blank].\n14. Informant: Effie F. Carney [as read], Cheswold, Del.\n15. Filed Feb. 16, 1929. Local Registrar: Harry P. Jones.\n16. Date of death: Feb. 13th, 1929.\n17. I hereby certify that I attended deceased from Feb. 1st, 1929, to Feb. 13th, 1929, that I last saw him alive on Feb. 13th, 1929, and that death occurred on the date stated above, at 10:30 P.M. The cause of death was as follows: Myocarditis. Contributory (secondary): General Debility and Arterio Sclerosis. Signed: W. C. Deakyne [as read], M.D., 2-16-1929, Smyrna, Del.\n19. Place of burial or removal: Fork Branch Cem. Date of burial: Feb. 16, 1929.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "[\"1929\"]",
     "flag_for_human_review": 0
   },
@@ -10558,7 +10558,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "HVS-2000750M-9.46\n-10\nCOMMONWEALTH OF PENNSYLVANIA\nFile No.\nDEPARTMENTOF HEALTH\nBUREAU OF VITAL STATISTICS\nPrimaro\n3\nCERTIFICATE OF DEATH\nRegistered\n115\nI.PLACE OF DEATH:\n2.USUAL RESIDENCE\nDECEASED:\na) County\nb Township\na State\nc) Borough\n(c City or town\nd City\nOf outside\nTimits,\nwrite RURAL)\ne Name of hospital\nD\nWO\nor institution",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 47180. Registered No. 9808.\n1. Place of death: (a) County: Phila. (d) City: Phila. (e) Name of hospital or institution: St. Lukes Hospital.\n2. Usual residence of deceased: (a) State: Penna. (b) County: Phila. (c) City or town: Phila. (d) Street No.: 734 Winton St.\n3(a). Full name: Mabel E. Ray.\n4. Sex: F. 5. Color or race: Col. 6(a). Married.\n7. Birth date of deceased: April 8, 1889. 8. Age: 60 years.\n9. Birthplace: Phila., Penna.\n10. Usual occupation: Housewife.\nFather: 12. Name: Henry R. Rush. 13. Birthplace: Pa.\nMother: 14. Maiden name: Carrie Lewis. 15. Birthplace: Md.\n16. Informant: Harry Carter, 734 Winton Street.\n17(a). Burial. (b) Date thereof: May 19, 1949. (c) Place: Eden, County: Del., State: Pa.\n18. Funeral director: Jimmie E. Morris [signature as read], 717 So. 19th Street.\n19(a). Date received by local registrar: May 18, 1949.\nMedical certification: 20. Date of death: Month: May, day: 14, year: 1949. Cause of death: [lines blank]. Stamped across the medical section: \"INFORMATION SUPPLIED BY CORONER'S OFFICE ON THIS CERTIFICATE (NOT OFFICIAL)\" and \"Major findings: INQUEST PENDING.\"\n23. Signature: [illegible], M.D., Coroner. Address: Phila. Date signed: 5/15/49.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -10852,7 +10852,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "il.aro.\nP\n1153954\natp Piercs\naanah wd.ohe Cnmnoeaith nf assarhse\ns.ewy\nOFFICE OF THE SECRETARY\nDIVISION OF VITAL STATISTICS\nBOSTON,\n3.1920\nHrby Crrtify That the DEATH of\neree\nharooMlborn atLe\nson of\nHiehard\nO\ndaae\nLerc\nand\naged..\n.yrs.\n.mos.\ndayswho dicdaarolfl\non the/8day of\nful\nin the year /90.\ntHeart srae",
+    "transcription": "The Commonwealth of Massachusetts, Office of the Secretary, Division of Vital Statistics. Boston, April 23, 1920.\nI Hereby Certify That the DEATH of Philip Pierce, of Randolph, born at New Jersey, son of Richard Pierce and [mother's name blank], aged 64 yrs., who died at Randolph on the 18th day of July, in the year 1902, of Heart Disease, appears of record in this office by duly attested Return of the Clerk of the Town of Randolph for that year.\nWitness the Great Seal of the Commonwealth hereunto affixed at the date first above written. Albert P. Langtry [signature as read], Secretary of the Commonwealth.\nYear 1902. Vol. 530. Page 110. No. 33. NO FEE.",
     "dates_mentioned": "[\"1902\", \"2013\"]",
     "flag_for_human_review": 0
   },
@@ -10957,7 +10957,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "E\nH\nJeise\nHalHatisli\nM\n.ottUmeMedical.fuhcrinlendente\nte BurauclitalStalisticsc theMate ofNew ferseyd\nereby Cerlyly.thatthefellowingtsaAu.und crrrcl lia\ncript from theiecerdefLcathi in my /i\nSATEOFDEATH\nAME or DtcEASE\nFDECEASED\nOot..19.1982\nChes. Pierce\nMale\nMarried\nPCCUPAnSs\nHetired\nBridgeton...J.\n.J.\nHot Known\nCirrhosis of Livor\nn CestmuLlllterent..Lhare.haewnt\niclmy hand and allisrdthc CMicral\nJealclsaid.Suica.alheulentht\ntwentieth\na\nFebruary\n1102\nATTES",
+    "transcription": "Department of Health of the State of New Jersey, Bureau of Vital Statistics.\nI, Jacob C. Price, Medical Superintendent of the Bureau of Vital Statistics of the State of New Jersey, do hereby Certify, that the following is a true and correct transcript from the record of Deaths, in my office.\nDate of death: Oct. 19, 1922. Name of deceased: Chas. Pierce. Sex of deceased: Male. Married or single: Married.\nAge: 79. Occupation: Retired. Place of death: Bridgeton, N. J. Place of birth: N. J.\nName of parents: Not Known. Cause of death: Cirrhosis of Liver.\nIn Testimony Whereof, I have hereunto set my hand, and affixed the Official Seal of said Bureau, at Trenton, this twentieth day of February, A.D. 1924. Jacob C. Price, M.D., Medical Superintendent. Attest: David S. South, State Registrar.",
     "dates_mentioned": "[\"1922\", \"2008\"]",
     "flag_for_human_review": 0
   },
@@ -11419,7 +11419,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "O\nTATE\n15DATE OF DEATH\nMEDICAL CERTIFICATE\nOF DEATH\nHEREBY\nCERTIFY.Tht\nSoe\nattended\nfrom\n1623\nS\n()\nthatItaet\no2\nllve on\n191\noy\n19\nAGE\na\nmin.7\nhre\nTH CAUSEOF\nth ocourred\nITRX\non the ds",
+    "transcription": "State of New Jersey, Bureau of Vital Statistics. Certificate and Record of Death.\n1. Place of death: County: Cumberland. Township: Greenwich.\n2. Full name of deceased: Jediah Pierce.\n3. Sex: Male. 4. Color or race: Negro. 5. Married.\n6. Date of birth: Nov. [day blank], 1823. 7. Age: 88 yrs.\n8. Occupation: (a) Laborer.\n9. Birthplace: New Jersey.\n10. Name of father: O. W. [initials only]. 11. Birthplace of father: New Jersey.\n12. Maiden name of mother: Margaret Pierce. 13. Birthplace of mother: New Jersey.\n14. Informant: Allan Harris, Greenwich, N.J.\n16. Date of death: Nov. 28, 1911.\n17. I hereby certify that I attended deceased from Nov. 14, 1911, to Nov. 28, 1911, that I last saw him alive on Nov. 27, 1911. The cause of death was as follows: Chronic Cystitis (duration 3 yrs.). Contributory (secondary): General debility (duration 1 yr.). Signed: Allan Harris, M.D., Greenwich, N.J.\n19-20. Place of burial and undertaker: [cut off / obscured in this copy].",
     "dates_mentioned": "[\"1911\"]",
     "flag_for_human_review": 0
   },
@@ -11440,7 +11440,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "Count\nState of New Jersey-Bureau of Vital Statistics\nTownshig\nCERTIFICATE AND RECORD OF DEATH\nReglstorod No\nVillage\nCit\nWrd)\nmbosplial or Snstltutlon\nre Ms MANE lnslead\nf death ccouzred in\nSULL\nNAMEOF\nDPOEASEC\nofstreet and nupber.\nPERSONAL AND STATISTICAL PARTICULARS\nMEDICAL CERTIFICATE OF DEATH\nDATE OF DEATH\nDATEOP\nH\nThatIai\nAGE\nthatI\nnd thatd\ncooured\ndate\nOCCUPATICA\naTredeProfession.or\nbGenerainstare of ldastry",
+    "transcription": "State of New Jersey, Bureau of Vital Statistics. Certificate and Record of Death.\nPlace of death: County: Cumberland. City: Bridgeton, Bridgeton Hospital.\nFull name of deceased: Ephraim Pierce.\nSex: Male. Color or race: Black. Married.\nDate of birth: June 12, 1844. Age: 69 yrs., 2 mos., 17 ds.\nOccupation: (a) Laborer.\nBirthplace: U.S.\nParents: Name of father, birthplace of father, maiden name of mother, birthplace of mother: [all left blank with dashes].\nInformant: Chas. R. Tomlin, Bridgeton, N.J.\nFiled Sept. 1, 1913. Registrar: J. B. Jones.\nDate of death: Aug. 29, 1913.\nI hereby certify that I attended deceased from Aug. 28, 1913, to Aug. 29, 1913, that I last saw him alive on Aug. 29, 1913, and that death occurred on the date stated above, at 9 P.M. The cause of death was as follows: Constriction of small intestine (duration 3 ds.). Contributory (secondary): Toxaemia from fecal retention (duration 1 ds.). Signed: E. S. Corson, M.D., Aug. 31, 1913, Bridgeton, N.J.\nPlace of burial or removal: Gouldtown Cem. Date of burial: Sept. 1, 1913.\nUndertaker: Chas. R. Tomlin, Bridgeton, N.J.",
     "dates_mentioned": "[\"1913\"]",
     "flag_for_human_review": 0
   },
@@ -11923,7 +11923,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "RETURN TO THE PROPER LOCALREGISTRAR\nPLACE OF DEATH\nSTATE OFDELAWARE\nBUREAU OF VITAL STATISTICS\nCERTIFICATE OF DEA\nRegistered N\nPERSONAL AND STATISTICAL PARTICULARS\nFULLNAME\nCOLOR OR RACE\nGINOLE\nOF BIRTH\nR OIVORCED\nWIOOMEO\nMARRSED\nthe word\n19\nYesr)\nat It\n1day\nke\ned tt dearh.ocey\nCer re f idry\nw\nTCAUSEOFDEATH\nhich enployed or emp\nMRTHPLACE\nSate or country\n.r ebhment in",
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 2.\n1. Place of death: County: Kent. Hundred: Kenton. Village: Cheswold.\n2. Full name: Elmira Muntz.\n3. Sex: Female. 4. Color or race: Moor. 5. Widow.\n6. Date of birth: Aug. 18, 1844. 7. Age: 78 yrs.\n8. Occupation: (a) House work.\n9. Birthplace: M.D. [as written].\n10. Name of father: James Mason. 11. Birthplace of father: M.D.\n12. Maiden name of mother: Rebecca Carter. 13. Birthplace of mother: M.D.\n14. Informant: Leslie Muntz, Cheswold, Del.\n15. Filed Jan. 20, 1922 (local sub-registrar, R. C. Taylor); filed Jan. 25, 1922 (local registrar).\n16. Date of death: Jan. 18, 1922.\n17. I hereby certify that I attended deceased from Jan. 1, 1919, to Jan. 18, 1922, that I last saw her alive on Jan. 9, 1922, and that death occurred on the date stated above, at 11 A.M. The cause of death was as follows: Chronic Valvular Heart Disease (duration 20 yrs.). Signed: C. J. Prickett, M.D., 1/19/1922, Cheswold, Del.\n19. Place of burial or removal: Forest Grove Cem. Date of burial: Jan. 21, 1922.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "[\"1921\"]",
     "flag_for_human_review": 0
   },
@@ -11965,7 +11965,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "State of New Jersey\nSureau of\nVital Statistics\nCERTIFICATE AND\nRECORD OF\nDEATH\nNo\nIf an infer\n..\nFatkers Ne\nMother's Na\nattewad te\nied oy\ntate of Hew Jersep\nity of Camden\nClerk of the City of Camden\nin the State of New Jersey, do hereby certify that as such Clerk I am the\nawful custodian and keeper of the Record of Vital Statistics withig said City\nand that the annexed ce\ntucate is a true\nthe\nC\nremaining on file and of record in my office\nIn testimony whereof, I have bereunto se\nmy hand and have caused the cozporate seal oi\nthe City of Camden to be\nherewnto\nxed this",
+    "transcription": "State of New Jersey, Bureau of Vital Statistics. Certificate and Record of Death.\nFull Name of Deceased: James Munson.\nAge: 64 years. Color: Colord [as written]. Occupation: Watchman.\nBirthplace: New Jersey.\nLast Place of Residence: 633 Ferry Ave. How long resident in this State: 64 yrs.\nPlace of Death: 633 Ferry Ave., Camden, N.J.\nFather's Name: Philip. Country of Birth: U.S.\nMother's Name: Hannah. Country of Birth: [ditto].\nI hereby certify that I attended the deceased during the last illness, and that he died on the 28th day of Aug., 1905, and that the cause of death was Apoplexy. Length of sickness: 28 days.\nName of Undertaker: Geo. Blake [as read], Camden, N.J. Medical Attendant: J. J. Bicher [as read], Camden, N.J.\nPlace of Burial: Bridgeton, N.J.\nState of New Jersey, City of Camden, ss. I, J. V. Bradley, Clerk of the City of Camden, do hereby certify that the annexed certificate is a true copy of the death certificate of James Munson remaining on file and of record in my office. In testimony whereof, I have hereunto set my hand and have caused the corporate seal of the City of Camden to be hereunto affixed, this 7th day of February, A.D., 1907.",
     "dates_mentioned": "[\"2002\"]",
     "flag_for_human_review": 0
   },
@@ -11986,7 +11986,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "State ofNew JerseyBureau of Vital Statistics\nCERTIFICATE AND RECORD OF DEATH\nFull Nams of Deceased\n.......\nnamedso state,\nBirthelace\nthls Ssal\nFgther's N\nuntry of Birth\nMothers Nam\nCountry of Birth.\nhereby certi\nness.and t\ndied on\nLenglh of sickn\nYamc of Undert\nResidence of\nPiace of Burigl.\nate of Aew Fersey,\ncitp of Camden.\nClerk of the City of Camden\nn the State of New Jersey do hereby certify that as such Clerk I am the\nawful custodian and keeper of the Record of Vital Statistics within said City\nand that the annexed certificate is a true copy of the",
+    "transcription": "State of New Jersey, Bureau of Vital Statistics. Certificate and Record of Death.\nFull Name of Deceased: Adelia Munson.\nAge: 46 years. Color: Col. Occupation: [blank].\nBirthplace: New Jersey.\nLast Place of Residence: Camden, N.J.\nPlace of Death: 727 Chestnut St., Camden, N.J.\nFather's Name: Chas. Lloyd. Country of Birth: U.S.\nMother's Name: [not given]. Country of Birth: [ditto].\nI hereby certify that I attended the deceased during the last illness, and that she died on the 7th day of June, 1905 [year entry overwritten in the original], and that the cause of death was Pernicious Anemia. Length of sickness: 1 yr.\nName of Undertaker: J. V. Middleton, Camden, N.J. Medical Attendant: H. H. Davis, Camden, N.J.\nPlace of Burial: Gouldtown, N.J. [as read].\nState of New Jersey, City of Camden, ss. I, J. V. Bradley, Clerk of the City of Camden, do hereby certify that the annexed certificate is a true copy of the Death [record] of Adelia Munson remaining on file and of record in my office. In testimony whereof, I have hereunto set my hand and have caused the corporate seal of the City of Camden to be hereunto affixed, this Third day of April, A.D., 1907. J. V. Bradley, Clerk of the City of Camden.",
     "dates_mentioned": "[\"2002\"]",
     "flag_for_human_review": 0
   },
@@ -12007,7 +12007,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "FRMH\nTEOE NEWJERSE\nMdeath\noccurre\nWand\nhospitsl ot inststutsen\nIts MAE nstee\nstreet and number\nAEDAL\nokett.com",
+    "transcription": "Department of Health of the State of New Jersey, Bureau of Vital Statistics. Certificate and Record of Death.\nPlace of death: County: Camden. City: Camden, No. 830 Pearl St., 2d Ward.\nFull name of deceased: James H. Muncey.\nSex: M. Color or race: White. Widower.\nDate of birth: Aug. 20, 1837. Age: 81 yrs., 7 mos., 9 ds.\nOccupation: Carpenter.\nBirthplace: Dover, Del.\nName of father: Robert H. Muncey. Birthplace of father: Del.\nMaiden name of mother: Margaret [surname not given]. Birthplace of mother: Dover, Del.\nInformant: [illegible], 830 Pearl St.\nFiled 3/30, 1919. Registrar: [illegible].\nDate of death: Mar. 29th, 1919.\nI hereby certify that I attended deceased from June, 1918, to Mar. 29, 1919, that I last saw him alive on Mar. 28, 1919, and that death occurred on the date above stated, at 5 A.M. The cause of death was as follows: [illegible]. Contributory (secondary): Senility (duration 5 yrs.). Signed: David [illegible], M.D., 3/31, 1919, 725 State [St.].\nPlace of burial or removal: Arlington. Date of burial: 3/31, 1919.\nUndertaker: B. F. Schroeder & Sons, Camden, N.J.",
     "dates_mentioned": "[\"1919\"]",
     "flag_for_human_review": 0
   },
@@ -12028,7 +12028,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "strtoofHawyaereoybureau oVntaototstcs\nTERCEANDAECORDOFDEAIN\nss\nSo se\nOecutatio\nate of cotry\nHow long resident in this State\nship. give name and.cousty if inan instittion. so et\nCountryot Birth...\nS\nCowntre of Birth\ndeceased during the iast illness.and that\ndee 0\nna that the cansc ot dcafn\neugth of sickness\nS\nMA\nn\nP ei",
+    "transcription": "State of New Jersey, Bureau of Vital Statistics. Certificate and Record of Death.\nFull Name of Deceased: Hester A. Muncey.\nAge: 67. Color: White. Occupation: none.\nBirthplace: Delaware.\nLast Place of Residence: Cape May C.H. How long resident in this State: 30 [yrs].\nPlace of Death: Cape May C.H., Middle Township, Cape May Co.\nFather's Name: Perry Cork. Country of Birth: U.S.A.\nMother's Name: Hannah Cork. Country of Birth: U.S.A.\nI hereby certify that I attended the deceased during the last illness, and that she died on the 2d day of August, 1904, and that the cause of death was General Debility [as read]. Length of sickness: 1 year.\nMedical Attendant: J. Morgan D[illegible], M.D., Cape May C.H.\nName of Undertaker: [illegible].\nPlace of Burial: Ebenezer Cemetery, C[ape May Court] House.",
     "dates_mentioned": "[\"1904\"]",
     "flag_for_human_review": 0
   },
@@ -12091,7 +12091,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "nty\nME\nDMIINCE\n.\nKXDICAL\nCERT\nTION\nMSN\nNAR\nDATE\nOFEATX\nA\nCEY\nAOS",
+    "transcription": "New Jersey Department of Health, Bureau of Vital Statistics. Registrar's No. 14.\nPlace of death: County: Cape May. City or Borough: Cape May Court House. Name of hospital or institution: Shore Road. Length of stay in this community: 46 yrs.\nFormer or usual residence: State: N.J. County: Cape May. City or Borough: Cape May Court House.\nFull name: James P. Muncey.\nSex: M. Color or race: W. Widowed. Husband of (give her maiden name): Carrie A. Boynton.\nBirth date of deceased: June 27, 1869. Age: 77 years, 10 months, 19 days.\nBirthplace: Dover, Delaware.\nUsual occupation: Retired Carpenter.\nFather \u2014 Name: James Muncey. Birthplace: Delaware.\nMother \u2014 Maiden name: Hester Corke. Birthplace: [illegible].\nSignature of informant: [illegible], Cape May Court House.\nPlace of burial: Cape May Court House. Date: May 19, 1947.\nFuneral director: J. W. Heath [illegible], Cape May Court House, N.J.\nReceived: May 19, '47. Local Registrar: [illegible].\nMedical certification: Date of death: 16 May 1947. I hereby certify that I attended the deceased from Sept. 1, 1946, to 16 May 1947, that I last saw him alive on 14 May 1947, and that death occurred on the date stated above, at 5:30 A.M. Immediate cause of death: Myocarditis, chronic; due to Sclerosis of arteries; due to Anemia, secondary. Signature: Millard Cryder, M.D., Cape May C.H., N.J., 16 May 1947.",
     "dates_mentioned": "[\"1947\"]",
     "flag_for_human_review": 0
   },
@@ -12112,7 +12112,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "LOCAL FILENUMBE\nNEWJERSET STATE DEPAR TMENI OF MEALIN\nCERTIFICATE OF DEATH\nSTATE FILE NUMBER\nSPACES\n1.NAMEOF\n(First)\n(Middle)\n2.Sex\n3.DATE OF DEATH\nSTATE USE\nHELOWFOR\nONLY\n(Type or Print)\nDECEASED\nSEORGE\nMUNCE\nMALE\n3-4-73\nPLACE\nCot Race\n5.Age im ys\nast buthday)\nIf under 1 Yr.\nMonibs\nDays\nHours\nIf under 24 Hrs.\nMin.\n6.Date",
+    "transcription": "New Jersey State Department of Health. Certificate of Death.\n1. Name of deceased: George C. Muncey. 2. Sex: Male. 3. Date of death: 3-4-73.\n4. Color or race: White. 5. Age: 74. 6. Date of birth: 10/31/1898.\n7. Was deceased ever in U.S. Armed Forces: No.\n8. Birthplace: Brooklyn, NY. 9. Citizen of what country: USA.\n10. Married (checked). 11. Social Security No.: [on certificate; not reproduced].\n12. Place of death: a. County: Camden. b. City: Camden. c. Cooper Hospital.\n13. Usual residence: a. State: N.J. b. County: Camden. c. Boro: Woodlynne. d. Street address: 215 Cedar Ave.\n14a. Usual occupation: Retired Truck Driver. 14b. Kind of business or industry: Central Baking Co.\n15. Father's name: James Muncey. 16. Mother's maiden name: Carrie (unknown).\n17. Informant's name and address: [illegible] B. Muncey, [illegible].\n18. Part I: Death was caused by: Immediate cause (a) Acute Coronary Occlusion.\n19a. Was autopsy performed: No.\n21. I examined the deceased on 3-4-73. Death occurred at 1:34 P.M. on the date stated above.\n22a. Med. Exam. (checked). Signature: Raymond Schiffman, M.D. 22b. Address: 447 Fern Ave., Cherry Hill, N.J. 22c. Date signed: 3-4-73.\n23a. Burial. 23b. Cemetery name: Harleigh Cem. 23c. Location: Camden, N.J. 23d. Burial date: 3/8/73.\n24a. Funeral home name: Keller Funeral Home. 24b. Funeral home address: 38 W. Forklanding [illegible].\n24c. Funeral director signature: [illegible]. N.J. License No. 2320.",
     "dates_mentioned": "[\"1973\"]",
     "flag_for_human_review": 0
   },
@@ -12406,7 +12406,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "STATE OF DELAWARE\nCERPIECATE\nHADFAH\nM\nnthe\nof\n..Kent County\nIF AN INFANT, NOT NAMEDCIVE PARENTS'NAME\nFull name of deceased\nM\nAge.\nVation or State\nLLr\nColor....\nf of foreign birth,how long in the nited States,\nResidence,\nA\nOccubation.\nJaN\nie,married.wiioweu.\ncross out words not\neqaired in this line\nI\nVame ana Vation of Parents\nCause\nieath",
+    "transcription": "State of Delaware. Certificate of a Death. In the town of Dover, Kent County.\nFull name of deceased: Zadock Munce.\nAge: 71. Color: Moor.\nNation or State: Delaware.\nResidence: Cheswold.\nOccupation: Farmer.\nMarried (single and widowed crossed out). Sex: Male.\nName and Nation of Parents: [blank].\nCause of death and complications: Congestion of Lungs.\nDate of death: June 2, [1905].\nI Hereby Report this death, and certify that the foregoing statements are true, according to the best of my knowledge. Witness my hand this 1st day of Oct., 1905. Signature and residence of reporter: [illegible], Leipsic, Del. [as read].\nReturned to the Recorder of Deeds of Kent Co., 1905, by R. L. Pritchett, Undertaker, residing at Dover in Kent County.",
     "dates_mentioned": "[\"1905\"]",
     "flag_for_human_review": 0
   },
@@ -12511,7 +12511,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "9219\nARD\nDEATH CERTFICATE\nDELAWARE\nTOTHE BCST OF\nKNOWLEDOS\n10\nnesee\nM\n88\nM",
+    "transcription": "Standard Death Certificate, Delaware. Registered No. 39.\n1. Place of death: County: Kent. Hundred: West Dover. City: Dover.\n2. Full name: Luvenia Miller [as written].\n3. Sex: Female. 4. Color or race: [illegible]. 5. Widow.\n6. Date of birth: July 8, 1834. 7. Age: 83 yrs., 10 mos., 6 ds.\n8. Occupation: (a) House work.\n9. Birthplace: Del.\n10. Name of father: Dont now [as written]. 11. Birthplace of father: Dont now.\n12. Maiden name of mother: Annie Hoot. 13. Birthplace of mother: Del.\n14. Informant: James Miller, [illegible], Del.\n15. Filed June 19, 1918. Registrar: [illegible].\n16. Date of death: May 13, 1918.\n17. I hereby certify that I attended deceased from May 8, 1918, to May 13, 1918, that I last saw her alive on May 8, 1918, and that death occurred on the date stated above, at 5:30 P.M. The cause of death was as follows: Cerebral Apoplexy (duration 7 ds.). Signed: [illegible], M.D., May 14, 1918, Dover, Del.\n19. Place of burial or removal: Manship Cem. Date of burial: May 16, 1918.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "[\"1918\"]",
     "flag_for_human_review": 0
   },
@@ -12532,7 +12532,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "PLACEOF DEATH\nSTANDARD DEATH CERTIFICATE\nM\nDELAWARE\nReginered N\nlesl\nWard\nPERSONAL AND STATISTICAL PAATICULARS\nFULLNAME\nON\nMEDICALCEATnCATE\nDEATH\nCOLOR CR RACE\nt\nMCOwsO\nMANRUEO\nGINGLE.\n191\nOATE OF GIRTH\nCEXTIEY\natI atte\nd thst detl eecer\nCAUSE OF DEATHle\ndste atated\nLLE\nX\nNAME.OP\nFATHER\nMS",
+    "transcription": "Standard Death Certificate, Delaware. Registered No. 46.\n1. Place of death: County: Kent. Hundred: Cheswold.\n2. Full name: David Miller.\n3. Sex: Male. 4. Color or race: Moor. 5. Married.\n6. Date of birth: dont know [as written]. 7. Age: [entry crossed out].\n8. Occupation: (b) Laborer.\n9. Birthplace: Del.\n10. Name of father: Russell Miller. 11. Birthplace of father: Pa.\n12. Maiden name of mother: Eliza Jacks. 13. Birthplace of mother: Pa.\n14. Informant: Lizzie Miller, Cheswold, Del.\n15. Filed [month illegible] 21, 1911. Registrar: E. R. Steel.\n16. Date of death: July 31, 1911.\n17. I hereby certify that I attended deceased from July 10, 1911, to July 31, 1911, that I last saw him alive on July 31, 1911. The cause of death was as follows: Valvular disease of heart. Signed: [illegible], M.D., Oct. 10, 1911, Cheswold, Del.\n19. Place of burial or removal: Manship, Del. Date of burial: Aug. 3, 1911.\n20. Undertaker: [illegible], Dover, Del.",
     "dates_mentioned": "[\"1911\"]",
     "flag_for_human_review": 0
   },
@@ -12574,7 +12574,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "photos",
-    "transcription": null,
+    "transcription": "State of Michigan, Department of State, Division of Vital Statistics. Certificate of Death. Registered No. 3.\n1. Place of death: County: Lenawee. Township: Medina.\n2. Full name: Sarah Ann Miller. (a) Residence: Medina Twp. Length of residence in place where death occurred: 2 yrs.\n3. Sex: Female. 4. Color or race: White. 5. Widow. 5a. Wife of Delany Miller [as written].\n6. Date of birth: Apr. 24, 1830. 7. Age: 87 years, 9 months, 17 days.\n8. Occupation of deceased: (a) Housewife.\n9. Birthplace: Wilmington, Delaware [as written].\n10. Name of father: Joseph [illegible]. 11. Birthplace of father: Philadelphia, Penn.\n12. Maiden name of mother: Rebecca Cisco. 13. Birthplace of mother: Philadelphia, Penn.\n14. Informant: [illegible], Hudson, Mich.\n15. Filed Feb. 28, 1918. Registrar: T. D. Hellyer [signature as read].\n16. Date of death: Feb. 10, 1918.\n17. I hereby certify that I attended deceased from Jan. 10, 1918, to Feb. 10, 1918, that I last saw her alive on Feb. 1, 1918. The cause of death was as follows: Chronic Valvular Heart Disease (duration 3 yrs.). Was there an autopsy? No. What test confirmed diagnosis? None. Signed: [illegible], M.D., Prattville.\n19. Place of burial or removal: P[illegible]ford, Mich. Date of burial: Feb. 13, 1918.\n20. Undertaker: Dan C. [illegible], Hudson.",
     "dates_mentioned": "[\"2009\"]",
     "flag_for_human_review": 0
   },
@@ -13519,7 +13519,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "RE\nDRDOEDFAH\n1.PLACEOF\nDEAT\n2.USUAL\nRESIDENCE (W\nFILENO\nsed lived.Lf institutioas residence before\nb.CTY\n.COOND\nLENGTH OF\nSTATE\nCITY\nCOLNTY\nadmissloe\nTOWNSHIP\nBOROUGH\nSTAY in this place\nTOWNSHIP\nBOROUGH\nd.FULL NAME OF If not ls\nINSTITUTION\nHOSPITALOR\n6\nera\ncet addss or location\nSTREET\nADDRESS\nIfruralP.O.Add",
+    "transcription": "Record of Death, State of New Jersey. Registrar's No. 172.\n1. Place of death: a. County: 63 Hillcrest Ave., Oaklyn, Camden Co. b. Oaklyn, N.J. c. Length of stay in this place: 2 years. d. 63 Hillcrest Ave.\n2. Usual residence: a. State: N.J. b. County: Camden. c. Oaklyn. d. Street address: 830 Pearl Street, Camden, N.J.\n3. Name of deceased: Bessie May Law.\n4. Date of death: July 23, 1961.\n5. Sex: Female. 6. Color or race: White. 7. Widowed.\n8. Date of birth: 9-27-1872. 9. Age: 88.\n10a. Usual occupation: Housewife.\n11. Birthplace: Millville, N.J. 12. Citizen of what country: U.S.A.\n13. Father's name: James Muncey.\n14. Mother's maiden name: Hester Cork.\n15. Was deceased ever in U.S. Armed Forces: No. 16. Social Security No.: [dash].\n17. Informant: Hester Becht, 63 Hillcrest Ave.\n18. Cause of death: (a) Coronary Thrombosis (interval between onset and death: 2 hours), due to (b) Arterio Sclerotic Heart Disease (interval: Unknown).\n19b. Major findings of operation: Diverticulitis.\n22. I hereby certify that I attended the deceased from July 1st, 1961, to July 11, 1961, that I last saw the deceased alive on 7-11, 1961, and that death occurred at 4:45 A.M., from the causes and on the date stated above.\n23a. Signature: Charles E. Pike, M.D. 23b. Address: 416 E. Haddon Ave., Oaklyn. 23c. Date signed: 7-23-61.\n24a. Burial. 24b. Date: 7/26/61. 24c. Name of cemetery: Arlington Cemetery. 24d. Location: Pennsauken, N.J.\nDate rec'd by local reg.: July 25, 1961. Registrar's signature: Earl B. Cook. 25. Funeral director: B. C. Schroeder & Sons, N.J. License No. 699-1657-1720.",
     "dates_mentioned": "[\"1961\"]",
     "flag_for_human_review": 0
   },
@@ -13603,7 +13603,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "HRTTEERHORDOE\nSTATEOF MICHIGAN\nMY\nNo.\nCounty of.\nDate of Death\n.Full Name\nof Deceased\ndays\nPlace of Deat\nDiseas\nBirthpl\n10.\nOccupati\nNawe\nof Fathe\nResid\nName\nof Miothe\n14.Residene\nSTATEOE\nHIGAN\nCounty\nClerk\nftie Counly ol.\nthe Cireuit Court thcreof,the\nsame being a Court of Record\nLertity,\nhavo compared the\nforegoirg copy of Record of Death of",
+    "transcription": "Certified Record of Death. State of Michigan, County of Wayne.\n1. Date of Death: Nov. 8th, 1906.\n2. Full Name of Deceased: Miller Kearney.\n3. Male or Female: Male.\n4. Color: White.\n5. Married, Single, Widow or Widower: Widower.\n6. Age: 64 years, [illegible] months and 20 days.\n7. Place of Death: Township of Plymouth.\n8. Disease or Cause of Death: Paralysis of Bowels.\n9. Birthplace: Pennsylvania.\n10. Occupation: Laborer.\n11. Name of Father: Unknown. 12. Residence: Unknown.\n13. Name of Mother: Unknown. 14. Residence: Pennsylvania.\nState of Michigan, County of Wayne. I, Louis W. Haines, Clerk of the County of Wayne and of the Circuit Court thereof, do hereby certify that I have compared the foregoing copy of Record of Death of Miller Kearney with the original Record of said Death now remaining in my office, and have found the said copy a correct transcript therefrom. In Testimony Whereof, I have hereunto set my hand and affixed the seal of said Circuit Court, this 9th day of July, A.D. 1907.",
     "dates_mentioned": "[\"1906\", \"1864\"]",
     "flag_for_human_review": 0
   },
@@ -14002,7 +14002,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "photos",
-    "transcription": null,
+    "transcription": "Standard Death Certificate, Delaware.\n1. Place of death: County: Kent. Hundred: East Dover. City: Cheswold.\n2. Full name: John Hughes.\n3. Sex: Male. 4. Color or race: [obscured by annotation]. 5. Married.\n6. Date of birth: Aug. [day obscured], 1831. 7. Age: 82 yrs., [illegible] mos., 2 ds.\n8. Occupation: (b) farmer.\n9. Birthplace: Kent Co., Del.\n10. Name of father: Benjamin Hughes. 11. Birthplace of father: Sussex Co., Del.\n12. Maiden name of mother: Mariah Miller. 13. Birthplace of mother: Kent Co., Del.\n14. Informant: Perry C. Hughes, Cheswold, Del.\n15. Filed 8/9, 1913. Registrar: E. [illegible] Steel.\n16. Date of death: Aug. 7, 1913.\n17. I hereby certify that I last saw him alive on Aug. 7, 1913, and that death occurred on the date stated above, at 10 P.M. The cause of death was as follows: Angina Pectoris. Signed: W. L. Vaughan, M.D., 8/8, 1913, Leipsic, Del.\n19. Place of burial or removal: Little Union Cem. Date of burial: Aug. 10, 1913.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "[\"2001\"]",
     "flag_for_human_review": 0
   },
@@ -14023,7 +14023,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "photos",
-    "transcription": null,
+    "transcription": "Standard Death Certificate, Delaware.\n1. Place of death: County: Kent. Hundred: East Dover. Village: Cheswold.\n2. Full name: John Hughes.\n3. Sex: Male. 4. Color or race: not Black but nearly white [as written]. 5. Married.\n6. Date of birth: Aug. [day overwritten], 1831. 7. Age: 82 yrs., 0 mos., 2 ds.\n8. Occupation: (b) Farmer.\n9. Birthplace: Kent [Co., Del.].\n10. Name of father: Benjamin Hughes. 11. Birthplace of father: Sussex, Del.\n12. Maiden name of mother: Mariah Miller. 13. Birthplace of mother: Kent.\n14. Informant: Perry C. Hughes, Cheswold, Del.\n15. Filed 8/9, 1913. Registrar: E. R. Steel.\n16. Date of death: Aug. 7, 1913.\n17. I hereby certify that I last saw him alive on Aug. 7, 1913, and that death occurred on the date stated above, at 10 P.M. The cause of death was as follows: Angina Pectoris. Signed: W. L. Vaughan, M.D., 8/8, 1913, Leipsic, Del.\n19. Place of burial or removal: Little Union Cem. Date of burial: Aug. 10, 1913.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "[\"2001\"]",
     "flag_for_human_review": 0
   },
@@ -14044,7 +14044,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "photos",
-    "transcription": null,
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 73.\n1. Place of death: County: Kent. Hundred: West Dover. Village: Cheswold.\n2. Full name: Deborah Hughes.\n3. Sex: Female. 4. Color or race: Colored. 5. Widow.\n6. Date of birth: Aug. 14, 1835. 7. Age: 86 yrs., 10 mos., 2 ds.\n8. Occupation: (b) house work.\n9. Birthplace: Delaware.\n10. Name of father: Perry Caulk. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Hannah Conselor. 13. Birthplace of mother: Delaware.\n14. Informant: Perry Hughes, Cheswold, Del.\n15. Filed June 18, 1921 (local sub-registrar); filed July 8, 1921 (local registrar).\n16. Date of death: June 16, 1921.\n17. I hereby certify that I attended deceased from June 16, 1920, to June 16, 1921, that I last saw her alive on June 16, 1921, and that death occurred on the date stated above, at 8 P.M. The cause of death was as follows: Chronic Valvular heart Disease (duration 10 yrs.). Signed: C. J. [illegible], M.D., June 18, 1921, Cheswold, Del.\n19. Place of burial or removal: Fork Branch Cem. Date of burial: June 19, 1921.\n20. Undertaker: Calvin Clark, Dover, Del.",
     "dates_mentioned": "[\"2001\"]",
     "flag_for_human_review": 0
   },
@@ -14779,7 +14779,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "eise\nPuwaelVitalHatistic\n.Jrarrrre.edicalfupcrintenlenc\ntheSureaclitalHutisticicthe.Male cfNew ferseyd\nlcrcby Ceilily.lliallhcfellewtngisa lre and corrccl tran\nscuipt from the rcord.cfSealhi.inmyofl\nDATE OFDEATH\nKAME OF SECEASED\nSEXOFDECEASE\nMov.281920\nLorenzo F.Gonld(Colored\nMale\nMarried\nOCCUPATION,\nPLACE OF SCATH\nPLACE OFBIRTH\n79\nRetired farmer\nFairficld.N.J\nNew Jersey\nPARENTS\nChronic Cardiac Valvular\nCAUSEOFDEATH\nJonathsn Gonld & Hannah A. Cuff\nDisease.\nDilitstion of Hea\nn Cestun llereut.Fhavehereunt\nselmyhand andjallixedtheCMcial\nSealclsaidBureawalhrenton thl\nfourteenth",
+    "transcription": "Department of Health of the State of New Jersey, Bureau of Vital Statistics.\nI, Jacob C. Price, Medical Superintendent of the Bureau of Vital Statistics of the State of New Jersey, do hereby Certify, that the following is a true and correct transcript from the record of Deaths, in my office.\nDate of death: Nov. 28, 1920. Name of deceased: Lorenzo F. Gould (Colored). Sex of deceased: Male. Married or single: Married.\nAge: 79. Occupation: Retired farmer. Place of death: Fairfield, N.J. Place of birth: New Jersey.\nName of parents: Jonathan Gould & Hannah A. Cuff. Cause of death: Chronic Cardiac Valvular Disease. Dilitation of Heart [spelled as in the original].\nIn Testimony Whereof, I have hereunto set my hand, and affixed the Official Seal of said Bureau, at Trenton, this fourteenth day of February, A.D. 1921. Jacob C. Price, M.D., Medical Superintendent. Attest: David S. South, Chief, Bureau of Vital Statistics.",
     "dates_mentioned": "[\"1920\"]",
     "flag_for_human_review": 0
   },
@@ -15010,7 +15010,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "itnli\nS,JanrOreMedicalfuherintendento\ntheiKureao\nVitalHtatisticsostheHateofNewfeised\nherelyCerihy,lhalihegollowngasatreandcorrecttran\nscuhtsromtherecordosLeathsanmmyossice\nDATE OF DEATH\nNAME OF DECEASED\nSEX OF DECEASEC\nSept.11.1916\nChas. Goldsborough\nMale\nMarried\nOCCUPATION\nPLACE OF DEATH\nSheppard's Mills,\nN.J.\n79\nFarmer\nCumberland Co.N.J\nNAME OF\nPARENTS\nSenility with\nCAUSEOF DEATH\nexhaustion\nJohn Goldsborough & not known\nostatepcy\nCystitis\nchronic)",
+    "transcription": "Department of Health of the State of New Jersey, Bureau of Vital Statistics.\nI, Jacob C. Price, Medical Superintendent of the Bureau of Vital Statistics of the State of New Jersey, do hereby Certify, that the following is a true and correct transcript from the record of Deaths, in my office.\nDate of death: Sept. 11, 1916. Name of deceased: Chas. Goldsborough. Sex of deceased: Male. Married or single: Married.\nAge: 79. Occupation: Farmer. Place of death: Sheppard's Mills, Cumberland Co., N.J. Place of birth: N.J.\nName of parents: John Goldsborough & (not known). Cause of death: Senility with exhaustion. Post apoplectic. Enlarged prostate. Cystitis (chronic).\nIn Testimony Whereof, I have hereunto set my hand, and affixed the Official Seal of said Bureau, at Trenton, this Ninth day of November, A.D. 1916. Jacob C. Price, M.D., Medical Superintendent. Attest: David S. South, State Registrar.",
     "dates_mentioned": "[\"1916\", \"2001\"]",
     "flag_for_human_review": 0
   },
@@ -15073,7 +15073,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "i\nMMs\nS.MrnlOrcnesMedicaltuherintendento\ntheBureaoVitiltatisticsolthettateosNew Lerseyd\nherebrteriththaitthesollowngssairieandcorrecttan\nscriptsrom the recordpsLeaths,in pnyoffic\nDATE OF DEATH\nNAME OF DECEASED\nSEX OF DECEASED\nARRIED OR SINGLE\nJune 151921\nattie Goldsboro Colored\nFemale\nwidowed\nAGE\nOCCUPATTON\nPLACE OF DEATH\nPLACE OF BIRTH\n65\nHonsework\nBridgeton NJ\nN\nKAME OF PARENTS\nCAUSEOF DEATH\nPulmonary Tnberculosis\nJnt CestimnHherentLhaveihereunto\nsetmynandandafixeditheCMficial\neatotsaidKurea.atJirentonthe\nsixth\nOctober",
+    "transcription": "Department of Health of the State of New Jersey, Bureau of Vital Statistics.\nI, Jacob C. Price, Medical Superintendent of the Bureau of Vital Statistics of the State of New Jersey, do hereby Certify, that the following is a true and correct transcript from the record of Deaths, in my office.\nDate of death: June 15, 1921. Name of deceased: Hattie Goldsboro (Colored). Sex of deceased: Female. Married or single: Widowed.\nAge: 65. Occupation: Housework. Place of death: Bridgeton, N.J. Place of birth: N.J.\nName of parents: [blank]. Cause of death: Pulmonary Tuberculosis.\nIn Testimony Whereof, I have hereunto set my hand, and affixed the Official Seal of said Bureau, at Trenton, this sixth day of October, A.D. 1922. Jacob C. Price, M.D., Medical Superintendent. Attest: David S. South, State Registrar.",
     "dates_mentioned": "[\"1921\", \"2001\"]",
     "flag_for_human_review": 0
   },
@@ -15514,7 +15514,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "OFNOREE\nA\ndcath occurred in\nHospltal or Institutlpn\nivc Its NAME instcad\nstreet and number\nPERSONALAND STATISTICALPARTICULARS\nMEDICAL CERTIFICATE OF-DEATH\nCOLOR OR RACE\nSINGLE\nMARRIED\nDATEOF DEATH\nNIDOWEL\nOR DIYORCED\nWrte the word\nonth\nATEOFBRTH\nHEREBY\nCafyThatLott\nMonth\nDay)\nYear\nfLESs than\nthatLast\nand that death occurred, on the date statcd\nrade.Professton\nbarticular kind of work\nsenera nature olndustry",
+    "transcription": "State of North Carolina, State Board of Health, Division of Vital Statistics. Certificate and Record of Death. Registered No. 398.\nPlace of death: County: New Hanover. City: Wilmington, No. 1311 Love St.\nFull name: Geo. W. Ennett.\nSex: Male. Color or race: Negro. Married.\nDate of birth: [month and day blank], 1860. Age: 52 years.\nOccupation: Stevedore.\nBirthplace: N.C.\nName of father: Anthony Ennett. Birthplace of father: N.C.\nMaiden name of mother: Lucilla Ruthes [as written]. Birthplace of mother: N.C.\nInformant: Hester A. Ennett, 1311 Love St.\nFiled Aug. 16, 1912. Registrar: Chas. T. Nesbitt.\nDate of death: Aug. 13, 1912.\nI hereby certify that I saw him immediately after death, and that death occurred on the date stated above, at 1:20 P.M. The cause of death was as follows: Probably [illegible \u2014 the cause lines are overwritten in the original; the words \"Probably\" and \"Coronary\" are legible] (duration: few moments). Signed: Joseph [illegible], M.D., Aug. 14, 1912, City.\nPlace of burial or removal: Pine Forest. Date of burial: Aug. 16, 1912.\nUndertaker: Edw. [illegible]. Address: 1112 N. 8th St.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -15535,7 +15535,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "21\nForm V.S.No.5\nPDAOE OF DEATH\nCERTIFICATE OFDEATH\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENT OF HEALTH\nRegistration\nBUREAU QFVITALISTATISTICS\nCounty\n22\nO\nDistrict No\nO\nTownship\nFile No.\n5\n4858\nBorough\nPrimary Registration\nDistrict No\nRegisteredNo\n15\nCity\nLdeath\noccurredEn\nHon gve its NAM in\nHospital\nInsdtu",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 21679; Registered No. 4858.\n1. Place of death: County of Philadelphia; 622 N. 56 St., 34 Ward.\n2. Full name: Emily Ennett. (a) Residence: 622 N. 56 St.\n3. Sex: F. 4. Color or race: C. 5. Single.\n6. Date of birth: [blank]. 7. Age: 50 years.\n8. Occupation of deceased: (a) Housework.\n9. Birthplace: N.C.\n10. Name of father: George Ennett. 11. Birthplace of father: N.C.\n12. Maiden name of mother: Hester A. Turner. 13. Birthplace of mother: N.C.\n14. Informant: Estella Merrick, 622 N. 56th Street.\n15. Filed Mar. 5, 1935.\n16. Date of death: March 3, 1935.\n17. I hereby certify that I attended deceased from March 1, 1935, to March 3, 1935, that I last saw her alive on March 3, 1935, and that death occurred on the date stated above, at 9:50 A.M. The cause of death was as follows: Carcinoma of uterus (duration 3 mos.). Did an operation precede death? No. Was there an autopsy? No. What test confirmed diagnosis? Biopsy. Signed: Chester A. Scott, M.D., 3/4/1935, 5703 Girard Ave.\n19. Place of burial: Mt. Lawn Cem. Date of burial: 3/6/1935.\n20. Undertaker: Sarah E. Brown, 109 N. 58th.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -17614,7 +17614,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "2660\nSTATE OF DELAWARE\nPLACE OF DEATH\nBUREAU OF VITALSTATISTICS\nCERTIFICATEOF DEA\nRegistered No.\nati.cire\nEtsee\nWand\nPEnSC\nSTATISTICAL PARTICULARS\nNACE\nEDICALCCATIrICATE OE\nMoOHEE\norvoncgo\nMuath\nDay\n19\n(Veas)\nOIRTH\nDxy\n10\nCERTIFY,\nTha I attcoded deceased Sron\n10.\natI let b alire ge\n(Moantie\n19.",
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 153.\n1. Place of death: County: Kent. Hundred: West Dover. City: Dover Del., R.F.D.\n2. Full name: Michael Corney.\n3. Sex: Male. 4. Color or race: Moorish. 5. Married.\n6. Date of birth: Oct. 16, 1855 [year overwritten in the original]. 7. Age: 65 yrs. [as written; inconsistent with the birth year as written]\n8. Occupation: (b) General nature of industry: Farmer work.\n9. Birthplace: Del.\n10. Name of father: William Corney. 11. Birthplace of father: Del.\n12. Maiden name of mother: Sallie Mosley. 13. Birthplace of mother: Del.\n14. Informant: Sallie E. Corney, Dover Del., R.F.D.\n15. Filed Oct. 31, 1925 (local sub-registrar); filed Nov. 3, 1925 (local registrar).\n16. Date of death: October [day illegible], 1925.\n17. I hereby certify that I attended deceased from Sept. 14, 1925, to Oct. 19, 1925, that I last saw him alive on Oct. [illegible], 1925. The cause of death was as follows: Chronic Interstitial Nephritis; Chronic Myocarditis. Contributory (secondary): Apoplexy. Signed: [illegible], M.D., Oct. 30, 1925, Dover, Del.\n19. Place of burial or removal: Fork Branch Cem. Date of burial: Oct. 31, 1925.\n20. Undertaker: Colin Clark [signature as read], Dover, Del.",
     "dates_mentioned": "[\"1925\"]",
     "flag_for_human_review": 0
   },
@@ -17992,7 +17992,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "PLACE\nOF DEATH\nSTATE OF MARYLAND\nCERTIFIATE OF DEATH\nRegistration Dist. No.\nWard)\nt NAME stezd\na hospital er Insttetien\n[if death occerred Is\nof street and mcaber.]\nTICULARS\nIGDATE OF DEATH\nMEDICAL CERTIFICATE OF DEATH\nr\n51915\nHEREBY CERTiFY,That I attended decessed from\n(Month)\n(Day)\n(Year)\nhat I last saw hslive on...\n91.to\nAZ5\nC\nZ\n1 day.\n11 LESS thas\nThe CAUSE OF DEATH* was as fellows\nand that death occurred on the date stated aboveat-..m\nmin.7",
+    "transcription": "State of Maryland. Certificate of Death.\n1. Place of death: County: Carroll. Village or City: Snydersburg.\n2. Full name: John Andrew Coker.\n3. Sex: Male. 4. Color or race: White. 5. Married.\n6. Date of birth: May 1, 1846.\n7. Age: 68 yrs., 7 mos., 24 ds.\n8. Occupation: (a) Farmer.\n9. Birthplace: Maryland.\n10. Name of father: John Coker. 11. Birthplace of father: Md.\n12. Maiden name of mother: Lydia Larr. 13. Birthplace of mother: Md.\n14. Informant: J. Wesley Coker, Westminster, Md.\n15. Filed 12-26, 1914. Registrar: J. P. Balto[illegible].\n16. Date of death: December 25, 1914.\n17. I hereby certify that I attended deceased from Dec. 19, 1914, to Dec. 25, 1914, that I last saw him alive on Dec. 25th, 1914, and that death occurred on the date stated above, at 5:40 P.M. The cause of death was as follows: [primary line left blank]. Contributory (secondary): Heart Failure (duration 6 ds.). Signed: Edgar M. Bush, M.D., Dec. 25, 1914, Hampstead, Md.\n19. Place of burial or removal: Snydersburg, Md. Date of burial: 12-28, 1914.\n20. Undertaker: C. V. Tipton & Son, Hampstead, Md.",
     "dates_mentioned": "[\"1800\"]",
     "flag_for_human_review": 0
   },
@@ -18244,7 +18244,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "DURRO\n50M--3-40\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENTOFHEALTH\nFile No.\n39\nPrimary\nBUREAU OF VITAL STATISTICS\nd0\n82\nDist.No\nWhaceurCH\nCERTFCATEOFDEATH\nRegistered\n115\nL.PLACE OF DEATH:\n2.USUAL RESIDENCE OF DECEASED:\nPM\n(a) County\nb City orborough ortownship........\naState\nb County\nMes\n(c) Name of hospital or institution:\noll\nCop\nc City or town\n..S\nE",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 50229 (red stamp); Registered No. 11265.\n1. Place of death: (a) County: Philadelphia. (b) City or borough or township: Philadelphia. (c) 2803 Madison Ave. [the upper-field street entries are in a faint hand; the informant's own entry below reads Madison Ave.]. In this community: 48 yrs.\n2. Usual residence of deceased: (a) State: Pa. (b) County: Philadelphia. (c) City or town: Philadelphia. (d) Street No.: 2803 Madison Ave.\n3. (a) Full name: Mrs Rose Carter.\n4. Sex: F. 5. Color or race: Col. 6. (a) Married. 6. (b) Name of husband or wife: David C. Carter.\n7. Birth date of deceased: [blank]. 8. Age: 78 years.\n9. Birthplace: Staunton, Va.\n10. Usual occupation: Housewife.\n12. Father \u2014 Name: John Ware. 13. Birthplace: Va.\n14. Mother \u2014 Maiden name: Martha Hill. 15. Birthplace: Va.\n16. (a) Informant's own signature: David C. Carter. (b) Address: 2803 Madison Ave.\n17. (a) Burial. (b) Date thereof: 6-6-42. (c) Place: Eden.\n18. (a) Signature of funeral director: Jennie E. Morris. (b) Address: 717 S. 19th St.\n19. (a) Date received by local registrar: 6-3-42. (b) Registrar's signature: Joseph A. Farrell.\n20. Date of death: Month June, day 2, year 1942, hour 5, minute 20 P.M.\n21. I hereby certify that I attended the deceased from [illegible \u2014 overwritten], 1942, to June 2, 1942; that I last saw her alive on June 1, 1942. Immediate cause of death: Cardio-Renal-Vascular disease, due to Senility. Major findings of operations: none. Of autopsy: none.\n23. Signature: Wm. A. F[illegible], M.D. Address: 8516 B[illegible]. Date signed: 6/2/1942.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -18328,7 +18328,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "HVS-20143-300M-3-57DC-10\nCOMMONWEALTH OF PENNSYLVANIA\nFile No.\nDEPARTMENT OF HEALTH\nVITAL STATISTICS\nDrimary\nCERTIFICATE OF DEATH\nRegistered No.\nPLACE OF DEATH\n2.UsUAL RESIDENCE (where deceased Ilved.If instituti\nore admission)\na.County\nKX\na.State\nb.County\nb.City,Borough or Township\nc.Length of stay in 1b\nc. City, Borough or\nTownship\nDoiloilclpker\nl\nd.FULL NAME (If NOT in hospital, give street address)\nd.Street Address\nor Locatio\nof-HOSPITA\nLs\nrINSTITUTIONMEOY\nOS8\n5345",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Vital Statistics. Certificate of Death. File No. 103602; Registered No. 22427. Primary Dist. No. 80.\n1. Place of death: a. County: Phila. b. City, Borough or Township: Philadelphia. d. Full name of hospital or institution: Mercy Douglass Hosp. e. Is place of death inside municipality limits: Yes.\n2. Usual residence: a. State: Pa. b. County: Phil. c. City, Borough or Township: Philadelphia. d. Street address: 6343 Ross St., Phil. 44. e. Is residence inside municipality limits: Yes. f. Is residence on a farm: No.\n3. Name of deceased: Harry R. Carter.\n4. Date of death: 11-14-58.\n5. Sex: M. 6. Color or race: C. 7. Married.\n8. Date of birth: 7/10/1908. 9. Age: 50.\n10. Full name of spouse: Helen Carter.\n11. Birthplace: Phil. 12. Citizen of what country: USA.\n13. Father's name: William H. Carter.\n14. Mother's maiden name: Mabel Rush.\n15. Usual occupation: Postal Clerk. 16. Social Security No.: [on certificate; not reproduced].\n17. Informant: Helen B. Carter, 6342 Ross St.\n18. Cause of death, Part I: (a) Malignant Hypertension. Interval between onset and death: 3 months.\n19. Was autopsy performed: No.\n21. I hereby certify that I attended the deceased from 11-4, 1958, to 11-14, 1958, that I last saw the deceased alive on 11-14, 1958, and that death occurred at 5:10 P.M., E.S.T.\n22a. Signature: [illegible], M.D. 22b. Address: Mercy Douglass Hosp. 22c. Date signed: 11-14-58.\n23a. Burial. 23b. Date: 11-19-58. 23c. Name of cemetery: Eden Cem. 23d. Location: Darby, Del. Co., Pa.\n24. Date rec'd by reg.: 11-17-58. 25. Registrar's signature: Joseph A. Farrell.\n26. Signature of funeral director: Jennie E. Morris, 717 So. 19th St.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -18349,7 +18349,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "VS-5L150M-8-40\n4\nCOMMONWEALTH OF PENNSYLVANIA\nDEPARTMENT OF HEALTH.\nPrimary\nBUREAU OF VITAL STATISTICS\nDist. No\n21\nCERTIFCATEOFDEATH\nRegistered No.\n115\nI.PLACE OFDEATH\n2.DSUAL RESIDENCE OF DECEASED:\naCounty....\nbCounty\naState\nb) City or borough or township\nc) Name of hospital or institution\nS\nkelf\nc City or town\nSR\nf outside city or town limits\nwrite RURAL\n(If not in hospital or institution write street number or location\n50457\nM",
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 102914; Registered No. 24214.\n1. Place of death: (a) County: Philadelphia. (b) City or borough or township: Philadelphia. (c) 504 W. 57th St.\n2. Usual residence of deceased: (a) State: Pa. (b) County: Phila. (c) City or town: Philadelphia. (d) Street No.: 504 W. 57th St.\n3. (a) Full name: David C. Carter.\n4. Sex: [single flourished capital letter, read as M]. 5. Color or race: Neg. 6. (a) Widowed. 6. (b) Name of husband or wife: Rosa Lee Carter.\n7. Birth date of deceased: [blank]. 8. Age: 81 years.\n9. Birthplace: Staunton, Va. (City, town, or county: Staunton; State: Va.)\n10. Usual occupation: [blank]. 11. Industry or business: [blank].\n12. Father \u2014 Name: not known. 13. Birthplace: [ditto]. 14. Mother \u2014 Maiden name: [ditto, not known]. 15. Birthplace: [ditto].\n16. (a) Informant's own signature: Edward H Carter. (b) Address: 116 N. Redfield St.\n17. (a) Burial. (b) Date thereof: 11-27-43. (c) Place: Eden Cem.\n18. (a) Signature of funeral director: Jennie E. Morris. (b) Address: 717 S. 19th St.\n19. (a) Date received by local registrar: 11-26-43. (b) Registrar's signature: Joseph A. [illegible].\n20. Date of death: Month 11, day 22, year 1943, hour 10, minute 15 A.M.\n21. I hereby certify that I attended the deceased from 2/9, 1943, to 11/22, 1943, that I last saw him alive on 11/21, 1943. Immediate cause of death: Acute Bronchitis; Chr. nephritis. Major findings of operations: none. Of autopsy: none.\n23. Signature: W. A. F[illegible], M.D. Address: 8516 [illegible]. Date signed: 11/22.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
@@ -18517,7 +18517,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "O THE PROPERLOCALRECISTRAR\nSTATE OF DELAWARE-1G59\nBUREAUOF VITAL STATISTICS\nCERTIFICATEOF DEATH\nRecie\nFUL.NAM\nPERSONAL\nDATEOFTH\nTHE AD\nDrP",
+    "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 911.\n1. Place of death: County: New Castle. City: Wilmington, No. 425 French St., 1st Ward.\n2. Full name: Jno. H. Carney.\n3. Sex: M. 4. Color or race: Col. 5. Widower.\n6. Date of birth: Unknown. 7. Age: 49 yrs.\n8. Occupation: [illegible].\n9. Birthplace: Del.\n10. Name of father: William Carney. 11. Birthplace of father: Del.\n12. Maiden name of mother: Sallie [illegible] Carney. 13. Birthplace of mother: Del.\n14. Informant: Isaac Thornton, 425 French St.\n15. Filed Jul 22, 1921 (registrar's stamp).\n16. Date of death: July 19, 1921.\n17. I hereby certify that I attended deceased from July 1, 1921, to July 19, 1921, that I last saw him alive on 7-14, 1921. The cause of death was as follows: Acute Bright's disease (duration 19 ds.). Contributory (secondary): Cystitis (19 ds.). Signed: [illegible], M.D., 7-19-21.\n19. Place of burial: [illegible], Dover, Del. Date of burial: July 21, 1921.\n20. Undertaker: Edith G. Rose, 427 [illegible] St., Wilmington, Del.",
     "dates_mentioned": "[\"1921\"]",
     "flag_for_human_review": 0
   },
@@ -18916,7 +18916,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "documents",
-    "transcription": "209\nRECORD OFDEATE\nUSUA\nSTATE\nRESIDENCF\nDATRIE\nred.f\nresldence before\nrename\nLENGTH OF\nCITY\nCOUNTY\naission\nOWNSHIE\nOROUGH\n40\nin this pla\nte\nTOWNSHIP\nBOROUGH\nFULL NAME F r mot in bospital or iastitios\nHOSPITAL OR\nive street address\ncatioe)\nADDRESS\nSTREET\nNSMTUTION\nb.\nlfruralP.O.Address",
+    "transcription": "Record of Death, State of New Jersey.\n1. Place of death: a. County: Camden. b. City/Borough/Township: Oaklyn. c. Length of stay in this place: 40 yrs.\n2. Usual residence: a. State: N.J. b. County: Camden. c. Oaklyn.\n3. Name of deceased: Hester Becht.\n4. Date of death: 6-24-63.\n5. Sex: Female. 6. Color or race: White. 7. Married.\n8. Date of birth: Nov. 11, 1898. 9. Age: 64 yrs.\n10a. Usual occupation: Housewife.\n11. Birthplace: Willow Grove, Pa. 12. Citizen of what country: U.S.A.\n13. Father's name: Millard Clark.\n14. Mother's maiden name: Bessie Muncey.\n15. Was deceased ever in U.S. Armed Forces: No. 16. Social Security No.: None.\n17. Informant: (Husband) Harry V. Becht, 63 [illegible] Ave., Oaklyn, N.J.\n18. Cause of death: (a) Myocardial Infarction, due to (b) Hypertensive Arteriosclerosis, due to (c) Cardiovascular Disease.\n20. Autopsy: No.\n22. I hereby certify that I attended the deceased from 6/1, 1963, to 6/24, 1963, that I last saw the deceased alive on 6-24, 1963, and that death occurred at 3 P.M., from the causes and on the date stated above.\n23a. Signature: Irving Beran, M.D. 23b. Address: 21 White Horse Pike. 23c. Date signed: 6-25-63.\n24a. Burial. 24b. Date: 6-27-63. 24c. Name of cemetery: Arlington Cemetery. 24d. Location: Pennsauken, N.J.\nDate rec'd by local reg.: 6-26-63. Registrar's signature: Marie C. Gibson. 25. Funeral director: Howard A. [illegible], N.J. License No. 956, Oaklyn, N.J.",
     "dates_mentioned": "[\"1963\"]",
     "flag_for_human_review": 0
   },
@@ -36388,7 +36388,7 @@
     "contains_face": 0,
     "face_context": "none",
     "routing_target": "photos",
-    "transcription": null,
+    "transcription": "Commonwealth of Pennsylvania, Department of Health, Bureau of Vital Statistics. Certificate of Death. File No. 44864; Registered No. 10041.\n1. Place of death: County of Phila.; 622 N. 56th St., 34 Ward.\n2. Full name: David Merrick. (a) Residence: 622 N 56.\n3. Sex: M. 4. Color or race: Col. 5. Married. 5a. Husband of Estella.\n6. Date of birth: [blank]. 7. Age: 47 years.\n8. Occupation: (a) Bootblack.\n9. Birthplace: N.C.\n10. Name of father: Isham Merrick. 11. Birthplace of father: N.C.\n12. Maiden name of mother: Mary E. Walker. 13. Birthplace of mother: N.C.\n14. Informant: Estella Merrick, 622 N. 56th St.\n15. Filed May 7, 1934.\n16. Date of death: May 2, 1934.\n17. I hereby certify that I attended deceased from April 23, 1934 to May 2, 1934, that I last saw him alive on May 2, 1934, and that death occurred on the date stated above, at 3:15 P.M. The cause of death was as follows: Lobar pneumonia (duration 10 days). Did an operation precede death? No. Was there an autopsy? No. Signed: Chester A. Scott, M.D., 5/2/1934, 5703 Girard Ave.\n19. Place of burial: Mount Lawn Cem. Date of burial: 5/8/34.\n20. Undertaker: Sarah E. Brown, 109 N. 58th St.",
     "dates_mentioned": "[\"1930\"]",
     "flag_for_human_review": 0
   },
