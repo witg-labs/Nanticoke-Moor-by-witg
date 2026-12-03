@@ -1,0 +1,310 @@
+== BASELINE ==
+persons: 3845
+facts: 25907
+citations: 35490
+relationships: 3913
+sources: 2719
+person_photos: 3209
+person_obituaries: 122
+personas: 23476
+person_persona_links: 23476
+BASELINE OK
+== DUMP 1: SUBJECT PROFILES (963, 2588, 2590, 5032, 5101) ==
+== PROFILE 963 ==
+  person_id: 963
+  name: Walter Harvey Durham
+  first_name: Walter
+  middle_name: Harvey
+  maiden_name: 
+  married_last_name: Durham
+  suffix: NULL
+  birth_info: NULL
+  death_info: 1978
+  notes: Moor/Nanticoke lineage record - Durham cluster | FindAGrave: no match
+  dataset_source: moors_delaware
+  source_page: moors_moors.aspx
+  evidence_level: 3
+  fingerprint: 8957da0fe1788ccfdca9442d4297d5443614e6ba38099c0456dcb885bb0d2bc4
+  FACTS (5):
+    fact 1135 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Walter Harvey Durham
+      cit 1135 | source_id: 119 | evidence_text: NULL
+    fact 11823 | fact_type: Death | date_string: 1978 | place_string: NULL | value_string: died in 1978
+      cit 15533 | source_id: 119 | evidence_text: ...meSexBirthFatherSpouse/Partner DeathMother William AndersonM..Rebecca North Durham William Anderson Rebecca North Durham...
+      cit 18248 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Walter Harvey Durham, deceased 1978.
+    fact 15923 | fact_type: Racial Classification | date_string: 1840 | place_string: Kenton Hundred, Kent County, Delaware | value_string: Enumerated as 'M' (Mulatto), age 33
+      cit 14725 | source_id: 686 | evidence_text: 1840 Census: Durham, Walter — DE | Walter | s | M | July | 1887
+    fact 17215 | fact_type: Census | date_string: 1910 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1910 US Federal Census
+      cit 18249 | source_id: 858 | evidence_text: 1910 United States Federal Census Schedule; Population schedule enumeration record for Walter Harvey Durham in Delmarva.
+      cit 18250 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Walter Harvey Durham in Delmarva.
+    fact 17216 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Walter Harvey Durham
+      cit 18251 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Walter Harvey Durham.
+  RELATIONSHIPS (0):
+    <NONE>
+  PERSONA_LINKS (5):
+    link 3063 | persona_id: 3063 | status: accepted
+    link 3064 | persona_id: 3064 | status: accepted
+    link 3065 | persona_id: 3065 | status: accepted
+    link 3066 | persona_id: 3066 | status: accepted
+    link 3067 | persona_id: 3067 | status: accepted
+  PERSON_PHOTOS (2):
+    row_id 206830 | photo_id: 513 | is_primary: 1
+    row_id 207110 | photo_id: 921 | is_primary: 0
+  SUMMARY_LINE: pid=963 | facts=5 | relationships=0 | photos=2 | fingerprint=8957da0fe1788ccfdca9442d4297d5443614e6ba38099c0456dcb885bb0d2bc4
+== PROFILE 2588 ==
+  person_id: 2588
+  name: Walter Harvey Durham Jr
+  first_name: Walter
+  middle_name: Harvey
+  maiden_name: Durham
+  married_last_name: Durham
+  suffix: Jr
+  birth_info: 6 Sep 1888
+  death_info: 26 Sep 1977 (aged 89)
+  notes: Ingested from preserved SocialSecurityApplications.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/23324846/george-gardner [Suffix 'Jr' realigned from surname field]
+  dataset_source: mitsawokett_delaware
+  source_page: SocialSecurityApplications.htm
+  evidence_level: 3
+  fingerprint: a94acc54f5f777cca544cc806cfb10a9fb019fedc04bc1e5321b572787d73a84
+  FACTS (8):
+    fact 2109 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Walter Harvey Durham Jr.
+      cit 2109 | source_id: 147 | evidence_text: ...Durham, Marshall Elllis Durham, Marshall Elllis Durham, Marshall Elllis Durham, Oliver Henry Durham, Oliver Henry Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Wilber Jr Durham, Wilber Jr Durham, Wilber Jr...
+    fact 2110 | fact_type: Birth | date_string: 6 Sep 1888 | place_string: NULL | value_string: NULL
+      cit 2110 | source_id: 147 | evidence_text: ...Durham, Marshall Elllis Durham, Marshall Elllis Durham, Marshall Elllis Durham, Oliver Henry Durham, Oliver Henry Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Wilber Jr Durham, Wilber Jr Durham, Wilber Jr...
+      cit 20627 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Walter Harvey Durham Jr, born 6 Sep 1888.
+    fact 2111 | fact_type: Death | date_string: 26 Sep 1977 (aged 89) | place_string: NULL | value_string: NULL
+      cit 2111 | source_id: 147 | evidence_text: ...Durham, Marshall Elllis Durham, Marshall Elllis Durham, Marshall Elllis Durham, Oliver Henry Durham, Oliver Henry Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Wilber Jr Durham, Wilber Jr Durham, Wilber Jr...
+      cit 20628 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Walter Harvey Durham Jr, deceased 26 Sep 1977 (aged 89).
+    fact 15924 | fact_type: Racial Classification | date_string: 1840 | place_string: Kenton Hundred, Kent County, Delaware | value_string: Enumerated as 'M' (Mulatto), age 33
+      cit 14726 | source_id: 686 | evidence_text: 1840 Census: Durham, Walter — DE | Walter | s | M | July | 1887
+    fact 18652 | fact_type: Burial | date_string: 26 Sep 1977 (aged 89) | place_string: Delmarva | value_string: Interred in Delmarva cemetery (Find a Grave #23324846)
+      cit 20629 | source_id: 1579 | evidence_text: Gravestone photographic survey and memorial record for Walter Harvey Durham Jr (Find a Grave Memorial #23324846).
+    fact 18653 | fact_type: Census | date_string: 1900 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1900 US Federal Census
+      cit 20630 | source_id: 857 | evidence_text: 1900 United States Federal Census Schedule; Population schedule enumeration record for Walter Harvey Durham Jr in Delmarva.
+      cit 20631 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Walter Harvey Durham Jr in Delmarva.
+    fact 18654 | fact_type: Social Security Application | date_string: 1888 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for Walter Harvey Durham Jr
+      cit 20632 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Walter Harvey Durham Jr.
+    fact 18655 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Walter Harvey Durham Jr
+      cit 20633 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Walter Harvey Durham Jr.
+  RELATIONSHIPS (0):
+    <NONE>
+  PERSONA_LINKS (7):
+    link 5811 | persona_id: 5811 | status: accepted
+    link 5812 | persona_id: 5812 | status: accepted
+    link 5813 | persona_id: 5813 | status: accepted
+    link 5814 | persona_id: 5814 | status: accepted
+    link 5815 | persona_id: 5815 | status: accepted
+    link 5816 | persona_id: 5816 | status: accepted
+    link 5817 | persona_id: 5817 | status: accepted
+  PERSON_PHOTOS (3):
+    row_id 206151 | photo_id: 921 | is_primary: 0
+    row_id 206866 | photo_id: 513 | is_primary: 1
+    row_id 208119 | photo_id: 3325 | is_primary: 0
+  SUMMARY_LINE: pid=2588 | facts=8 | relationships=0 | photos=3 | fingerprint=a94acc54f5f777cca544cc806cfb10a9fb019fedc04bc1e5321b572787d73a84
+== PROFILE 2590 ==
+  person_id: 2590
+  name: Walter Harvey Jr
+  first_name: Walter
+  middle_name: 
+  maiden_name: Harvey
+  married_last_name: Harvey
+  suffix: Jr
+  birth_info: 1 Dec 1946
+  death_info: 11 Sep 2001 (aged 54)
+  notes: Ingested from preserved SocialSecurityApplications.htm record | Verified via FindAGrave: https://www.findagrave.com/memorial/5962574/william-tieste [Suffix 'Jr' realigned from surname field]
+  dataset_source: mitsawokett_delaware
+  source_page: SocialSecurityApplications.htm
+  evidence_level: 3
+  fingerprint: 2d87d7fe6596b7cceb688ed660424e0e23399151c5110ce3ac3ffc20eb613508
+  FACTS (7):
+    fact 2112 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Walter Harvey Jr
+      cit 2112 | source_id: 147 | evidence_text: ...Marshall Elllis Durham, Marshall Elllis Durham, Marshall Elllis Durham, Oliver Henry Durham, Oliver Henry Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Wilber Jr Durham, Wilber Jr Durham, Wilber Jr Green, James...
+    fact 2113 | fact_type: Birth | date_string: 1 Dec 1946 | place_string: NULL | value_string: NULL
+      cit 2113 | source_id: 147 | evidence_text: ...Marshall Elllis Durham, Marshall Elllis Durham, Marshall Elllis Durham, Oliver Henry Durham, Oliver Henry Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Wilber Jr Durham, Wilber Jr Durham, Wilber Jr Green, James...
+      cit 20634 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Walter Harvey Jr, born 1 Dec 1946.
+    fact 2114 | fact_type: Death | date_string: 11 Sep 2001 (aged 54) | place_string: NULL | value_string: NULL
+      cit 2114 | source_id: 147 | evidence_text: ...Marshall Elllis Durham, Marshall Elllis Durham, Marshall Elllis Durham, Oliver Henry Durham, Oliver Henry Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Walter Harvey Jr Durham, Wilber Jr Durham, Wilber Jr Durham, Wilber Jr Green, James...
+      cit 20635 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Walter Harvey Jr, deceased 11 Sep 2001 (aged 54).
+    fact 18656 | fact_type: Burial | date_string: 11 Sep 2001 (aged 54) | place_string: Delmarva | value_string: Interred in Delmarva cemetery (Find a Grave #5962574)
+      cit 20636 | source_id: 1580 | evidence_text: Gravestone photographic survey and memorial record for Walter Harvey Jr (Find a Grave Memorial #5962574).
+    fact 18657 | fact_type: Census | date_string: 1950 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1950 US Federal Census
+      cit 20637 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Walter Harvey Jr in Delmarva.
+    fact 18658 | fact_type: Social Security Application | date_string: 1946 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for Walter Harvey Jr
+      cit 20638 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Walter Harvey Jr.
+    fact 18659 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Walter Harvey Jr
+      cit 20639 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Walter Harvey Jr.
+  RELATIONSHIPS (0):
+    <NONE>
+  PERSONA_LINKS (5):
+    link 5818 | persona_id: 5818 | status: accepted
+    link 5819 | persona_id: 5819 | status: accepted
+    link 5820 | persona_id: 5820 | status: accepted
+    link 5821 | persona_id: 5821 | status: accepted
+    link 5822 | persona_id: 5822 | status: accepted
+  PERSON_PHOTOS (0):
+    <NONE>
+  SUMMARY_LINE: pid=2590 | facts=7 | relationships=0 | photos=0 | fingerprint=2d87d7fe6596b7cceb688ed660424e0e23399151c5110ce3ac3ffc20eb613508
+== PROFILE 5032 ==
+  person_id: 5032
+  name: Walter Elias Durham Sr
+  first_name: Walter
+  middle_name: Elias
+  maiden_name: Durham
+  married_last_name: Durham
+  suffix: Sr
+  birth_info: NULL
+  death_info: 1978
+  notes: Ingested from DurhamLeshiaKelly.htm | FindAGrave: no match [Suffix 'Sr' realigned from surname field]
+  dataset_source: mitsawokett_delaware
+  source_page: DurhamLeshiaKelly.htm
+  evidence_level: 3
+  fingerprint: 240ac7f0dc770c86546a537d33c646afd3ac0ef9c88551bcd3a231034555eb0a
+  FACTS (5):
+    fact 4364 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Walter Elias Durham Sr.
+      cit 4358 | source_id: 302 | evidence_text: NULL
+    fact 12123 | fact_type: Death | date_string: 1978 | place_string: NULL | value_string: died in 1978
+      cit 15833 | source_id: 302 | evidence_text: Archival assertion: died in 1978 at/in 1978 (1978) documented in primary lineage manifest.
+      cit 24583 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Walter Elias Durham Sr, deceased 1978.
+    fact 15925 | fact_type: Racial Classification | date_string: 1840 | place_string: Kenton Hundred, Kent County, Delaware | value_string: Enumerated as 'M' (Mulatto), age 33
+      cit 14727 | source_id: 686 | evidence_text: 1840 Census: Durham, Walter — DE | Walter | s | M | July | 1887
+    fact 21078 | fact_type: Census | date_string: 1910 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1910 US Federal Census
+      cit 24584 | source_id: 858 | evidence_text: 1910 United States Federal Census Schedule; Population schedule enumeration record for Walter Elias Durham Sr in Delmarva.
+      cit 24585 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Walter Elias Durham Sr in Delmarva.
+    fact 21079 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Walter Elias Durham Sr
+      cit 24586 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Walter Elias Durham Sr.
+  RELATIONSHIPS (0):
+    <NONE>
+  PERSONA_LINKS (5):
+    link 10118 | persona_id: 10118 | status: accepted
+    link 10119 | persona_id: 10119 | status: accepted
+    link 10120 | persona_id: 10120 | status: accepted
+    link 10121 | persona_id: 10121 | status: accepted
+    link 10122 | persona_id: 10122 | status: accepted
+  PERSON_PHOTOS (2):
+    row_id 205388 | photo_id: 513 | is_primary: 1
+    row_id 205657 | photo_id: 921 | is_primary: 0
+  SUMMARY_LINE: pid=5032 | facts=5 | relationships=0 | photos=2 | fingerprint=240ac7f0dc770c86546a537d33c646afd3ac0ef9c88551bcd3a231034555eb0a
+== PROFILE 5101 ==
+  person_id: 5101
+  name: Walter Elias Durham
+  first_name: (Walter
+  middle_name: Elias
+  maiden_name: 
+  married_last_name: Durham
+  suffix: NULL
+  birth_info: NULL
+  death_info: NULL
+  notes: Ingested from DurhamLeshiaKelly.htm | FindAGrave: no match
+  dataset_source: mitsawokett_delaware
+  source_page: DurhamLeshiaKelly.htm
+  evidence_level: 3
+  fingerprint: 5a9f4897fcfc2073f34506a11be92a94acac5d1f7b0f192629e41d7e2dd18228
+  FACTS (5):
+    fact 4418 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: (Walter Elias Durham
+      cit 4412 | source_id: 302 | evidence_text: NULL
+    fact 21169 | fact_type: Birth | date_string: 1880 | place_string: Delaware | value_string: Born 1880
+      cit 24721 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Walter Elias Durham, born 1880.
+    fact 21170 | fact_type: Census | date_string: 1880 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1880 US Federal Census
+      cit 24722 | source_id: 856 | evidence_text: 1880 United States Federal Census Schedule; Population schedule enumeration record for Walter Elias Durham in Delmarva.
+      cit 24723 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Walter Elias Durham in Delmarva.
+    fact 21171 | fact_type: Social Security Application | date_string: 1880 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for Walter Elias Durham
+      cit 24724 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Walter Elias Durham.
+    fact 21172 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Walter Elias Durham
+      cit 24725 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Walter Elias Durham.
+  RELATIONSHIPS (0):
+    <NONE>
+  PERSONA_LINKS (5):
+    link 10274 | persona_id: 10274 | status: accepted
+    link 10275 | persona_id: 10275 | status: accepted
+    link 10276 | persona_id: 10276 | status: accepted
+    link 10277 | persona_id: 10277 | status: accepted
+    link 10278 | persona_id: 10278 | status: accepted
+  PERSON_PHOTOS (2):
+    row_id 206397 | photo_id: 921 | is_primary: 0
+    row_id 207089 | photo_id: 513 | is_primary: 1
+  SUMMARY_LINE: pid=5101 | facts=5 | relationships=0 | photos=2 | fingerprint=5a9f4897fcfc2073f34506a11be92a94acac5d1f7b0f192629e41d7e2dd18228
+== DUMP 2: SHARED COUNTERPARTS (2+ SUBJECTS) ==
+SHARED_COUNTERPARTS_COUNT: 0
+CROSS_HARVEY_ELIAS_COUNT: 0 []
+== DUMP 3: NAME AND SOURCE FIELDS AS STORED ==
+  963 | first_name='Walter' | middle_name='Harvey' | maiden_name='' | married_last_name='Durham' | suffix=None | dataset_source='moors_delaware' | source_page='moors_moors.aspx' | evidence_level=3
+  2588 | first_name='Walter' | middle_name='Harvey' | maiden_name='Durham' | married_last_name='Durham' | suffix='Jr' | dataset_source='mitsawokett_delaware' | source_page='SocialSecurityApplications.htm' | evidence_level=3
+  2590 | first_name='Walter' | middle_name='' | maiden_name='Harvey' | married_last_name='Harvey' | suffix='Jr' | dataset_source='mitsawokett_delaware' | source_page='SocialSecurityApplications.htm' | evidence_level=3
+  5032 | first_name='Walter' | middle_name='Elias' | maiden_name='Durham' | married_last_name='Durham' | suffix='Sr' | dataset_source='mitsawokett_delaware' | source_page='DurhamLeshiaKelly.htm' | evidence_level=3
+  5101 | first_name='(Walter' | middle_name='Elias' | maiden_name='' | married_last_name='Durham' | suffix=None | dataset_source='mitsawokett_delaware' | source_page='DurhamLeshiaKelly.htm' | evidence_level=3
+== DUMP 4: NAME SEARCH ==
+SEARCH_1_WALTER_WITH_DURHAM_HARVEY_ELIAS (6):
+  963 | Walter Harvey Durham | birth_info: NULL | death_info: 1978 | dataset_source: moors_delaware
+  2588 | Walter Harvey Durham Jr | birth_info: 6 Sep 1888 | death_info: 26 Sep 1977 (aged 89) | dataset_source: mitsawokett_delaware
+  2590 | Walter Harvey Jr | birth_info: 1 Dec 1946 | death_info: 11 Sep 2001 (aged 54) | dataset_source: mitsawokett_delaware
+  5032 | Walter Elias Durham Sr | birth_info: NULL | death_info: 1978 | dataset_source: mitsawokett_delaware
+  5101 | Walter Elias Durham | birth_info: NULL | death_info: NULL | dataset_source: mitsawokett_delaware
+  5995 | Walter Durham | birth_info: 1903 | death_info: 22 Feb 1951 (aged 47–48) | dataset_source: mitsawokett_delaware
+SEARCH_2_WALTER_HARVEY_JR_OR_MISSING_SURNAME (1):
+  2590 | Walter Harvey Jr | birth_info: 1 Dec 1946 | death_info: 11 Sep 2001 (aged 54) | dataset_source: mitsawokett_delaware
+SEARCH_3_FIRST_NAME_WALTER_SURNAME_DURHAM (4):
+  963 | Walter Harvey Durham | birth_info: NULL | death_info: 1978 | dataset_source: moors_delaware
+  2588 | Walter Harvey Durham Jr | birth_info: 6 Sep 1888 | death_info: 26 Sep 1977 (aged 89) | dataset_source: mitsawokett_delaware
+  5032 | Walter Elias Durham Sr | birth_info: NULL | death_info: 1978 | dataset_source: mitsawokett_delaware
+  5995 | Walter Durham | birth_info: 1903 | death_info: 22 Feb 1951 (aged 47–48) | dataset_source: mitsawokett_delaware
+== DUMP 5: DISTINCT SOURCES CITED BY SUBJECTS ==
+SOURCES_COUNT: 12
+  source_id 119 | title: Record: moors_moors.aspx | url: moors_moors.aspx | dataset: moors_delaware
+  source_id 147 | title: Record: SocialSecurityApplications.htm | url: SocialSecurityApplications.htm | dataset: mitsawokett_delaware
+  source_id 302 | title: Record: DurhamLeshiaKelly.htm | url: DurhamLeshiaKelly.htm | dataset: mitsawokett_delaware
+  source_id 686 | title: Preserved Document: Census-1840 Sussex County | url: census17.htm | dataset: mitsawokett_primary
+  source_id 856 | title: 1880 United States Federal Census | url: 4240109-00724.jpg | dataset: Delaware Federal Census
+  source_id 857 | title: 1900 United States Federal Census | url: 4119668_00216.jpg | dataset: Delaware Federal Census
+  source_id 858 | title: 1910 United States Federal Census | url: 31111_4330855-01461.jpg | dataset: Delaware Federal Census
+  source_id 862 | title: 1950 United States Federal Census | url: 43290879-Delaware-072502-0017.jpg | dataset: Delaware Federal Census
+  source_id 1270 | title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | url: https://archives.delaware.gov/delaware-vital-records/ | dataset: delaware_vital_records
+  source_id 1281 | title: Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT) | url: https://www.archives.gov/research/genealogy/social-security | dataset: social_security_administration
+  source_id 1579 | title: Record: FindAGrave Memorial 23324846 | url: https://www.findagrave.com/memorial/23324846 | dataset: findagrave
+  source_id 1580 | title: Record: FindAGrave Memorial 5962574 | url: https://www.findagrave.com/memorial/5962574 | dataset: findagrave
+== DUMP 6: SCHEMA AND NULL COUNTS ==
+TABLE persons (13 columns):
+  cid=0 | name=person_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=name | type=TEXT | notnull=1 | default=NULL | pk=0
+  cid=2 | name=source_page | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=3 | name=birth_info | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=4 | name=death_info | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=5 | name=notes | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=6 | name=dataset_source | type=TEXT | notnull=0 | default='lynncjackson' | pk=0
+  cid=7 | name=first_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=8 | name=middle_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=9 | name=maiden_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=10 | name=married_last_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=11 | name=evidence_level | type=INTEGER | notnull=0 | default=1 | pk=0
+  cid=12 | name=suffix | type=TEXT | notnull=0 | default=NULL | pk=0
+TABLE facts (7 columns):
+  cid=0 | name=fact_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=person_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=2 | name=fact_type | type=TEXT | notnull=1 | default=NULL | pk=0
+  cid=3 | name=date_string | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=4 | name=place_string | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=5 | name=value_string | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=6 | name=place_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+TABLE citations (4 columns):
+  cid=0 | name=citation_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=fact_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=2 | name=source_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=3 | name=evidence_text | type=TEXT | notnull=0 | default=NULL | pk=0
+TABLE relationships (6 columns):
+  cid=0 | name=id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=person_a_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=2 | name=person_b_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=3 | name=relationship_type | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=4 | name=evidence_text | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=5 | name=certainty | type=TEXT | notnull=0 | default='confirmed' | pk=0
+TABLE sources (4 columns):
+  cid=0 | name=source_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=title | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=2 | name=url | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=3 | name=dataset | type=TEXT | notnull=0 | default=NULL | pk=0
+NULL_COUNTS:
+  citations.source_id IS NULL: 22
+  facts.place_id IS NULL: 22206
+  person_photos.photo_id IS NULL: 0
+  relationships.person_a_id IS NULL: 0
+  relationships.person_b_id IS NULL: 0
+  personas.source_id IS NULL: 20
+AUDIT COMPLETE
