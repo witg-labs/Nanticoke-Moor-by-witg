@@ -184,6 +184,14 @@
       "certainty": "confirmed",
       "rel_id": 10193,
       "rel_name": "Annie Conaway"
+    },
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "FamilySearch Family Tree (LVZQ-5V1) records Mary Lizzie Conaway as the wife of Robert James Conaway; compiled source, not yet proven on a primary record.",
+      "certainty": "confirmed",
+      "rel_id": 12067,
+      "rel_name": "Mary Lizzie Conaway"
     }
   ],
   "photos": [],

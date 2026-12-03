@@ -176,6 +176,14 @@
       "certainty": "confirmed",
       "rel_id": 8378,
       "rel_name": "Robert James Conaway"
+    },
+    {
+      "relationship_type": "child_of",
+      "role": "parent",
+      "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+      "certainty": "confirmed",
+      "rel_id": 12067,
+      "rel_name": "Mary Lizzie Conaway"
     }
   ],
   "photos": [],

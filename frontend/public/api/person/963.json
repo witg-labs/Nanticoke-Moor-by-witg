@@ -10,7 +10,7 @@
     "source_page": "moors_moors.aspx",
     "birth_info": null,
     "death_info": "1978",
-    "notes": "Moor/Nanticoke lineage record - Durham cluster | FindAGrave: no match",
+    "notes": "Moor/Nanticoke lineage record - Durham cluster | FindAGrave: no match [Unresolved-cluster hold, ruled 2026-12-03: this profile (Walter Harvey Durham, died 1978, no birth recorded) is one of five Walter Durham profiles (963, 2588, 2590, 5032, 5101) held as an unresolved cluster; no two of them are merged. All five profiles carry zero relationship rows, so nothing in the archive connects any of them to another. Photos 513 and 921 are attached to four of the five profiles (963, 2588, 5032, 5101) and cannot depict all of them. Missing records that would settle the cluster: the Delaware death certificates for the Walter Durhams who died in 1977 and in 1978, which would name their parents, and any primary record of Walter Elias Durham's birth, his 1880 birth year resting only on generated boilerplate. Open question for this profile: whether he is the senior to Walter Harvey Durham Jr (2588), the same man as 2588 with a rounded death year (1978 against 26 Sep 1977), or the same man as Walter Elias Durham Sr (5032), who shares the 1978 death year under a different middle name. The 1840 Racial Classification fact formerly on this profile was detached to the package register: it describes a Walter Durham enumerated as M, age 33, in 1840 (born about 1807), a generation above this profile.]",
     "dataset_source": "moors_delaware",
     "birth_date": null,
     "birth_place": null,
@@ -62,25 +62,6 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 15923,
-      "person_id": 963,
-      "fact_type": "Racial Classification",
-      "date_string": "1840",
-      "place_string": "Kenton Hundred, Kent County, Delaware",
-      "value_string": "Enumerated as 'M' (Mulatto), age 33",
-      "citations": [
-        {
-          "citation_id": 14725,
-          "fact_id": 15923,
-          "source_id": 686,
-          "evidence_text": "1840 Census: Durham, Walter \u2014 DE | Walter | s | M | July | 1887",
-          "source_title": "Preserved Document: Census-1840 Sussex County",
-          "source_url": "census17.htm",
-          "source_dataset": "mitsawokett_primary"
         }
       ]
     },

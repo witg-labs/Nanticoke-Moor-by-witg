@@ -45321,7 +45321,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 6
+    "connections_count": 7
   },
   {
     "id": 8379,
@@ -45339,7 +45339,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 4
   },
   {
     "id": 8380,
@@ -45357,7 +45357,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 5
   },
   {
     "id": 8381,
@@ -48909,12 +48909,12 @@
     "id": 9071,
     "name": "Minnie Dickerson",
     "surname": "Dickerson",
-    "birth": "abt 1784",
+    "birth": "abt 1826",
     "death": "unknown",
-    "birth_year": 1784,
+    "birth_year": 1826,
     "death_year": null,
     "state": "Delaware",
-    "birth_place": "abt 1784",
+    "birth_place": "abt 1826",
     "death_place": "unknown",
     "dataset": "davis_family_gedcom",
     "has_photo": false,
@@ -54861,7 +54861,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 2
+    "connections_count": 4
   },
   {
     "id": 10200,
@@ -69208,5 +69208,23 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
+  },
+  {
+    "id": 12067,
+    "name": "Mary Lizzie Conaway",
+    "surname": "Conaway",
+    "birth": "abt 1885",
+    "death": "unknown",
+    "birth_year": 1885,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "abt 1885",
+    "death_place": "unknown",
+    "dataset": "familysearch_tree",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 7
   }
 ]

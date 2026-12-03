@@ -1,0 +1,102 @@
+{
+  "person": {
+    "person_id": 12067,
+    "name": "Mary Lizzie Conaway",
+    "first_name": "Mary",
+    "middle_name": "Lizzie",
+    "maiden_name": "",
+    "married_last_name": "Conaway",
+    "evidence_level": 1,
+    "source_page": "",
+    "birth_info": "abt 1885",
+    "death_info": "unknown",
+    "notes": "[Created by mary-lizzie-conaway-creation package 2026-12-03. Wife of Robert James Conaway (8378) and mother of William Thomas Conaway (8380), Sarah Luvenia Conaway (8379), and Annie Conaway (10193), per FamilySearch Family Tree person LVZQ-5V1 (compiled tree source, not a primary record); she is also named as Mary E Conaway, mother of William Thomas Conaway, in his 1970 Delaware death record index entry (FamilySearch ark QGNT-ZNB9; index entry, image not yet read). Her maiden name is unknown; Conaway is her married name and is carried in her name because no maiden name is on record. This profile restores the mother link that the Thompson 8382 disentangle detached from profile 8382, where it had been attached in error.]",
+    "dataset_source": "familysearch_tree",
+    "birth_date": "abt 1885",
+    "birth_place": null,
+    "death_date": null,
+    "death_place": null
+  },
+  "facts": [
+    {
+      "fact_id": 28428,
+      "person_id": 12067,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "Mary Lizzie Conaway",
+      "citations": [
+        {
+          "citation_id": 37934,
+          "fact_id": 28428,
+          "source_id": 2740,
+          "evidence_text": "FamilySearch Family Tree person LVZQ-5V1: Mary Lizzie Conaway, born 1885, wife of Robert James Conaway (Tree spelling Conoway), mother of William Thomas, Sarah Luvenia, and Annie Conaway. Compiled tree source, not a primary record.",
+          "source_title": "FamilySearch Family Tree: Mary Lizzie Conaway (LVZQ-5V1)",
+          "source_url": "https://www.familysearch.org/tree/person/details/LVZQ-5V1",
+          "source_dataset": "familysearch_tree"
+        }
+      ]
+    },
+    {
+      "fact_id": 28429,
+      "person_id": 12067,
+      "fact_type": "Birth",
+      "date_string": "abt 1885",
+      "place_string": null,
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37935,
+          "fact_id": 28429,
+          "source_id": 2740,
+          "evidence_text": "FamilySearch Family Tree person LVZQ-5V1: Mary Lizzie Conaway, born 1885, wife of Robert James Conaway (Tree spelling Conoway), mother of William Thomas, Sarah Luvenia, and Annie Conaway. Compiled tree source, not a primary record.",
+          "source_title": "FamilySearch Family Tree: Mary Lizzie Conaway (LVZQ-5V1)",
+          "source_url": "https://www.familysearch.org/tree/person/details/LVZQ-5V1",
+          "source_dataset": "familysearch_tree"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_type": "spouse_of",
+      "role": "spouse",
+      "evidence_text": "FamilySearch Family Tree (LVZQ-5V1) records Mary Lizzie Conaway as the wife of Robert James Conaway; compiled source, not yet proven on a primary record.",
+      "certainty": "confirmed",
+      "rel_id": 8378,
+      "rel_name": "Robert James Conaway"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+      "certainty": "confirmed",
+      "rel_id": 8380,
+      "rel_name": "William Thomas Conaway"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+      "certainty": "confirmed",
+      "rel_id": 8379,
+      "rel_name": "Sarah Luvenia Conaway"
+    },
+    {
+      "relationship_type": "parent_of",
+      "role": "child",
+      "evidence_text": "Mother link restored by mary-lizzie-conaway-creation package 2026-12-03: FamilySearch Family Tree person LVZQ-5V1, and for William Thomas Conaway also his 1970 Delaware death record index entry naming his mother as Mary E Conaway (ark QGNT-ZNB9, index only). The GEDCOM layer formerly attached these children to profile 8382 in error; see the Thompson 8382 disentangle register.",
+      "certainty": "confirmed",
+      "rel_id": 10193,
+      "rel_name": "Annie Conaway"
+    }
+  ],
+  "photos": [],
+  "obituaries": [],
+  "audit_flags": [],
+  "ancestry": {
+    "id": 12067,
+    "name": "Mary Lizzie Conaway",
+    "children": []
+  }
+}
