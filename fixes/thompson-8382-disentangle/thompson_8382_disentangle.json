@@ -131,7 +131,7 @@
    },
    "person_id": 8382,
    "set": {
-    "value_string": "Mary Elizabeth Thompson"
+    "value_string": "Mary Elizabeth Dickerson"
    }
   },
   {
@@ -155,7 +155,7 @@
    "set": {
     "date_string": "5 Dec 1885",
     "place_string": "Delaware",
-    "value_string": "Marriage of Mary Elizabeth Thompson (bride recorded as Elizabeth Dickerson) to William James Thompson, bond dated 5 Dec 1885"
+    "value_string": "Marriage of Mary Elizabeth Dickerson (bride recorded as Elizabeth Dickerson) to William James Thompson, bond dated 5 Dec 1885"
    }
   }
  ],
@@ -379,7 +379,7 @@
   "maiden_name": "Dickerson",
   "married_last_name": "Thompson",
   "middle_name": "Elizabeth",
-  "name": "Mary Elizabeth Thompson"
+  "name": "Mary Elizabeth Dickerson"
  },
  "persona_links_untouched": {
   "8382": [
@@ -406,7 +406,7 @@
    "id": 3254,
    "person_a_id": 8378,
    "person_b_id": 8382,
-   "reason": "Conaway conflation: Robert James Conaway's wife was Mary Lizzie Conaway (born 1885), who has no profile in this archive; the GEDCOM spouse row to this profile belongs to her layer, not to Mary Elizabeth Thompson.",
+   "reason": "Conaway conflation: Robert James Conaway's wife was Mary Lizzie Conaway (born 1885), who has no profile in this archive; the GEDCOM spouse row to this profile belongs to her layer, not to Mary Elizabeth Dickerson.",
    "relationship_type": "spouse"
   },
   {

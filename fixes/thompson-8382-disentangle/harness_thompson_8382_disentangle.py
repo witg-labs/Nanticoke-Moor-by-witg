@@ -142,7 +142,7 @@ def build_mock(db, name_collision=False, with_flag=False):
     for pid_s, gate in SPEC["bystander_person_gates"].items():
         person_from_gate(int(pid_s), gate)
     # Bare relationship endpoints.
-    for pid, nm in [(9109, "Robert Thompson"), (10203, "Mary Elizabeth Thompson" if name_collision else "Elizabeth Conaway"),
+    for pid, nm in [(9109, "Robert Thompson"), (10203, "Mary Elizabeth Dickerson" if name_collision else "Elizabeth Conaway"),
                     (11870, "Frank Thompson"), (8372, "Louise Thompson"), (8373, "Maggie Thompson"),
                     (8640, "Elizabeth Thompson"), (9097, "Samuel L. Thompson"), (8383, "Gertrude M Thompson"),
                     (8363, "Maud Thompson"), (8362, "Elias H Thompson"), (8294, "Frank W Thompson"),
@@ -182,6 +182,20 @@ def build_mock(db, name_collision=False, with_flag=False):
     fact(1019301, 10193, "Name", None, None, "Annie Conaway", [(10193011, 622, None)])
     fact(860601, 8606, "Name", None, None, "Richard Dickerson", [(8606011, 622, None), (990002, None, "mock null-source citation")])
     fact(907101, 9071, "Name", None, None, "Minnie Dickerson", [(9071011, 622, None)])
+    # Bystander 8572: the live "Mary Elizabeth Thompson" (b. 5 Jul 1883, d. 3
+    # Aug 1965, wife of John Thompson), a different, younger woman. The first
+    # live run of this package aborted pre-write at the name-collision gate
+    # because the original target name was hers. She is seeded in every mock:
+    # under the re-armed name ("Mary Elizabeth Dickerson", Jequan's ruling of
+    # 2026-12-03) she must neither trip the gate nor be touched.
+    cur.execute("INSERT INTO persons VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                (8572, "Mary Elizabeth Thompson", "Mary", "Elizabeth", "", "Thompson", None,
+                 "5 July 1883 Sussex County, Delaware, United States of America",
+                 "3 August 1965 United States of America", "", "davis_family_gedcom",
+                 "Davis Family Tree.ged", 3))
+    fact(857201, 8572, "Name", None, None, "Mary Elizabeth Thompson", [(8572011, 622, None)])
+    fact(857202, 8572, "Birth", "5 July 1883 Sussex County, Delaware, United States of America", None, None, [(8572021, 622, None)])
+    fact(857203, 8572, "Death", "3 August 1965 United States of America", None, None, [(8572031, 622, None)])
     for r in RELS:
         cur.execute("INSERT INTO relationships VALUES (?,?,?,?,?,?)", r)
     # 8382's five accepted persona links (audit dump 5).
@@ -242,6 +256,8 @@ def main():
     con = sqlite3.connect(str(db))
     cur = con.cursor()
     check("mock 8382 fingerprint equals the shipped (live-armed) fingerprint", fingerprint(cur, 8382) == spec["fingerprints"]["8382"])
+    fp_8572_before = fingerprint(cur, 8572)
+    row_8572_before = cur.execute("SELECT name, first_name, middle_name, maiden_name, married_last_name, birth_info, death_info FROM persons WHERE person_id=8572").fetchone()
     rels_before = cur.execute("SELECT id, person_a_id, person_b_id, relationship_type, evidence_text, certainty FROM relationships ORDER BY id").fetchall()
     con.close()
     mspec, base, post = rearm(spec, db)
@@ -254,8 +270,8 @@ def main():
     got = {t: cur.execute("SELECT COUNT(*) FROM " + t).fetchone()[0] for t in TABLES}
     check("post counts match re-armed spec", got == post)
     srow = cur.execute("SELECT name, first_name, middle_name, maiden_name, married_last_name, suffix, birth_info, death_info, dataset_source, source_page, evidence_level, notes FROM persons WHERE person_id=8382").fetchone()
-    check("8382 renamed exactly (Mary Elizabeth Thompson; maiden Dickerson; birth abt 1871 Delaware; death 23 Apr 1934 Millsboro...; untouched fields unchanged; disentangle note is the notes)",
-          srow[0] == "Mary Elizabeth Thompson" and srow[1] == "Mary" and srow[2] == "Elizabeth" and srow[3] == "Dickerson" and srow[4] == "Thompson" and srow[5] is None
+    check("8382 renamed exactly (Mary Elizabeth Dickerson; maiden Dickerson; married name Thompson kept in married_last_name only; birth abt 1871 Delaware; death 23 Apr 1934 Millsboro...; untouched fields unchanged; disentangle note is the notes)",
+          srow[0] == "Mary Elizabeth Dickerson" and srow[1] == "Mary" and srow[2] == "Elizabeth" and srow[3] == "Dickerson" and srow[4] == "Thompson" and srow[5] is None
           and srow[6] == "abt 1871 Delaware" and srow[7] == "23 Apr 1934 Millsboro, Sussex, Delaware"
           and srow[8] == "davis_family_gedcom" and srow[9] == "Davis Family Tree.ged" and srow[10] == 3
           and (srow[11] or "").startswith("[Thompson 8382 disentangle package 2026-12-03") and "Mary Lizzie Conaway" in srow[11] and "late 1936" in srow[11] and "Jane, 10" in srow[11] and "Concord, Delaware" in srow[11])
@@ -266,12 +282,12 @@ def main():
     f7884 = cur.execute("SELECT value_string FROM facts WHERE fact_id=7884").fetchone()
     c7884 = cur.execute("SELECT citation_id, source_id, evidence_text FROM citations WHERE fact_id=7884 ORDER BY citation_id").fetchall()
     check("fact 7884 (Name) value corrected; citation 7878 kept plus the death-certificate citation",
-          f7884[0] == "Mary Elizabeth Thompson" and c7884[0][0] == 7878 and len(c7884) == 2 and c7884[1][1] == dc_id
+          f7884[0] == "Mary Elizabeth Dickerson" and c7884[0][0] == 7878 and len(c7884) == 2 and c7884[1][1] == dc_id
           and c7884[1][2] == spec["fact_edits"][0]["add_citations"][0]["evidence_text"])
     f24588 = cur.execute("SELECT date_string, place_string, value_string FROM facts WHERE fact_id=24588").fetchone()
     c24588 = cur.execute("SELECT citation_id, source_id, evidence_text FROM citations WHERE fact_id=24588 ORDER BY citation_id").fetchall()
     check("fact 24588 (Marriage) dated 5 Dec 1885 with the armed value; citation 30663 kept plus the bond citation (source 2738)",
-          f24588 == ("5 Dec 1885", "Delaware", "Marriage of Mary Elizabeth Thompson (bride recorded as Elizabeth Dickerson) to William James Thompson, bond dated 5 Dec 1885")
+          f24588 == ("5 Dec 1885", "Delaware", "Marriage of Mary Elizabeth Dickerson (bride recorded as Elizabeth Dickerson) to William James Thompson, bond dated 5 Dec 1885")
           and c24588[0][0] == 30663 and len(c24588) == 2 and c24588[1][1] == 2738
           and c24588[1][2] == spec["fact_edits"][1]["add_citations"][0]["evidence_text"])
     check("detached facts 7885/7886/24587/24586 and citations 7879/7880/30658/30659/30660/30661/30662 are gone",
@@ -324,6 +340,10 @@ def main():
     brow = cur.execute("SELECT name, birth_info, death_info FROM persons WHERE person_id=9071").fetchone()
     check("bystander person rows unchanged (9071 spot check incl. its impossible 'abt 1784' birth_info, a recorded follow-up)",
           brow == ("Minnie Dickerson", "abt 1784", "unknown"))
+    check("bystander 8572 ('Mary Elizabeth Thompson', the live collision profile) neither blocks the apply nor is touched: row and fingerprint unchanged, her 3 facts intact",
+          cur.execute("SELECT name, first_name, middle_name, maiden_name, married_last_name, birth_info, death_info FROM persons WHERE person_id=8572").fetchone() == row_8572_before
+          and fingerprint(cur, 8572) == fp_8572_before
+          and cur.execute("SELECT COUNT(*) FROM facts WHERE person_id=8572").fetchone()[0] == 3)
     links = sorted(x[0] for x in cur.execute("SELECT link_id FROM person_persona_links WHERE person_id=8382"))
     check("8382's five persona links unchanged", links == [16197, 16198, 16199, 16200, 16201])
     check("NULL-source filler citation survives on mock fact 860601", cur.execute("SELECT COUNT(*) FROM citations WHERE citation_id=990002 AND fact_id=860601 AND source_id IS NULL").fetchone()[0] == 1)
@@ -375,7 +395,7 @@ def main():
     r3 = run_apply(sdir2, db2)
     after = counts_of(db2)
     check("fingerprint mismatch aborts with no writes", r3.returncode == 1 and "ABORT" in r3.stdout and before == after)
-    # Negative test 2: a person already named "Mary Elizabeth Thompson" at baseline counts; apply must abort at the name-collision gate with no writes.
+    # Negative test 2: a person already named "Mary Elizabeth Dickerson" (the re-armed target name) at baseline counts; apply must abort at the name-collision gate with no writes.
     tmp3 = Path(tempfile.mkdtemp(prefix="thompson8382-harness-neg2-"))
     db3 = tmp3 / "mock.db"
     build_mock(db3, name_collision=True)
@@ -383,7 +403,7 @@ def main():
     before3 = counts_of(db3)
     r4 = run_apply(sdir3, db3)
     after3 = counts_of(db3)
-    check("pre-existing 'Mary Elizabeth Thompson' aborts at the name-collision gate with no writes", r4.returncode == 1 and "name collision" in r4.stdout and before3 == after3)
+    check("pre-existing 'Mary Elizabeth Dickerson' aborts at the name-collision gate with no writes", r4.returncode == 1 and "name collision" in r4.stdout and before3 == after3)
     failed = [n for n, ok in CHECKS if not ok]
     print("HARNESS COMPLETE: " + str(len(CHECKS) - len(failed)) + "/" + str(len(CHECKS)) + " checks passed", flush=True)
     return 1 if failed else 0
