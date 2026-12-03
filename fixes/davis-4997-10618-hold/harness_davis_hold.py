@@ -31,7 +31,7 @@ SCHEMA = [
 ]
 TABLES = ["persons", "facts", "citations", "relationships", "sources", "person_photos", "person_obituaries", "personas", "person_persona_links"]
 
-BRIEFED_COUNTS = {"persons": 3845, "facts": 25901, "citations": 35485, "relationships": 3917, "sources": 2716, "person_photos": 3209, "person_obituaries": 122, "personas": 23476, "person_persona_links": 23476}
+BRIEFED_COUNTS = {"persons": 3845, "facts": 25907, "citations": 35490, "relationships": 3913, "sources": 2719, "person_photos": 3209, "person_obituaries": 122, "personas": 23476, "person_persona_links": 23476}
 
 # 4997 evidence texts, exactly as printed in the 2026-12-02 cluster audit.
 BIRTH_4997 = "Civil & Vital Birth Registration; Official vital return recording William Henry Davis, born abt 1768."

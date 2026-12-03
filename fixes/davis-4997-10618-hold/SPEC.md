@@ -8,6 +8,8 @@ Missing record that would settle it: a primary record naming William Henry Davis
 
 Baseline (gated, current live): persons 3845, facts 25901, citations 35485, relationships 3917, sources 2716, person_photos 3209, person_obituaries 122, personas 23476, person_persona_links 23476.
 
+Re-arm note, 2026-12-03: the global baseline moved after this package was built, because two unrelated packages landed first: thompson-8381-correction (PR #88) and thompson-8382-disentangle (PR #91). The shipped JSON's "baseline" and "post" were re-armed to the current live counts: persons 3845, facts 25907, citations 35490, relationships 3913, sources 2719, person_photos 3209, person_obituaries 122, personas 23476, person_persona_links 23476 (baseline and post remain identical; this is still a notes-only package). The harness's BRIEFED_COUNTS was updated to match. ONLY the baseline/post counts changed: every subject gate is unchanged (4997 and 4867 fingerprints, 10618's exact fact/relationship/photo/persona-link id sets and person-row gate fields, 12066's bystander fact set, both hold note texts and markers), and the apply's logic and idempotency behavior are untouched. Neither Thompson package touched any gated subject or bystander.
+
 Post state (gated): identical counts. The only writes in this package are the two notes appends below; no fact, citation, relationship, photo, or persona row changes anywhere.
 
 ## Operation (one transaction)
