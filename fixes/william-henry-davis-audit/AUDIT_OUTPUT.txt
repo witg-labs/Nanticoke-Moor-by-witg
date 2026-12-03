@@ -1,0 +1,236 @@
+== SECTION 0: BASELINE ==
+persons: 3844
+facts: 25904
+citations: 35489
+relationships: 3917
+sources: 2716
+person_photos: 3209
+person_obituaries: 122
+personas: 23475
+person_persona_links: 23475
+BASELINE OK (all counts match expected)
+== SECTION 1: PROFILES ==
+== PROFILE 4997 ==
+PERSON 4997 | name: William Henry Davis | first_name: . | middle_name: William Henry | maiden_name:  | married_last_name: Davis | suffix: NULL | evidence_level: 3 | dataset_source: mitsawokett_delaware | source_page: DavisWilliamHenry.htm
+  birth_info: abt 1768
+  death_info: unknown
+  notes: Ingested from DavisWilliamHenry.htm
+  fingerprint: b3a0940288166cabcbe1112cbda699468e7b0e8ded1f472295e354df39b695d6
+  FACTS (8):
+    fact 4282 | Name | date: NULL | place: NULL | value: William Henry Davis
+      cit 4276 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 4283 | Birth | date: abt 1768 | place: NULL | value: NULL
+      cit 4277 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+      cit 24517 | source_id: 1271 | source_title: Colonial Delmarva Church and Civil Vital Register (Pre-1860) | evidence_text: Civil & Vital Birth Registration; Official vital return recording William Henry Davis, born abt 1768.
+    fact 4284 | Death | date: unknown | place: NULL | value: NULL
+      cit 4278 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+      cit 24518 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William Henry Davis, deceased unknown.
+    fact 4331 | Name | date: NULL | place: NULL | value: . William Henry Davis
+      cit 4325 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 4332 | Birth | date: abt 1768 | place: NULL | value: NULL
+      cit 4326 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 4333 | Death | date: unknown | place: NULL | value: NULL
+      cit 4327 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 21036 | Census | date: 1790 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1790 US Federal Census
+      cit 24519 | source_id: 1275 | source_title: 1790 United States Federal Census (Delaware & Eastern Shore Schedules) | evidence_text: 1790 United States Federal Census Schedule; Population schedule enumeration record for William Henry Davis in Delmarva.
+      cit 24520 | source_id: 1280 | source_title: 1840 United States Federal Census (Delaware & Eastern Shore Schedules) | evidence_text: 1840 United States Federal Census Schedule; Population schedule enumeration record for William Henry Davis in Delmarva.
+    fact 21037 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William Henry Davis
+      cit 24521 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William Henry Davis.
+  CITATION_NULL_REPORT: total_citations=11 | source_id_IS_NULL=0 | evidence_text_NULL_or_empty=6
+  RELATIONSHIPS (13):
+    rel 1533 | a 4997 -> b 8613 | type: child_of | certainty: confirmed | other: 8613 (Joseph Henry Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 4374 | a 10619 -> b 4997 | type: child_of | certainty: confirmed | other: 10619 (James Edward Ned Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 4378 | a 8891 -> b 4997 | type: child_of | certainty: confirmed | other: 8891 (George F. Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 4381 | a 8893 -> b 4997 | type: child_of | certainty: confirmed | other: 8893 (Mary Catherine Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 4382 | a 8894 -> b 4997 | type: child_of | certainty: confirmed | other: 8894 (Mitchel Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 4385 | a 8222 -> b 4997 | type: child_of | certainty: confirmed | other: 8222 (Ferdando E. Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 31175 | a 4997 -> b 11045 | type: parent_of | certainty: confirmed | other: 11045 (Elizabeth Ella Carmean) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31929 | a 4997 -> b 11046 | type: parent_of | certainty: confirmed | other: 11046 (Joshua J Carmean) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31930 | a 4997 -> b 11049 | type: parent_of | certainty: confirmed | other: 11049 (Emma Carmean) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31931 | a 4997 -> b 8892 | type: parent_of | certainty: confirmed | other: 8892 (Sarah J Davis) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31932 | a 4997 -> b 11044 | type: parent_of | certainty: confirmed | other: 11044 (Annie R Carmean) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31933 | a 4997 -> b 11047 | type: parent_of | certainty: confirmed | other: 11047 (Ida B Carmean) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31934 | a 4997 -> b 8222 | type: parent_of | certainty: confirmed | other: 8222 (Ferdando E. Davis) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSON_PHOTOS (1): [{"id": 208087, "photo_id": 694, "is_primary": 1}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (5):
+    link 10037 | persona 10037 | status: accepted | source_id: 297 | name_as_recorded: William Henry Davis
+    link 10038 | persona 10038 | status: accepted | source_id: 1270 | name_as_recorded: William Henry Davis
+    link 10039 | persona 10039 | status: accepted | source_id: 1271 | name_as_recorded: William Henry Davis
+    link 10040 | persona 10040 | status: accepted | source_id: 1275 | name_as_recorded: William Henry Davis
+    link 10041 | persona 10041 | status: accepted | source_id: 1280 | name_as_recorded: William Henry Davis
+== PROFILE 5265 ==
+PERSON 5265 | name: William Henry Davis Jr. | first_name: William | middle_name: Henry | maiden_name: Davis | married_last_name: Davis Jr. | suffix: Jr | evidence_level: 3 | dataset_source: mitsawokett_delaware | source_page: DavisWHenry&Janet.htm
+  birth_info: unknown
+  death_info: 1878
+  notes: Ingested from DavisWHenry&Janet.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/125784239/wh-davis (Buried at Hope Cemetery)
+  fingerprint: eb9466552955e6f18aa6090b03c5d138d221a4107aee72b6b74978205c932216
+  FACTS (6):
+    fact 4570 | Name | date: NULL | place: NULL | value: W.H. Davis Jr.;
+      cit 4564 | source_id: 311 | source_title: Record: DavisWHenry&Janet.htm | evidence_text: NULL
+    fact 4571 | Birth | date: unknown | place: NULL | value: NULL
+      cit 4565 | source_id: 311 | source_title: Record: DavisWHenry&Janet.htm | evidence_text: NULL
+      cit 25040 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Civil & Vital Birth Registration; Official vital return recording William Henry Davis Jr., born unknown.
+    fact 4572 | Death | date: 1878 | place: NULL | value: NULL
+      cit 4566 | source_id: 311 | source_title: Record: DavisWHenry&Janet.htm | evidence_text: NULL
+      cit 25041 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William Henry Davis Jr., deceased 1878.
+    fact 21367 | Burial | date: 1878 | place: Delmarva | value: Interred in Delmarva cemetery (Find a Grave #125784239)
+      cit 25042 | source_id: 1893 | source_title: Record: FindAGrave Memorial 125784239 | evidence_text: Gravestone photographic survey and memorial record for William Henry Davis Jr. (Find a Grave Memorial #125784239).
+    fact 21368 | Census | date: 1810 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1810 US Federal Census
+      cit 25043 | source_id: 1277 | source_title: 1810 United States Federal Census (Delaware & Eastern Shore Schedules) | evidence_text: 1810 United States Federal Census Schedule; Population schedule enumeration record for William Henry Davis Jr. in Delmarva.
+      cit 25044 | source_id: 855 | source_title: 1870 United States Federal Census | evidence_text: 1870 United States Federal Census Schedule; Population schedule enumeration record for William Henry Davis Jr. in Delmarva.
+    fact 21369 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William Henry Davis Jr.
+      cit 25045 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William Henry Davis Jr..
+  CITATION_NULL_REPORT: total_citations=9 | source_id_IS_NULL=0 | evidence_text_NULL_or_empty=3
+  RELATIONSHIPS (0):
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (5):
+    link 10629 | persona 10629 | status: accepted | source_id: 311 | name_as_recorded: W.H. Davis Jr.;
+    link 10630 | persona 10630 | status: accepted | source_id: 855 | name_as_recorded: William Henry Davis Jr.
+    link 10631 | persona 10631 | status: accepted | source_id: 1270 | name_as_recorded: William Henry Davis Jr.
+    link 10632 | persona 10632 | status: accepted | source_id: 1277 | name_as_recorded: William Henry Davis Jr.
+    link 10633 | persona 10633 | status: accepted | source_id: 1893 | name_as_recorded: William Henry Davis Jr.
+== PROFILE 4867 ==
+PERSON 4867 | name: William Henry Davis Jr | first_name: William | middle_name: Henry | maiden_name: Davis | married_last_name: Davis | suffix: Jr | evidence_level: 3 | dataset_source: mitsawokett_delaware | source_page: DavisMichael.htm
+  birth_info: 1900
+  death_info: 1973 (aged 72–73)
+  notes: Ingested from DavisMichael.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197637421/william-davis (Buried at Lake View Memorial Gardens) [Suffix 'Jr' realigned from surname field] | Ingested from DavisWilliamHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/197637421/william-davis (Buried at Lake View Memorial Gardens) [Suffix 'Jr' realigned from surname field]
+  fingerprint: be75ae246a8e44911fe1341b2e9be0ea10f63d51c313da72cbd3b1b1195051fb
+  FACTS (10):
+    fact 4195 | Name | date: NULL | place: NULL | value: William Henry Davis Jr.
+      cit 4189 | source_id: 286 | source_title: Record: DavisMichael.htm | evidence_text: NULL
+    fact 4196 | Birth | date: 1900 | place: NULL | value: NULL
+      cit 4190 | source_id: 286 | source_title: Record: DavisMichael.htm | evidence_text: NULL
+      cit 24253 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Civil & Vital Birth Registration; Official vital return recording William Henry Davis Jr, born 1900.
+    fact 4197 | Death | date: 1973 (aged 72–73) | place: NULL | value: NULL
+      cit 4191 | source_id: 286 | source_title: Record: DavisMichael.htm | evidence_text: NULL
+      cit 24254 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William Henry Davis Jr, deceased 1973 (aged 72–73).
+    fact 4288 | Name | date: NULL | place: NULL | value: William H. Davis Jr.
+      cit 4282 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 4289 | Birth | date: 1900 | place: NULL | value: NULL
+      cit 4283 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 4290 | Death | date: 1973 (aged 72–73) | place: NULL | value: NULL
+      cit 4284 | source_id: 297 | source_title: Record: DavisWilliamHenry.htm | evidence_text: NULL
+    fact 20875 | Burial | date: 1973 (aged 72–73) | place: Delmarva | value: Interred in Delmarva cemetery (Find a Grave #197637421)
+      cit 24255 | source_id: 1843 | source_title: Record: FindAGrave Memorial 197637421 | evidence_text: Gravestone photographic survey and memorial record for William Henry Davis Jr (Find a Grave Memorial #197637421).
+    fact 20876 | Census | date: 1900 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1900 US Federal Census
+      cit 24256 | source_id: 857 | source_title: 1900 United States Federal Census | evidence_text: 1900 United States Federal Census Schedule; Population schedule enumeration record for William Henry Davis Jr in Delmarva.
+      cit 24257 | source_id: 862 | source_title: 1950 United States Federal Census | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for William Henry Davis Jr in Delmarva.
+    fact 20877 | Social Security Application | date: 1900 | place: United States | value: Social Security Account Application (Form SS-5) on file for William Henry Davis Jr
+      cit 24258 | source_id: 1281 | source_title: Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT) | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for William Henry Davis Jr.
+    fact 20878 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William Henry Davis Jr
+      cit 24259 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William Henry Davis Jr.
+  CITATION_NULL_REPORT: total_citations=13 | source_id_IS_NULL=0 | evidence_text_NULL_or_empty=6
+  RELATIONSHIPS (0):
+  PERSON_PHOTOS (5): [{"id": 204987, "photo_id": 690, "is_primary": 0}, {"id": 207566, "photo_id": 688, "is_primary": 0}, {"id": 207707, "photo_id": 2807, "is_primary": 0}, {"id": 207708, "photo_id": 2806, "is_primary": 0}, {"id": 207709, "photo_id": 679, "is_primary": 1}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (7):
+    link 9696 | persona 9696 | status: accepted | source_id: 286 | name_as_recorded: William Henry Davis Jr.
+    link 9697 | persona 9697 | status: accepted | source_id: 297 | name_as_recorded: William H. Davis Jr.
+    link 9698 | persona 9698 | status: accepted | source_id: 857 | name_as_recorded: William Henry Davis Jr
+    link 9699 | persona 9699 | status: accepted | source_id: 862 | name_as_recorded: William Henry Davis Jr
+    link 9700 | persona 9700 | status: accepted | source_id: 1270 | name_as_recorded: William Henry Davis Jr
+    link 9701 | persona 9701 | status: accepted | source_id: 1281 | name_as_recorded: William Henry Davis Jr
+    link 9702 | persona 9702 | status: accepted | source_id: 1843 | name_as_recorded: William Henry Davis Jr
+== PROFILE 10618 ==
+PERSON 10618 | name: William H Davis | first_name: William | middle_name: H | maiden_name: Gusie | married_last_name: Davis | suffix: NULL | evidence_level: 3 | dataset_source: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: abt 1768
+  death_info: unknown
+  notes: 
+  fingerprint: 8d66859eee8cde5acb90be7caec3c1716cda245ebcc2be63f3af08d43f30bd12
+  FACTS (11):
+    fact 8200 | Name | date: NULL | place: NULL | value: William H. Davis
+      cit 8194 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 8201 | Birth | date: abt 1768 | place: NULL | value: NULL
+      cit 8195 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 34236 | source_id: 1271 | source_title: Colonial Delmarva Church and Civil Vital Register (Pre-1860) | evidence_text: Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.
+    fact 8202 | Death | date: unknown | place: NULL | value: NULL
+      cit 8196 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 34237 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William H Davis, deceased unknown.
+    fact 8591 | Name | date: NULL | place: NULL | value: William A Davis
+      cit 8585 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 8592 | Birth | date: abt 1768 | place: NULL | value: NULL
+      cit 8586 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 37701 | source_id: 1271 | source_title: Colonial Delmarva Church and Civil Vital Register (Pre-1860) | evidence_text: Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.
+    fact 8593 | Death | date: unknown | place: NULL | value: NULL
+      cit 8587 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 9984 | Name | date: NULL | place: NULL | value: William H Davis
+      cit 9978 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 9985 | Birth | date: abt 1768 | place: NULL | value: NULL
+      cit 9979 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 37702 | source_id: 1271 | source_title: Colonial Delmarva Church and Civil Vital Register (Pre-1860) | evidence_text: Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.
+    fact 9986 | Death | date: unknown | place: NULL | value: NULL
+      cit 9980 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 26196 | Census | date: 1790 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1790 US Federal Census
+      cit 34238 | source_id: 1275 | source_title: 1790 United States Federal Census (Delaware & Eastern Shore Schedules) | evidence_text: 1790 United States Federal Census Schedule; Population schedule enumeration record for William H Davis in Delmarva.
+      cit 34239 | source_id: 1280 | source_title: 1840 United States Federal Census (Delaware & Eastern Shore Schedules) | evidence_text: 1840 United States Federal Census Schedule; Population schedule enumeration record for William H Davis in Delmarva.
+    fact 26197 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for William H Davis
+      cit 34240 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William H Davis.
+  CITATION_NULL_REPORT: total_citations=16 | source_id_IS_NULL=0 | evidence_text_NULL_or_empty=9
+  RELATIONSHIPS (7):
+    rel 3768 | a 10136 -> b 10618 | type: spouse | certainty: confirmed | other: 10136 (Lillie Roma Wright) | evidence_text: GEDCOM Family @F448@ marriage
+    rel 3923 | a 10618 -> b 10815 | type: child_of | certainty: confirmed | other: 10815 (Charles Morris Charlie Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 3957 | a 10620 -> b 10618 | type: child_of | certainty: confirmed | other: 10620 (Annie C Davis) | evidence_text: GEDCOM Family tree linkage
+    rel 31856 | a 10618 -> b 11132 | type: spouse | certainty: confirmed | other: 11132 (Nancy J Carmean) | evidence_text: Davis Family Tree GEDCOM family marriage record
+    rel 31857 | a 10618 -> b 8891 | type: parent_of | certainty: confirmed | other: 8891 (George F. Davis) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31858 | a 10618 -> b 8892 | type: parent_of | certainty: confirmed | other: 8892 (Sarah J Davis) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31859 | a 10618 -> b 10620 | type: parent_of | certainty: confirmed | other: 10620 (Annie C Davis) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSON_PHOTOS (2): [{"id": 204879, "photo_id": 688, "is_primary": 1}, {"id": 206203, "photo_id": 690, "is_primary": 0}]
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (5):
+    link 20068 | persona 20068 | status: accepted | source_id: 622 | name_as_recorded: William H. Davis
+    link 20069 | persona 20069 | status: accepted | source_id: 1270 | name_as_recorded: William H Davis
+    link 20070 | persona 20070 | status: accepted | source_id: 1271 | name_as_recorded: William H Davis
+    link 20071 | persona 20071 | status: accepted | source_id: 1275 | name_as_recorded: William H Davis
+    link 20072 | persona 20072 | status: accepted | source_id: 1280 | name_as_recorded: William H Davis
+== SECTION 2: CROSS-COMPARISONS ==
+PAIR 4997 <-> 5265
+  SHARED_RELATIVES (0):
+  DIRECT_RELATIONSHIPS (0):
+  IDENTICAL_FACTS (0 matching on fact_type, date_string, value_string):
+  SHARED_PERSONAS (0): []
+PAIR 4997 <-> 4867
+  SHARED_RELATIVES (0):
+  DIRECT_RELATIONSHIPS (0):
+  IDENTICAL_FACTS (0 matching on fact_type, date_string, value_string):
+  SHARED_PERSONAS (0): []
+PAIR 4997 <-> 10618
+  SHARED_RELATIVES (2):
+    other 8891 | George F. Davis
+    other 8892 | Sarah J Davis
+  DIRECT_RELATIONSHIPS (0):
+  IDENTICAL_FACTS (3 matching on fact_type, date_string, value_string):
+    fact_type: Birth | date_string: abt 1768 | value_string: None
+    fact_type: Census | date_string: 1790 | value_string: Enumerated in 1790 US Federal Census
+    fact_type: Death | date_string: unknown | value_string: None
+  SHARED_PERSONAS (0): []
+PAIR 5265 <-> 4867
+  SHARED_RELATIVES (0):
+  DIRECT_RELATIONSHIPS (0):
+  IDENTICAL_FACTS (0 matching on fact_type, date_string, value_string):
+  SHARED_PERSONAS (0): []
+PAIR 5265 <-> 10618
+  SHARED_RELATIVES (0):
+  DIRECT_RELATIONSHIPS (0):
+  IDENTICAL_FACTS (0 matching on fact_type, date_string, value_string):
+  SHARED_PERSONAS (0): []
+PAIR 4867 <-> 10618
+  SHARED_RELATIVES (0):
+  DIRECT_RELATIONSHIPS (0):
+  IDENTICAL_FACTS (0 matching on fact_type, date_string, value_string):
+  SHARED_PERSONAS (0): []
+== SECTION 3: NAME VARIANTS ==
+CONTAINS_WILLIAM_AND_DAVIS (8):
+  4867 | William Henry Davis Jr
+  4997 | William Henry Davis
+  5169 | Carlton William Davis
+  5265 | William Henry Davis Jr.
+  8152 | William Davis Jr
+  8533 | WILLIAM Davis
+  8609 | William Wesley Davis Sr
+  10618 | William H Davis
+EXACT_WILLIAM_H_OR_HENRY_DAVIS (2):
+  4997 | William Henry Davis
+  10618 | William H Davis
+AUDIT COMPLETE
