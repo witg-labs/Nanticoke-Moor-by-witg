@@ -1,20 +1,20 @@
 {
   "person": {
     "person_id": 8381,
-    "name": "James W Thompson",
-    "first_name": "James",
-    "middle_name": "W",
+    "name": "William James Thompson",
+    "first_name": "William",
+    "middle_name": "James",
     "maiden_name": "",
     "married_last_name": "Thompson",
     "evidence_level": 3,
     "source_page": "Davis Family Tree.ged",
     "birth_info": "August 1863 Delaware, United States",
-    "death_info": "7 Dec 1948 West Bradford, Chester, Pennsylvania, USA",
-    "notes": "",
+    "death_info": "11 Jan 1944 Millsboro, Sussex, Delaware, United States",
+    "notes": "[Thompson 8381 correction package 2026-12-03: This profile was recorded in the GEDCOM layer as James W Thompson, with a death on 7 Dec 1948 at West Bradford, Chester County, Pennsylvania. Two FamilySearch research waves (2026-12-02 and 2026-12-03) established on records (the 1900, 1910, and 1920 censuses, his 1885 Delaware marriage bond, and his Delaware death certificate, File No. 613) that the man is William James Thompson of Dagsboro Hundred, Sussex County, Delaware: born August 1863; married Elizabeth Dickerson (the wife recorded as Mary E in the 1900 and 1920 censuses and Mary C in 1910) by bond dated 5 Dec 1885; died 11 Jan 1944 at Millsboro. The 1948 West Bradford death fact and the generic 1870 census fact were detached to the unassigned-evidence register: the death belongs to another, unidentified man, and no 1870 enumeration of this man was found. His death certificate names his father as Robert R Thompson; profile 9109 (Robert Thompson) is linked as his father on GEDCOM linkage only, and whether 9109 is the certificate's Robert R. Thompson is unproven. A boy named William J Ingram, age 6, appears in Thomas Ingram's 1870 Dagsboro Hundred household and matches this man's age and place, but no record yet bridges that boy to this man; that is a lead only, not a link.]",
     "dataset_source": "davis_family_gedcom",
     "birth_date": "August 1863 Delaware, United States",
     "birth_place": null,
-    "death_date": "7 Dec 1948 West Bradford, Chester, Pennsylvania, USA",
+    "death_date": "11 Jan 1944 Millsboro, Sussex, Delaware, United States",
     "death_place": null
   },
   "facts": [
@@ -24,7 +24,7 @@
       "fact_type": "Name",
       "date_string": null,
       "place_string": null,
-      "value_string": "James W Thompson",
+      "value_string": "William James Thompson",
       "citations": [
         {
           "citation_id": 7875,
@@ -62,61 +62,14 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 7883,
-      "person_id": 8381,
-      "fact_type": "Death",
-      "date_string": "7 Dec 1948 West Bradford, Chester, Pennsylvania, USA",
-      "place_string": null,
-      "value_string": null,
-      "citations": [
-        {
-          "citation_id": 7877,
-          "fact_id": 7883,
-          "source_id": 622,
-          "evidence_text": null,
-          "source_title": "Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026",
-          "source_url": "Davis Family Tree.ged",
-          "source_dataset": "davis_family_gedcom"
         },
         {
-          "citation_id": 30654,
-          "fact_id": 7883,
-          "source_id": 1270,
-          "evidence_text": "Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording James W Thompson, deceased 7 Dec 1948 West Bradford, Chester, Pennsylvania, USA.",
-          "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
-          "source_url": "https://archives.delaware.gov/delaware-vital-records/",
-          "source_dataset": "delaware_vital_records"
-        }
-      ]
-    },
-    {
-      "fact_id": 24584,
-      "person_id": 8381,
-      "fact_type": "Census",
-      "date_string": "1870",
-      "place_string": "Delaware / Delmarva Peninsula",
-      "value_string": "Enumerated in 1870 US Federal Census",
-      "citations": [
-        {
-          "citation_id": 30655,
-          "fact_id": 24584,
-          "source_id": 855,
-          "evidence_text": "1870 United States Federal Census Schedule; Population schedule enumeration record for James W Thompson in Delmarva.",
-          "source_title": "1870 United States Federal Census",
-          "source_url": "4263346_00449.jpg",
-          "source_dataset": "Delaware Federal Census"
-        },
-        {
-          "citation_id": 30656,
-          "fact_id": 24584,
-          "source_id": 861,
-          "evidence_text": "1940 United States Federal Census Schedule; Population schedule enumeration record for James W Thompson in Delmarva.",
-          "source_title": "1940 United States Federal Census",
-          "source_url": "m-t0627-00548-00373.jpg",
+          "citation_id": 37916,
+          "fact_id": 7882,
+          "source_id": 857,
+          "evidence_text": "1900 US Federal Census, Dagsboro Hundred (west part), Sussex, Delaware, ED 90, sheet 6A, household 126: William J Thompson, head, born Aug 1863, Delaware, married 13 years; wife Mary E; children Louise, Maggie, Eliza E, Samuel J, Gertrude M, Elias H (FamilySearch ark M31T-8FC).",
+          "source_title": "1900 United States Federal Census",
+          "source_url": "4119668_00216.jpg",
           "source_dataset": "Delaware Federal Census"
         }
       ]
@@ -125,9 +78,9 @@
       "fact_id": 24585,
       "person_id": 8381,
       "fact_type": "Marriage",
-      "date_string": null,
+      "date_string": "5 Dec 1885",
       "place_string": "Delaware",
-      "value_string": "Marriage record documented for James W Thompson",
+      "value_string": "Marriage bond for the marriage of William J Thompson and Elizabeth Dickerson",
       "citations": [
         {
           "citation_id": 30657,
@@ -137,6 +90,110 @@
           "source_title": "Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861\u20131930)",
           "source_url": "https://archives.delaware.gov/delaware-vital-records/",
           "source_dataset": "delaware_vital_records"
+        },
+        {
+          "citation_id": 37917,
+          "fact_id": 24585,
+          "source_id": 2738,
+          "evidence_text": "Delaware marriage bond, Marriage Records Vol. 38, p. 251: Wm. J. Thompson and John H. Greenly bound to the State of Delaware, 5 Dec 1885, for the intended marriage of Wm. J. Thompson and Elizabeth Dickerson; signed by mark, witnessed by R. S. Wheatley. Bond image read 2026-12-02 and filed in the research records. The bride is the wife recorded as Mary E in the 1900 and 1920 censuses and Mary C in 1910 (Mary Elizabeth Dickerson).",
+          "source_title": "Delaware marriage bond, Wm. J. Thompson and Elizabeth Dickerson, 5 Dec 1885, Vol. 38 p. 251 (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:Q215-8C7P",
+          "source_dataset": "social_security_administration"
+        }
+      ]
+    },
+    {
+      "fact_id": 28415,
+      "person_id": 8381,
+      "fact_type": "Name",
+      "date_string": null,
+      "place_string": null,
+      "value_string": "William J Thompson",
+      "citations": [
+        {
+          "citation_id": 37918,
+          "fact_id": 28415,
+          "source_id": 2737,
+          "evidence_text": "Name as recorded on his Delaware death certificate (File No. 613) and on his 1885 marriage bond (Wm. J. Thompson).",
+          "source_title": "Delaware death certificate, William J Thompson, File No. 613, died 11 Jan 1944 Millsboro, Sussex County (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:FNT3-PHJ",
+          "source_dataset": "social_security_administration"
+        }
+      ]
+    },
+    {
+      "fact_id": 28416,
+      "person_id": 8381,
+      "fact_type": "Death",
+      "date_string": "11 Jan 1944",
+      "place_string": "Millsboro, Sussex, Delaware, United States",
+      "value_string": null,
+      "citations": [
+        {
+          "citation_id": 37919,
+          "fact_id": 28416,
+          "source_id": 2737,
+          "evidence_text": "Delaware Certificate of Death, File No. 613 (Registered No. 9): William J Thompson, died 11 Jan 1944, 9:00 AM, at Millsboro, Dagsboro Hundred, Sussex County; widowed; birth date not known, age about 84; birthplace Delaware; retired farmer; father Robert R Thompson (birthplace Delaware); mother's maiden name not known; informant Elias Thompson, Millsboro; buried 15 Jan 1944, Old Field. Cause: organic heart disease, arteriosclerosis. Certificate image read 2026-12-02 and filed in the research records (thompson-james-w-ingram).",
+          "source_title": "Delaware death certificate, William J Thompson, File No. 613, died 11 Jan 1944 Millsboro, Sussex County (FamilySearch)",
+          "source_url": "https://www.familysearch.org/ark:/61903/1:1:FNT3-PHJ",
+          "source_dataset": "social_security_administration"
+        }
+      ]
+    },
+    {
+      "fact_id": 28417,
+      "person_id": 8381,
+      "fact_type": "Census",
+      "date_string": "1900",
+      "place_string": "Dagsboro Hundred, Sussex, Delaware, United States",
+      "value_string": "Enumerated in 1900 US Federal Census, Dagsboro Hundred, Sussex, Delaware",
+      "citations": [
+        {
+          "citation_id": 37920,
+          "fact_id": 28417,
+          "source_id": 857,
+          "evidence_text": "1900 US Federal Census, Dagsboro Hundred (west part), Sussex, Delaware, ED 90, sheet 6A, household 126: William J Thompson, head, born Aug 1863, Delaware, married 13 years; wife Mary E; children Louise, Maggie, Eliza E, Samuel J, Gertrude M, Elias H (FamilySearch ark M31T-8FC).",
+          "source_title": "1900 United States Federal Census",
+          "source_url": "4119668_00216.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28418,
+      "person_id": 8381,
+      "fact_type": "Census",
+      "date_string": "1910",
+      "place_string": "Representative District 6, Sussex, Delaware, United States",
+      "value_string": "Enumerated in 1910 US Federal Census, Representative District 6, Sussex, Delaware",
+      "citations": [
+        {
+          "citation_id": 37921,
+          "fact_id": 28418,
+          "source_id": 858,
+          "evidence_text": "1910 US Federal Census, Representative District 6, Sussex, Delaware, ED 115, sheet 9A: James Thompson, head, 49, born Delaware; wife Mary C, 38, born Maryland; children Gertrude 15, Samuel 16, Elias H 11, Maud 9, Frank 6, Sarah 3 (FamilySearch ark MVVP-Z1Z; census image filed in the research records).",
+          "source_title": "1910 United States Federal Census",
+          "source_url": "31111_4330855-01461.jpg",
+          "source_dataset": "Delaware Federal Census"
+        }
+      ]
+    },
+    {
+      "fact_id": 28419,
+      "person_id": 8381,
+      "fact_type": "Census",
+      "date_string": "1920",
+      "place_string": "Dagsboro Hundred, Sussex, Delaware, United States",
+      "value_string": "Enumerated in 1920 US Federal Census, Dagsboro Hundred, Sussex, Delaware",
+      "citations": [
+        {
+          "citation_id": 37922,
+          "fact_id": 28419,
+          "source_id": 859,
+          "evidence_text": "1920 US Federal Census, Dagsboro Hundred, Sussex, Delaware, ED 192, sheet 10A, dwelling 210, family 216: James Thompson, head, 56, farmer, born Delaware; wife Mary E, 40; children Elias 22, Frank 16, Sarah H 14, Joseph 8, Helena J 9 months (FamilySearch ark MDW5-RK3; census image filed in the research records).",
+          "source_title": "1920 United States Federal Census",
+          "source_url": "4295769-00352.jpg",
+          "source_dataset": "Delaware Federal Census"
         }
       ]
     }
@@ -268,7 +325,7 @@
   "audit_flags": [],
   "ancestry": {
     "id": 8381,
-    "name": "James W Thompson",
+    "name": "William James Thompson",
     "children": [
       {
         "id": 9109,
@@ -346,7 +403,7 @@
               },
               {
                 "id": 8381,
-                "name": "James W Thompson",
+                "name": "William James Thompson",
                 "children": []
               }
             ]
