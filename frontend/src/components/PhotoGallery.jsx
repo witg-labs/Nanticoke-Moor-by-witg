@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { Camera, Users, ChevronRight, ArrowLeft, Calendar, ExternalLink, Play, Square, Sparkles, X, FileText, ChevronDown } from 'lucide-react';
 import TranscribedDocumentView from './TranscribedDocumentView';
 import { fetchCachedJson } from '../utils/apiCache';
+import { visiblePhotos, isHiddenTreePhoto } from '../utils/photoVisibility';
 
 const PAGE_CHUNK = 48;
 
@@ -75,7 +76,7 @@ export default function PhotoGallery() {
         fetchCachedJson('/api/photos.json')
           .then(data => {
             const countsMap = {};
-            data.forEach(p => {
+            visiblePhotos(data).forEach(p => {
               const s = p.married_surname || p.maiden_name;
               if (s && s.length > 1) {
                 countsMap[s] = (countsMap[s] || 0) + 1;
@@ -99,8 +100,18 @@ export default function PhotoGallery() {
         if (categoryTab !== 'all') {
           list = list.filter(p => matchCategory(p, categoryTab));
         }
-        setPhotos(list);
-        setLoading(false);
+        // Surname payload photos carry no subtype field, so pedigree charts
+        // are hidden by photo_id against the full catalog instead.
+        return fetchCachedJson('/api/photos.json')
+          .then(all => {
+            const hiddenIds = new Set((all || []).filter(isHiddenTreePhoto).map(p => p.photo_id));
+            setPhotos(list.filter(p => !hiddenIds.has(p.photo_id)));
+            setLoading(false);
+          })
+          .catch(() => {
+            setPhotos(visiblePhotos(list));
+            setLoading(false);
+          });
       })
       .catch(() => {
         fetchCachedJson('/api/photos.json')
@@ -115,7 +126,7 @@ export default function PhotoGallery() {
             if (categoryTab !== 'all') {
               filtered = filtered.filter(p => matchCategory(p, categoryTab));
             }
-            setPhotos(filtered);
+            setPhotos(visiblePhotos(filtered));
             setLoading(false);
           })
           .catch(() => setLoading(false));
@@ -133,7 +144,7 @@ export default function PhotoGallery() {
         if (tab !== 'all') {
           filtered = data.filter(p => matchCategory(p, tab));
         }
-        setPhotos(filtered);
+        setPhotos(visiblePhotos(filtered));
         setLoading(false);
       })
       .catch(() => setLoading(false));
