@@ -1,0 +1,39 @@
+{
+ "applied_at": "2026-12-03T14:59:04Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261203-095904",
+ "fingerprint_10618_current": "7975752bd73872ee754e8b90ee441f3e68641c6c3d39d8d1871cac7e938489f1",
+ "fingerprint_4997": "b3a0940288166cabcbe1112cbda699468e7b0e8ded1f472295e354df39b695d6",
+ "notes_appended": {
+  "10618": {
+   "after": "[10618 disentangle package 2026-12-02: this profile carried the William H Davis layer twice over plus a third, distinctly named layer. The duplicate third triple (facts 9984, 9985, 9986) was detached to the package register and deleted. The William A Davis triple (facts 8591, 8592, 8593) was split out to a new profile, William A Davis. What remains here is the William H Davis layer: facts 8200, 8201, 8202, 26196, 26197, with all seven relationship rows and both photo attachments unchanged. The probable-duplicate question between this profile and 4997 (William Henry Davis) stays open pending a record. See the package register.] [Probable-duplicate hold, ruled 2026-12-02: this profile and profile 4997 (William Henry Davis) are held as probable duplicates of one man, William Henry Davis (b. abt 1768). Basis: identical birth/census/death layer and the same two children (George F. Davis 8891, Sarah J Davis 8892) recorded on both profiles. Held, not merged: the profiles name different fathers (Joseph Henry Davis 8613 on one, Charles Morris Charlie Davis 10815 on the other) and no record connects them. Missing record that would settle it: a primary record naming William Henry Davis's father, or a record tying the Mitsawokett-page profile and the GEDCOM profile to the same household.]",
+   "before": "[10618 disentangle package 2026-12-02: this profile carried the William H Davis layer twice over plus a third, distinctly named layer. The duplicate third triple (facts 9984, 9985, 9986) was detached to the package register and deleted. The William A Davis triple (facts 8591, 8592, 8593) was split out to a new profile, William A Davis. What remains here is the William H Davis layer: facts 8200, 8201, 8202, 26196, 26197, with all seven relationship rows and both photo attachments unchanged. The probable-duplicate question between this profile and 4997 (William Henry Davis) stays open pending a record. See the package register.]"
+  },
+  "4997": {
+   "after": "Ingested from DavisWilliamHenry.htm [Probable-duplicate hold, ruled 2026-12-02: this profile and profile 10618 (William H Davis) are held as probable duplicates of one man, William Henry Davis (b. abt 1768). Basis: identical birth/census/death layer and the same two children (George F. Davis 8891, Sarah J Davis 8892) recorded on both profiles. Held, not merged: the profiles name different fathers (Joseph Henry Davis 8613 on one, Charles Morris Charlie Davis 10815 on the other) and no record connects them. Missing record that would settle it: a primary record naming William Henry Davis's father, or a record tying the Mitsawokett-page profile and the GEDCOM profile to the same household.]",
+   "before": "Ingested from DavisWilliamHenry.htm"
+  }
+ },
+ "package": "davis-4997-10618-hold",
+ "post_counts": {
+  "citations": 35490,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3913,
+  "sources": 2719
+ },
+ "pre_counts": {
+  "citations": 35490,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3913,
+  "sources": 2719
+ }
+}
