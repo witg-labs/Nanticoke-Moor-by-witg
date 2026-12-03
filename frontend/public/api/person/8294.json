@@ -175,7 +175,7 @@
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 8381,
-      "rel_name": "James W Thompson"
+      "rel_name": "William James Thompson"
     },
     {
       "relationship_type": "child_of",
@@ -183,7 +183,7 @@
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 8382,
-      "rel_name": "Mary C Thompson"
+      "rel_name": "Mary Elizabeth Dickerson"
     }
   ],
   "photos": [],
@@ -195,7 +195,7 @@
     "children": [
       {
         "id": 8381,
-        "name": "James W Thompson",
+        "name": "William James Thompson",
         "children": [
           {
             "id": 9109,
@@ -245,7 +245,7 @@
                 "children": [
                   {
                     "id": 8382,
-                    "name": "Mary C Thompson",
+                    "name": "Mary Elizabeth Dickerson",
                     "children": [
                       {
                         "id": 8606,
@@ -261,7 +261,7 @@
                   },
                   {
                     "id": 8381,
-                    "name": "James W Thompson",
+                    "name": "William James Thompson",
                     "children": []
                   }
                 ]
@@ -272,7 +272,7 @@
       },
       {
         "id": 8382,
-        "name": "Mary C Thompson",
+        "name": "Mary Elizabeth Dickerson",
         "children": [
           {
             "id": 8606,

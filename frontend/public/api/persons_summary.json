@@ -45321,7 +45321,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 7
+    "connections_count": 6
   },
   {
     "id": 8379,
@@ -45339,7 +45339,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 2
   },
   {
     "id": 8380,
@@ -45357,19 +45357,19 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 4
+    "connections_count": 3
   },
   {
     "id": 8381,
-    "name": "James W Thompson",
+    "name": "William James Thompson",
     "surname": "Thompson",
     "birth": "August 1863 Delaware, United States",
-    "death": "7 Dec 1948 West Bradford, Chester, Pennsylvania, USA",
+    "death": "11 Jan 1944 Millsboro, Sussex, Delaware, United States",
     "birth_year": 1863,
-    "death_year": 1948,
+    "death_year": 1944,
     "state": "Pennsylvania",
     "birth_place": "August 1863 Delaware, United States",
-    "death_place": "7 Dec 1948 West Bradford, Chester, Pennsylvania, USA",
+    "death_place": "11 Jan 1944 Millsboro, Sussex, Delaware, United States",
     "dataset": "davis_family_gedcom",
     "has_photo": false,
     "primary_photo": null,
@@ -45379,21 +45379,21 @@
   },
   {
     "id": 8382,
-    "name": "Mary C Thompson",
-    "surname": "Thompson",
-    "birth": "abt 1872 Pennsylvania",
-    "death": "20 May 1960 Chester, Delaware, Pennsylvania, USA",
-    "birth_year": 1872,
-    "death_year": 1960,
+    "name": "Mary Elizabeth Dickerson",
+    "surname": "Dickerson",
+    "birth": "abt 1871 Delaware",
+    "death": "23 Apr 1934 Millsboro, Sussex, Delaware",
+    "birth_year": 1871,
+    "death_year": 1934,
     "state": "Pennsylvania",
-    "birth_place": "abt 1872 Pennsylvania",
-    "death_place": "20 May 1960 Chester, Delaware, Pennsylvania, USA",
+    "birth_place": "abt 1871 Delaware",
+    "death_place": "23 Apr 1934 Millsboro, Sussex, Delaware",
     "dataset": "davis_family_gedcom",
     "has_photo": false,
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 23
+    "connections_count": 19
   },
   {
     "id": 8383,
@@ -54861,7 +54861,7 @@
     "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
-    "connections_count": 3
+    "connections_count": 2
   },
   {
     "id": 10200,

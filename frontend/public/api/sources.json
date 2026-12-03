@@ -16294,5 +16294,23 @@
     "title": "Immanuel Union choir portrait caption (portrait with Rev. Harry R. Snead; believed Mitsawokett, unconfirmed)",
     "url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir_snead.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed.",
     "dataset": "mitsawokett_photos"
+  },
+  {
+    "source_id": 2737,
+    "title": "Delaware death certificate, William J Thompson, File No. 613, died 11 Jan 1944 Millsboro, Sussex County (FamilySearch)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:FNT3-PHJ",
+    "dataset": "social_security_administration"
+  },
+  {
+    "source_id": 2738,
+    "title": "Delaware marriage bond, Wm. J. Thompson and Elizabeth Dickerson, 5 Dec 1885, Vol. 38 p. 251 (FamilySearch)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:Q215-8C7P",
+    "dataset": "social_security_administration"
+  },
+  {
+    "source_id": 2739,
+    "title": "Delaware death certificate, Mary E Thompson, Registered No. 113, died 23 Apr 1934 Millsboro, Sussex County (FamilySearch)",
+    "url": "https://www.familysearch.org/ark:/61903/1:1:QGNR-T53J",
+    "dataset": "social_security_administration"
   }
 ]

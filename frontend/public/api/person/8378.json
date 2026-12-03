@@ -162,14 +162,6 @@
   ],
   "relationships": [
     {
-      "relationship_type": "spouse_of",
-      "role": "spouse",
-      "evidence_text": "GEDCOM Family @F380@ marriage",
-      "certainty": "confirmed",
-      "rel_id": 8382,
-      "rel_name": "Mary C Thompson"
-    },
-    {
       "relationship_type": "parent_of",
       "role": "child",
       "evidence_text": "GEDCOM Family tree linkage",
