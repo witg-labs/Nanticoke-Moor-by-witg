@@ -1,0 +1,165 @@
+== SECTION 0: BASELINE ==
+persons: 3845
+facts: 25901
+citations: 35485
+relationships: 3917
+sources: 2716
+person_photos: 3209
+person_obituaries: 122
+personas: 23476
+person_persona_links: 23476
+BASELINE OK (all counts match expected)
+== SECTION 1: PROFILE 8381 ==
+== PROFILE 8381 ==
+PERSON 8381 | name: James W Thompson | first_name: James | middle_name: W | maiden_name:  | married_last_name: Thompson | suffix: NULL | evidence_level: 3 | dataset_source: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: August 1863 Delaware, United States
+  death_info: 7 Dec 1948 West Bradford, Chester, Pennsylvania, USA
+  notes: 
+  fingerprint: cbefa1a52a0d5fd171cf10e21c5aa81f87151438c9e9d5a0434fe472caebc579
+  FACTS (5):
+    fact 7881 | Name | date: NULL | place: NULL | value: James W Thompson
+      cit 7875 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 7882 | Birth | date: August 1863 Delaware, United States | place: NULL | value: NULL
+      cit 7876 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 30653 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Civil & Vital Birth Registration; Official vital return recording James W Thompson, born August 1863 Delaware, United States.
+    fact 7883 | Death | date: 7 Dec 1948 West Bradford, Chester, Pennsylvania, USA | place: NULL | value: NULL
+      cit 7877 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 30654 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording James W Thompson, deceased 7 Dec 1948 West Bradford, Chester, Pennsylvania, USA.
+    fact 24584 | Census | date: 1870 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1870 US Federal Census
+      cit 30655 | source_id: 855 | source_title: 1870 United States Federal Census | evidence_text: 1870 United States Federal Census Schedule; Population schedule enumeration record for James W Thompson in Delmarva.
+      cit 30656 | source_id: 861 | source_title: 1940 United States Federal Census | evidence_text: 1940 United States Federal Census Schedule; Population schedule enumeration record for James W Thompson in Delmarva.
+    fact 24585 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for James W Thompson
+      cit 30657 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for James W Thompson.
+  CITATION_NULL_REPORT: total_citations=8 | source_id_IS_NULL=0 | evidence_text_NULL_or_empty=3
+  RELATIONSHIPS (19):
+    rel 1828 | a 8381 -> b 9109 | type: child_of | certainty: confirmed | other: 9109 (Robert Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1864 | a 8381 -> b 8382 | type: spouse | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family @F202@ marriage 5 Dec 1885 Delaware, USA
+    rel 1865 | a 8372 -> b 8381 | type: child_of | certainty: confirmed | other: 8372 (Louise Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1867 | a 8373 -> b 8381 | type: child_of | certainty: confirmed | other: 8373 (Maggie Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1871 | a 9097 -> b 8381 | type: child_of | certainty: confirmed | other: 9097 (Samuel L. Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1873 | a 8383 -> b 8381 | type: child_of | certainty: confirmed | other: 8383 (Gertrude M Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1875 | a 8363 -> b 8381 | type: child_of | certainty: confirmed | other: 8363 (Maud Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1877 | a 8362 -> b 8381 | type: child_of | certainty: confirmed | other: 8362 (Elias H Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1879 | a 8294 -> b 8381 | type: child_of | certainty: confirmed | other: 8294 (Frank W Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1883 | a 9768 -> b 8381 | type: child_of | certainty: confirmed | other: 9768 (Joseph R. Thompson Sr) | evidence_text: GEDCOM Family tree linkage
+    rel 1885 | a 9509 -> b 8381 | type: child_of | certainty: confirmed | other: 9509 (Joseph B. S. Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1887 | a 8371 -> b 8381 | type: child_of | certainty: confirmed | other: 8371 (Helena J Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 31401 | a 8381 -> b 8372 | type: parent_of | certainty: confirmed | other: 8372 (Louise Thompson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31402 | a 8381 -> b 8640 | type: parent_of | certainty: confirmed | other: 8640 (Elizabeth Thompson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31403 | a 8381 -> b 8261 | type: parent_of | certainty: confirmed | other: 8261 (Gertrude Thompson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31404 | a 8381 -> b 8362 | type: parent_of | certainty: confirmed | other: 8362 (Elias H Thompson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31405 | a 8381 -> b 11870 | type: parent_of | certainty: confirmed | other: 11870 (Frank Thompson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31406 | a 8381 -> b 9768 | type: parent_of | certainty: confirmed | other: 9768 (Joseph R. Thompson Sr) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31407 | a 8381 -> b 8371 | type: parent_of | certainty: confirmed | other: 8371 (Helena J Thompson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (4):
+    link 16193 | persona 16193 | status: accepted | source_id: 622 | name_as_recorded: James W Thompson
+    link 16194 | persona 16194 | status: accepted | source_id: 855 | name_as_recorded: James W Thompson
+    link 16195 | persona 16195 | status: accepted | source_id: 861 | name_as_recorded: James W Thompson
+    link 16196 | persona 16196 | status: accepted | source_id: 1270 | name_as_recorded: James W Thompson
+== SECTION 2: THE SPOUSE ==
+SPOUSE_IDS (1): [8382]
+== PROFILE 8382 ==
+PERSON 8382 | name: Mary C Thompson | first_name: Mary | middle_name: C | maiden_name:  | married_last_name: Thompson | suffix: NULL | evidence_level: 3 | dataset_source: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: abt 1872 Pennsylvania
+  death_info: 20 May 1960 Chester, Delaware, Pennsylvania, USA
+  notes: 
+  fingerprint: 5d665727248886c796b1c123acfbf216acb66c15951a0e8e3fbab66315e792ab
+  FACTS (6):
+    fact 7884 | Name | date: NULL | place: NULL | value: Mary C Thompson
+      cit 7878 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    fact 7885 | Birth | date: abt 1872 Pennsylvania | place: NULL | value: NULL
+      cit 7879 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 30658 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Civil & Vital Birth Registration; Official vital return recording Mary C Thompson, born abt 1872 Pennsylvania.
+    fact 7886 | Death | date: 20 May 1960 Chester, Delaware, Pennsylvania, USA | place: NULL | value: NULL
+      cit 7880 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+      cit 30659 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Mary C Thompson, deceased 20 May 1960 Chester, Delaware, Pennsylvania, USA.
+    fact 24586 | Census | date: 1880 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1880 US Federal Census
+      cit 30660 | source_id: 856 | source_title: 1880 United States Federal Census | evidence_text: 1880 United States Federal Census Schedule; Population schedule enumeration record for Mary C Thompson in Delmarva.
+      cit 30661 | source_id: 862 | source_title: 1950 United States Federal Census | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Mary C Thompson in Delmarva.
+    fact 24587 | Social Security Application | date: 1872 | place: United States | value: Social Security Account Application (Form SS-5) on file for Mary C Thompson
+      cit 30662 | source_id: 1281 | source_title: Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT) | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Mary C Thompson.
+    fact 24588 | Marriage | date: NULL | place: Delaware | value: Marriage record documented for Mary C Thompson
+      cit 30663 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Mary C Thompson.
+  CITATION_NULL_REPORT: total_citations=9 | source_id_IS_NULL=0 | evidence_text_NULL_or_empty=3
+  RELATIONSHIPS (23):
+    rel 1121 | a 8382 -> b 8606 | type: child_of | certainty: confirmed | other: 8606 (Richard Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1122 | a 8382 -> b 9071 | type: child_of | certainty: confirmed | other: 9071 (Minnie Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1864 | a 8381 -> b 8382 | type: spouse | certainty: confirmed | other: 8381 (James W Thompson) | evidence_text: GEDCOM Family @F202@ marriage 5 Dec 1885 Delaware, USA
+    rel 1866 | a 8372 -> b 8382 | type: child_of | certainty: confirmed | other: 8372 (Louise Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1868 | a 8373 -> b 8382 | type: child_of | certainty: confirmed | other: 8373 (Maggie Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1870 | a 8640 -> b 8382 | type: child_of | certainty: confirmed | other: 8640 (Elizabeth Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1872 | a 9097 -> b 8382 | type: child_of | certainty: confirmed | other: 9097 (Samuel L. Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1874 | a 8383 -> b 8382 | type: child_of | certainty: confirmed | other: 8383 (Gertrude M Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1876 | a 8363 -> b 8382 | type: child_of | certainty: confirmed | other: 8363 (Maud Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1878 | a 8362 -> b 8382 | type: child_of | certainty: confirmed | other: 8362 (Elias H Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1880 | a 8294 -> b 8382 | type: child_of | certainty: confirmed | other: 8294 (Frank W Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1884 | a 9768 -> b 8382 | type: child_of | certainty: confirmed | other: 9768 (Joseph R. Thompson Sr) | evidence_text: GEDCOM Family tree linkage
+    rel 1886 | a 9509 -> b 8382 | type: child_of | certainty: confirmed | other: 9509 (Joseph B. S. Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 1888 | a 8371 -> b 8382 | type: child_of | certainty: confirmed | other: 8371 (Helena J Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 3254 | a 8378 -> b 8382 | type: spouse | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family @F380@ marriage
+    rel 3256 | a 8380 -> b 8382 | type: child_of | certainty: confirmed | other: 8380 (William Thomas Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 3258 | a 8379 -> b 8382 | type: child_of | certainty: confirmed | other: 8379 (Sarah Luvenia Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 3260 | a 10193 -> b 8382 | type: child_of | certainty: confirmed | other: 10193 (Annie Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 4236 | a 8374 -> b 8382 | type: child_of | certainty: confirmed | other: 8374 (Eliza E Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 4237 | a 8261 -> b 8382 | type: child_of | certainty: confirmed | other: 8261 (Gertrude Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 4239 | a 8384 -> b 8382 | type: child_of | certainty: confirmed | other: 8384 (Margurite Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 4240 | a 8385 -> b 8382 | type: child_of | certainty: confirmed | other: 8385 (Leroy Harris Thompson) | evidence_text: GEDCOM Family tree linkage
+    rel 4242 | a 8355 -> b 8382 | type: child_of | certainty: confirmed | other: 8355 (Walter Thompson) | evidence_text: GEDCOM Family tree linkage
+  PERSON_PHOTOS (0): []
+  PERSON_OBITUARIES (0): []
+  PERSONA_LINKS (5):
+    link 16197 | persona 16197 | status: accepted | source_id: 622 | name_as_recorded: Mary C Thompson
+    link 16198 | persona 16198 | status: accepted | source_id: 856 | name_as_recorded: Mary C Thompson
+    link 16199 | persona 16199 | status: accepted | source_id: 862 | name_as_recorded: Mary C Thompson
+    link 16200 | persona 16200 | status: accepted | source_id: 1270 | name_as_recorded: Mary C Thompson
+    link 16201 | persona 16201 | status: accepted | source_id: 1281 | name_as_recorded: Mary C Thompson
+== SECTION 3: THE FATHER LINK ==
+PARENT_IDS_VIA_CHILD_OF (1): [9109]
+== PARENT PROFILE 9109 ==
+PERSON 9109 | name: Robert Thompson | first_name: Robert | middle_name:  | maiden_name:  | married_last_name: Thompson | suffix: NULL | evidence_level: 3 | dataset_source: davis_family_gedcom | source_page: Davis Family Tree.ged
+  birth_info: abt 1844 Delaware, USA
+  death_info: 16 January 1929 Millsboro, Sussex County, Delaware, United States of America
+  notes: 
+  fingerprint: 3fce6edc8e1c58643b837707f297eb9bba976a458a91b96b082724bcd4300a10
+  OTHER_CHILD_OF_ROWS (0):
+== SECTION 4: THE CHILDREN ==
+CHILDREN_COUNT (13):
+8261 | Gertrude Thompson
+8294 | Frank W Thompson
+8362 | Elias H Thompson
+8363 | Maud Thompson
+8371 | Helena J Thompson
+8372 | Louise Thompson
+8373 | Maggie Thompson
+8383 | Gertrude M Thompson
+8640 | Elizabeth Thompson
+9097 | Samuel L. Thompson
+9509 | Joseph B. S. Thompson
+9768 | Joseph R. Thompson Sr
+11870 | Frank Thompson
+== SECTION 5: CANDIDATE SOURCES ==
+CANDIDATE_SOURCES_COUNT (14):
+857 | 1900 United States Federal Census
+858 | 1910 United States Federal Census
+859 | 1920 United States Federal Census
+2348 | Record: FindAGrave Memorial 161920955
+2417 | Record: FindAGrave Memorial 19202915
+2569 | Record: FindAGrave Memorial 19106135
+2715 | Social Security NUMIDENT record for Ethel Gwendolyn Clarke (Davis), born 15 Nov 1918 Milton, Delaware; parents John Clarke and Lula Carey (FamilySearch)
+2716 | Social Security NUMIDENT record for Harry Edward Davis, born 22 Aug 1916 Millsboro, Delaware; parents Morris Davis and Hester Morris (FamilySearch)
+2718 | 1920 United States Census, Sussex County, Delaware, ED 198, household 353: household of Stephen Davis, with his widowed mother Hester Davis and siblings including Harry Davis (FamilySearch)
+2719 | 1950 United States Census, Sussex County, Delaware, ED 3-59, household 304: Harry E. Davis, wife Ethel G. Davis, daughter Sheila K. Davis (FamilySearch)
+2720 | New Jersey, Bride Index, 1930-1938: entry for Ethel Clark, bride, and Harry Davis, 1938 (FamilySearch)
+2721 | Delaware, World War II Draft Registration Cards, 1940-1945: Harry Edward Davis, born 22 Aug 1916 Millsboro, registered 16 Oct 1940 at Seaford, Delaware (FamilySearch)
+2731 | 1940 United States Federal Census, Sussex County, Delaware, ED 3-29, sheet 2B, household 45: Samuel Thompson household (FamilySearch ark VRZ2-26G)
+2732 | Obituary of Samuel Thompson Jr, Delaware State News, 15 Apr 2006 (GenealogyBank, FamilySearch ark QKTW-P2FX)
+== SECTION 6: NAME VARIANTS ==
+THOMPSON_WILLIAM_OR_JAMES (4):
+8381 | James W Thompson
+8425 | James Errol Thompson
+8847 | James N Thompson
+8848 | Isaac James Thompson
+EXACT_WILLIAM_JAMES_THOMPSON: NONE
+AUDIT COMPLETE
