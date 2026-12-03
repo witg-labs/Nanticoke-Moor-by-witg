@@ -126,7 +126,7 @@ export default function AppLayout() {
                   Tidewater Creole Family Archive
                 </h1>
                 <p className="text-[10px] font-mono text-[#8C8275] tracking-wider uppercase mt-0.5">
-                  Written In The Genome
+                  Delmarva Afro-Indigenous &amp; Free People of Color
                 </p>
               </div>
             </NavLink>

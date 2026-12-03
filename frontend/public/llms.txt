@@ -1,6 +1,6 @@
-# Lynn C. Jackson & Mitsawokett Delmarva Family Archive
+# Tidewater Creole Family Archive
 
-> A digital genealogical preservation archive and research engine documenting the Nanticoke, Moor, and Lenape families of the Delmarva Peninsula (Delaware, Eastern Shore Maryland, Southern New Jersey).
+> A digital genealogical preservation archive and research engine documenting the Nanticoke, Moor, Lenape, and Free People of Color families of the Delmarva Peninsula (Delaware, Eastern Shore Maryland, Southern New Jersey). Compiled by Written In The Genome. Source collections are credited in the Sources & Citations repository.
 
 ## Archival Routes
 - [Lineages Directory](/lineages): Historical lineage portals organized by Delmarva maternal surnames (Davis, Durham, Clark, Carney, Dean, Jackson, Mosley, Seeney, Sockum).
