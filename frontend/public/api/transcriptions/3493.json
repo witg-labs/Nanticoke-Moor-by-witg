@@ -11,22 +11,11 @@
   "citation": "\"Record Federal Census - Noble Norwood Household.\" Historical Document Record (Record). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/discoveryui-content/view/754054:7734.",
   "source_url": "https://www.ancestry.com/discoveryui-content/view/754054:7734",
   "local_image_path": "assets/archive_media/documents/4433389_00040.jpg",
-  "line_count": 12,
-  "word_count": 80,
+  "line_count": 1,
+  "word_count": 140,
   "lines": [
-    "## Record United States Federal Census - Noble Norwood Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "**Archival Citation**: Fourth Census of the United States, 1820; Census Place: Little Creek Hundred, Kent, Delaware; Page: 29; NARA Roll: M33_4; Image: 40",
-    "### Individual Classification",
-    "- **Primary Name**: Noble Norwood",
-    "- **Age in Record**: N/A",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `Not Specified`",
-    "- **Marital Status**: N/A",
-    "- **Relation to Head of House**: N/A",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "Noble Norwood, head of family: free white males \u2014 none in any age column; free white females \u2014 none in any age column. A \"2\" stands against his name in the last column of the left leaf (the occupation block, i.e. persons engaged in agriculture by the standard 1820 column order; the heading is not legible in this image). On the right side of the sheet his row carries a \"1\" in each of three adjacent columns at the junction of the slave and free colored blocks. The form is hand-ruled, its column headings are not printed on the surviving image, and the sheet's own totals do not resolve which block those three columns belong to, so the three persons (one per column) cannot be assigned to the slave or the free colored columns with confidence from this image alone."
   ],
-  "full_text": "## Record United States Federal Census - Noble Norwood Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Fourth Census of the United States, 1820; Census Place: Little Creek Hundred, Kent, Delaware; Page: 29; NARA Roll: M33_4; Image: 40\n### Individual Classification\n- **Primary Name**: Noble Norwood\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "Noble Norwood, head of family: free white males \u2014 none in any age column; free white females \u2014 none in any age column. A \"2\" stands against his name in the last column of the left leaf (the occupation block, i.e. persons engaged in agriculture by the standard 1820 column order; the heading is not legible in this image). On the right side of the sheet his row carries a \"1\" in each of three adjacent columns at the junction of the slave and free colored blocks. The form is hand-ruled, its column headings are not printed on the surviving image, and the sheet's own totals do not resolve which block those three columns belong to, so the three persons (one per column) cannot be assigned to the slave or the free colored columns with confidence from this image alone.",
   "clean_html": null
 }

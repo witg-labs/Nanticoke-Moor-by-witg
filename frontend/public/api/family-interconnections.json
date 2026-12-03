@@ -7,18 +7,18 @@
     "description": "Documented spouse kinship connection between John Harmon and Lillie White"
   },
   {
+    "family_a": "Clark",
+    "family_b": "Johnson",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 33,
+    "description": "Documented spouse kinship connection between Bowen Clark and Ann W. Johnson"
+  },
+  {
     "family_a": "Clemons",
     "family_b": "Wilson",
     "tie_type": "Marriage & Kinship Link",
     "count": 32,
     "description": "Documented spouse kinship connection between James Wilson and Joel Clemons"
-  },
-  {
-    "family_a": "Clark",
-    "family_b": "Johnson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 31,
-    "description": "Documented spouse kinship connection between Bowen Clark and Ann W. Johnson"
   },
   {
     "family_a": "Durham",
@@ -105,13 +105,6 @@
     "description": "Documented child_of kinship connection between Whittinton Clark and Elizabeth Morris"
   },
   {
-    "family_a": "Elizabeth",
-    "family_b": "Sammons",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 18,
-    "description": "Documented spouse kinship connection between Mary E. Sammons and Mary Elizabeth"
-  },
-  {
     "family_a": "Dickerson",
     "family_b": "Thompson",
     "tie_type": "Marriage & Kinship Link",
@@ -124,6 +117,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 17,
     "description": "Documented spouse kinship connection between Sarah Elenor Puckham and Daniel David Durham"
+  },
+  {
+    "family_a": "Jackson",
+    "family_b": "Wright",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 16,
+    "description": "Documented spouse kinship connection between Agnes Beatrice Wright and Samuel Jackson"
   },
   {
     "family_a": "Coker",
@@ -152,13 +152,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 15,
     "description": "Documented spouse kinship connection between Harriett Durham and James Hughes"
-  },
-  {
-    "family_a": "Jackson",
-    "family_b": "Wright",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 15,
-    "description": "Documented spouse kinship connection between Agnes Beatrice Wright and Samuel Jackson"
   },
   {
     "family_a": "Davis",
@@ -201,13 +194,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 12,
     "description": "Documented child_of kinship connection between Josephine Harmon and Eliza Jane Morris"
-  },
-  {
-    "family_a": "Elizabeth",
-    "family_b": "Wright",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 12,
-    "description": "Documented spouse kinship connection between Bertha Ida Johnson Wright and Mary Elizabeth"
   },
   {
     "family_a": "Hanzer",
@@ -455,13 +441,6 @@
     "description": "Documented spouse kinship connection between William Beckett and James Hughes"
   },
   {
-    "family_a": "Durham",
-    "family_b": "Elizabeth",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 6,
-    "description": "Documented spouse kinship connection between Nehemiah Durham and Mary Elizabeth"
-  },
-  {
     "family_a": "Both",
     "family_b": "Durham",
     "tie_type": "Marriage & Kinship Link",
@@ -651,13 +630,6 @@
     "description": "Documented spouse kinship connection between Pearl Mosley Whiteman and Mae Sammons"
   },
   {
-    "family_a": "Clark",
-    "family_b": "Elizabeth",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 4,
-    "description": "Documented spouse kinship connection between Elizabeth Clark and Mary Elizabeth"
-  },
-  {
     "family_a": "Matteo",
     "family_b": "Muntz",
     "tie_type": "Marriage & Kinship Link",
@@ -684,13 +656,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 4,
     "description": "Documented spouse kinship connection between Betsy Bookram and Thornton Pettiford"
-  },
-  {
-    "family_a": "Clark",
-    "family_b": "Whittington",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 4,
-    "description": "Documented spouse_of kinship connection between Whittington Clark and Lydia Clark (Wife of Whittington)"
   },
   {
     "family_a": "Dean",
@@ -812,13 +777,6 @@
     "description": "Documented spouse kinship connection between Adeline Bookram and George Harris"
   },
   {
-    "family_a": "1846-1913",
-    "family_b": "Wright",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 3,
-    "description": "Documented spouse kinship connection between David W. Wright (1846-1913) and Emily C. Johnson Wright"
-  },
-  {
     "family_a": "Cott",
     "family_b": "Wesley",
     "tie_type": "Marriage & Kinship Link",
@@ -826,11 +784,11 @@
     "description": "Documented child_of kinship connection between John Wesley and John Wesley Cott"
   },
   {
-    "family_a": "1831-1848",
-    "family_b": "Cott",
+    "family_a": "Concilor",
+    "family_b": "Miller",
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
-    "description": "Documented child_of kinship connection between Obediah Cott (1831-1848) and John Wesley Cott"
+    "description": "Documented spouse kinship connection between Sarah Concilor and Debrix Miller (died before 1845)"
   },
   {
     "family_a": "Durham",
@@ -838,6 +796,13 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented spouse kinship connection between Letitia Durham and Lacount Thomas"
+  },
+  {
+    "family_a": "Concilor",
+    "family_b": "Durham",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Elijah Concilor and Hannah Durham (wife of Elijah Concilor)"
   },
   {
     "family_a": "Jackson",
@@ -896,20 +861,6 @@
     "description": "Documented child_of kinship connection between Martha E Thompson and Harry Jackson"
   },
   {
-    "family_a": "1812-1927",
-    "family_b": "Clark",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented child_of kinship connection between Whittington Clark (1812-1927) and George W. Clark"
-  },
-  {
-    "family_a": "1812-1927",
-    "family_b": "Johnson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented child_of kinship connection between Whittington Clark (1812-1927) and Harriett Hettie Johnson"
-  },
-  {
     "family_a": "Davis",
     "family_b": "Morris",
     "tie_type": "Marriage & Kinship Link",
@@ -922,20 +873,6 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented child_of kinship connection between Lulu Rae Clark and Charles Edward Carey"
-  },
-  {
-    "family_a": "Biggie",
-    "family_b": "Thompson",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented child_of kinship connection between Donnell Thompson (Biggie) and Samuel Thompson Jr"
-  },
-  {
-    "family_a": "Thompson",
-    "family_b": "Tinnie",
-    "tie_type": "Marriage & Kinship Link",
-    "count": 2,
-    "description": "Documented child_of kinship connection between Douglas Thompson (Tinnie) and Samuel Thompson Jr"
   },
   {
     "family_a": "Carney",
@@ -1048,5 +985,68 @@
     "tie_type": "Marriage & Kinship Link",
     "count": 2,
     "description": "Documented spouse kinship connection between Beckett William and James Hughes"
+  },
+  {
+    "family_a": "Both",
+    "family_b": "Ruth",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between William Ruth and Ruth Both"
+  },
+  {
+    "family_a": "Teel",
+    "family_b": "Thomas",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Rebecca Durham Thomas and Margaret Teel"
+  },
+  {
+    "family_a": "Mae",
+    "family_b": "Thomas",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Anna Mae and William Thomas"
+  },
+  {
+    "family_a": "Russell",
+    "family_b": "Thomas",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Catherine Wright Russell and William Thomas"
+  },
+  {
+    "family_a": "Carney",
+    "family_b": "Hughes",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between James R. Carney and James Hughes"
+  },
+  {
+    "family_a": "Schroeder",
+    "family_b": "Umphrey",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Hopewell Umphrey and Burt Schroeder"
+  },
+  {
+    "family_a": "Clifton",
+    "family_b": "Henry",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between William Henry and Howard Clifton"
+  },
+  {
+    "family_a": "Augustus",
+    "family_b": "Owens",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between William Augustus and Ulysses Owens"
+  },
+  {
+    "family_a": "Both",
+    "family_b": "Morgan",
+    "tie_type": "Marriage & Kinship Link",
+    "count": 2,
+    "description": "Documented spouse kinship connection between Nora D. Morgan and Ruth Both"
   }
 ]

@@ -20,7 +20,7 @@
       "subject_names": "Franklin 1880 Census Wright",
       "approximate_year": "2008",
       "document_type": "census_record",
-      "transcription": "S0\niaht\nhc\nd.anna\ny\n3\nH\nOwN\nB\nis\n/3\nXc\nMoDu\nA\nDaoni\nJan\nAm\nA\n9\nMxa\n8\n0\nwunati",
+      "transcription": "Frank Wright, B, M, 36, Farm Laborer.\nHannah Wright, B, F, 31, Wife, Keeping house.\nCasper Wright, B, M, 13, Son.\nMary Wright, B, F, 11, Daughter.\nFrank Wright, B, M, 9, Son.\nAlbert Wright, B, M, 8, Son.\nAustie Wright [name as written], B, M, 6, Son.\nWillie Wright, B, M, 2, Son.\nHattie Wright, B, F, 9/12 (born Mar.), Daughter.",
       "person_id": 1898,
       "person_name": "Franklin Wright"
     },
@@ -72,7 +72,7 @@
       "subject_names": "X. Indian Augustus Wright Census (Historical Document)",
       "approximate_year": "1881",
       "document_type": "census_record",
-      "transcription": "929\nYo",
+      "transcription": "[line 92] Helen M [surname above the crop], Daughter, F, 6, single, b. Delaware.\nAugustus Wright, Head (dwelling 392, family 395), M, 50, married, Farmer (general farm), b. Delaware.\nLaura E Wright, Wife, F, 45, married, b. Delaware.\nRuth A Wright, [relationship entry overwritten and illegible], F, 70, widowed, b. Delaware.\nMartin Walls, Head (dwelling 393, family 396), M, 37, married, b. Delaware.",
       "person_id": null,
       "person_name": null
     },
@@ -85,7 +85,7 @@
       "subject_names": "X. Indian Elwood Wright Census (Historical Document)",
       "approximate_year": "1881",
       "document_type": "census_record",
-      "transcription": null,
+      "transcription": "A. Elwood Wright, Head (owns home; radio), M, 57, married (age at first marriage 25), b. Delaware.\nCaroline Wright, Wife-H, F, 52, married (age at first marriage 20), b. Delaware.\nCharles A. Wright, Son, M, 12, single, b. Delaware.",
       "person_id": null,
       "person_name": null
     },
@@ -98,7 +98,7 @@
       "subject_names": "X. Indian Oscar Wright Census (Historical Document)",
       "approximate_year": "1881",
       "document_type": "census_record",
-      "transcription": "194940",
+      "transcription": "Oscar W. Wright, Head (owns home), M, 40, married (age at first marriage 20), b. Delaware.\nWinona C. Wright, Wife-H, F, 37, married, b. Delaware.\nA. Warren Wright, Son, M, 17, single, b. Delaware.",
       "person_id": 1706,
       "person_name": "Oscar W. Wright"
     },
@@ -111,7 +111,7 @@
       "subject_names": "X. Indian Walter B. Wright Census (Historical Document)",
       "approximate_year": "1881",
       "document_type": "census_record",
-      "transcription": "134\nLaa\nAwuil\nMA-H\nSertudl\nerL\nM\n35\nMoltri.n\nlolosessceA\nsay\nJaboren\ntaler\noiere\nVOVe\nPOsleri\n3sMrioht.William.aAcad\ntitie\nM-H\nplosr\n9\nW\n.\nler\nyol\nMils\nBAS\none",
+      "transcription": "Dwelling 231, family 234: Walter B. Wright Sr., Head (rents; radio), M, In, 48, married; Annie L. Wright, Wife-H, F, In, 38, married; Gertrude L. Wright, Daughter, 20; Walter T. Wright Jr., Son, 18; Clarence H. Wright, Son, 16; P. Valerie Wright, Daughter, 10.\nDwelling 232, family 235: William A. Wright Sr., Head (rents), M, In, 39, married; Lottie E. Wright, Wife-H, F, In, 29, married; Joseph H. Wright, Son, 11; William E. Wright Jr., Son, 8; Ella M. Wright, Daughter, 6; Wilson S. Wright, Son, 3; Francis A. Wright, Son, 1.",
       "person_id": 1707,
       "person_name": "Gardner R. Street"
     },
@@ -124,7 +124,7 @@
       "subject_names": "X. Indian Warren Wright Census (Historical Document)",
       "approximate_year": "1881",
       "document_type": "census_record",
-      "transcription": null,
+      "transcription": "Warren T. Wright, Head (owns home; radio), M, In, 60, married (age at first marriage 22), b. Delaware.\nBertha D. Wright, Wife-H, F, In, 55, married (age at first marriage 19), b. Delaware.\nRobert L. Wright, Son, M, In, 17, single, b. Delaware.",
       "person_id": null,
       "person_name": null
     },
