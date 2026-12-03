@@ -11,13 +11,43 @@ NOT NULL). Re-arms a TEMP COPY of the spec from the mock's own pre-state
 (the shipped JSON is never modified and stays byte-identical with the
 live-armed values), runs the apply against the mock, and gates the result.
 Also gates: idempotent re-run, and two stop-on-surprise aborts.
+
+PRISTINE-TREE RULE: the apply under test is never the build-dir copy. The
+harness assembles a working tree from the branch contents alone
+(fixes/transcription-apply-b1/ scripts + spec + manifest, and the 50 PDFs at
+frontend/public/assets/archive_media/transcriptions/) and runs THAT copy with
+no --pdf-dir argument, exactly as a bare runner in a repo checkout would. The
+build dir's pdfs/ staging folder is used only as the copy SOURCE for the
+pristine tree's asset folder; it never appears inside the tree.
+Negative control: set HARNESS_OMIT_PDF=<filename> (e.g. 1521.pdf) to leave one
+PDF out of the pristine tree; the harness must then FAIL.
 """
 import hashlib, json, os, shutil, sqlite3, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPEC_PATH = os.path.join(HERE, "transcription_apply_b1_spec.json")
-APPLY = os.path.join(HERE, "apply_transcription_apply_b1.py")
-PDF_DIR = os.path.join(HERE, "pdfs")
+PDF_SRC = os.path.join(HERE, "pdfs")  # build-dir staging; copy SOURCE only
+
+def assemble_pristine(root):
+    """Build a branch-only working tree under root and return the path of the
+    apply script inside it. Carries exactly what the branch carries: the
+    package files under fixes/transcription-apply-b1/ and the 50 PDFs under
+    frontend/public/assets/archive_media/transcriptions/. No pdfs/ staging
+    folder exists anywhere in the tree."""
+    pkg_dst = os.path.join(root, "fixes", "transcription-apply-b1")
+    os.makedirs(pkg_dst)
+    for f in ("apply_transcription_apply_b1.py",
+              "transcription_apply_b1_spec.json", "pdf_manifest.json"):
+        shutil.copy2(os.path.join(HERE, f), os.path.join(pkg_dst, f))
+    asset_dst = os.path.join(root, "frontend", "public", "assets",
+                             "archive_media", "transcriptions")
+    os.makedirs(asset_dst)
+    omit = os.environ.get("HARNESS_OMIT_PDF")
+    for name in sorted(os.listdir(PDF_SRC)):
+        if omit and name == omit:
+            continue
+        shutil.copy2(os.path.join(PDF_SRC, name), os.path.join(asset_dst, name))
+    return os.path.join(pkg_dst, "apply_transcription_apply_b1.py")
 
 CHECKS = []
 def check(name, ok, detail=""):
@@ -155,15 +185,19 @@ def fingerprint(db_path):
         h.update(("%d:%s\n" % (pid, md5_text(tr)[1])).encode("utf-8"))
     return h.hexdigest()
 
-def run_apply(db, spec_path):
-    return subprocess.run([sys.executable, APPLY, "--db", db, "--spec", spec_path,
-                           "--pdf-dir", PDF_DIR],
+def run_apply(apply_path, db, spec_path):
+    # Bare-runner invocation: no --pdf-dir; the apply's fixed default (the
+    # in-repo asset path, resolved from the pristine copy's own location)
+    # is what finds the PDFs.
+    return subprocess.run([sys.executable, apply_path, "--db", db,
+                           "--spec", spec_path],
                           capture_output=True, text=True)
 
 def main():
     spec = json.load(open(SPEC_PATH, encoding="utf-8"))
     shipped_md5 = hashlib.md5(open(SPEC_PATH, "rb").read()).hexdigest()
     tmp = tempfile.mkdtemp(prefix="harness_b1_")
+    pristine_apply = assemble_pristine(os.path.join(tmp, "pristine"))
     db = os.path.join(tmp, "mock.db")
     rearmed = build_mock(db, spec)
 
@@ -186,7 +220,7 @@ def main():
     con.close()
     fp_pre = fingerprint(db)
 
-    res = run_apply(db, mspec_path)
+    res = run_apply(pristine_apply, db, mspec_path)
     check("apply exits 0", res.returncode == 0, res.stdout.strip().splitlines()[-1] if res.stdout else res.stderr[-300:])
     check("apply reports APPLIED", "APPLIED." in res.stdout)
 
@@ -222,7 +256,7 @@ def main():
     fp_post = fingerprint(db)
     check("catalog fingerprint changed by apply", fp_post != fp_pre)
 
-    res2 = run_apply(db, mspec_path)
+    res2 = run_apply(pristine_apply, db, mspec_path)
     check("re-run exits 0 (idempotent)", res2.returncode == 0, res2.stdout.strip()[-120:])
     check("re-run reports ALREADY APPLIED", "ALREADY APPLIED" in res2.stdout)
     check("re-run changed nothing", fingerprint(db) == fp_post)
@@ -236,8 +270,14 @@ def main():
     bs_path = os.path.join(tmp, "spec_bad.json")
     json.dump(badspec, open(bs_path, "w"))
     fp2_pre = fingerprint(db2)
-    res3 = run_apply(db2, bs_path)
-    check("tampered pre-state aborts (exit 2)", res3.returncode == 2, res3.stdout.strip()[-160:])
+    res3 = run_apply(pristine_apply, db2, bs_path)
+    tamper_pid = badspec["records"][0]["photo_id"]
+    check("tampered pre-state aborts (exit 2)",
+          res3.returncode == 2
+          and ("photo %d transcription in unexpected state" % tamper_pid) in res3.stdout
+          and "PDF missing" not in res3.stdout
+          and "PDF md5 mismatch" not in res3.stdout,
+          res3.stdout.strip()[-160:])
     check("abort wrote nothing", fingerprint(db2) == fp2_pre)
 
     # Stop-on-surprise: tampered baseline count must abort.
@@ -245,8 +285,13 @@ def main():
     badspec2["baseline_counts"]["persons"] = 9999
     bs2_path = os.path.join(tmp, "spec_bad2.json")
     json.dump(badspec2, open(bs2_path, "w"))
-    res4 = run_apply(db2, bs2_path)
-    check("tampered baseline count aborts (exit 2)", res4.returncode == 2, res4.stdout.strip()[-160:])
+    res4 = run_apply(pristine_apply, db2, bs2_path)
+    check("tampered baseline count aborts (exit 2)",
+          res4.returncode == 2
+          and "baseline count persons" in res4.stdout
+          and "PDF missing" not in res4.stdout
+          and "PDF md5 mismatch" not in res4.stdout,
+          res4.stdout.strip()[-160:])
 
     shutil.rmtree(tmp, ignore_errors=True)
     passed = sum(1 for _, ok, _ in CHECKS if ok)

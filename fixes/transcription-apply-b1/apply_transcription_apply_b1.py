@@ -9,9 +9,11 @@ Records 3547 and 3596 (NOT VERIFIABLE, no image) are gated unchanged, never writ
 Backup-first, single transaction, idempotent, stop-on-surprise.
 Usage:
   python3 apply_transcription_apply_b1.py [--db PATH] [--spec PATH] [--pdf-dir PATH]
---pdf-dir, when given, is the directory holding the 50 transcription PDFs
-(frontend/public/assets/archive_media/transcriptions in the repo); every PDF in
-pdf_manifest.json is verified present with a matching md5 BEFORE the DB is touched.
+--pdf-dir defaults to the in-repo asset path
+frontend/public/assets/archive_media/transcriptions, resolved relative to the
+repository root (this script lives at fixes/transcription-apply-b1/, two levels
+below the root). Every PDF in pdf_manifest.json is verified present with a
+matching md5 BEFORE the DB is touched. --pdf-dir remains as an override.
 """
 import argparse, hashlib, json, os, shutil, sqlite3, sys, time
 
@@ -53,21 +55,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default="preservation_output/genealogy_preservation.db")
     ap.add_argument("--spec", default=os.path.join(HERE, "transcription_apply_b1_spec.json"))
-    ap.add_argument("--pdf-dir", default=None)
+    default_pdf_dir = os.path.normpath(os.path.join(
+        HERE, "..", "..", "frontend", "public", "assets",
+        "archive_media", "transcriptions"))
+    ap.add_argument("--pdf-dir", default=default_pdf_dir)
     args = ap.parse_args()
 
     spec = json.load(open(args.spec, encoding="utf-8"))
     base, expect = spec["baseline_counts"], spec["expected_post_counts"]
 
-    if args.pdf_dir:
-        manifest = json.load(open(os.path.join(HERE, "pdf_manifest.json")))
-        for pid_s, info in sorted(manifest.items(), key=lambda kv: int(kv[0])):
-            p = os.path.join(args.pdf_dir, "%s.pdf" % pid_s)
-            if not os.path.exists(p):
-                print("ABORT: PDF missing: %s" % p); return 2
-            if hashlib.md5(open(p, "rb").read()).hexdigest() != info["md5"]:
-                print("ABORT: PDF md5 mismatch: %s" % p); return 2
-        print("PDF check: 50/50 present, md5s match manifest.")
+    manifest = json.load(open(os.path.join(HERE, "pdf_manifest.json")))
+    for pid_s, info in sorted(manifest.items(), key=lambda kv: int(kv[0])):
+        p = os.path.join(args.pdf_dir, "%s.pdf" % pid_s)
+        if not os.path.exists(p):
+            print("ABORT: PDF missing: %s" % p); return 2
+        if hashlib.md5(open(p, "rb").read()).hexdigest() != info["md5"]:
+            print("ABORT: PDF md5 mismatch: %s" % p); return 2
+    print("PDF check: 50/50 present, md5s match manifest.")
 
     if not os.path.exists(args.db):
         print("ABORT: DB not found: %s" % args.db); return 2
