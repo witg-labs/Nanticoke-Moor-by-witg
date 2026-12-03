@@ -1,0 +1,933 @@
+{
+ "applied_at": "2026-12-02T22:54:49Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-175449",
+ "created_ids": {
+  "Amiel Lee Durham Sr": {
+   "citation_id": 37910,
+   "fact_id": 28409,
+   "link_id": 23470,
+   "person_id": 12060,
+   "persona_id": 23470
+  },
+  "Beatrice (Clark) Ridgway": {
+   "citation_id": 37911,
+   "fact_id": 28410,
+   "link_id": 23471,
+   "person_id": 12061,
+   "persona_id": 23471
+  },
+  "Betty (Carney) Seeney": {
+   "citation_id": 37912,
+   "fact_id": 28411,
+   "link_id": 23472,
+   "person_id": 12062,
+   "persona_id": 23472
+  },
+  "Clarissa (Morgan) Mosley": {
+   "citation_id": 37905,
+   "fact_id": 28404,
+   "link_id": 23465,
+   "person_id": 12055,
+   "persona_id": 23465
+  },
+  "Cordelia (Carney) Rockford": {
+   "citation_id": 37904,
+   "fact_id": 28403,
+   "link_id": 23464,
+   "person_id": 12054,
+   "persona_id": 23464
+  },
+  "Corrine (Sammons) Christiansen": {
+   "citation_id": 37903,
+   "fact_id": 28402,
+   "link_id": 23463,
+   "person_id": 12053,
+   "persona_id": 23463
+  },
+  "Edna Mae (Carney) Grigsby Carney": {
+   "citation_id": 37902,
+   "fact_id": 28401,
+   "link_id": 23462,
+   "person_id": 12052,
+   "persona_id": 23462
+  },
+  "Glendon Mosley": {
+   "citation_id": 37909,
+   "fact_id": 28408,
+   "link_id": 23469,
+   "person_id": 12059,
+   "persona_id": 23469
+  },
+  "Gloria Morgan": {
+   "citation_id": 37901,
+   "fact_id": 28400,
+   "link_id": 23461,
+   "person_id": 12051,
+   "persona_id": 23461
+  },
+  "Harriet \"Sissy\" (Carney) Street": {
+   "citation_id": 37915,
+   "fact_id": 28414,
+   "link_id": 23475,
+   "person_id": 12065,
+   "persona_id": 23475
+  },
+  "Harry R. Snead": {
+   "citation_id": 37914,
+   "fact_id": 28413,
+   "link_id": 23474,
+   "person_id": 12064,
+   "persona_id": 23474
+  },
+  "Julia Morris": {
+   "citation_id": 37900,
+   "fact_id": 28399,
+   "link_id": 23460,
+   "person_id": 12050,
+   "persona_id": 23460
+  },
+  "Liza/Eliza Morris": {
+   "citation_id": 37913,
+   "fact_id": 28412,
+   "link_id": 23473,
+   "person_id": 12063,
+   "persona_id": 23473
+  },
+  "Naomi (Mosley) Ridgeway": {
+   "citation_id": 37906,
+   "fact_id": 28405,
+   "link_id": 23466,
+   "person_id": 12056,
+   "persona_id": 23466
+  },
+  "Ruth Lee (Carney) Sowell": {
+   "citation_id": 37908,
+   "fact_id": 28407,
+   "link_id": 23468,
+   "person_id": 12058,
+   "persona_id": 23468
+  },
+  "Victorine (Coker) Durham": {
+   "citation_id": 37907,
+   "fact_id": 28406,
+   "link_id": 23467,
+   "person_id": 12057,
+   "persona_id": 23467
+  }
+ },
+ "new_citations": [
+  {
+   "citation_id": 37900,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Julia Morris, Gloria Morgan, William \"Billy\" Ridgway, Hazella (Sammons) Coker, Edna Mae (Carney) Grigsby Carney.'",
+   "fact_id": 28399,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37901,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Julia Morris, Gloria Morgan, William \"Billy\" Ridgway, Hazella (Sammons) Coker, Edna Mae (Carney) Grigsby Carney.'",
+   "fact_id": 28400,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37902,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Julia Morris, Gloria Morgan, William \"Billy\" Ridgway, Hazella (Sammons) Coker, Edna Mae (Carney) Grigsby Carney.'",
+   "fact_id": 28401,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37903,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+   "fact_id": 28402,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37904,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+   "fact_id": 28403,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37905,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+   "fact_id": 28404,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37906,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+   "fact_id": 28405,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37907,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+   "fact_id": 28406,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37908,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'",
+   "fact_id": 28407,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37909,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Glendon Mosley, Donald Durham, Glendon Carney, Amiel Lee Durham Sr, James \"Shimmy\" Carter.'",
+   "fact_id": 28408,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37910,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Glendon Mosley, Donald Durham, Glendon Carney, Amiel Lee Durham Sr, James \"Shimmy\" Carter.'",
+   "fact_id": 28409,
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37911,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'",
+   "fact_id": 28410,
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37912,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'",
+   "fact_id": 28411,
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37913,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'",
+   "fact_id": 28412,
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37914,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'",
+   "fact_id": 28413,
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37915,
+   "evidence_text": "Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Amiel Lee Durham, William \"Billy\" Ridgway, Hazella (Sammons) Coker, Ardella (Johnson) Durham, Harriet \"Sissy\" (Carney) Street (niece of Emma Carney Muntz), Edna Mae (Carney) Grigsby Carney, Glendon Carney, James \"Shimmy\" Carter.'",
+   "fact_id": 28414,
+   "source_id": 2736
+  }
+ ],
+ "new_facts": [
+  {
+   "date_string": null,
+   "fact_id": 28399,
+   "fact_type": "Name",
+   "person_id": 12050,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Julia Morris"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28400,
+   "fact_type": "Name",
+   "person_id": 12051,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Gloria Morgan"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28401,
+   "fact_type": "Name",
+   "person_id": 12052,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Edna Mae (Carney) Grigsby Carney"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28402,
+   "fact_type": "Name",
+   "person_id": 12053,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Corrine (Sammons) Christiansen"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28403,
+   "fact_type": "Name",
+   "person_id": 12054,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Cordelia (Carney) Rockford"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28404,
+   "fact_type": "Name",
+   "person_id": 12055,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Clarissa (Morgan) Mosley"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28405,
+   "fact_type": "Name",
+   "person_id": 12056,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Naomi (Mosley) Ridgeway"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28406,
+   "fact_type": "Name",
+   "person_id": 12057,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Victorine (Coker) Durham"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28407,
+   "fact_type": "Name",
+   "person_id": 12058,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Ruth Lee (Carney) Sowell"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28408,
+   "fact_type": "Name",
+   "person_id": 12059,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Glendon Mosley"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28409,
+   "fact_type": "Name",
+   "person_id": 12060,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Amiel Lee Durham Sr"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28410,
+   "fact_type": "Name",
+   "person_id": 12061,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Beatrice (Clark) Ridgway"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28411,
+   "fact_type": "Name",
+   "person_id": 12062,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Betty (Carney) Seeney"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28412,
+   "fact_type": "Name",
+   "person_id": 12063,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Liza/Eliza Morris"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28413,
+   "fact_type": "Name",
+   "person_id": 12064,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Harry R. Snead"
+  },
+  {
+   "date_string": null,
+   "fact_id": 28414,
+   "fact_type": "Name",
+   "person_id": 12065,
+   "place_id": null,
+   "place_string": null,
+   "value_string": "Harriet \"Sissy\" (Carney) Street"
+  }
+ ],
+ "new_persona_links": [
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23460,
+   "person_id": 12050,
+   "persona_id": 23460,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23461,
+   "person_id": 12051,
+   "persona_id": 23461,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23462,
+   "person_id": 12052,
+   "persona_id": 23462,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23463,
+   "person_id": 12053,
+   "persona_id": 23463,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23464,
+   "person_id": 12054,
+   "persona_id": 23464,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23465,
+   "person_id": 12055,
+   "persona_id": 23465,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23466,
+   "person_id": 12056,
+   "persona_id": 23466,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23467,
+   "person_id": 12057,
+   "persona_id": 23467,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23468,
+   "person_id": 12058,
+   "persona_id": 23468,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23469,
+   "person_id": 12059,
+   "persona_id": 23469,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23470,
+   "person_id": 12060,
+   "persona_id": 23470,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23471,
+   "person_id": 12061,
+   "persona_id": 23471,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23472,
+   "person_id": 12062,
+   "persona_id": 23472,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23473,
+   "person_id": 12063,
+   "persona_id": 23473,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23474,
+   "person_id": 12064,
+   "persona_id": 23474,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  },
+  {
+   "decided_at": "2026-12-02T22:54:49Z",
+   "decided_in": "choir-name-only-profiles package 2026-12-02",
+   "link_id": 23475,
+   "person_id": 12065,
+   "persona_id": 23475,
+   "rationale": "Created with the profile from the Immanuel Union choir portrait caption (believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), which names this person. Name-only profile; no family connection asserted.",
+   "status": "accepted"
+  }
+ ],
+ "new_personas": [
+  {
+   "citation_id": 37900,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Julia Morris",
+   "persona_id": 23460,
+   "recorded_text": "{\"cluster_citation_ids\": [37900], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Julia Morris, Gloria Morgan, William \\\"Billy\\\" Ridgway, Hazella (Sammons) Coker, Edna Mae (Carney) Grigsby Carney.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37901,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Gloria Morgan",
+   "persona_id": 23461,
+   "recorded_text": "{\"cluster_citation_ids\": [37901], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Julia Morris, Gloria Morgan, William \\\"Billy\\\" Ridgway, Hazella (Sammons) Coker, Edna Mae (Carney) Grigsby Carney.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37902,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Edna Mae (Carney) Grigsby Carney",
+   "persona_id": 23462,
+   "recorded_text": "{\"cluster_citation_ids\": [37902], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Julia Morris, Gloria Morgan, William \\\"Billy\\\" Ridgway, Hazella (Sammons) Coker, Edna Mae (Carney) Grigsby Carney.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37903,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Corrine (Sammons) Christiansen",
+   "persona_id": 23463,
+   "recorded_text": "{\"cluster_citation_ids\": [37903], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37904,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Cordelia (Carney) Rockford",
+   "persona_id": 23464,
+   "recorded_text": "{\"cluster_citation_ids\": [37904], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37905,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Clarissa (Morgan) Mosley",
+   "persona_id": 23465,
+   "recorded_text": "{\"cluster_citation_ids\": [37905], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37906,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Naomi (Mosley) Ridgeway",
+   "persona_id": 23466,
+   "recorded_text": "{\"cluster_citation_ids\": [37906], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37907,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Victorine (Coker) Durham",
+   "persona_id": 23467,
+   "recorded_text": "{\"cluster_citation_ids\": [37907], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37908,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Ruth Lee (Carney) Sowell",
+   "persona_id": 23468,
+   "recorded_text": "{\"cluster_citation_ids\": [37908], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), middle row: 'Corrine (Sammons) Christiansen (sister of Hazella), Phyllis Durham, Cordelia (Carney) Rockford, Clarissa (Morgan) Mosley, Naomi (Mosley) Ridgeway, Victorine (Coker) Durham, Ruth Lee (Carney) Sowell.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37909,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Glendon Mosley",
+   "persona_id": 23469,
+   "recorded_text": "{\"cluster_citation_ids\": [37909], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Glendon Mosley, Donald Durham, Glendon Carney, Amiel Lee Durham Sr, James \\\"Shimmy\\\" Carter.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37910,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Amiel Lee Durham Sr",
+   "persona_id": 23470,
+   "recorded_text": "{\"cluster_citation_ids\": [37910], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait (17 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Glendon Mosley, Donald Durham, Glendon Carney, Amiel Lee Durham Sr, James \\\"Shimmy\\\" Carter.'\", \"name_from\": \"record\"}",
+   "source_id": 2735
+  },
+  {
+   "citation_id": 37911,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Beatrice (Clark) Ridgway",
+   "persona_id": 23471,
+   "recorded_text": "{\"cluster_citation_ids\": [37911], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'\", \"name_from\": \"record\"}",
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37912,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Betty (Carney) Seeney",
+   "persona_id": 23472,
+   "recorded_text": "{\"cluster_citation_ids\": [37912], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'\", \"name_from\": \"record\"}",
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37913,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Liza/Eliza Morris",
+   "persona_id": 23473,
+   "recorded_text": "{\"cluster_citation_ids\": [37913], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'\", \"name_from\": \"record\"}",
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37914,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Rev. Harry R. Snead",
+   "persona_id": 23474,
+   "recorded_text": "{\"cluster_citation_ids\": [37914], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), front row: 'Charles Pritchett, Norma (Carney) Greenage, Beatrice (Clark) Ridgway (wife of Billy), Ruth Lee (Carney) Sowell, Betty (Carney) Seeney (sister of Ruth Lee), Liza/Eliza Morris, Emma (Carney) Muntz, Rev. Harry R. Snead, pastor during late 1940s / early 1950s.'\", \"name_from\": \"record\"}",
+   "source_id": 2736
+  },
+  {
+   "citation_id": 37915,
+   "created_at": "2026-12-02T22:54:49Z",
+   "created_by": "choir-name-only-profiles package 2026-12-02",
+   "name_as_recorded": "Harriet \"Sissy\" (Carney) Street",
+   "persona_id": 23475,
+   "recorded_text": "{\"cluster_citation_ids\": [37915], \"evidence_text\": \"Printed caption under the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people; portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed), back row: 'Amiel Lee Durham, William \\\"Billy\\\" Ridgway, Hazella (Sammons) Coker, Ardella (Johnson) Durham, Harriet \\\"Sissy\\\" (Carney) Street (niece of Emma Carney Muntz), Edna Mae (Carney) Grigsby Carney, Glendon Carney, James \\\"Shimmy\\\" Carter.'\", \"name_from\": \"record\"}",
+   "source_id": 2736
+  }
+ ],
+ "new_persons": [
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Julia",
+   "maiden_name": "",
+   "married_last_name": "Morris",
+   "middle_name": "",
+   "name": "Julia Morris",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Julia Morris'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12050,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Gloria",
+   "maiden_name": "",
+   "married_last_name": "Morgan",
+   "middle_name": "",
+   "name": "Gloria Morgan",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Gloria Morgan'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12051,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Edna",
+   "maiden_name": "Carney",
+   "married_last_name": "Carney",
+   "middle_name": "Mae",
+   "name": "Edna Mae (Carney) Grigsby Carney",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Edna Mae (Carney) Grigsby Carney'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12052,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Corrine",
+   "maiden_name": "Sammons",
+   "married_last_name": "Christiansen",
+   "middle_name": "",
+   "name": "Corrine (Sammons) Christiansen",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Corrine (Sammons) Christiansen'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12053,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Cordelia",
+   "maiden_name": "Carney",
+   "married_last_name": "Rockford",
+   "middle_name": "",
+   "name": "Cordelia (Carney) Rockford",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Cordelia (Carney) Rockford'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12054,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Clarissa",
+   "maiden_name": "Morgan",
+   "married_last_name": "Mosley",
+   "middle_name": "",
+   "name": "Clarissa (Morgan) Mosley",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Clarissa (Morgan) Mosley'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12055,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Naomi",
+   "maiden_name": "Mosley",
+   "married_last_name": "Ridgeway",
+   "middle_name": "",
+   "name": "Naomi (Mosley) Ridgeway",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Naomi (Mosley) Ridgeway'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12056,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Victorine",
+   "maiden_name": "Coker",
+   "married_last_name": "Durham",
+   "middle_name": "",
+   "name": "Victorine (Coker) Durham",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Victorine (Coker) Durham'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12057,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Ruth",
+   "maiden_name": "Carney",
+   "married_last_name": "Sowell",
+   "middle_name": "Lee",
+   "name": "Ruth Lee (Carney) Sowell",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Ruth Lee (Carney) Sowell'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12058,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Glendon",
+   "maiden_name": "",
+   "married_last_name": "Mosley",
+   "middle_name": "",
+   "name": "Glendon Mosley",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Glendon Mosley'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12059,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Amiel",
+   "maiden_name": "",
+   "married_last_name": "Durham",
+   "middle_name": "Lee",
+   "name": "Amiel Lee Durham Sr",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait (17 people) as 'Amiel Lee Durham Sr'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12060,
+   "source_page": "",
+   "suffix": "Sr"
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Beatrice",
+   "maiden_name": "Clark",
+   "married_last_name": "Ridgway",
+   "middle_name": "",
+   "name": "Beatrice (Clark) Ridgway",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Beatrice (Clark) Ridgway'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12061,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Betty",
+   "maiden_name": "Carney",
+   "married_last_name": "Seeney",
+   "middle_name": "",
+   "name": "Betty (Carney) Seeney",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Betty (Carney) Seeney'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12062,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Liza",
+   "maiden_name": "",
+   "married_last_name": "Morris",
+   "middle_name": "",
+   "name": "Liza/Eliza Morris",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Liza/Eliza Morris'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12063,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Harry",
+   "maiden_name": "",
+   "married_last_name": "Snead",
+   "middle_name": "R.",
+   "name": "Harry R. Snead",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Rev. Harry R. Snead'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12064,
+   "source_page": "",
+   "suffix": null
+  },
+  {
+   "birth_info": "",
+   "dataset_source": "mitsawokett_photos",
+   "death_info": "",
+   "evidence_level": 1,
+   "first_name": "Harriet",
+   "maiden_name": "Carney",
+   "married_last_name": "Street",
+   "middle_name": "",
+   "name": "Harriet \"Sissy\" (Carney) Street",
+   "notes": "[Created by choir-name-only-profiles package 2026-12-02. Name-only profile. Named in the printed caption of the Immanuel Union choir group portrait with Rev. Harry R. Snead (16 people) as 'Harriet \"Sissy\" (Carney) Street'. Portrait source: believed to be from the Mitsawokett research collection, per Jequan, unconfirmed. Created per Jequan's direction of 2026-12-02: named until records connect them to families. No dates, no relationships, and no family connection is asserted by this profile.]",
+   "person_id": 12065,
+   "source_page": "",
+   "suffix": null
+  }
+ ],
+ "new_sources": [
+  {
+   "dataset": "mitsawokett_photos",
+   "source_id": 2735,
+   "title": "Immanuel Union choir portrait caption (17-person portrait; believed Mitsawokett, unconfirmed)",
+   "url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed."
+  },
+  {
+   "dataset": "mitsawokett_photos",
+   "source_id": 2736,
+   "title": "Immanuel Union choir portrait caption (portrait with Rev. Harry R. Snead; believed Mitsawokett, unconfirmed)",
+   "url": "No URL. Caption as transcribed in the archive intake note INTAKE_2026-12-02_immanuel_union_choir_snead.md. Portrait believed to be from the Mitsawokett research collection, per Jequan, unconfirmed."
+  }
+ ],
+ "package": "choir-name-only-profiles",
+ "post_counts": {
+  "citations": 35510,
+  "facts": 25922,
+  "person_obituaries": 122,
+  "person_persona_links": 23475,
+  "person_photos": 3209,
+  "personas": 23475,
+  "persons": 3844,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "pre_counts": {
+  "citations": 35494,
+  "facts": 25906,
+  "person_obituaries": 122,
+  "person_persona_links": 23459,
+  "person_photos": 3209,
+  "personas": 23459,
+  "persons": 3828,
+  "relationships": 3917,
+  "sources": 2714
+ }
+}
