@@ -1,0 +1,265 @@
+== BASELINE ==
+persons: 3845
+facts: 25904
+citations: 35488
+relationships: 3917
+sources: 2718
+person_photos: 3209
+person_obituaries: 122
+personas: 23476
+person_persona_links: 23476
+BASELINE: OK
+== DUMP 1: PERSON ROW FOR 8382 ==
+PERSON 8382:
+  person_id: 8382
+  name: Mary C Thompson
+  first_name: Mary
+  middle_name: C
+  maiden_name: 
+  married_last_name: Thompson
+  suffix: NULL
+  birth_info: abt 1872 Pennsylvania
+  death_info: 20 May 1960 Chester, Delaware, Pennsylvania, USA
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+== DUMP 2: FINGERPRINT OF 8382 ==
+fingerprint_8382: c3daa7c68cf8882486a726624ec62a8602e770410483012c5802234208b0e5fa
+== DUMP 3: FACTS, CITATIONS, AND QUALITY FLAGS ON 8382 ==
+FACTS_COUNT: 6
+  fact 7884 | type: Name | date: NULL | place: NULL | value: Mary C Thompson | place_id: NULL
+    cit 7878 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+  fact 7885 | type: Birth | date: abt 1872 Pennsylvania | place: NULL | value: NULL | place_id: NULL
+    cit 7879 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    cit 30658 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Civil & Vital Birth Registration; Official vital return recording Mary C Thompson, born abt 1872 Pennsylvania.
+  fact 7886 | type: Death | date: 20 May 1960 Chester, Delaware, Pennsylvania, USA | place: NULL | value: NULL | place_id: NULL
+    cit 7880 | source_id: 622 | source_title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | evidence_text: NULL
+    cit 30659 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Mary C Thompson, deceased 20 May 1960 Chester, Delaware, Pennsylvania, USA.
+  fact 24586 | type: Census | date: 1880 | place: Delaware / Delmarva Peninsula | value: Enumerated in 1880 US Federal Census | place_id: NULL
+    cit 30660 | source_id: 856 | source_title: 1880 United States Federal Census | evidence_text: 1880 United States Federal Census Schedule; Population schedule enumeration record for Mary C Thompson in Delmarva.
+    cit 30661 | source_id: 862 | source_title: 1950 United States Federal Census | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Mary C Thompson in Delmarva.
+  fact 24587 | type: Social Security Application | date: 1872 | place: United States | value: Social Security Account Application (Form SS-5) on file for Mary C Thompson | place_id: NULL
+    cit 30662 | source_id: 1281 | source_title: Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT) | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Mary C Thompson.
+  fact 24588 | type: Marriage | date: NULL | place: Delaware | value: Marriage record documented for Mary C Thompson | place_id: NULL
+    cit 30663 | source_id: 1270 | source_title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Mary C Thompson.
+== DUMP 4: RELATIONSHIPS TOUCHING 8382 ==
+RELATIONSHIPS FOR 8382 (23):
+  rel 1121 | person_a_id: 8382 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 8606 (Richard Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1122 | person_a_id: 8382 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9071 (Minnie Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1864 | person_a_id: 8381 | person_b_id: 8382 | type: spouse | certainty: confirmed | other: 8381 (William James Thompson) | evidence_text: GEDCOM Family @F202@ marriage 5 Dec 1885 Delaware, USA
+  rel 1866 | person_a_id: 8372 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8372 (Louise Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1868 | person_a_id: 8373 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8373 (Maggie Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1870 | person_a_id: 8640 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8640 (Elizabeth Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1872 | person_a_id: 9097 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 9097 (Samuel L. Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1874 | person_a_id: 8383 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8383 (Gertrude M Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1876 | person_a_id: 8363 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8363 (Maud Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1878 | person_a_id: 8362 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8362 (Elias H Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1880 | person_a_id: 8294 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8294 (Frank W Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1884 | person_a_id: 9768 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 9768 (Joseph R. Thompson Sr) | evidence_text: GEDCOM Family tree linkage
+  rel 1886 | person_a_id: 9509 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 9509 (Joseph B. S. Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 1888 | person_a_id: 8371 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8371 (Helena J Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 3254 | person_a_id: 8378 | person_b_id: 8382 | type: spouse | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family @F380@ marriage
+  rel 3256 | person_a_id: 8380 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8380 (William Thomas Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3258 | person_a_id: 8379 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8379 (Sarah Luvenia Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3260 | person_a_id: 10193 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 10193 (Annie Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 4236 | person_a_id: 8374 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8374 (Eliza E Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 4237 | person_a_id: 8261 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8261 (Gertrude Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 4239 | person_a_id: 8384 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8384 (Margurite Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 4240 | person_a_id: 8385 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8385 (Leroy Harris Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 4242 | person_a_id: 8355 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8355 (Walter Thompson) | evidence_text: GEDCOM Family tree linkage
+== DUMP 5: PERSON_PERSONA_LINKS FOR 8382 ==
+LINKS_COUNT: 5
+  link_id 16197 | persona_id: 16197 | status: accepted | source_id: 622 | name_as_recorded: Mary C Thompson
+  link_id 16198 | persona_id: 16198 | status: accepted | source_id: 856 | name_as_recorded: Mary C Thompson
+  link_id 16199 | persona_id: 16199 | status: accepted | source_id: 862 | name_as_recorded: Mary C Thompson
+  link_id 16200 | persona_id: 16200 | status: accepted | source_id: 1270 | name_as_recorded: Mary C Thompson
+  link_id 16201 | persona_id: 16201 | status: accepted | source_id: 1281 | name_as_recorded: Mary C Thompson
+== DUMP 6: PERSON_PHOTOS AND UNIFIED_PHOTO_CATALOG FOR 8382 ==
+PHOTOS_COUNT: 0
+== DUMP 7: PERSON ROWS AND FINGERPRINTS FOR RELATED PROFILES ==
+PERSON 8381:
+  person_id: 8381
+  name: William James Thompson
+  first_name: William
+  middle_name: James
+  maiden_name: 
+  married_last_name: Thompson
+  suffix: NULL
+  birth_info: August 1863 Delaware, United States
+  death_info: 11 Jan 1944 Millsboro, Sussex, Delaware, United States
+  notes: [Thompson 8381 correction package 2026-12-03: This profile was recorded in the GEDCOM layer as James W Thompson, with a death on 7 Dec 1948 at West Bradford, Chester County, Pennsylvania. Two FamilySearch research waves (2026-12-02 and 2026-12-03) established on records (the 1900, 1910, and 1920 censuses, his 1885 Delaware marriage bond, and his Delaware death certificate, File No. 613) that the man is William James Thompson of Dagsboro Hundred, Sussex County, Delaware: born August 1863; married Elizabeth Dickerson (the wife recorded as Mary E in the 1900 and 1920 censuses and Mary C in 1910) by bond dated 5 Dec 1885; died 11 Jan 1944 at Millsboro. The 1948 West Bradford death fact and the generic 1870 census fact were detached to the unassigned-evidence register: the death belongs to another, unidentified man, and no 1870 enumeration of this man was found. His death certificate names his father as Robert R Thompson; profile 9109 (Robert Thompson) is linked as his father on GEDCOM linkage only, and whether 9109 is the certificate's Robert R. Thompson is unproven. A boy named William J Ingram, age 6, appears in Thomas Ingram's 1870 Dagsboro Hundred household and matches this man's age and place, but no record yet bridges that boy to this man; that is a lead only, not a link.]
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: f38a09ce1bbc6c5652caca190986ff04182fb0f800278509fb814db24353968c
+PERSON 8378:
+  person_id: 8378
+  name: Robert James Conaway
+  first_name: Robert
+  middle_name: James
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 29 apr 1872 Delaware
+  death_info: 03 Feb 1961 Millsboro, Delaware, USA
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 2830bae8b8a264411134e6f31550e756a57f1a492d90e79390549ae5892833ad
+PERSON 8380:
+  person_id: 8380
+  name: William Thomas Conaway
+  first_name: William
+  middle_name: Thomas
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 15 Sep 1906 Delaware
+  death_info: 27 February 1970 Lewes, Sussex County, Delaware, United States of America
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: c610673abf32ecd06447971d24aad7db9bc9c257fbf0d972ca65050af749e13e
+PERSON 8379:
+  person_id: 8379
+  name: Sarah Luvenia Conaway
+  first_name: Sarah
+  middle_name: Luvenia
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 11 September 1909 Millsboro, Sussex County, Delaware, United States of America
+  death_info: 27 November 1944 Dagsboro, Sussex County, Delaware, United States of America
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 9563bb7f85afef47e6b064bada7f22353e3600376b60635ba75c1e7b2616f970
+PERSON 10193:
+  person_id: 10193
+  name: Annie Conaway
+  first_name: Annie
+  middle_name: 
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 18 March 1913 Delaware
+  death_info: 17 August 1978
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: bcdb3c30809aa1be6db4ca382a9fd0551c4d15ca84ba2efe9968380b2af98a2b
+PERSON 8606:
+  person_id: 8606
+  name: Richard Dickerson
+  first_name: Richard
+  middle_name: 
+  maiden_name: 
+  married_last_name: Dickerson
+  suffix: NULL
+  birth_info: Abt 1820 Delaware
+  death_info: 16 Dec 1902 Blades, Sussex, Delaware, USA
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: b5addcda7ead962a019559844c1cf6598df7730397a0814c3919188a959d855c
+PERSON 9071:
+  person_id: 9071
+  name: Minnie Dickerson
+  first_name: Minnie
+  middle_name: 
+  maiden_name: 
+  married_last_name: Dickerson
+  suffix: NULL
+  birth_info: abt 1784
+  death_info: unknown
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 92c4f8d53cad58f0917a1152729b670b10b008b0288574811de5cf6861be0fd3
+== DUMP 8: RELATIONSHIPS FOR CONAWAY CHILDREN (8378, 8380, 8379, 10193) ==
+RELATIONSHIPS FOR 8378 (7):
+  rel 3254 | person_a_id: 8378 | person_b_id: 8382 | type: spouse | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family @F380@ marriage
+  rel 3255 | person_a_id: 8380 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8380 (William Thomas Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3257 | person_a_id: 8379 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8379 (Sarah Luvenia Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3259 | person_a_id: 10193 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 10193 (Annie Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 31685 | person_a_id: 8378 | person_b_id: 8380 | type: parent_of | certainty: confirmed | other: 8380 (William Thomas Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31686 | person_a_id: 8378 | person_b_id: 8379 | type: parent_of | certainty: confirmed | other: 8379 (Sarah Luvenia Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31687 | person_a_id: 8378 | person_b_id: 10193 | type: parent_of | certainty: confirmed | other: 10193 (Annie Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+RELATIONSHIPS FOR 8380 (4):
+  rel 2398 | person_a_id: 8380 | person_b_id: 10203 | type: spouse | certainty: confirmed | other: 10203 (Elizabeth Conaway) | evidence_text: GEDCOM Family @F268@ marriage
+  rel 3255 | person_a_id: 8380 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3256 | person_a_id: 8380 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 31685 | person_a_id: 8378 | person_b_id: 8380 | type: parent_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+RELATIONSHIPS FOR 8379 (3):
+  rel 3257 | person_a_id: 8379 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3258 | person_a_id: 8379 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 31686 | person_a_id: 8378 | person_b_id: 8379 | type: parent_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+RELATIONSHIPS FOR 10193 (3):
+  rel 3259 | person_a_id: 10193 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family tree linkage
+  rel 3260 | person_a_id: 10193 | person_b_id: 8382 | type: child_of | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 31687 | person_a_id: 8378 | person_b_id: 10193 | type: parent_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+== DUMP 9: FACTS ON 8381 (fact_id, fact_type, date_string) ==
+FACTS_8381_COUNT: 8
+  fact 7881 | fact_type: Name | date_string: NULL
+  fact 7882 | fact_type: Birth | date_string: August 1863 Delaware, United States
+  fact 24585 | fact_type: Marriage | date_string: 5 Dec 1885
+  fact 28415 | fact_type: Name | date_string: NULL
+  fact 28416 | fact_type: Death | date_string: 11 Jan 1944
+  fact 28417 | fact_type: Census | date_string: 1900
+  fact 28418 | fact_type: Census | date_string: 1910
+  fact 28419 | fact_type: Census | date_string: 1920
+== DUMP 10: CONAWAY AND LIZZIE SEARCH ==
+CONAWAY_MATCHES (8):
+  6674 | Mary Conaway | birth_info: 1890 | death_info: 21 Dec 1932 (aged 41–42)
+  8378 | Robert James Conaway | birth_info: 29 apr 1872 Delaware | death_info: 03 Feb 1961 Millsboro, Delaware, USA
+  8379 | Sarah Luvenia Conaway | birth_info: 11 September 1909 Millsboro, Sussex County, Delaware, United States of America | death_info: 27 November 1944 Dagsboro, Sussex County, Delaware, United States of America
+  8380 | William Thomas Conaway | birth_info: 15 Sep 1906 Delaware | death_info: 27 February 1970 Lewes, Sussex County, Delaware, United States of America
+  9394 | Lillie M Conaway | birth_info: 6 Oct 1901 Maryland | death_info: 17 Nov 1986 Sussex, Delaware, USA
+  10009 | Lucy A. Conaway | birth_info: 1911 | death_info: Jun 1995 (aged 83–84)
+  10193 | Annie Conaway | birth_info: 18 March 1913 Delaware | death_info: 17 August 1978
+  10203 | Elizabeth Conaway | birth_info: abt 1908 Delaware | death_info: NULL
+LIZZIE_MATCHES (3):
+  486 | Lizzie Muncey | birth_info: Jul 1854 | death_info: 29 Jan 1924 (aged 69)
+  591 | Mary Elizabeth Lizzie Muncey | birth_info: unknown | death_info: 18 Sep 1897
+  2812 | Lizzie Ridgeway Sammons | birth_info: unknown | death_info: 21 May 1886
+== DUMP 11: SOURCES 2737 AND 2738 ==
+source 2737 | title: Delaware death certificate, William J Thompson, File No. 613, died 11 Jan 1944 Millsboro, Sussex County (FamilySearch) | url: https://www.familysearch.org/ark:/61903/1:1:FNT3-PHJ | dataset: social_security_administration
+source 2738 | title: Delaware marriage bond, Wm. J. Thompson and Elizabeth Dickerson, 5 Dec 1885, Vol. 38 p. 251 (FamilySearch) | url: https://www.familysearch.org/ark:/61903/1:1:Q215-8C7P | dataset: social_security_administration
+== DUMP 12: RELATIONSHIPS FOR PARENTS 8606 AND 9071 ==
+RELATIONSHIPS FOR 8606 (9):
+  rel 976 | person_a_id: 10327 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 10327 (Annie E. Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 978 | person_a_id: 9073 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 9073 (Charles Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1108 | person_a_id: 8606 | person_b_id: 9071 | type: spouse | certainty: confirmed | other: 9071 (Minnie Dickerson) | evidence_text: GEDCOM Family @F102@ marriage
+  rel 1111 | person_a_id: 9075 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 9075 (John Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1113 | person_a_id: 9077 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 9077 (Rachel Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1115 | person_a_id: 9072 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 9072 (Jane Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1117 | person_a_id: 9074 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 9074 (William Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1119 | person_a_id: 9076 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 9076 (George Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1121 | person_a_id: 8382 | person_b_id: 8606 | type: child_of | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family tree linkage
+RELATIONSHIPS FOR 9071 (14):
+  rel 1108 | person_a_id: 8606 | person_b_id: 9071 | type: spouse | certainty: confirmed | other: 8606 (Richard Dickerson) | evidence_text: GEDCOM Family @F102@ marriage
+  rel 1110 | person_a_id: 9073 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9073 (Charles Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1112 | person_a_id: 9075 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9075 (John Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1114 | person_a_id: 9077 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9077 (Rachel Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1116 | person_a_id: 9072 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9072 (Jane Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1118 | person_a_id: 9074 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9074 (William Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1120 | person_a_id: 9076 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9076 (George Dickerson) | evidence_text: GEDCOM Family tree linkage
+  rel 1122 | person_a_id: 8382 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 8382 (Mary C Thompson) | evidence_text: GEDCOM Family tree linkage
+  rel 31243 | person_a_id: 9071 | person_b_id: 9073 | type: parent_of | certainty: confirmed | other: 9073 (Charles Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31244 | person_a_id: 9071 | person_b_id: 9075 | type: parent_of | certainty: confirmed | other: 9075 (John Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31245 | person_a_id: 9071 | person_b_id: 9077 | type: parent_of | certainty: confirmed | other: 9077 (Rachel Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31246 | person_a_id: 9071 | person_b_id: 9072 | type: parent_of | certainty: confirmed | other: 9072 (Jane Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31247 | person_a_id: 9071 | person_b_id: 9074 | type: parent_of | certainty: confirmed | other: 9074 (William Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  rel 31248 | person_a_id: 9071 | person_b_id: 9076 | type: parent_of | certainty: confirmed | other: 9076 (George Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+== DUMP 13: LIVE NULL COUNTS ON JOIN/KEY COLUMNS ==
+citations.source_id IS NULL: 22
+facts.place_id IS NULL: 22203
+person_photos.photo_id IS NULL: 0
+AUDIT COMPLETE
