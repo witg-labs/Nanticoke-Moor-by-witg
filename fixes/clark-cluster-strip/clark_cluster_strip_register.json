@@ -1,0 +1,489 @@
+{
+ "applied_at": "2026-12-02T22:55:36Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-175536",
+ "birth_info_changes": [
+  {
+   "field": "birth_info",
+   "from": "30 Nov 1855",
+   "person_id": 9352,
+   "person_row_before": {
+    "birth_info": "30 Nov 1855",
+    "dataset_source": "davis_family_gedcom",
+    "death_info": "1837 Knox Co IN",
+    "evidence_level": 3,
+    "first_name": "William",
+    "maiden_name": "",
+    "married_last_name": "Clark",
+    "middle_name": "Aydelott",
+    "name": "William Aydelott Clark",
+    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421)",
+    "person_id": 9352,
+    "source_page": "Davis Family Tree.ged",
+    "suffix": null
+   },
+   "to": ""
+  },
+  {
+   "field": "birth_info",
+   "from": "30 Nov 1855",
+   "person_id": 10336,
+   "person_row_before": {
+    "birth_info": "30 Nov 1855",
+    "dataset_source": "davis_family_gedcom",
+    "death_info": "1743 Sussex, Delaware, USA",
+    "evidence_level": 3,
+    "first_name": "William",
+    "maiden_name": "Clark",
+    "married_last_name": "Clark",
+    "middle_name": "Vine",
+    "name": "William Vine Clark Jr",
+    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421) [Suffix 'Jr' realigned from surname field]",
+    "person_id": 10336,
+    "source_page": "Davis Family Tree.ged",
+    "suffix": "Jr"
+   },
+   "to": ""
+  },
+  {
+   "field": "birth_info",
+   "from": "30 Nov 1855",
+   "person_id": 10337,
+   "person_row_before": {
+    "birth_info": "30 Nov 1855",
+    "dataset_source": "davis_family_gedcom",
+    "death_info": "24 April 1705 Lewes Hundred, Sussex, Delaware, USA",
+    "evidence_level": 3,
+    "first_name": "William",
+    "maiden_name": "Clark",
+    "married_last_name": "CLARKE",
+    "middle_name": "CLARKE",
+    "name": "William CLARKE Esq",
+    "notes": "WikiTree: https://www.wikitree.com/wiki/Clark-93421 (Clark-93421)",
+    "person_id": 10337,
+    "source_page": "Davis Family Tree.ged",
+    "suffix": null
+   },
+   "to": ""
+  }
+ ],
+ "facts_detached": [
+  {
+   "citations": [
+    {
+     "citation_id": 16109,
+     "evidence_text": "WikiTree assertion: William Aydelott Clark documented in WikiTree lineage profile Clark-93421.",
+     "fact_id": 12399,
+     "source_id": 1251
+    },
+    {
+     "citation_id": 32085,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William Aydelott Clark, born 30 Nov 1855.",
+     "fact_id": 12399,
+     "source_id": 1271
+    }
+   ],
+   "fact": {
+    "date_string": "30 Nov 1855",
+    "fact_id": 12399,
+    "fact_type": "Birth",
+    "person_id": 9352,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "30 Nov 1855 None"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 11650,
+     "evidence_text": "...Cassius MOSLEY and then to Calvin CLARK. Calvin was born in Millsboro, Sussex Co., DE on 22 October, 1887 , the son of William Clark and Flornece Drain. He became the undertaker for the Kent Co. community. Calvin and Albeda had at least one child :...",
+     "fact_id": 12848,
+     "source_id": 18
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 12848,
+    "fact_type": "Document Mention",
+    "person_id": 9352,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Albeda Coker"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 13721,
+     "evidence_text": "...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, the widow renounced her right of administration on the estate of her deceasedhusband in...",
+     "fact_id": 14919,
+     "source_id": 817
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 14919,
+    "fact_type": "Document Mention",
+    "person_id": 9352,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Probate-Morgan"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 13983,
+     "evidence_text": "...Little Creek Hundred 1778 Clear complete list Robert Butcher 12 Jacob Butcher 4 Selow Butcher 2 William Coursey 15 William Clark 4 John Cott 6 Willm Consalor 8 Willm Concealor Jur. 6 Thos Concealor 3 Danl Durham 12 James Dean 10 John Durham 30...",
+     "fact_id": 15181,
+     "source_id": 835
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15181,
+    "fact_type": "Document Mention",
+    "person_id": 9352,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: taxlist1.htm"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14029,
+     "evidence_text": "...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd 6-1-86 David Coursey..Spooners Corner..300 acres...survy'd 16-10-87 Cornelius...",
+     "fact_id": 15227,
+     "source_id": 836
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15227,
+    "fact_type": "Document Mention",
+    "person_id": 9352,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Tax Lists"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14072,
+     "evidence_text": "...1889 - ) who married Winona J. Harmon Beth (died as an infant) Ward Wright (never married) Louise Wright who married William Clark They had the following children: William Clark Linford Clark Anna Clark Edna Clark In the 1870 census records, David...",
+     "fact_id": 15270,
+     "source_id": 112
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15270,
+    "fact_type": "Document Mention",
+    "person_id": 9352,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: David Wright"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14336,
+     "evidence_text": "...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents of Indian River Hundred and Sussex County of this state are hereby and shall be hereafter...",
+     "fact_id": 15534,
+     "source_id": 662
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15534,
+    "fact_type": "Document Mention",
+    "person_id": 9352,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 16155,
+     "evidence_text": "WikiTree assertion: William Vine Clark Jr documented in WikiTree lineage profile Clark-93421.",
+     "fact_id": 12445,
+     "source_id": 1251
+    },
+    {
+     "citation_id": 33653,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William Vine Clark Jr, born 30 Nov 1855.",
+     "fact_id": 12445,
+     "source_id": 1271
+    }
+   ],
+   "fact": {
+    "date_string": "30 Nov 1855",
+    "fact_id": 12445,
+    "fact_type": "Birth",
+    "person_id": 10336,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "30 Nov 1855 None"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 11652,
+     "evidence_text": "...Cassius MOSLEY and then to Calvin CLARK. Calvin was born in Millsboro, Sussex Co., DE on 22 October, 1887 , the son of William Clark and Flornece Drain. He became the undertaker for the Kent Co. community. Calvin and Albeda had at least one child :...",
+     "fact_id": 12850,
+     "source_id": 18
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 12850,
+    "fact_type": "Document Mention",
+    "person_id": 10336,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Albeda Coker"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 13723,
+     "evidence_text": "...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, the widow renounced her right of administration on the estate of her deceasedhusband in...",
+     "fact_id": 14921,
+     "source_id": 817
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 14921,
+    "fact_type": "Document Mention",
+    "person_id": 10336,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Probate-Morgan"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 13990,
+     "evidence_text": "...Little Creek Hundred 1778 Clear complete list Robert Butcher 12 Jacob Butcher 4 Selow Butcher 2 William Coursey 15 William Clark 4 John Cott 6 Willm Consalor 8 Willm Concealor Jur. 6 Thos Concealor 3 Danl Durham 12 James Dean 10 John Durham 30...",
+     "fact_id": 15188,
+     "source_id": 835
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15188,
+    "fact_type": "Document Mention",
+    "person_id": 10336,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: taxlist1.htm"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14039,
+     "evidence_text": "...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd 6-1-86 David Coursey..Spooners Corner..300 acres...survy'd 16-10-87 Cornelius...",
+     "fact_id": 15237,
+     "source_id": 836
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15237,
+    "fact_type": "Document Mention",
+    "person_id": 10336,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Tax Lists"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14073,
+     "evidence_text": "...1889 - ) who married Winona J. Harmon Beth (died as an infant) Ward Wright (never married) Louise Wright who married William Clark They had the following children: William Clark Linford Clark Anna Clark Edna Clark In the 1870 census records, David...",
+     "fact_id": 15271,
+     "source_id": 112
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15271,
+    "fact_type": "Document Mention",
+    "person_id": 10336,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: David Wright"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14345,
+     "evidence_text": "...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents of Indian River Hundred and Sussex County of this state are hereby and shall be hereafter...",
+     "fact_id": 15543,
+     "source_id": 662
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15543,
+    "fact_type": "Document Mention",
+    "person_id": 10336,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 16156,
+     "evidence_text": "WikiTree assertion: William CLARKE Esq documented in WikiTree lineage profile Clark-93421.",
+     "fact_id": 12446,
+     "source_id": 1251
+    },
+    {
+     "citation_id": 33656,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William CLARKE Esq, born 30 Nov 1855.",
+     "fact_id": 12446,
+     "source_id": 1271
+    }
+   ],
+   "fact": {
+    "date_string": "30 Nov 1855",
+    "fact_id": 12446,
+    "fact_type": "Birth",
+    "person_id": 10337,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "30 Nov 1855 None"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 13724,
+     "evidence_text": "...as his surety in the (unclear) sum of two hundred dollars. Warrant of appraisement issued to James W. Downs and William Clark. In this case Frances Morgan, the widow renounced her right of administration on the estate of her deceasedhusband in...",
+     "fact_id": 14922,
+     "source_id": 817
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 14922,
+    "fact_type": "Document Mention",
+    "person_id": 10337,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Probate-Morgan"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14040,
+     "evidence_text": "...County Rent Rolls , 1681 - 1688 dates are listed day/month/year John Barker...Crosstowne...200 acres...survy'd 1-10-87 William Clark.....800 acres....survy'd 6-1-86 David Coursey..Spooners Corner..300 acres...survy'd 16-10-87 Cornelius...",
+     "fact_id": 15238,
+     "source_id": 836
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15238,
+    "fact_type": "Document Mention",
+    "person_id": 10337,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Tax Lists"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 14346,
+     "evidence_text": "...Mitchell Harmon, Gardiner Draine, David P. Street, David R. Street, David Wright, George W. Clark, Elias C. Clark, William Clark, all of whom are residents of Indian River Hundred and Sussex County of this state are hereby and shall be hereafter...",
+     "fact_id": 15544,
+     "source_id": 662
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 15544,
+    "fact_type": "Document Mention",
+    "person_id": 10337,
+    "place_id": 2,
+    "place_string": "Delmarva Peninsula",
+    "value_string": "Documented in primary record: Mitsawokett: A 17th Century Native American Community in Central Delaware"
+   },
+   "reason": "Shared cluster layer resting on the single WikiTree Clark-93421 assertion; the fact's citations name records for a generic 'William Clark', not this profile's distinctive man. Detached to the register per Jequan's 2026-12-02 ruling (strip the shared layer, not a merge)."
+  }
+ ],
+ "notes_appended": [
+  9352,
+  10336,
+  10337
+ ],
+ "package": "clark-cluster-strip",
+ "post_counts": {
+  "citations": 35489,
+  "facts": 25904,
+  "person_obituaries": 122,
+  "person_persona_links": 23475,
+  "person_photos": 3209,
+  "personas": 23475,
+  "persons": 3844,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "pre_counts": {
+  "citations": 35510,
+  "facts": 25922,
+  "person_obituaries": 122,
+  "person_persona_links": 23475,
+  "person_photos": 3209,
+  "personas": 23475,
+  "persons": 3844,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "spotted_followups": [
+  {
+   "action": "none in this package",
+   "detail": "Photo 776 is primary on 9352 (person_photos row 204985), on 10336 (row 207675), and on 10337 (row 205662); photo 1918 is attached to all three as well (rows 205896, 206624, 207633). One photograph cannot depict three different men. Attachments left unchanged by this package pending identification.",
+   "item": "Photos 776 and 1918 are attached to all three cluster profiles"
+  },
+  {
+   "action": "none in this package",
+   "detail": "Profile 10336 William Vine Clark Jr carries maiden_name 'Clark', a name-parser artifact (his own surname in the maiden-name field). Left unchanged by this package.",
+   "item": "Profile 10336 maiden_name artifact"
+  }
+ ]
+}
