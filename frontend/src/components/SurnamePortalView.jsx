@@ -8,6 +8,9 @@ import TranscribedDocumentView from './TranscribedDocumentView';
 import GenerationalTreeView from './GenerationalTreeView';
 import { fetchCachedJson } from '../utils/apiCache';
 
+const PHOTOGRAPHIC_TYPES = ['portrait', 'group_photo', 'photograph_other', 'composite'];
+const DOCUMENT_TYPES = ['funeral_program', 'document_page', 'historical_document', 'newspaper_item', 'marriage_certificate', 'marriage_bond', 'marriage_license', 'marriage_record', 'death_certificate', 'death_record', 'birth_certificate', 'birth_record', 'birth_index', 'census_record', 'ssdi_record', 'will_index', 'last_will_testament', 'land_deed', 'Tax List', 'draft_registration_card', 'diploma', 'discharge_certificate', 'military_pension', 'bible_record', 'funeral_record', 'Scholarly Book Excerpt'];
+
 export default function SurnamePortalView({ surname, onClose, onSelectPerson, onOpenGraph }) {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -341,10 +344,10 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
               ) : (
                 <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
                   {filteredPhotos.map(photo => {
-                    const isDoc = photo.category === 'documents' || photoFilter === 'documents' ||
-                      (photo.document_type && photo.document_type !== 'portrait') ||
-                      (photo.local_image_path && photo.local_image_path.includes('/documents/')) ||
-                      (photo.subject_names && /bible|will|deed|census|record|indenture|probate|document/i.test(photo.subject_names));
+                    const isPhoto = PHOTOGRAPHIC_TYPES.includes(photo.document_type);
+                    const isDoc = !isPhoto && (DOCUMENT_TYPES.includes(photo.document_type) || photo.category === 'documents');
+                    const hasTranscription = !!(photo.transcription && String(photo.transcription).trim());
+                    const badgeLabel = isDoc ? 'Document' : isPhoto ? (photo.category === 'people' ? 'People' : 'Photo') : photo.category;
 
                     return (
                       <div
@@ -370,8 +373,13 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
                         <div className="absolute top-2 left-2 z-10 flex items-center gap-1">
                           <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-black/80 backdrop-blur-md text-[#D4A373] border border-[#C87D53]/30 flex items-center gap-1">
                             {isDoc ? <FileText className="w-2.5 h-2.5 text-[#C87D53]" /> : null}
-                            <span>{isDoc ? 'Transcribed' : photo.category}</span>
+                            <span>{badgeLabel}</span>
                           </span>
+                          {hasTranscription && (
+                            <span className="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-black/80 backdrop-blur-md text-[#D4A373] border border-[#C87D53]/30 flex items-center gap-1">
+                              Transcribed
+                            </span>
+                          )}
                         </div>
 
                         {/* Hover Info Overlay */}
@@ -402,7 +410,7 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
                               </button>
                             </div>
                           )}
-                          {isDoc && (
+                          {hasTranscription && (
                             <span className="text-[10px] font-mono text-emerald-400 mt-1">
                               Click to view Text Transcription →
                             </span>
@@ -710,17 +718,19 @@ export default function SurnamePortalView({ surname, onClose, onSelectPerson, on
                         <span>View Profile #{lightboxPhoto.person_id}</span>
                       </button>
                     )}
-                    <button
-                      onClick={() => {
-                        const pid = lightboxPhoto.photo_id;
-                        setLightboxPhoto(null);
-                        setTranscribedDocId(pid);
-                      }}
-                      className="flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-xl bg-[#C87D53] hover:bg-[#D4A373] text-[#0A0D11] text-xs font-mono font-bold transition-all shadow-md"
-                    >
-                      <FileText className="w-3.5 h-3.5" />
-                      <span>Transcribed Version</span>
-                    </button>
+                    {!!(lightboxPhoto.transcription && String(lightboxPhoto.transcription).trim()) && (
+                      <button
+                        onClick={() => {
+                          const pid = lightboxPhoto.photo_id;
+                          setLightboxPhoto(null);
+                          setTranscribedDocId(pid);
+                        }}
+                        className="flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-xl bg-[#C87D53] hover:bg-[#D4A373] text-[#0A0D11] text-xs font-mono font-bold transition-all shadow-md"
+                      >
+                        <FileText className="w-3.5 h-3.5" />
+                        <span>Transcribed Version</span>
+                      </button>
+                    )}
                     {lightboxPhoto.local_image_path && (
                       <a
                         href={lightboxPhoto.local_image_path.startsWith('/') ? lightboxPhoto.local_image_path : '/' + lightboxPhoto.local_image_path}

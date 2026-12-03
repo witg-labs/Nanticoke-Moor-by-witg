@@ -6,6 +6,9 @@ import { fetchCachedJson } from '../utils/apiCache';
 
 const PAGE_CHUNK = 48;
 
+const PHOTOGRAPHIC_TYPES = ['portrait', 'group_photo', 'photograph_other', 'composite'];
+const DOCUMENT_TYPES = ['funeral_program', 'document_page', 'historical_document', 'newspaper_item', 'marriage_certificate', 'marriage_bond', 'marriage_license', 'marriage_record', 'death_certificate', 'death_record', 'birth_certificate', 'birth_record', 'birth_index', 'census_record', 'ssdi_record', 'will_index', 'last_will_testament', 'land_deed', 'Tax List', 'draft_registration_card', 'diploma', 'discharge_certificate', 'military_pension', 'bible_record', 'funeral_record', 'Scholarly Book Excerpt'];
+
 export default function PhotoGallery() {
   const [surnameCounts, setSurnameCounts] = useState([]);
   const [selectedSurname, setSelectedSurname] = useState(null);
@@ -347,12 +350,9 @@ export default function PhotoGallery() {
       {/* Grid with Content Visibility Optimization */}
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
         {photos.slice(0, visibleCount).map(photo => {
-          const isDoc = photo.category === 'documents' || 
-            matchCategory(photo, 'documents') || 
-            (photo.local_image_path && photo.local_image_path.includes('/documents/')) ||
-            (photo.document_type && photo.document_type !== 'portrait') ||
-            (photo.title_or_caption && /bible|will|deed|census|record|indenture|probate|document/i.test(photo.title_or_caption)) ||
-            (photo.subject_names && /bible|will|deed|census|record|indenture|probate|document/i.test(photo.subject_names));
+          const isPhoto = PHOTOGRAPHIC_TYPES.includes(photo.document_type);
+          const isDoc = !isPhoto && (DOCUMENT_TYPES.includes(photo.document_type) || photo.category === 'documents');
+          const hasTranscription = !!(photo.transcription && String(photo.transcription).trim());
 
           return (
             <div
@@ -377,7 +377,7 @@ export default function PhotoGallery() {
                   onError={e => { e.target.style.display = 'none'; }}
                 />
                 {/* Document Transcribed Badge */}
-                {isDoc ? (
+                {hasTranscription ? (
                   <div className="absolute top-2 left-2 px-2 py-0.5 rounded bg-black/80 border border-[#C68B59]/60 text-[#D4A373] text-[10px] font-mono flex items-center gap-1 shadow-lg">
                     <FileText className="w-3 h-3 text-[#C68B59]" />
                     <span>Transcribed</span>
@@ -469,17 +469,19 @@ export default function PhotoGallery() {
                   </div>
                 </div>
 
-                <button
-                  onClick={() => {
-                    const pid = lightboxPhoto.photo_id;
-                    setLightboxPhoto(null);
-                    setTranscribedDocId(pid);
-                  }}
-                  className="px-3 py-1.5 rounded-xl bg-[#C68B59] hover:bg-[#D4A373] text-[#121110] font-mono font-bold text-xs transition-all flex items-center gap-1.5 shrink-0 shadow-lg"
-                >
-                  <FileText className="w-3.5 h-3.5" />
-                  <span>Transcribed Version</span>
-                </button>
+                {!!(lightboxPhoto.transcription && String(lightboxPhoto.transcription).trim()) && (
+                  <button
+                    onClick={() => {
+                      const pid = lightboxPhoto.photo_id;
+                      setLightboxPhoto(null);
+                      setTranscribedDocId(pid);
+                    }}
+                    className="px-3 py-1.5 rounded-xl bg-[#C68B59] hover:bg-[#D4A373] text-[#121110] font-mono font-bold text-xs transition-all flex items-center gap-1.5 shrink-0 shadow-lg"
+                  >
+                    <FileText className="w-3.5 h-3.5" />
+                    <span>Transcribed Version</span>
+                  </button>
+                )}
               </div>
 
               {lightboxPhoto.title_or_caption && (
