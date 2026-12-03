@@ -17,8 +17,11 @@ harness assembles a working tree from the branch contents alone
 (fixes/transcription-apply-b1/ scripts + spec + manifest, and the 50 PDFs at
 frontend/public/assets/archive_media/transcriptions/) and runs THAT copy with
 no --pdf-dir argument, exactly as a bare runner in a repo checkout would. The
-build dir's pdfs/ staging folder is used only as the copy SOURCE for the
-pristine tree's asset folder; it never appears inside the tree.
+PDFs copied into the pristine tree are sourced from the repo asset path
+resolved relative to this script (HERE/../../frontend/public/assets/
+archive_media/transcriptions); the build dir's pdfs/ staging folder serves
+only as a fallback copy SOURCE when that asset path does not exist, and never
+appears inside the tree. The harness prints which source it used.
 Negative control: set HARNESS_OMIT_PDF=<filename> (e.g. 1521.pdf) to leave one
 PDF out of the pristine tree; the harness must then FAIL.
 """
@@ -26,7 +29,27 @@ import hashlib, json, os, shutil, sqlite3, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPEC_PATH = os.path.join(HERE, "transcription_apply_b1_spec.json")
-PDF_SRC = os.path.join(HERE, "pdfs")  # build-dir staging; copy SOURCE only
+
+def resolve_pdf_src():
+    """Where the harness copies the 50 PDFs from when assembling the pristine
+    tree. PRIMARY: the in-repo asset path, resolved from this script's own
+    location (fixes/transcription-apply-b1/ sits two levels below the repo
+    root); this is the only source that exists in a real repo checkout.
+    FALLBACK: the build machine's staging folder HERE/pdfs, used only when
+    the asset path does not exist (the build dir is not a repo checkout)."""
+    asset = os.path.normpath(os.path.join(
+        HERE, "..", "..", "frontend", "public", "assets",
+        "archive_media", "transcriptions"))
+    if os.path.isdir(asset):
+        return asset, "repo asset path"
+    staging = os.path.join(HERE, "pdfs")
+    if os.path.isdir(staging):
+        return staging, "build-dir staging fallback (repo asset path not found)"
+    raise SystemExit("ABORT: no PDF source found (looked in %s and %s)"
+                     % (asset, staging))
+
+PDF_SRC, PDF_SRC_KIND = resolve_pdf_src()
+print("Harness PDF source: %s (%s)" % (PDF_SRC, PDF_SRC_KIND))
 
 def assemble_pristine(root):
     """Build a branch-only working tree under root and return the path of the
