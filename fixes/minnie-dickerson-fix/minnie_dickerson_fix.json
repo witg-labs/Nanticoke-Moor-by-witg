@@ -1,0 +1,184 @@
+{
+ "baseline": {
+  "citations": 35490,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3913,
+  "sources": 2719
+ },
+ "bystander_person_gates": {
+  "8382": {
+   "birth_info": "abt 1871 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "23 Apr 1934 Millsboro, Sussex, Delaware",
+   "evidence_level": 3,
+   "first_name": "Mary",
+   "maiden_name": "Dickerson",
+   "married_last_name": "Thompson",
+   "middle_name": "Elizabeth",
+   "name": "Mary Elizabeth Dickerson",
+   "notes": "[Thompson 8382 disentangle package 2026-12-03: This profile was recorded in the GEDCOM layer as Mary C Thompson, born about 1872 in Pennsylvania, died 20 May 1960 at Chester, Delaware County, Pennsylvania, with a second husband, Robert James Conaway. Three research waves (2026-12-02 and 2026-12-03) separated three women. (1) The Delaware wife, this profile: Mary E. Thompson, nee Dickerson, bride named Elizabeth Dickerson in the Delaware marriage bond of 5 Dec 1885 (Vol. 38 p. 251); wife of William James Thompson (8381), recorded as Mary E in the 1900 and 1920 censuses and Mary C in 1910; died 23 Apr 1934 at Millsboro, Sussex County, Delaware (Delaware death certificate, Registered No. 113), age 63, buried Old Field 26 Apr 1934; the certificate names her husband as informant and her father as Richard Dickerson, and gives her birth date as not known and her birthplace, as read, as Concord, Delaware. (2) The Pennsylvania woman, unidentified: the Pennsylvania birth and death facts, the Social Security application fact, and the generic census fact formerly on this profile were detached to the unassigned-evidence register; an SS-5 application cannot belong to the Delaware wife in any case, because SS-5 applications begin in late 1936 and she died in April 1934. (3) The Conaway layer: Robert James Conaway's wife was Mary Lizzie Conaway (born 1885), who has no profile in this archive; the spouse row and the Conaway children's mother rows formerly on this profile were detached to the register, and the children keep their father rows. Flagged, not settled: in Richard Dickerson's 1880 Broad Creek household (wife Minnie, profile 9071), the daughters are Mary, 14, and Jane, 10, with no Elizabeth; this woman's ages across 1900, 1910, 1920, and at death point to a birth about 1871, which fits Jane's age better, while her name in every record of her married life is Mary E. and the bond names the bride Elizabeth. Mary Elizabeth is the working read. Her mother is carried as Minnie Dickerson on the 1880 household and GEDCOM linkage; her death certificate leaves her mother's name not known.]",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  },
+  "8606": {
+   "birth_info": "Abt 1820 Delaware",
+   "dataset_source": "davis_family_gedcom",
+   "death_info": "16 Dec 1902 Blades, Sussex, Delaware, USA",
+   "evidence_level": 3,
+   "first_name": "Richard",
+   "maiden_name": "",
+   "married_last_name": "Dickerson",
+   "middle_name": "",
+   "name": "Richard Dickerson",
+   "notes": "",
+   "source_page": "Davis Family Tree.ged",
+   "suffix": null
+  }
+ },
+ "date": "2026-12-03",
+ "fact_edits": [
+  {
+   "add_citations": [
+    {
+     "evidence_text": "1880 United States Federal Census, Broad Creek Hundred, Sussex County, Delaware: Minnie Dickerson, age 54, wife in the household of Richard Dickerson, age 60; children Charles 20, John 18, Rachel 16, Mary 14, Jane 10, William 7, George 5. Age 54 gives a birth about 1826.",
+     "source_id": 856
+    }
+   ],
+   "citation_ids": [
+    8505,
+    31756
+   ],
+   "fact_id": 8511,
+   "guard": {
+    "date_string": "abt 1784",
+    "fact_type": "Birth",
+    "place_string": null,
+    "value_string": null
+   },
+   "mark_superseded": [
+    {
+     "append": " [Marked SUPERSEDED by minnie-dickerson-fix package 2026-12-03: generated boilerplate asserting a vital return for a 1784 birth; superseded by the 1880 census age of 54.]",
+     "citation_id": 31756,
+     "marker": "Marked SUPERSEDED by minnie-dickerson-fix package 2026-12-03"
+    }
+   ],
+   "person_id": 9071,
+   "set": {
+    "date_string": "abt 1826"
+   }
+  }
+ ],
+ "facts_detach": [
+  {
+   "citation_ids": [
+    31758,
+    31759
+   ],
+   "fact_id": 25087,
+   "person_id": 9071,
+   "reason": "Census fact dated 1790 detached as impossible: Minnie Dickerson was born about 1826 (1880 census, age 54), decades after 1790; the 1790 census named only heads of household; both citations are generated boilerplate, and citation 31759 cites an 1850 schedule on a 1790-dated fact."
+  }
+ ],
+ "fingerprints": {
+  "8382": "564fdbbe6c262031b19e910f985b3bcf4f5e4cf4c8c12108c98507dafb0b0ed1",
+  "8606": "b5addcda7ead962a019559844c1cf6598df7730397a0814c3919188a959d855c",
+  "9071": "92c4f8d53cad58f0917a1152729b670b10b008b0288574811de5cf6861be0fd3"
+ },
+ "followups": [
+  "Minnie Dickerson's maiden name is not on any record read so far; maiden_name stays empty.",
+  "No marriage record for Richard and Minnie Dickerson has been read; fact 25088 is flagged generic_unverified, not detached, because the 1880 census household corroborates the marriage.",
+  "Spotted in the arming audit, untouched by this package: Annie E. Dickerson (10327) carries no child_of row to 9071 in the live relationships table, unlike her six siblings and 8382; not corrected here."
+ ],
+ "new_facts": [
+  {
+   "citations": [
+    {
+     "evidence_text": "1880 United States Federal Census, Broad Creek Hundred, Sussex County, Delaware: Minnie Dickerson, age 54, wife in the household of Richard Dickerson, age 60; children Charles 20, John 18, Rachel 16, Mary 14, Jane 10, William 7, George 5. Age 54 gives a birth about 1826.",
+     "source_id": 856
+    }
+   ],
+   "date_string": "1880",
+   "fact_type": "Census",
+   "key": "census_1880",
+   "person_id": 9071,
+   "place_string": "Broad Creek Hundred, Sussex County, Delaware",
+   "value_string": "Enumerated as wife in the household of Richard Dickerson"
+  }
+ ],
+ "notes": [
+  {
+   "marker": "Birth-year correction, minnie-dickerson-fix package 2026-12-03",
+   "note": " [Birth-year correction, minnie-dickerson-fix package 2026-12-03: this profile formerly read born abt 1784, resting on a generated vital-return citation; Delaware birth registration begins in 1861 and no such return exists. The 1880 United States census (Broad Creek Hundred, Sussex County; image read) shows Minnie Dickerson, age 54, wife of Richard Dickerson, giving a birth about 1826. The census fact formerly dated 1790 on this profile was detached to the unassigned-evidence register as impossible.]",
+   "person_id": 9071
+  }
+ ],
+ "package": "minnie-dickerson-fix",
+ "person_update": {
+  "birth_info": "abt 1826"
+ },
+ "persona_links_untouched": {
+  "9071": [
+   17269,
+   17270,
+   17271,
+   17272,
+   17273
+  ]
+ },
+ "post": {
+  "citations": 35490,
+  "facts": 25907,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3913,
+  "sources": 2719
+ },
+ "quality_flag_insert": {
+  "fact_id": 25088,
+  "flag": "generic_unverified",
+  "note": "Dateless marriage fact resting on a generated boilerplate citation (source 1270, whose title names Delaware County); the marriage itself is corroborated by the 1880 census household; no marriage record has been read. Flagged by minnie-dickerson-fix package 2026-12-03."
+ },
+ "relationship_gate_9071": [
+  1108,
+  1110,
+  1112,
+  1114,
+  1116,
+  1118,
+  1120,
+  1122,
+  31243,
+  31244,
+  31245,
+  31246,
+  31247,
+  31248
+ ],
+ "subject": 9071,
+ "subject_person_gate": {
+  "birth_info": "abt 1784",
+  "dataset_source": "davis_family_gedcom",
+  "death_info": "unknown",
+  "evidence_level": 3,
+  "first_name": "Minnie",
+  "maiden_name": "",
+  "married_last_name": "Dickerson",
+  "middle_name": "",
+  "name": "Minnie Dickerson",
+  "notes": "",
+  "source_page": "Davis Family Tree.ged",
+  "suffix": null
+ },
+ "untouched_fact_ids": [
+  8510,
+  8512
+ ]
+}
