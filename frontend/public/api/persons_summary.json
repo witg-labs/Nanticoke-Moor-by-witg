@@ -69190,5 +69190,23 @@
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
+  },
+  {
+    "id": 12066,
+    "name": "William A Davis",
+    "surname": "Davis",
+    "birth": "abt 1768",
+    "death": "unknown",
+    "birth_year": 1768,
+    "death_year": null,
+    "state": "Delaware",
+    "birth_place": "abt 1768",
+    "death_place": "unknown",
+    "dataset": "davis_family_gedcom",
+    "has_photo": false,
+    "primary_photo": null,
+    "has_obituary": false,
+    "has_citations": true,
+    "connections_count": 0
   }
 ]

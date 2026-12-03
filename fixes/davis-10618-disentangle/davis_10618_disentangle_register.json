@@ -1,0 +1,227 @@
+{
+ "applied_at": "2026-12-03T04:45:53Z",
+ "backup": "/home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db.backup-20261202-234552",
+ "detached_facts": [
+  {
+   "citations": [
+    {
+     "citation_id": 9978,
+     "evidence_text": null,
+     "fact_id": 9984,
+     "source_id": 622
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 9984,
+    "fact_type": "Name",
+    "person_id": 10618,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "William H Davis"
+   }
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 9979,
+     "evidence_text": null,
+     "fact_id": 9985,
+     "source_id": 622
+    },
+    {
+     "citation_id": 37702,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.",
+     "fact_id": 9985,
+     "source_id": 1271
+    }
+   ],
+   "fact": {
+    "date_string": "abt 1768",
+    "fact_id": 9985,
+    "fact_type": "Birth",
+    "person_id": 10618,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   }
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 9980,
+     "evidence_text": null,
+     "fact_id": 9986,
+     "source_id": 622
+    }
+   ],
+   "fact": {
+    "date_string": "unknown",
+    "fact_id": 9986,
+    "fact_type": "Death",
+    "person_id": 10618,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   }
+  }
+ ],
+ "facts_moved": [
+  {
+   "citations": [
+    {
+     "citation_id": 8585,
+     "evidence_text": null,
+     "fact_id": 8591,
+     "source_id": 622
+    }
+   ],
+   "fact": {
+    "date_string": null,
+    "fact_id": 8591,
+    "fact_type": "Name",
+    "person_id": 10618,
+    "place_id": null,
+    "place_string": null,
+    "value_string": "William A Davis"
+   },
+   "from": 10618,
+   "to": 12066
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 8586,
+     "evidence_text": null,
+     "fact_id": 8592,
+     "source_id": 622
+    },
+    {
+     "citation_id": 37701,
+     "evidence_text": "Civil & Vital Birth Registration; Official vital return recording William H Davis, born abt 1768.",
+     "fact_id": 8592,
+     "source_id": 1271
+    }
+   ],
+   "fact": {
+    "date_string": "abt 1768",
+    "fact_id": 8592,
+    "fact_type": "Birth",
+    "person_id": 10618,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   },
+   "from": 10618,
+   "to": 12066
+  },
+  {
+   "citations": [
+    {
+     "citation_id": 8587,
+     "evidence_text": null,
+     "fact_id": 8593,
+     "source_id": 622
+    }
+   ],
+   "fact": {
+    "date_string": "unknown",
+    "fact_id": 8593,
+    "fact_type": "Death",
+    "person_id": 10618,
+    "place_id": null,
+    "place_string": null,
+    "value_string": null
+   },
+   "from": 10618,
+   "to": 12066
+  }
+ ],
+ "new_person": {
+  "birth_info": "abt 1768",
+  "dataset_source": "davis_family_gedcom",
+  "death_info": "unknown",
+  "evidence_level": 1,
+  "first_name": "William",
+  "maiden_name": "",
+  "married_last_name": "Davis",
+  "middle_name": "A",
+  "name": "William A Davis",
+  "notes": "[Created by split package 2026-12-02 from profile 10618.] This profile carries the William A Davis layer split out of profile 10618 (William H Davis) per the 2026-12-02 ruling, because that layer carries a distinct name form (William A Davis) inside a profile that otherwise carries the William H Davis layer twice over. No relationship or photo was attributed to this layer, and none is asserted here. Whether William A Davis is a separate man or a mis-initialed rendering of William H Davis is unproven.",
+  "person_id": 12066,
+  "source_page": "Davis Family Tree.ged",
+  "suffix": null
+ },
+ "new_person_id": 12066,
+ "new_persona": {
+  "citation_id": 8585,
+  "created_at": "2026-12-03T04:45:53Z",
+  "created_by": "davis-10618-disentangle package 2026-12-02",
+  "name_as_recorded": "William A Davis",
+  "persona_id": 23476,
+  "recorded_text": "{\"cluster_citation_ids\": [8585, 8586, 8587, 37701], \"evidence_text\": null, \"name_from\": \"record\"}",
+  "source_id": 622
+ },
+ "new_persona_link": {
+  "decided_at": "2026-12-03T04:45:53Z",
+  "decided_in": "davis-10618-disentangle package 2026-12-02",
+  "link_id": 23476,
+  "person_id": 12066,
+  "persona_id": 23476,
+  "rationale": "Created with the profile from the William A Davis layer split out of profile 10618 (William H Davis); the layer's Name fact (8591) and its citation (8585, Davis Family Tree GEDCOM, source 622) moved with it.",
+  "status": "accepted"
+ },
+ "notes_appended": {
+  "10618": {
+   "after": "[10618 disentangle package 2026-12-02: this profile carried the William H Davis layer twice over plus a third, distinctly named layer. The duplicate third triple (facts 9984, 9985, 9986) was detached to the package register and deleted. The William A Davis triple (facts 8591, 8592, 8593) was split out to a new profile, William A Davis. What remains here is the William H Davis layer: facts 8200, 8201, 8202, 26196, 26197, with all seven relationship rows and both photo attachments unchanged. The probable-duplicate question between this profile and 4997 (William Henry Davis) stays open pending a record. See the package register.]",
+   "before": ""
+  }
+ },
+ "package": "davis-10618-disentangle",
+ "post_counts": {
+  "citations": 35485,
+  "facts": 25901,
+  "person_obituaries": 122,
+  "person_persona_links": 23476,
+  "person_photos": 3209,
+  "personas": 23476,
+  "persons": 3845,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "pre_counts": {
+  "citations": 35489,
+  "facts": 25904,
+  "person_obituaries": 122,
+  "person_persona_links": 23475,
+  "person_photos": 3209,
+  "personas": 23475,
+  "persons": 3844,
+  "relationships": 3917,
+  "sources": 2716
+ },
+ "spotted_followups": [
+  {
+   "note": "Profile 10618 carries maiden_name 'Gusie', an apparent name-field artifact on a male profile. Recorded here as a spotted follow-up; NOT changed by this package.",
+   "profiles": [
+    10618
+   ],
+   "type": "name_field_artifact"
+  },
+  {
+   "note": "Photos 688 (primary) and 690 stay attached to 10618, gated unchanged by this package; a separate photo ruling is pending. The same two photos are also attached to 8609 (ruled the wrong William there on 2026-12-02; detach queued in a separate package) and to 4867.",
+   "profiles": [
+    10618
+   ],
+   "type": "photo_attachments_pending_ruling"
+  },
+  {
+   "note": "4997 (William Henry Davis) and 10618 (William H Davis) remain probable duplicates: shared children 8891 and 8892 and an identical Birth/Census/Death layer, with conflicting stored fathers (8613 for 4997, 10815 for 10618). Per the 2026-12-02 ruling the pair is re-presented after this disentangle; no merge is made by this package.",
+   "profiles": [
+    4997,
+    10618
+   ],
+   "type": "probable_duplicate_open"
+  }
+ ]
+}
