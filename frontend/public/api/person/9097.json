@@ -175,7 +175,7 @@
       "evidence_text": "GEDCOM Family tree linkage",
       "certainty": "confirmed",
       "rel_id": 8382,
-      "rel_name": "Mary C Thompson"
+      "rel_name": "Mary Elizabeth Dickerson"
     },
     {
       "relationship_type": "spouse_of",
@@ -349,7 +349,7 @@
                 "children": [
                   {
                     "id": 8382,
-                    "name": "Mary C Thompson",
+                    "name": "Mary Elizabeth Dickerson",
                     "children": [
                       {
                         "id": 8606,
@@ -376,7 +376,7 @@
       },
       {
         "id": 8382,
-        "name": "Mary C Thompson",
+        "name": "Mary Elizabeth Dickerson",
         "children": [
           {
             "id": 8606,
