@@ -1,0 +1,403 @@
+== BASELINE ==
+persons: 3845
+facts: 25907
+citations: 35490
+relationships: 3913
+sources: 2719
+person_photos: 3209
+person_obituaries: 122
+personas: 23476
+person_persona_links: 23476
+BASELINE OK
+== DUMP 1: CONAWAY FAMILY ROWS (8378, 8380, 8379, 10193) ==
+== PROFILE 8378 ==
+PERSON 8378:
+  person_id: 8378
+  name: Robert James Conaway
+  first_name: Robert
+  middle_name: James
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 29 apr 1872 Delaware
+  death_info: 03 Feb 1961 Millsboro, Delaware, USA
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 2830bae8b8a264411134e6f31550e756a57f1a492d90e79390549ae5892833ad
+  FACTS (6):
+    fact 7872 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Robert James Conaway
+      cit 7866 | source_id: 622 | evidence_text: NULL
+    fact 7873 | fact_type: Birth | date_string: 29 apr 1872 Delaware | place_string: NULL | value_string: NULL
+      cit 7867 | source_id: 622 | evidence_text: NULL
+      cit 30635 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Robert James Conaway, born 29 apr 1872 Delaware.
+    fact 7874 | fact_type: Death | date_string: 03 Feb 1961 Millsboro, Delaware, USA | place_string: NULL | value_string: NULL
+      cit 7868 | source_id: 622 | evidence_text: NULL
+      cit 30636 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Robert James Conaway, deceased 03 Feb 1961 Millsboro, Delaware, USA.
+    fact 24575 | fact_type: Census | date_string: 1880 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1880 US Federal Census
+      cit 30637 | source_id: 856 | evidence_text: 1880 United States Federal Census Schedule; Population schedule enumeration record for Robert James Conaway in Delmarva.
+      cit 30638 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Robert James Conaway in Delmarva.
+    fact 24576 | fact_type: Social Security Application | date_string: 1872 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for Robert James Conaway
+      cit 30639 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Robert James Conaway.
+    fact 24577 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Robert James Conaway
+      cit 30640 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Robert James Conaway.
+  RELATIONSHIPS (6):
+    rel 3255 | person_a_id: 8380 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8380 (William Thomas Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 3257 | person_a_id: 8379 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8379 (Sarah Luvenia Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 3259 | person_a_id: 10193 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 10193 (Annie Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 31685 | person_a_id: 8378 | person_b_id: 8380 | type: parent_of | certainty: confirmed | other: 8380 (William Thomas Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31686 | person_a_id: 8378 | person_b_id: 8379 | type: parent_of | certainty: confirmed | other: 8379 (Sarah Luvenia Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31687 | person_a_id: 8378 | person_b_id: 10193 | type: parent_of | certainty: confirmed | other: 10193 (Annie Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSONA_LINKS (5):
+    link 16178 | persona_id: 16178 | status: accepted | source_id: 622 | name_as_recorded: Robert James Conaway
+    link 16179 | persona_id: 16179 | status: accepted | source_id: 856 | name_as_recorded: Robert James Conaway
+    link 16180 | persona_id: 16180 | status: accepted | source_id: 862 | name_as_recorded: Robert James Conaway
+    link 16181 | persona_id: 16181 | status: accepted | source_id: 1270 | name_as_recorded: Robert James Conaway
+    link 16182 | persona_id: 16182 | status: accepted | source_id: 1281 | name_as_recorded: Robert James Conaway
+  PERSON_PHOTOS (0): []
+== PROFILE 8380 ==
+PERSON 8380:
+  person_id: 8380
+  name: William Thomas Conaway
+  first_name: William
+  middle_name: Thomas
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 15 Sep 1906 Delaware
+  death_info: 27 February 1970 Lewes, Sussex County, Delaware, United States of America
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: c610673abf32ecd06447971d24aad7db9bc9c257fbf0d972ca65050af749e13e
+  FACTS (6):
+    fact 7878 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: William Thomas Conaway
+      cit 7872 | source_id: 622 | evidence_text: NULL
+    fact 7879 | fact_type: Birth | date_string: 15 Sep 1906 Delaware | place_string: NULL | value_string: NULL
+      cit 7873 | source_id: 622 | evidence_text: NULL
+      cit 30647 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording William Thomas Conaway, born 15 Sep 1906 Delaware.
+    fact 7880 | fact_type: Death | date_string: 27 February 1970 Lewes, Sussex County, Delaware, United States of America | place_string: NULL | value_string: NULL
+      cit 7874 | source_id: 622 | evidence_text: NULL
+      cit 30648 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording William Thomas Conaway, deceased 27 February 1970 Lewes, Sussex County, Delaware, United States of America.
+    fact 24581 | fact_type: Census | date_string: 1910 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1910 US Federal Census
+      cit 30649 | source_id: 858 | evidence_text: 1910 United States Federal Census Schedule; Population schedule enumeration record for William Thomas Conaway in Delmarva.
+      cit 30650 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for William Thomas Conaway in Delmarva.
+    fact 24582 | fact_type: Social Security Application | date_string: 1906 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for William Thomas Conaway
+      cit 30651 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for William Thomas Conaway.
+    fact 24583 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for William Thomas Conaway
+      cit 30652 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for William Thomas Conaway.
+  RELATIONSHIPS (3):
+    rel 2398 | person_a_id: 8380 | person_b_id: 10203 | type: spouse | certainty: confirmed | other: 10203 (Elizabeth Conaway) | evidence_text: GEDCOM Family @F268@ marriage
+    rel 3255 | person_a_id: 8380 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 31685 | person_a_id: 8378 | person_b_id: 8380 | type: parent_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSONA_LINKS (5):
+    link 16188 | persona_id: 16188 | status: accepted | source_id: 622 | name_as_recorded: William Thomas Conaway
+    link 16189 | persona_id: 16189 | status: accepted | source_id: 858 | name_as_recorded: William Thomas Conaway
+    link 16190 | persona_id: 16190 | status: accepted | source_id: 862 | name_as_recorded: William Thomas Conaway
+    link 16191 | persona_id: 16191 | status: accepted | source_id: 1270 | name_as_recorded: William Thomas Conaway
+    link 16192 | persona_id: 16192 | status: accepted | source_id: 1281 | name_as_recorded: William Thomas Conaway
+  PERSON_PHOTOS (0): []
+== PROFILE 8379 ==
+PERSON 8379:
+  person_id: 8379
+  name: Sarah Luvenia Conaway
+  first_name: Sarah
+  middle_name: Luvenia
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 11 September 1909 Millsboro, Sussex County, Delaware, United States of America
+  death_info: 27 November 1944 Dagsboro, Sussex County, Delaware, United States of America
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 9563bb7f85afef47e6b064bada7f22353e3600376b60635ba75c1e7b2616f970
+  FACTS (6):
+    fact 7875 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Sarah Luvenia Conaway
+      cit 7869 | source_id: 622 | evidence_text: NULL
+    fact 7876 | fact_type: Birth | date_string: 11 September 1909 Millsboro, Sussex County, Delaware, United States of America | place_string: NULL | value_string: NULL
+      cit 7870 | source_id: 622 | evidence_text: NULL
+      cit 30641 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Sarah Luvenia Conaway, born 11 September 1909 Millsboro, Sussex County, Delaware, United States of America.
+    fact 7877 | fact_type: Death | date_string: 27 November 1944 Dagsboro, Sussex County, Delaware, United States of America | place_string: NULL | value_string: NULL
+      cit 7871 | source_id: 622 | evidence_text: NULL
+      cit 30642 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Sarah Luvenia Conaway, deceased 27 November 1944 Dagsboro, Sussex County, Delaware, United States of America.
+    fact 24578 | fact_type: Census | date_string: 1910 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1910 US Federal Census
+      cit 30643 | source_id: 858 | evidence_text: 1910 United States Federal Census Schedule; Population schedule enumeration record for Sarah Luvenia Conaway in Delmarva.
+      cit 30644 | source_id: 861 | evidence_text: 1940 United States Federal Census Schedule; Population schedule enumeration record for Sarah Luvenia Conaway in Delmarva.
+    fact 24579 | fact_type: Social Security Application | date_string: 1909 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for Sarah Luvenia Conaway
+      cit 30645 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Sarah Luvenia Conaway.
+    fact 24580 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Sarah Luvenia Conaway
+      cit 30646 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Sarah Luvenia Conaway.
+  RELATIONSHIPS (2):
+    rel 3257 | person_a_id: 8379 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 31686 | person_a_id: 8378 | person_b_id: 8379 | type: parent_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSONA_LINKS (5):
+    link 16183 | persona_id: 16183 | status: accepted | source_id: 622 | name_as_recorded: Sarah Luvenia Conaway
+    link 16184 | persona_id: 16184 | status: accepted | source_id: 858 | name_as_recorded: Sarah Luvenia Conaway
+    link 16185 | persona_id: 16185 | status: accepted | source_id: 861 | name_as_recorded: Sarah Luvenia Conaway
+    link 16186 | persona_id: 16186 | status: accepted | source_id: 1270 | name_as_recorded: Sarah Luvenia Conaway
+    link 16187 | persona_id: 16187 | status: accepted | source_id: 1281 | name_as_recorded: Sarah Luvenia Conaway
+  PERSON_PHOTOS (0): []
+== PROFILE 10193 ==
+PERSON 10193:
+  person_id: 10193
+  name: Annie Conaway
+  first_name: Annie
+  middle_name: 
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 18 March 1913 Delaware
+  death_info: 17 August 1978
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: bcdb3c30809aa1be6db4ca382a9fd0551c4d15ca84ba2efe9968380b2af98a2b
+  FACTS (6):
+    fact 9554 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Annie Conaway
+      cit 9548 | source_id: 622 | evidence_text: NULL
+    fact 9555 | fact_type: Birth | date_string: 18 March 1913 Delaware | place_string: NULL | value_string: NULL
+      cit 9549 | source_id: 622 | evidence_text: NULL
+      cit 33519 | source_id: 1270 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Annie Conaway, born 18 March 1913 Delaware.
+    fact 9556 | fact_type: Death | date_string: 17 August 1978 | place_string: NULL | value_string: NULL
+      cit 9550 | source_id: 622 | evidence_text: NULL
+      cit 33520 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Annie Conaway, deceased 17 August 1978.
+    fact 25884 | fact_type: Census | date_string: 1920 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1920 US Federal Census
+      cit 33521 | source_id: 859 | evidence_text: 1920 United States Federal Census Schedule; Population schedule enumeration record for Annie Conaway in Delmarva.
+      cit 33522 | source_id: 862 | evidence_text: 1950 United States Federal Census Schedule; Population schedule enumeration record for Annie Conaway in Delmarva.
+    fact 25885 | fact_type: Social Security Application | date_string: 1913 | place_string: United States | value_string: Social Security Account Application (Form SS-5) on file for Annie Conaway
+      cit 33523 | source_id: 1281 | evidence_text: Social Security Administration Numerical Identification (NUMIDENT) Files; Form SS-5 Application for Account Number filed for Annie Conaway.
+    fact 25886 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Annie Conaway
+      cit 33524 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Annie Conaway.
+  RELATIONSHIPS (2):
+    rel 3259 | person_a_id: 10193 | person_b_id: 8378 | type: child_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: GEDCOM Family tree linkage
+    rel 31687 | person_a_id: 8378 | person_b_id: 10193 | type: parent_of | certainty: confirmed | other: 8378 (Robert James Conaway) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSONA_LINKS (5):
+    link 19154 | persona_id: 19154 | status: accepted | source_id: 622 | name_as_recorded: Annie Conaway
+    link 19155 | persona_id: 19155 | status: accepted | source_id: 859 | name_as_recorded: Annie Conaway
+    link 19156 | persona_id: 19156 | status: accepted | source_id: 862 | name_as_recorded: Annie Conaway
+    link 19157 | persona_id: 19157 | status: accepted | source_id: 1270 | name_as_recorded: Annie Conaway
+    link 19158 | persona_id: 19158 | status: accepted | source_id: 1281 | name_as_recorded: Annie Conaway
+  PERSON_PHOTOS (0): []
+== DUMP 2: CONAWAY BYSTANDERS AND NAME SEARCH ==
+PERSON 6674:
+  person_id: 6674
+  name: Mary Conaway
+  first_name: Mary
+  middle_name: 
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 1890
+  death_info: 21 Dec 1932 (aged 41–42)
+  notes: Ingested from MunsonCharlesHenry.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/13686463/mary-conaway
+  dataset_source: mitsawokett_delaware
+  source_page: MunsonCharlesHenry.htm
+  evidence_level: 3
+  fingerprint: 0ee46f8446a099501790798c1780fc1a2b936148413334dda506bc8188d2dd24
+PERSON 9394:
+  person_id: 9394
+  name: Lillie M Conaway
+  first_name: Lillie
+  middle_name: M
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 6 Oct 1901 Maryland
+  death_info: 17 Nov 1986 Sussex, Delaware, USA
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 9a5d5e74c58c086da3effc702916acb41d1ecff22904f357a49eb829d3710adc
+PERSON 10009:
+  person_id: 10009
+  name: Lucy A. Conaway
+  first_name: Lucy
+  middle_name: A.
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: 1911
+  death_info: Jun 1995 (aged 83–84)
+  notes:  | Verified via FindAGrave: https://www.findagrave.com/memorial/215352305/lucy-conaway
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 3a95e3b3540793534152ce19bf7a0442d775cae53b31d9a1d7db7cc4bca5dbdb
+PERSON 10203:
+  person_id: 10203
+  name: Elizabeth Conaway
+  first_name: Elizabeth
+  middle_name: 
+  maiden_name: 
+  married_last_name: Conaway
+  suffix: NULL
+  birth_info: abt 1908 Delaware
+  death_info: NULL
+  notes:  | FindAGrave: no match
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 3f8c302b8db142a065917c7dada1d01c93be2d92147e76e195af3c50376b98d5
+NAME_SEARCH_MATCHES (11):
+  486 | Lizzie Muncey | birth_info: Jul 1854 | death_info: 29 Jan 1924 (aged 69) | dataset_source: lynncjackson
+  591 | Mary Elizabeth Lizzie Muncey | birth_info: unknown | death_info: 18 Sep 1897 | dataset_source: lynncjackson
+  2812 | Lizzie Ridgeway Sammons | birth_info: unknown | death_info: 21 May 1886 | dataset_source: mitsawokett_delaware
+  6674 | Mary Conaway | birth_info: 1890 | death_info: 21 Dec 1932 (aged 41–42) | dataset_source: mitsawokett_delaware
+  8378 | Robert James Conaway | birth_info: 29 apr 1872 Delaware | death_info: 03 Feb 1961 Millsboro, Delaware, USA | dataset_source: davis_family_gedcom
+  8379 | Sarah Luvenia Conaway | birth_info: 11 September 1909 Millsboro, Sussex County, Delaware, United States of America | death_info: 27 November 1944 Dagsboro, Sussex County, Delaware, United States of America | dataset_source: davis_family_gedcom
+  8380 | William Thomas Conaway | birth_info: 15 Sep 1906 Delaware | death_info: 27 February 1970 Lewes, Sussex County, Delaware, United States of America | dataset_source: davis_family_gedcom
+  9394 | Lillie M Conaway | birth_info: 6 Oct 1901 Maryland | death_info: 17 Nov 1986 Sussex, Delaware, USA | dataset_source: davis_family_gedcom
+  10009 | Lucy A. Conaway | birth_info: 1911 | death_info: Jun 1995 (aged 83–84) | dataset_source: davis_family_gedcom
+  10193 | Annie Conaway | birth_info: 18 March 1913 Delaware | death_info: 17 August 1978 | dataset_source: davis_family_gedcom
+  10203 | Elizabeth Conaway | birth_info: abt 1908 Delaware | death_info: NULL | dataset_source: davis_family_gedcom
+== DUMP 3: STORED EVIDENCE NAMING MOTHER FOR CONAWAY FAMILY (8378, 8380, 8379, 10193) ==
+FACT_VALUE_HITS (0):
+CITATION_EVIDENCE_HITS (0):
+CITED_SOURCES_FOR_CONAWAY_FAMILY (8):
+  source_id 622 | title: Davis Family Tree (GEDCOM), compiled by Jequan Davis, 2026 | url: Davis Family Tree.ged | dataset: davis_family_gedcom
+  source_id 856 | title: 1880 United States Federal Census | url: 4240109-00724.jpg | dataset: Delaware Federal Census
+  source_id 858 | title: 1910 United States Federal Census | url: 31111_4330855-01461.jpg | dataset: Delaware Federal Census
+  source_id 859 | title: 1920 United States Federal Census | url: 4295769-00352.jpg | dataset: Delaware Federal Census
+  source_id 861 | title: 1940 United States Federal Census | url: m-t0627-00548-00373.jpg | dataset: Delaware Federal Census
+  source_id 862 | title: 1950 United States Federal Census | url: 43290879-Delaware-072502-0017.jpg | dataset: Delaware Federal Census
+  source_id 1270 | title: Delaware Public Archives: Delaware Vital Statistics - Certificates and Registers of Birth (1861–1930) | url: https://archives.delaware.gov/delaware-vital-records/ | dataset: delaware_vital_records
+  source_id 1281 | title: Social Security Administration: Application for Account Number (Form SS-5) & Numerical Identification Files (NUMIDENT) | url: https://www.archives.gov/research/genealogy/social-security | dataset: social_security_administration
+== DUMP 4: MINNIE DICKERSON (9071) AND RELATED PROFILES (8606, 8382) ==
+== PROFILE 9071 ==
+PERSON 9071:
+  person_id: 9071
+  name: Minnie Dickerson
+  first_name: Minnie
+  middle_name: 
+  maiden_name: 
+  married_last_name: Dickerson
+  suffix: NULL
+  birth_info: abt 1784
+  death_info: unknown
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 92c4f8d53cad58f0917a1152729b670b10b008b0288574811de5cf6861be0fd3
+  FACTS (5):
+    fact 8510 | fact_type: Name | date_string: NULL | place_string: NULL | value_string: Minnie Dickerson
+      cit 8504 | source_id: 622 | evidence_text: NULL
+    fact 8511 | fact_type: Birth | date_string: abt 1784 | place_string: NULL | value_string: NULL
+      cit 8505 | source_id: 622 | evidence_text: NULL
+      cit 31756 | source_id: 1271 | evidence_text: Civil & Vital Birth Registration; Official vital return recording Minnie Dickerson, born abt 1784.
+    fact 8512 | fact_type: Death | date_string: unknown | place_string: NULL | value_string: NULL
+      cit 8506 | source_id: 622 | evidence_text: NULL
+      cit 31757 | source_id: 1270 | evidence_text: Bureau of Vital Statistics, Certificate and Return of Death; Official vital registration recording Minnie Dickerson, deceased unknown.
+    fact 25087 | fact_type: Census | date_string: 1790 | place_string: Delaware / Delmarva Peninsula | value_string: Enumerated in 1790 US Federal Census
+      cit 31758 | source_id: 1275 | evidence_text: 1790 United States Federal Census Schedule; Population schedule enumeration record for Minnie Dickerson in Delmarva.
+      cit 31759 | source_id: 853 | evidence_text: 1850 United States Federal Census Schedule; Population schedule enumeration record for Minnie Dickerson in Delmarva.
+    fact 25088 | fact_type: Marriage | date_string: NULL | place_string: Delaware | value_string: Marriage record documented for Minnie Dickerson
+      cit 31760 | source_id: 1270 | evidence_text: Delaware County Marriage Records, Bonds and Licenses; Marriage record on file for Minnie Dickerson.
+  RELATIONSHIPS (14):
+    rel 1108 | person_a_id: 8606 | person_b_id: 9071 | type: spouse | certainty: confirmed | other: 8606 (Richard Dickerson) | evidence_text: GEDCOM Family @F102@ marriage
+    rel 1110 | person_a_id: 9073 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9073 (Charles Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1112 | person_a_id: 9075 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9075 (John Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1114 | person_a_id: 9077 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9077 (Rachel Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1116 | person_a_id: 9072 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9072 (Jane Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1118 | person_a_id: 9074 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9074 (William Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1120 | person_a_id: 9076 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 9076 (George Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 1122 | person_a_id: 8382 | person_b_id: 9071 | type: child_of | certainty: confirmed | other: 8382 (Mary Elizabeth Dickerson) | evidence_text: GEDCOM Family tree linkage
+    rel 31243 | person_a_id: 9071 | person_b_id: 9073 | type: parent_of | certainty: confirmed | other: 9073 (Charles Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31244 | person_a_id: 9071 | person_b_id: 9075 | type: parent_of | certainty: confirmed | other: 9075 (John Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31245 | person_a_id: 9071 | person_b_id: 9077 | type: parent_of | certainty: confirmed | other: 9077 (Rachel Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31246 | person_a_id: 9071 | person_b_id: 9072 | type: parent_of | certainty: confirmed | other: 9072 (Jane Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31247 | person_a_id: 9071 | person_b_id: 9074 | type: parent_of | certainty: confirmed | other: 9074 (William Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+    rel 31248 | person_a_id: 9071 | person_b_id: 9076 | type: parent_of | certainty: confirmed | other: 9076 (George Dickerson) | evidence_text: Davis Family Tree GEDCOM parent-child record
+  PERSONA_LINKS (5):
+    link 17269 | persona_id: 17269 | status: accepted | source_id: 622 | name_as_recorded: Minnie Dickerson
+    link 17270 | persona_id: 17270 | status: accepted | source_id: 853 | name_as_recorded: Minnie Dickerson
+    link 17271 | persona_id: 17271 | status: accepted | source_id: 1270 | name_as_recorded: Minnie Dickerson
+    link 17272 | persona_id: 17272 | status: accepted | source_id: 1271 | name_as_recorded: Minnie Dickerson
+    link 17273 | persona_id: 17273 | status: accepted | source_id: 1275 | name_as_recorded: Minnie Dickerson
+  PERSON_PHOTOS (0): []
+== RELATED PERSON 8606 ==
+PERSON 8606:
+  person_id: 8606
+  name: Richard Dickerson
+  first_name: Richard
+  middle_name: 
+  maiden_name: 
+  married_last_name: Dickerson
+  suffix: NULL
+  birth_info: Abt 1820 Delaware
+  death_info: 16 Dec 1902 Blades, Sussex, Delaware, USA
+  notes: 
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: b5addcda7ead962a019559844c1cf6598df7730397a0814c3919188a959d855c
+== RELATED PERSON 8382 ==
+PERSON 8382:
+  person_id: 8382
+  name: Mary Elizabeth Dickerson
+  first_name: Mary
+  middle_name: Elizabeth
+  maiden_name: Dickerson
+  married_last_name: Thompson
+  suffix: NULL
+  birth_info: abt 1871 Delaware
+  death_info: 23 Apr 1934 Millsboro, Sussex, Delaware
+  notes: [Thompson 8382 disentangle package 2026-12-03: This profile was recorded in the GEDCOM layer as Mary C Thompson, born about 1872 in Pennsylvania, died 20 May 1960 at Chester, Delaware County, Pennsylvania, with a second husband, Robert James Conaway. Three research waves (2026-12-02 and 2026-12-03) separated three women. (1) The Delaware wife, this profile: Mary E. Thompson, nee Dickerson, bride named Elizabeth Dickerson in the Delaware marriage bond of 5 Dec 1885 (Vol. 38 p. 251); wife of William James Thompson (8381), recorded as Mary E in the 1900 and 1920 censuses and Mary C in 1910; died 23 Apr 1934 at Millsboro, Sussex County, Delaware (Delaware death certificate, Registered No. 113), age 63, buried Old Field 26 Apr 1934; the certificate names her husband as informant and her father as Richard Dickerson, and gives her birth date as not known and her birthplace, as read, as Concord, Delaware. (2) The Pennsylvania woman, unidentified: the Pennsylvania birth and death facts, the Social Security application fact, and the generic census fact formerly on this profile were detached to the unassigned-evidence register; an SS-5 application cannot belong to the Delaware wife in any case, because SS-5 applications begin in late 1936 and she died in April 1934. (3) The Conaway layer: Robert James Conaway's wife was Mary Lizzie Conaway (born 1885), who has no profile in this archive; the spouse row and the Conaway children's mother rows formerly on this profile were detached to the register, and the children keep their father rows. Flagged, not settled: in Richard Dickerson's 1880 Broad Creek household (wife Minnie, profile 9071), the daughters are Mary, 14, and Jane, 10, with no Elizabeth; this woman's ages across 1900, 1910, 1920, and at death point to a birth about 1871, which fits Jane's age better, while her name in every record of her married life is Mary E. and the bond names the bride Elizabeth. Mary Elizabeth is the working read. Her mother is carried as Minnie Dickerson on the 1880 household and GEDCOM linkage; her death certificate leaves her mother's name not known.]
+  dataset_source: davis_family_gedcom
+  source_page: Davis Family Tree.ged
+  evidence_level: 3
+  fingerprint: 564fdbbe6c262031b19e910f985b3bcf4f5e4cf4c8c12108c98507dafb0b0ed1
+== DUMP 5: SCHEMA AND NULL COUNTS ==
+TABLE persons (13 columns):
+  cid=0 | name=person_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=name | type=TEXT | notnull=1 | default=NULL | pk=0
+  cid=2 | name=source_page | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=3 | name=birth_info | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=4 | name=death_info | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=5 | name=notes | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=6 | name=dataset_source | type=TEXT | notnull=0 | default='lynncjackson' | pk=0
+  cid=7 | name=first_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=8 | name=middle_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=9 | name=maiden_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=10 | name=married_last_name | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=11 | name=evidence_level | type=INTEGER | notnull=0 | default=1 | pk=0
+  cid=12 | name=suffix | type=TEXT | notnull=0 | default=NULL | pk=0
+TABLE facts (7 columns):
+  cid=0 | name=fact_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=person_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=2 | name=fact_type | type=TEXT | notnull=1 | default=NULL | pk=0
+  cid=3 | name=date_string | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=4 | name=place_string | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=5 | name=value_string | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=6 | name=place_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+TABLE citations (4 columns):
+  cid=0 | name=citation_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=fact_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=2 | name=source_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=3 | name=evidence_text | type=TEXT | notnull=0 | default=NULL | pk=0
+TABLE relationships (6 columns):
+  cid=0 | name=id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=person_a_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=2 | name=person_b_id | type=INTEGER | notnull=0 | default=NULL | pk=0
+  cid=3 | name=relationship_type | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=4 | name=evidence_text | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=5 | name=certainty | type=TEXT | notnull=0 | default='confirmed' | pk=0
+TABLE sources (4 columns):
+  cid=0 | name=source_id | type=INTEGER | notnull=0 | default=NULL | pk=1
+  cid=1 | name=title | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=2 | name=url | type=TEXT | notnull=0 | default=NULL | pk=0
+  cid=3 | name=dataset | type=TEXT | notnull=0 | default=NULL | pk=0
+NULL_COUNTS:
+  citations.source_id IS NULL: 22
+  facts.place_id IS NULL: 22206
+  person_photos.photo_id IS NULL: 0
+  relationships.person_a_id IS NULL: 0
+  relationships.person_b_id IS NULL: 0
+  personas.source_id IS NULL: 20
+AUDIT COMPLETE
