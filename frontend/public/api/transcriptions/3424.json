@@ -11,22 +11,14 @@
   "citation": "\"Census Federal Census - Joan Davis Household.\" Historical Document Record (Census). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/search/collections/61843/records/317711907?tid=68065145&pid=40178847521&ssrc=pt.",
   "source_url": "https://www.ancestry.com/search/collections/61843/records/317711907?tid=68065145&pid=40178847521&ssrc=pt",
   "local_image_path": "assets/archive_media/documents/Census_Joan_Davis_None.json",
-  "line_count": 12,
-  "word_count": 74,
+  "line_count": 4,
+  "word_count": 23,
   "lines": [
-    "## Census United States Federal Census - Joan Davis Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "**Archival Citation**: The Morning News; Publication Date: 15 Jan 1981; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157224960/?article=e7277a1e-5b56-4857-a1cb-829ffbb8390c&focus=0.7802854,0.3190787,0.936937,0.48905984&xid=3355",
-    "### Individual Classification",
-    "- **Primary Name**: Joan Davis",
-    "- **Age in Census**: N/A",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `Not Specified`",
-    "- **Marital Status**: N/A",
-    "- **Relation to Head of House**: N/A",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "Name: Joan Davis",
+    "Gender: Female",
+    "Citation: The Morning News; Publication Date: 15 Jan 1981; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157224960/?article=e7277a1e-5b56-4857-a1cb-829ffbb8390c&focus=0.7802854,0.3190787,0.936937,0.48905984&xid=3355",
+    "Source: https://www.ancestry.com/search/collections/61843/records/317711907?tid=68065145&pid=40178847521&ssrc=pt"
   ],
-  "full_text": "## Census United States Federal Census - Joan Davis Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: The Morning News; Publication Date: 15 Jan 1981; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157224960/?article=e7277a1e-5b56-4857-a1cb-829ffbb8390c&focus=0.7802854,0.3190787,0.936937,0.48905984&xid=3355\n### Individual Classification\n- **Primary Name**: Joan Davis\n- **Age in Census**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "Name: Joan Davis\nGender: Female\nCitation: The Morning News; Publication Date: 15 Jan 1981; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157224960/?article=e7277a1e-5b56-4857-a1cb-829ffbb8390c&focus=0.7802854,0.3190787,0.936937,0.48905984&xid=3355\nSource: https://www.ancestry.com/search/collections/61843/records/317711907?tid=68065145&pid=40178847521&ssrc=pt",
   "clean_html": null
 }

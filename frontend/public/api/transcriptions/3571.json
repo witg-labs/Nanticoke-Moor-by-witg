@@ -11,21 +11,19 @@
   "citation": "\"Marriage Federal Census - George Thompson Household.\" Historical Document Record (Marriage). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/discoveryui-content/view/66051:61368.",
   "source_url": "https://www.ancestry.com/discoveryui-content/view/66051:61368",
   "local_image_path": "assets/archive_media/documents/Marriage_George_Thompson_66051.json",
-  "line_count": 11,
-  "word_count": 57,
+  "line_count": 9,
+  "word_count": 33,
   "lines": [
-    "## Marriage United States Federal Census - George Thompson Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "### Individual Classification",
-    "- **Primary Name**: George Thompson",
-    "- **Age in Marriage**: 22",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `Not Specified`",
-    "- **Marital Status**: N/A",
-    "- **Relation to Head of House**: N/A",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "Name: George Thompson",
+    "Collection: Delaware, U.S., Marriage Records, 1750-1954",
+    "Gender: Male",
+    "Age: 22",
+    "Birth Date: abt 1923",
+    "Marriage Date: 20 Jan 1945",
+    "Marriage Place: Georgetown, Sussex, Delaware, USA",
+    "Spouse: Bertha Clark",
+    "Source: https://www.ancestry.com/discoveryui-content/view/66051:61368"
   ],
-  "full_text": "## Marriage United States Federal Census - George Thompson Household\n**Jurisdiction**: Sussex County, Delaware\n### Individual Classification\n- **Primary Name**: George Thompson\n- **Age in Marriage**: 22\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "Name: George Thompson\nCollection: Delaware, U.S., Marriage Records, 1750-1954\nGender: Male\nAge: 22\nBirth Date: abt 1923\nMarriage Date: 20 Jan 1945\nMarriage Place: Georgetown, Sussex, Delaware, USA\nSpouse: Bertha Clark\nSource: https://www.ancestry.com/discoveryui-content/view/66051:61368",
   "clean_html": null
 }
