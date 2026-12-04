@@ -12,14 +12,14 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/tombstones/Ridgeway_Cornelius_Tombstone.jpg",
   "line_count": 5,
-  "word_count": 6,
+  "word_count": 13,
   "lines": [
-    "RIDGEWA",
-    "PVTCO",
-    "8USC",
-    "MAR 281842",
-    "MAR311918"
+    "C RIDGEWAY",
+    "PVT CO C",
+    "8 USCI",
+    "MAR 28 1842",
+    "MAR 31 1918"
   ],
-  "full_text": "RIDGEWA\nPVTCO\n8USC\nMAR 281842\nMAR311918",
+  "full_text": "C RIDGEWAY\nPVT CO C\n8 USCI\nMAR 28 1842\nMAR 31 1918",
   "clean_html": null
 }

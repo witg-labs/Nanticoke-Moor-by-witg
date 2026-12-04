@@ -11,15 +11,14 @@
   "citation": "\"Sarah Tombstone Wright.\" Historical Document Record (2008). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/tombstones/Wright_Sarah_Tombstone.jpg",
-  "line_count": 5,
-  "word_count": 5,
+  "line_count": 4,
+  "word_count": 8,
   "lines": [
-    "EMOTHEL",
-    "PARAPWTETR",
-    "1O",
-    "1O",
-    "AERES"
+    "MOTHER",
+    "SARAH WRIGHT",
+    "1875 \u2014 1941",
+    "AT REST"
   ],
-  "full_text": "EMOTHEL\nPARAPWTETR\n1O\n1O\nAERES",
+  "full_text": "MOTHER\nSARAH WRIGHT\n1875 \u2014 1941\nAT REST",
   "clean_html": null
 }
