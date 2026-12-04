@@ -322,8 +322,16 @@ def main() -> int:
     # =========================================================================
     profile_rows: list[dict[str, str]] = []
     screen_counts: dict[str, int] = defaultdict(int)
+    flagged_profiles_s1_s3: set[int] = set()
 
-    def add_profile_row(screen: str, entity_id: str, name: str, evidence: str, sweep_status: str = "n/a") -> None:
+    def add_profile_row(
+        screen: str,
+        entity_id: str,
+        name: str,
+        evidence: str,
+        sweep_status: str = "n/a",
+        member_pids: list[int] | None = None,
+    ) -> None:
         profile_rows.append({
             "screen": screen,
             "profile_or_group_id": entity_id,
@@ -332,6 +340,8 @@ def main() -> int:
             "sweep_status": sweep_status,
         })
         screen_counts[screen] += 1
+        if member_pids is None and entity_id.isdigit():
+            flagged_profiles_s1_s3.add(int(entity_id))
 
     def fact_src_summary(fact: dict[str, Any]) -> str:
         sids = sorted({str(s[0]) if s[0] is not None else "NULL" for s in fact["sources"]})
@@ -700,6 +710,10 @@ def main() -> int:
         writer.writeheader()
         writer.writerows(photo_rows)
 
+    s4_all_pids = {pid for _, pids in s4_groups for pid in pids}
+    distinct_flagged_all_audit1 = flagged_profiles_s1_s3 | s4_all_pids
+    total_clean_links = actual_counts["person_photos"] - len(link_flagged_any)
+
     digest_lines = [
         "========================================================================",
         "FULL DISENTANGLEMENT + PHOTO ATTRIBUTION AUDIT (READ-ONLY)",
@@ -712,10 +726,10 @@ def main() -> int:
         "2. FINGERPRINT & SCHEMA NOTES",
         f"   - citations.source_id NULL count: {null_cit_source}",
         f"   - unified_photo_catalog.primary_person_id NULL count: {null_upc_primary}",
-        f"   - sources.page column present: {sources_has_page} -> S3b uses distinct (sources.dataset, sources.title) via facts->citations->sources and checks enrichment/import datasets (gedcom/import/enrichment) plus XPAGE/carty patterns in sources.title.",
-        f"   - persons sex/gender column present: {persons_has_sex} -> S2c infers mother vs father from parent.maiden_name and relationships.evidence_text when available, otherwise applies parent death+0 (annotating parent_sex=unknown edge cases within mother+1).",
+        f"   - SCHEMA NOTE (S3b): sources.page column present = {sources_has_page}; used distinct (sources.dataset, sources.title) via facts->citations->sources and matched enrichment/import datasets (gedcom/import/enrichment) plus XPAGE/carty patterns in sources.title.",
+        f"   - SCHEMA NOTE (S2c): persons sex/gender column present = {persons_has_sex}; inferred mother vs father from parent.maiden_name and relationships.evidence_text when available, otherwise applied parent death+0 (annotating parent_sex=unknown edge cases within mother+1).",
         f"   - fact_quality_flags orphan/unlinked rows (no matching person): {orphan_fqf}",
-        f"   - P2 era note: archival monochrome scans and modern photos both use .jpg/.png/.jpeg extensions, so extension alone cannot establish color/modern era; P2 flags portrait/photograph/face records with approximate_year (or parsed date/caption year) >= 1950 attached to profiles with latest_death < 1920, and skips {len(p2_undated_face_skipped_photos)} distinct undated contains_face=1 photos ({p2_undated_face_on_pre1920_links} pre-1920 death links) where era cannot be determined from catalog fields.",
+        f"   - SCHEMA NOTE (P2): archival monochrome scans and modern photos both use .jpg/.png/.jpeg extensions, so extension alone cannot establish color/modern era; P2 flags portrait/photograph/face records with approximate_year (or parsed date/caption year) >= 1950 attached to profiles with latest_death < 1920, and skips {len(p2_undated_face_skipped_photos)} distinct undated contains_face=1 photos ({p2_undated_face_on_pre1920_links} pre-1920 death links) where era cannot be determined from catalog fields.",
         "",
         "3. AUDIT 1 DIGEST (PROFILE DISENTANGLEMENT)",
         f"   - S1a (Birth/Death >2y spread): {screen_counts['S1a']} profiles",
@@ -726,6 +740,7 @@ def main() -> int:
         f"   - S3a (fact_quality_flags attached): {screen_counts['S3a']} profiles",
         f"   - S3b (3+ distinct dataset+title & enrichment/import/XPAGE/carty): {screen_counts['S3b']} profiles",
         f"   - S4  (Normalized-name collision groups): {len(s4_groups)} groups covering {s4_total_profiles} profiles (all register rows marked sweep_status=unknown for Orbit reconciliation)",
+        f"   - Audit 1 total distinct flagged profiles: {len(distinct_flagged_all_audit1)} (S1a-S3b only: {len(flagged_profiles_s1_s3)}; S4 collision members: {len(s4_all_pids)})",
         f"   - Total Audit 1 register rows: {len(profile_rows)}",
         "",
         "4. AUDIT 2 DIGEST (PHOTO ATTRIBUTION)",
@@ -735,8 +750,9 @@ def main() -> int:
         f"   - P4a (Shared photo_id across 2+ profiles): {photo_screen_counts['P4a']} links ({len(shared_photo_ids)} distinct photos)",
         f"   - P4b (Profiles where ALL attached photos fail P1-P3): {photo_screen_counts['P4b']} profiles",
         f"   - Total Audit 2 register rows: {len(photo_rows)}",
+        f"   - Audit 2 total flagged links: {len(link_flagged_any)} (of {actual_counts['person_photos']})",
+        f"   - Audit 2 total clean links ({actual_counts['person_photos']} minus flagged): {total_clean_links}",
         f"   - Primary links (person_photos.is_primary = 1): {total_primary_links} total; {len(flagged_primary_link_ids)} flagged by any P screen (P1-P4a)",
-        f"   - Distinct person_photos links flagged by P1-P4a: {len(link_flagged_any)} / {actual_counts['person_photos']}",
         "",
         "========================================================================",
         "REGISTER 1: PROFILES (S1a - S4)",

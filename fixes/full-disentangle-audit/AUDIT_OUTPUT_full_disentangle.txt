@@ -16,10 +16,10 @@ Database: /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservat
 2. FINGERPRINT & SCHEMA NOTES
    - citations.source_id NULL count: 22
    - unified_photo_catalog.primary_person_id NULL count: 1387
-   - sources.page column present: False -> S3b uses distinct (sources.dataset, sources.title) via facts->citations->sources and checks enrichment/import datasets (gedcom/import/enrichment) plus XPAGE/carty patterns in sources.title.
-   - persons sex/gender column present: False -> S2c infers mother vs father from parent.maiden_name and relationships.evidence_text when available, otherwise applies parent death+0 (annotating parent_sex=unknown edge cases within mother+1).
+   - SCHEMA NOTE (S3b): sources.page column present = False; used distinct (sources.dataset, sources.title) via facts->citations->sources and matched enrichment/import datasets (gedcom/import/enrichment) plus XPAGE/carty patterns in sources.title.
+   - SCHEMA NOTE (S2c): persons sex/gender column present = False; inferred mother vs father from parent.maiden_name and relationships.evidence_text when available, otherwise applied parent death+0 (annotating parent_sex=unknown edge cases within mother+1).
    - fact_quality_flags orphan/unlinked rows (no matching person): 1
-   - P2 era note: archival monochrome scans and modern photos both use .jpg/.png/.jpeg extensions, so extension alone cannot establish color/modern era; P2 flags portrait/photograph/face records with approximate_year (or parsed date/caption year) >= 1950 attached to profiles with latest_death < 1920, and skips 135 distinct undated contains_face=1 photos (205 pre-1920 death links) where era cannot be determined from catalog fields.
+   - SCHEMA NOTE (P2): archival monochrome scans and modern photos both use .jpg/.png/.jpeg extensions, so extension alone cannot establish color/modern era; P2 flags portrait/photograph/face records with approximate_year (or parsed date/caption year) >= 1950 attached to profiles with latest_death < 1920, and skips 135 distinct undated contains_face=1 photos (205 pre-1920 death links) where era cannot be determined from catalog fields.
 
 3. AUDIT 1 DIGEST (PROFILE DISENTANGLEMENT)
    - S1a (Birth/Death >2y spread): 5 profiles
@@ -30,6 +30,7 @@ Database: /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservat
    - S3a (fact_quality_flags attached): 71 profiles
    - S3b (3+ distinct dataset+title & enrichment/import/XPAGE/carty): 1023 profiles
    - S4  (Normalized-name collision groups): 52 groups covering 112 profiles (all register rows marked sweep_status=unknown for Orbit reconciliation)
+   - Audit 1 total distinct flagged profiles: 1510 (S1a-S3b only: 1458; S4 collision members: 112)
    - Total Audit 1 register rows: 2085
 
 4. AUDIT 2 DIGEST (PHOTO ATTRIBUTION)
@@ -39,8 +40,9 @@ Database: /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservat
    - P4a (Shared photo_id across 2+ profiles): 2333 links (658 distinct photos)
    - P4b (Profiles where ALL attached photos fail P1-P3): 335 profiles
    - Total Audit 2 register rows: 4181
+   - Audit 2 total flagged links: 2522 (of 3209)
+   - Audit 2 total clean links (3209 minus flagged): 687
    - Primary links (person_photos.is_primary = 1): 1220 total; 976 flagged by any P screen (P1-P4a)
-   - Distinct person_photos links flagged by P1-P4a: 2522 / 3209
 
 ========================================================================
 REGISTER 1: PROFILES (S1a - S4)
