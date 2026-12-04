@@ -11,22 +11,12 @@
   "citation": "\"WWI Federal Census - John H Davis Household.\" Historical Document Record (WWI). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/discoveryui-content/view/25381305:6482.",
   "source_url": "https://www.ancestry.com/discoveryui-content/view/25381305:6482",
   "local_image_path": "assets/archive_media/documents/005270435_07098.jpg",
-  "line_count": 12,
-  "word_count": 67,
+  "line_count": 2,
+  "word_count": 125,
   "lines": [
-    "## WWI United States Federal Census - John H Davis Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "**Archival Citation**: Registration State: Pennsylvania; Registration County: Philadelphia",
-    "### Individual Classification",
-    "- **Primary Name**: John H Davis",
-    "- **Age in WWI**: N/A",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `African (Black)`",
-    "- **Marital Status**: Married",
-    "- **Relation to Head of House**: N/A",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "FRONT (Registration Card, Form 1, No. 37; stamped 1009 and 3576): 1. Name in full: John H. Davis; Age: 28. 2. Home address: 1934 Wharton St., Phila., Pa. 3. Date of birth: June 22nd, 1888. 4. Citizenship: Natural Born. 5. Where born: Sussex Co., Del., U.S.A. 7. Present occupation: Chauffeur. 8. By whom employed: Dr. E. W. Kirby; where employed: 1704 Spruce St., Phila. 9. Dependents: None. 10. Married or single: Married; Race: African. 11. Military service: none. 12. Exemption claimed: (blank). Signature: John H. Davis.",
+    "BACK (Registrar's Report, 37-6-12 A): 1. Height: Medium; Build: Medium. 2. Color of eyes: Brown; Color of hair: Black; Bald? No. 3. Disability: No. Registrar: Harry A. Patton; Precinct: 8th, 36th; City: Phila.; State: Pa.; Date of registration: 6/5/17."
   ],
-  "full_text": "## WWI United States Federal Census - John H Davis Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Registration State: Pennsylvania; Registration County: Philadelphia\n### Individual Classification\n- **Primary Name**: John H Davis\n- **Age in WWI**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `African (Black)`\n- **Marital Status**: Married\n- **Relation to Head of House**: N/A\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "FRONT (Registration Card, Form 1, No. 37; stamped 1009 and 3576): 1. Name in full: John H. Davis; Age: 28. 2. Home address: 1934 Wharton St., Phila., Pa. 3. Date of birth: June 22nd, 1888. 4. Citizenship: Natural Born. 5. Where born: Sussex Co., Del., U.S.A. 7. Present occupation: Chauffeur. 8. By whom employed: Dr. E. W. Kirby; where employed: 1704 Spruce St., Phila. 9. Dependents: None. 10. Married or single: Married; Race: African. 11. Military service: none. 12. Exemption claimed: (blank). Signature: John H. Davis.\nBACK (Registrar's Report, 37-6-12 A): 1. Height: Medium; Build: Medium. 2. Color of eyes: Brown; Color of hair: Black; Bald? No. 3. Disability: No. Registrar: Harry A. Patton; Precinct: 8th, 36th; City: Phila.; State: Pa.; Date of registration: 6/5/17.",
   "clean_html": null
 }
