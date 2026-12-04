@@ -11,28 +11,11 @@
   "citation": "\"WWII Federal Census - Harry Edward Davis Household.\" Historical Document Record (WWII). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/discoveryui-content/view/6305332:2238.",
   "source_url": "https://www.ancestry.com/discoveryui-content/view/6305332:2238",
   "local_image_path": "assets/archive_media/documents/44003_01_00002-00337.jpg",
-  "line_count": 18,
-  "word_count": 131,
+  "line_count": 1,
+  "word_count": 77,
   "lines": [
-    "## WWII United States Federal Census - Harry Edward Davis Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "**Archival Citation**: National Archives at St. Louis; St. Louis, Missouri; Wwii Draft Registration Cards For Delaware, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 17",
-    "### Individual Classification",
-    "- **Primary Name**: Harry Edward Davis",
-    "- **Age in WWII**: 24",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `Native American`",
-    "- **Marital Status**: N/A",
-    "- **Relation to Head of House**: N/A",
-    "### Household Members",
-    "| Name | Age | Relationship |",
-    "| :--- | :--- | :--- |",
-    "| Household Members (Name) | Relationship | Member |",
-    "| Harry Edward Davis | Self (Head) | Member |",
-    "| Ethel Davis | Wife | Member |",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "Serial Number 513; Order Number 3744. 1. Name: Harry Edward Davis. 2. Address: Seaford, Sussex, Delaware. 3. Telephone: None. 4. Age in years: 24; Date of birth: 8-22-1916. 5. Place of birth: Millsboro, Del. 6. Country of citizenship: U.S.A. 7. Person who will always know your address: Mrs. Ethel Davis; 8. Relationship: Wife; 9. Her address: Seaford, Sussex, Del. 10. Employer's name: Dupont Co. [as written]. 11. Place of employment: Seaford, Sussex, Del. Signature: Harry Edward Davis."
   ],
-  "full_text": "## WWII United States Federal Census - Harry Edward Davis Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: National Archives at St. Louis; St. Louis, Missouri; Wwii Draft Registration Cards For Delaware, 10/16/1940-03/31/1947; Record Group: Records of the Selective Service System, 147; Box: 17\n### Individual Classification\n- **Primary Name**: Harry Edward Davis\n- **Age in WWII**: 24\n- **Birthplace**: Delaware\n- **Racial Designation**: `Native American`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n### Household Members\n| Name | Age | Relationship |\n| :--- | :--- | :--- |\n| Household Members (Name) | Relationship | Member |\n| Harry Edward Davis | Self (Head) | Member |\n| Ethel Davis | Wife | Member |\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "Serial Number 513; Order Number 3744. 1. Name: Harry Edward Davis. 2. Address: Seaford, Sussex, Delaware. 3. Telephone: None. 4. Age in years: 24; Date of birth: 8-22-1916. 5. Place of birth: Millsboro, Del. 6. Country of citizenship: U.S.A. 7. Person who will always know your address: Mrs. Ethel Davis; 8. Relationship: Wife; 9. Her address: Seaford, Sussex, Del. 10. Employer's name: Dupont Co. [as written]. 11. Place of employment: Seaford, Sussex, Del. Signature: Harry Edward Davis.",
   "clean_html": null
 }

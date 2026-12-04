@@ -11,11 +11,14 @@
   "citation": "\"Perry Probate 6. Cork (Historical Document).\" Historical Document Record (1866). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/documents/Cork_Perry_Probate_6_Probate_Will.jpg",
-  "line_count": 1,
-  "word_count": 1,
+  "line_count": 4,
+  "word_count": 13,
   "lines": [
-    "S"
+    "Perry Caulk",
+    "List of Sales",
+    "Amt of Sales $128.84",
+    "[file mark:] PL 555"
   ],
-  "full_text": "S",
+  "full_text": "Perry Caulk\nList of Sales\nAmt of Sales $128.84\n[file mark:] PL 555",
   "clean_html": null
 }
