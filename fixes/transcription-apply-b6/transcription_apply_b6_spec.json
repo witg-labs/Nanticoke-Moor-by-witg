@@ -1,0 +1,714 @@
+{
+ "package": "transcription-apply-b6",
+ "slug": "transcription-apply-b6",
+ "built": "2026-12-04",
+ "source_verdicts": "document-sweep/BATCH4e_marriage.md + BATCH4f_bible.md (2026-12-03 sweep)",
+ "source_audit": "chore/transcription-apply-audit @ bac57508723f8ef3431e1219a2b2a28de96674f4 (per-record pre-states, cross-checked byte-for-byte against the live photos.json export fetched 2026-12-04; the two agree on all 86 records); global baseline re-armed post-b5 (upc non-empty 845)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 845
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 849
+ },
+ "records": [
+  {
+   "photo_id": 825,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "This Certifies / That on the Fifteenth Day of September / in the year of our LORD 1907 / Harris H. Durham of Collingswood / and Geneva M. Coombs, Salem, N.J. / were by me united in / HOLY MATRIMONY / at Collingswood, N.J. / According to the ORDINANCE OF GOD / and the laws of New Jersey / Witnesses. [blank] / John R. Moore / Minister\n[Facing page:] The Bridal Party [lines blank]",
+   "new_md5": "f020808f584288c0c8eb09d2d7e06913"
+  },
+  {
+   "photo_id": 1719,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) — Residence, Kent — / Issued to Lulu Durham — Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
+   "new_md5": "4b9d3ac793f1b862000e02e3af3d791d"
+  },
+  {
+   "photo_id": 2615,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c4c5275c2fc2164f4ea2bb365929f1af",
+   "new_text": "[Left column, crossed out:] Eva E Gould was Borned Aug 6th [date overwritten, illegible] / [word crossed out:] Carlton / J. Everett Carlton Gould was Born Jan 8th 1887 / S. Jane Ursaela Gould was Borne Apr 27th 1889 / Edward Benjamin Gould was Born Jan 8th 18[illegible] / June Gould was Borned Sept 28 1930 / [three lines washed/erased, illegible] / Bernard Gould Jr Borned May 8. 1951 / [illegible] Gould Borned June 3. 1933 Atlantic City Hospital\n[Right column:] George W Gould was Borne Aug 13 1833 / Nancy J Gould was Born Feb 20th [year cut off at page edge] / Eva E Gould was Born Aug [illegible]th 1879 / J Everett Carlton Gould was Born Jan 8th 188[illegible] / S Jane Ursula Gould was Borne Apr 27th [year cut off at page edge] / Edward Benjamin Gould was Borne Feb 8th [year illegible, blotted] / Benjamin Gould Born April 11th 1893 / Milford W Gould Born Aug 11th 1891 / Bernard Gould was Born Oct [illegible]th 19[illegible] / Clarissa Gould was born Aug 31 1914\nCONFLICT FLAG: Edward Benjamin Gould's birth is given as Jan 8th in the (cancelled) left column and Feb 8th in the right column; Eva E Gould's August 1879 day differs/is overwritten between columns.",
+   "new_md5": "b86ca04b38bb505ae82ba9d71e9698ed"
+  },
+  {
+   "photo_id": 2616,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "948648f70b53462f95400453558a2c34",
+   "new_text": "[Left column:] Martha C Gould wife of Clarence Gould died on [no date entered; entry trails off, following lines blank] / Benjamin F Gould son of Nathan & Phebe Gould Died Apr 27 1887 / Nathan Gould died Mar 9th 1891 / John Gould died June 28th 1888 / Sarah J Gould died Jan 13th 1889 / Phebe Gould wife of Nathan Gould Died Mar 22 1898 / Amanda [illegible] Gould daughter of Nathan & Phebe [Gould] Died Aug 16th 1916 / Clarissa Gould Died Jan 9 1905\n[Right column:] [illegible] wife [of] Carlton Gould [rest illegible] / Carrie B Gould Died March 14. 1914 Buried [illegible] / S Jane M Gould daughter of [illegible] Gould Died Sept 30 1917 Buried Oct 3 [1917] [vertical marginal note illegible] / Edward H [surname illegible] Died Sept 2 1917 Buried [illegible] 5 1917 / [faded entry:] [illegible] Gould Died [illegible] / Clarence Gould Died 5-19-1934 / Nancy J Gould Daughter of Phebe & Nathan Gould Died Dec 19 1942 / [name cut off at left edge] wife of George W Gould / George W. Gould Died Jan 10th 1925",
+   "new_md5": "587716e6606ced32c2e6c8c640290b5a"
+  },
+  {
+   "photo_id": 2617,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1b747660f68932b75b89555a278dee96",
+   "new_text": "[Left column:] Geo & Nancy Gould Married Dec 25. 1878 / Edward Short & Eva E Gould was married May 9 1907 / Carlton J Gould & [illegible]annie B Hickman was married Aug 23 1908\n[Right column:] Milford W Gould & Marion Goodman was married March 23-1913 / Benjamin F Gould & [illegible] M Lee was married April 27. 1916",
+   "new_md5": "d2c00f31d4bf07989520bfc18a7c205c"
+  },
+  {
+   "photo_id": 2618,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7596c09e4487d6f0e4af32058e9e13bd",
+   "new_text": "[Left column:] Preston [middle name overwritten, illegible] Pierce the son of Anthony G and [mother's name overwritten, illegible] Pierce [was born] Feb 8 1915 / Francelia Hannah Pierce the dauter of Anthony G and Louie Pierce was Barn Nov 24 = 1904 / Jacob Butler and Chester [word overwritten, illegible] Pierce the sons of Anthony G and Louie Pierce was Barn Mar 7 = 1910 / William Gould Pierce son of Anthony G and Louie R Pierce born [date continues past the bottom of the photographed page]\n[Right column:] Louie R Pierce daughter of Anthony G and Louie R Pierce born May 16th 1917 / [word crossed out] Rosetta Pierce daughter of Anthony Gould & Louie R Pierce born March 25 1919",
+   "new_md5": "f2a43642e23107b887a4c40485698819"
+  },
+  {
+   "photo_id": 2620,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "aa320bc8c4af2a979917d8ce88b51e62",
+   "new_text": "\"What God hath joined together, let not man put asunder.\" / MARRIAGE CERTIFICATE / This Certifies / THAT Anthony Gould Pierce / AND / Louisa R. Cuff / Were solemnly united by me in / THE BONDS OF / HOLY MATRIMONY / at Gouldtown on the Ninth 9th day / of Oct., in the year of our Lord One Thousand / Nine Hundred and Two, conformably to the / ORDINANCE OF GOD / AND THE LAWS OF THE STATE. / In Presence of Harold G. Pierce, Luetta Pierce / Signed: Rev. G. W. Pierce",
+   "new_md5": "f48cc7397d1bd2d73e102c7b7de548ff"
+  },
+  {
+   "photo_id": 2684,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7c66dc61c43190b5c036f8cf2de363f2",
+   "new_text": "William James Carter a Son of Hopewell Carter and Sarah his wife was Bornd Nov 23rd 1889\nMary Jane Carter a Daughter of Hopewell Carter and Sarah his wife was Bornd July 20th 1892\nJohn Wesley Carter a Son of Hopewell Carter and Sarah his wife was Bornd January 10th 1895\nAllice W. Carter a Daughter of Hopewell Carter and Sarah his wife was Bornd Nov 6th 1897\nAgness Lentitia Carter [a Daughter of] Hopewell Carter and Sarah [his wife] Bornd May 21st 1901\nHopewell Carter Jr a Son of Hopewell Carter Sr and Sarah his wife was Bornd April 18th 1908\nCatherine Carter a Daughter of Hopewell Carter and Sarah his wife was Bornd July 18th 1909\nLaura E. Carter a Daughter of Hopewell Carter and Sarah his wife was bornd May 18th 1911\nElizabeth Rebecca Carter a Daughter of Hopewell Carter and Sarah his wife was born May 5th 1916",
+   "new_md5": "1a675d2e6fb6ffcd84858ac3a241a9f1"
+  },
+  {
+   "photo_id": 2694,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f0fd9d8cb607c347d49649617faaa1c1",
+   "new_text": "[Left column:] James Carty was mared on the 20 day of September 18[illegible]6 [third digit of year overwritten/blotted; the typed transcript in this same image reads it \"1836 (?)\"] / James Morgan [and] Henrietta Carty was maried on 27 of March 1848 / Shary Carney [and] Mary Jane Carter was maried on the 4 of September 1849 / John Carney son of Shary Carney & Mary Jane was born Oct the 14 1851 [a birth entry written on the Marriages page]\n[Right column:] Hopewell Carter [and] Sallie Ridgeway was mared Dec the 25 1888 / Hopewell Carter died Feb the 13 1933 age at death 70 years and 17 days [typed transcript in this image reads the age as 76 years — CONFLICT between the handwriting as read here and the bound-in typed transcript] / We was married 45 years one December the 25 & he died Feb 13 1933",
+   "new_md5": "35b0713c84356344d851d8cffae8f1c2"
+  },
+  {
+   "photo_id": 2695,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0e4186bcfb3a2612594b1628f82e332b",
+   "new_text": "[Left column, children of William Wyatt & his wife:] Elizabeth Wyatt a daughter of William Wyatt & Jankey Wyatt his wife was born October 13th 1817 [the wife's name reads \"Jankey\"; the typed transcript in this image reads it \"Darkey?\" — flagged] / James Wyatt a son of the same two was born September 4th 1819 / Mary Wyatt a daughter of the same two was born June 28th 1822 / Jankey Wyatt a daughter of the same two was born May 31st 1824 [same \"Jankey/Darkey\" ambiguity] / William Wyatt a son of the same two was born May 7th 1826 / Maria Wyatt a daughter of the same two was born July 16th 1821 / Sarah Ann Wyatt [a daughter] of the same two [was born] December [illegible]th 1827 [day unreadable; the typed transcript also leaves it blank]\n[Right column, children of William Carty & Elizabeth his wife:] Rebeckah Carty daughter of William Carty & Elizabeth his wife was born January 12th 1813 / James Carty a son of the same two was born October 25th 1815 / William Washington Carty son of the same two was born April 15th 1818 / Elizabeth Carty daughter of the same two was born April 20th 1821 / John Carty son of the same two was born December 25th 1823 / Henrietta Carty daughter of the same two was born [month/day illegible in the hand] 1826 [typed transcript reads it, queried, as \"May? 25?th 1826\"] / George Thomas Carty son of the same two was born March 8th 1827 / Sarah Elizabeth Ridgeway daughter of Rebeccah [illegible] was born October 6th 1824 [typed transcript reads the surname \"Ridges\" and the mother \"Rebeccah Budd\" — flagged] / Hopewell Carter son of Elizabeth Carter was Bornd January 28 1857",
+   "new_md5": "b9a6181611c05c0aeb617dedff66341e"
+  },
+  {
+   "photo_id": 2696,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "fcefa7af37be07fbb1514d0915015a66",
+   "new_text": "[Left column:] Samuel Wyatt son of John Wyatt & his wife Maria was Born 4th Day of April 1813 / Elnory Wyatt a Daughter of the same two was born November 14th 1814 [typed transcript reads the name \"Elmary\"] / John Wyatt [Junior] the 11th [January] 1816 of the same [two] [entry garbled as written; typed transcript reads \"John Wyatt January the 11th 1816 of the same two\"] / [Writer's note:] mistake By the writer there is a part of John Wyatts childrens names are entered on the page where William Wyatts is [and] you will see four marks between / Henny Wyatt a Daughter of John Wyatt & his wife Maria was Born March 27th 1819 / Abilene Wyatt a Daughter of the same two was Born August 1st 1825 [typed transcript reads the name \"Adeline\" — flagged] / Susan Carter daughter of the same two was Born February 26th 1844\n[Right column:] Mary Jane Carty Daughter of the same [two] was Bornd October 29 1831 / [faded entry, largely illegible in the hand:] Ann Elizabeth Carty daughter of James Carty and Mary his wife was born July 29th 1838 [per the typed transcript in this image; the handwriting itself is too faded to verify letter by letter] / Sarrah [middle name illegible] Carty Daughter of the same two was Born in the year of 1841 June 29th [typed transcript queries the middle name as \"Beneter?\"] / [faded:] Mary [middle name illegible] Carty daughter of the same two was born 1842 May [illegible]th [typed transcript queries \"Gusty?\" and \"10?th\"] / Elmira Daughter [of] Rebecah Carty was Bornd August 13 1842 / [very faded, largely illegible:] [illegible] Carty daughter of the same two was born on the 16th day of May 184[illegible] [typed transcript queries the name as \"Maryett?\"] / [very faded, largely illegible:] [illegible] Ann daughter of the same two was born on the 13th day [month illegible] 1849 [typed transcript queries \"Charlott?\" and \"Mar.?\"]",
+   "new_md5": "ff2c441d351bdfd6173d7b459741b1ec"
+  },
+  {
+   "photo_id": 2697,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2381d9c9e68e0660db275b08371189bd",
+   "new_text": "[Left column:] Sarah Elizabeth Ridges Daughter of Rebeccah Bu[dd] Deceased August 17th 1831 / Ann Elizabeth Carty Daughter of James Carty and his wife Deceased January 15th 1848 / [faded:] Maryett [illegible] daughter of the same two [deceased] [month illegible] 10th 1850 [typed transcript/researcher queries read \"Maryett? Ellen?\" and \"October?\"] / William Carty Deceased on the 1 of May 1862 aged 74 years of age [CONFLICT: the typed transcript in this image reads \"the 7 of May 1867\"] / Emlia A. Carter deceased [this] life 21 of Feb. the wife [of] John Carter 1868 in peace with God and all mankind [partly garbled in the hand; day and wording per the typed transcript where the hand is overwritten] / Angy L. Carter a Daughter of John Carter and Lizzia Ann his Wife Departed this life Sept 16th in peace and praise of the Lord 1876 / Wm Washington Carter Departed this life Aug 3rd 1880 age at Death 61 years\n[Right column:] [illegible]ancy Wiatt Deceased on the [illegible] Day of July 1836 [typed transcript queries the name as \"Nancy?\"; the day is blank there too] / William Wiatt Deceased on the 22 Day of December 1860 [day blotted in the hand; 22 per the typed transcript] / James Wiatt Deceased February 15th 1861 / Ester Carney Deceased November 6th 1861 [typed transcript queries the first name as \"Foster?\"] / Elizabeth Carty Turner Deceased on the 15th July 1864 [the last word is queried \"Junior?\" in the typed transcript's annotations — flagged] / John Wiatt Senior Deceased June 25th 1864 / James Morgan Husband of Henrietta Morgan Deceased on the 20th of January 1865 / John A. Carter Departed this life July 18th 1898 Borned Dec 25th 1823 / Elizabeth A. Carter Departed this life March 26th 1906 age 85 years",
+   "new_md5": "d6869ff876b8a03b7fd1934046db4949"
+  },
+  {
+   "photo_id": 2729,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5193c5371067c16b5fe55f9ac7380c6e",
+   "new_text": "Deaths / John Cott died January 4th in the year of our Lord eighteen hundred & fifty four [(John A. Cott)] / Sallie A. Cott died June the 5th eighteen hundred & sixty seven [(wife of John D.)] / Obediah Cott the son of John Cott & Sallie Cott died July 25th 1848 / Hevarin Cott the son of John & Sallie Cott died May the * eighteen hundred & fifty seven or two [the typescript itself carries the transcriber's uncertainty: asterisked day, margin note \"*20th or 23rd\", and \"seven\" underlined with \"or two\" added by hand] / John D. Cott departed this life October 16th 1876",
+   "new_md5": "a944bdd85bce830f79d633c15cf6d5d7"
+  },
+  {
+   "photo_id": 2730,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "af9f368165c578883c65aeed4b6e2974",
+   "new_text": "Deaths / John H. Cott 5-15-1872 died 6-16-1946 / Elsie Sept 1966",
+   "new_md5": "4abd4ef6596955f253f6c666528566da"
+  },
+  {
+   "photo_id": 2731,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8c70dfa88abd6421263db4537cb2cf4d",
+   "new_text": "Marriages / Elijah Durham a son of George Durham of Kent County & state Delaware [was?] married to Ann Cott a daughter John Cott senior of the same [hundred] county & state of [afore] [said] on [Thursday] tenth day of December in the year of our Lord one thousand eight hundred & forty by [Josaway? Hum?] [this?] omination? of [Methodist?] [Episcopal?] church 1840 / John H. Cott of Carson City Mich. and Elsia B. Tuttle of Malden Mass. were married Dec. 31, 1908 / Florence Lydia Cott was born Oct. 7, 1909 [a birth entry on the marriages typescript]",
+   "new_md5": "278574aa3009b1d1bcfa23dc85d027a9"
+  },
+  {
+   "photo_id": 2732,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0429974413814f8731abf03cb55898cc",
+   "new_text": "Marriages / Mary Carney departed this life one (one) Friday 6 day of December in the year of our Lord one thousand eight hundred & thirty nine being thirty eight years four months & eighteen days old 38y 4mo 18d / Florence L. Cott and Paul Baker were married Oct. 4 1928 in Gratiot co. Mich. / Florence died-heart attack Feb. 19, 1975",
+   "new_md5": "db5f34bd21578d5cb806f4e2020bf517"
+  },
+  {
+   "photo_id": 2740,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d476c820d56d6a6d25934692426593f4",
+   "new_text": "John A Cott 1889 / Mich / John [initial illegible] Cott 1856 / Mich",
+   "new_md5": "8713c437e4cf9ee380cfb7165ecc79a2"
+  },
+  {
+   "photo_id": 2741,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e65ba1f800e275e9a7e3a58fcdc21b9a",
+   "new_text": "[Left column:] Elijah Durham a son of George Durham of Kent County & State Delaware was married to Ann Cott a daughter [of] John Cott senior of the same hundred county & State of [afore]said on Thursday tenth day of December in the year of our Lord one thousand eight hundred & forty by Josaway [illegible], [illegible] minister of [illegible] church, 1840 / John H Cott of Carson City Mich. and Elsie B Tuttle of Malden Mass were married Dec 31, 1908 / Florence Lydia Cott was Born Oct. 7, 1909 [birth entry on the marriages page]\n[Right column:] Mary Carney departed this life [on] Friday 6 day of December in the year of our Lord one thousand eight hundred & thirty nine, being thirty eight years four months & eighteen days old, 38y 4mo 18d [a death entry on the marriages page] / Florence L Cott and Paul Baker were married Oct [illegible] 1928 in Gratiot Co. Mich [pencil, faded; the typescript at photo 2732 reads the day as Oct. 4] / Florence died - heart attack Feb 19 - 1975",
+   "new_md5": "2b51ab4dcfd7f32fad9000e34baec15d"
+  },
+  {
+   "photo_id": 2742,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "07b8af6ad44f0620f4115e249f31dd81",
+   "new_text": "[Left column:] Luna Cott was Bornd the 28 of July 1834 on Monday / Anthalinda Carney the daughter of Robert & Elmirah Carney was Barned April 28 1866 / Clem Carney the son of Robert & Elmira Carney was Barned the 29th day of August 1869 / Laura Ridgeway the daughter of Cornelius & Rebeckah Ridgeway was Barned 29th of October 1866 / David Ridgeway the son of Cornelius & Rebeckah Ridgeway was Barned 9th of July 1868 / [faded pencil:] Robert J. Carney the son of Robert J. Carney and Elmirah his wife was [born] Aug 5th A.D. 1871 [partly illegible]\n[Right column:] James H. Topeman the son of John Topeman and Anthalinda Topeman was born Oct 12th A.D. 1882 / Sary Berthren Cott the daughter of John W & Lydia Cott born June 30 1865, died Aug 16 1865 / Elmy Martena Cott birth Sept 17 1866, died Oct 21 1866 / Mary Elmay Cott birth Oct 12 1867, died Apr 9 1887 / Artie L. Cott birth March 14 1870 [faint overwritten line above the entry illegible] / John H. Cott [born] May 15 1872 / Jennie S. Cott birth March 23 1875",
+   "new_md5": "91e704b8e246b797659715d88608bfdb"
+  },
+  {
+   "photo_id": 2743,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "89b904eae51fb4f8401cb79e1654047a",
+   "new_text": "[Left column, pasted slip: largely illegible overwritten fragments; legible scraps include ...son of John Cott and Sarah his wife was borned ... 182[illegible], a later hand's Died Aug 23 1920, and Sarah Cott the daughter of Thomas Carney and Sarah his wife was borned ... 18[illegible]] / Catharine Cott the daughter of John D. Cott & Sarah A. Cott was Barned 8 day of February 1828 / Martin Cott the son of John D. Cott & Sarah A. Cott was Barned 13th of September 1830 / Obadiah Cott the son of John A. Cott & Sarah A. Cott was Barned 5th of January 1831 / Levina Cott the daughter of John D. Cott & Sarah A. Cott was Barned 13th March 1833\n[Right column:] Hevarin Cott the son of John A. Cott & Sarah A. Cott was Barned 8th October 1834 / William H. Cott the son of John D. Cott & Sarah A. Cott was Barned 12th of February 1835 / Debba Cott the daughter of John D. Cott & Sarah A. Cott was Barned 6th of July 1841 / Rebeckah Cott the daughter of John D. Cott & Sarah A. Cott was Barned 24th of August 1843 / George H. Cott the son of John D. Cott & Sarah A. Cott his wife was Barned 27 day June 1845 / Elmirah Cott the daughter of John D. Cott & Sarah A. Cott his wife was Barned May 9th 1847",
+   "new_md5": "7f0ee3984f93cd6db401187859d92a12"
+  },
+  {
+   "photo_id": 2744,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f2905d0a81239cf4f27441481dfffb76",
+   "new_text": "[Left column:] John Cott died January 4th in the year of our Lord eighteen hundred & fifty four / Sallie A. Cott died June the 5th eighteen hundred & sixty seven / Obadiah Cott the son of John Cott & Sallie [Cott] died July 25th 1848 [entry partly overwritten] / Hevarin Cott the son of John & Sallie Cott died May the 23d eighteen hundred & fifty Seventh [the day \"23d\" and the word \"Seventh\" are written over earlier text in a darker hand; the typescript at photo 2729 flags the same spots as uncertain (\"20th or 23rd\", \"seven or two\")] / John D. Cott departed this life October 16th 1876\n[Right column, later pencil hand:] John H Cott - 5-15-1872 - died 6-16-1946 / Elsie - Sept - 1966",
+   "new_md5": "ce146651eae0118ea0dade96f4182fc5"
+  },
+  {
+   "photo_id": 2809,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2d970fc767e8611faad7b15088fe3640",
+   "new_text": "Extract of the Record of Marriage / 1849, Dec. 13 William Dean & Lavina Cott (Col) / = = = = = = / \"In obedience to the Act of the General Assembly entitled a further Supplement to the Act entitled an Act regulating Marriages, I hereby certify to the Recorder of Deeds of Kent County, the above true extract from the Record of Marriages kept by me as required by law — G. D. [illegible]\" / \"Dover March 30-1850 / I received this Marriage Certificate to record this 30th day of March A.D. 1850 — W. M. Cowgill, Rec. / A true Copy Attest W. M. Cowgill, Rec.\" / State of Delaware, Kent County ss: I, [illegible] Wright, Recorder of Deeds in and for Kent County aforesaid, do certify that the above and foregoing is a true Copy of the Record of the Marriage of William Dean & Lavina Cott (Col) as recorded in Marriage Record Book No. 1, one of the Record Books of this Office and returned thereto according to Law. In Witness my hand and seal of Office this 9th day of November A.D. 1865 — A. [illegible] Wright, Rec. / [pencilled:] Recorded Dec. 1850 [partly illegible]",
+   "new_md5": "f913c2e9c5a3d376104c1c9ea33eb867"
+  },
+  {
+   "photo_id": 2811,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e6b92630609b3330f16400bdd351af46",
+   "new_text": "This [Certifies] / That Enoch M. Durham of Elsinboro, State of N.J. / AND / Geneva Durham of Salem, State of N.J. / were by me united / IN HOLY MATRIMONY / According to the ORDINANCE OF GOD / And the Laws of the State of New Jersey / At Canton on the 10th day of July / In the year of our LORD 1915 / Witnesses. [blank] / Thomas Griffiths, Baptist Minister",
+   "new_md5": "26cf71c79f0dd45122672bbb28841db0"
+  },
+  {
+   "photo_id": 2859,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "15093f72254dd632079e0df457ac23d9",
+   "new_text": "Department of Health of the State of New Jersey, Bureau of Vital Statistics. / I, Jacob C. Price, Medical Superintendent of the Bureau of Vital Statistics of the State of New Jersey, do hereby Certify that the following is a true and correct transcript from the record of Marriages in my office: / DATE OF MARRIAGE: April 3, 1895 / AGE OF EACH: M. 45, F. 40 / Number of Marriage: 2d, 2d / BY WHOM MARRIED: J. G. Mowbray / OFFICIAL STATION: A.M.E. Church / WHERE MARRIED: Greenwich, N.J. / NAME OF PARTIES: Charles Golsbrough — Hattie Williams nee Christain / RESIDENCE: Greenwich, N.J. (both) / NAME OF PARENTS: Robert Golsbrough & Mary A. Winrow — George Christain & Mintie Christain / OCCUPATION: Farmer / In Testimony Whereof, I have hereunto set my hand and affixed the Official Seal of said Bureau, at Trenton, this Twenty-sixth day of October A.D. 1916 / Jacob C. Price, M.D., Medical Superintendent / ATTEST: David S. Smith, State Registrar",
+   "new_md5": "e4943b837d9e7ad0e1be2b3f20dfeaac"
+  },
+  {
+   "photo_id": 2862,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d0811e40dd21852d9651c005249a610d",
+   "new_text": "WHAT GOD HATH JOINED TOGETHER LET NOT MAN PUT ASUNDER\nThis Certifies THAT THE RITE OF HOLY MATRIMONY WAS CELEBRATED BETWEEN ...",
+   "new_md5": "aeb46e77d1868bac2ed6ab5239935d01",
+   "text_source": "type-verdict quotes (blank printed form; no handwriting)"
+  },
+  {
+   "photo_id": 2863,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2afbaf354fec5f14385d5a7ba688b4c5",
+   "new_text": "[Left column:] Martha C Gould wife of Clarence Gould died on [no date entered] [top of column partly torn in this photo] / Benjamin F Gould [son] of Nathan & Phebe Gould Died Apr 29 1887 [B/W scan 2616 read Apr 27 — VARIANCE] / Nathan Gould [died] Mar 9th 1891 [year's last digit uncertain in this photo, could read 1897; 2616 read 1891 — VARIANCE left open] / John Gould died June 28th 1889 [2616 read 1888 — VARIANCE] / Sarah J Gould died Nov 13th 1893 [2616 read \"Jan 13th 1889\" — VARIANCE; this color reading is the clearer of the two] / Phebe Gould wife of Nathan Gould Died Mar 22 1898 / Amanda [illegible] Gould daughter [of Nathan & Phebe Gould] Died Aug 16 1911 [2616 read 1916 — VARIANCE] / Clarissa Gould Died Jan 9 1905\n[Right column:] [illegible] wife [of] Carlton Gould / Nannie B Gould Died March 14 1914 Buried [illegible] [2616's B/W scan read the name as \"Carrie B Gould\"; this color photograph reads \"Nannie\", which also matches the bride \"Nannie B Hickman\" in the Marriages entry at photo 2617 — VARIANCE flagged, color reading favored] / S Jane M Gould daughter of Geo & [illegible] Gould Died Sept 30 1917 Buried Oct 3 [1917] / Edward H [surname illegible, pencil] Died Sept 2 1917 Buried [illegible] 5 1917 / [pencil, very faded:] Joseph Gould Died 8-4-1928 [partly illegible] / Clarence Gould Died 5-19-1934 / Nancy J Gould daughter of Phebe & Nathan Gould Died Dec 19 1942 [bottom entries very faded in this photo] / [illegible] wife of George W Gould / George W. Gould Died Jan 10th 1925",
+   "new_md5": "6e7cb600f8a0275be5b367ab86d4ea65"
+  },
+  {
+   "photo_id": 2864,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5cb8e83b61d4d7205ea2791aff4529e3",
+   "new_text": "[Left column, crossed out:] Eva E Gould was Borned Aug 6th [year overwritten, illegible] / [word crossed out:] Carlton / J. Everett Carlton Gould was Born Jan 8th 1887 / S. Jane Ursaela Gould was Borne Apr 27th 1889 / Edward Benjamin Gould was Born Jan 8th 18[illegible] / June Gould was Borned Sept 28 1930 / [three lines washed/erased, illegible] / Bernard Gould Jr Borned May 8. 1951 / Tear Gould Borned June 3. 1933 Atlantic City Hospital [first name read \"Tear\" in this color photo; illegible in the B/W scan — flagged]\n[Right column:] George W Gould was Borne Aug 13 1833 / Nancy J Gould was Born Feb 20th [year torn away at page edge] / Eva E Gould was Born Aug 6th 1879 [day read as 6th here; overwritten/unclear in the B/W scan] / J Everett Carlton Gould was Born Jan 8th 188[illegible] / S Jane Ursula Gould was Borne Apr 27th [year torn away] / Edward Benjamin Gould was Borne Feb 8th [year blotted, illegible] / Benjamin Gould Born April 11th 1893 / Milford W Gould Born Aug 11th 1891 / Bernard Gould was Born Oct [illegible]th 19[illegible] / Clarissa Gould was born Aug 31 1904 [B/W scan 2615 read the year 1914 — VARIANCE]",
+   "new_md5": "be0ededd2e5cd6493cd693ac3e3a783f"
+  },
+  {
+   "photo_id": 2865,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "23fea48458eb9a2835c205c43f4b9ff8",
+   "new_text": "[Left column:] Geo & Nancy Gould Married Dec 25. 1878 / Edward Short & Eva E Gould was married May 9 1907 / Carlton J Gould & Nannie B Hickman was married Aug 23 1908 [the bride's name is clear in this color photograph: \"Nannie\", resolving the overwritten first letter in the B/W scan]\n[Right column:] Milford W Gould & Marion Goodman was married March 23-1913 / Benjamin F Gould & [illegible] M Lee was married April 27. 1916 [bride's first name too faint in both images]",
+   "new_md5": "8302945bcc43e199bdf32438f5fea666"
+  },
+  {
+   "photo_id": 2874,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8c98829c06d14bde672bff67a8423516",
+   "new_text": "I, Julia F. Maull, a Notary Public in and for the State Of New Jersey, hereby certify, under my hand and seal, this eighth day of May, 1911, that the following is a true copy of the marriage certificate of William Gould and Hannah C. Gould, the original copy having been delivered to me and appears to be a paper of the date thereof: / This certifies that / William Gould, of Gouldtown, N. J. and Hannah C. Gould, of Salem, N. J. were united in marriage by me, according to the ordinance of God and the Laws of New Jersey at Gouldtown, on the 7th day of May, in the year of our Lord, One thousand eight hundred and sixty-six (1866) / signed Rev. J. H. Pearce / Witness / Christianna Pierce / Ephraim Pearce. / [signed] Julia F. Maull, Notary Public / [stamps:] MAIL RECEIVED MAY 1911; PENSION OFFICE U.S. MAY 11 1911",
+   "new_md5": "2244e5955bba5c2cf16cafb5b20e45e2"
+  },
+  {
+   "photo_id": 2918,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "73ef9c92fbfdb79e917f4b3c1b841dbf",
+   "new_text": "James P. Muncey of Newfield N.J. and Carrie A. Boynton of Vineland N.J. on Monday Jan. 15th 1884 at Vineland N.J. by Rev. H. [surname illegible] / Witness: James [surname illegible] / Nell [surname illegible]",
+   "new_md5": "6924d32697295d836b816f8ec1e56dac"
+  },
+  {
+   "photo_id": 2919,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dad524631546997971b78ff97d9c47a5",
+   "new_text": "Warren Fisher Muncey — Ethel D. Kirk — Nov 11, 1915\nHarry R. Robinson — Grace I. Muncey — June 10, 1916\nJack W. Gandy — Grace I. Muncey — July 24, 1923 [groom's surname as read; the same man appears as \"Jack W. Gandy\" on the Births page, photo 2920]\nGeorge C. Muncey — Queenie B. Cass[illegible — surname runs off the right edge of the scan] — Oct 7, 1926",
+   "new_md5": "64aaa8bcc07722da7ce40143319d4de0"
+  },
+  {
+   "photo_id": 2920,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "James P. Muncey — Born in Delaware June 22 186[illegible — year runs off the right edge]\nCarrie A. Muncey — Newark N.J. Nov 10-1876\nWarren F. Muncey — Vineland Sept 26-1884\nGrace I. Muncey — Gravesend N.Y. Apr 28-189[illegible]\nFlorence J. Muncey — Brooklyn N.Y. Oct 30 1898 [first name's first letter overwritten]\nAlfred E. Muncey — Cape May Co. N.J. Sept 16 1902\nMarie A. Muncey — Mayville Oct 3-1910\nMadeline H. Robinson — Olean N.Y. Feb 12, 1917\nDorothea C. Muncey — Penns Grove N.J. July 16, 1919\nElmira F. A. Muncey — Cape May Court House N.J. Mar 15, 1922\nMilo W. Boynton — Phila. Pa. Sept 23, 1870\nEthel D. Kirk — Bayonne N.J. April 19, 1897\nJack W. Gandy — Cape May Court House N.J. Mar 3, 190[illegible]\nWarren F. Muncey Jr. — Phila Pa Nov 12, 1923\nJohn Rodgers Gandy — Cape May C.H. N.J. Apr 15, 192[illegible]",
+   "new_md5": "517ea9f12e25aae3ad3e04327b80b8fe"
+  },
+  {
+   "photo_id": 2921,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Alfred Boynton — Died in Philadelphia [month illegible] 22, 1905\nCarrie A. Muncey — Died Cape May C.H. Dec 21, 1905\nJames [middle initial overwritten, illegible] Muncey — Died Camden N.J. Mar 29, 1919\nElmira F. A. Muncey — Died Cape May C.H. Mar 19, 1922\nAdaline Boynton — Died Bridgeton, N.J. Sept 8, 1922\nEthel Muncey — Died Cape May C.H. Feb 29, [year runs off the right edge of the scan]",
+   "new_md5": "95e012f4b2b738102e0386864e835bc8"
+  },
+  {
+   "photo_id": 2944,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "66f521bd1b4d33c7fdca3a650f9ea8da",
+   "new_text": "Know all Men By These Presents, / That we Robert Munce and John Miller, Are held and firmly bound to the State of Delaware in the Sum of Two Hundred Dollars, lawful money of the said State, to be paid to the said State of Delaware; to which payment well and truly to be made, we bind ourselves and each of us, jointly and severally, and each of our heirs executors and administrators, firmly by these Presents, Sealed with our Seals. Dated the twentieth day of May in the Year of our Lord, One thousand eight hundred and thirty two — / The Condition of the above written Obligation is such — That if Robert Munce and Jemima Hansar / May lawfully unite themselves in Marriage, and if there be no legal objection to Celebrating the Rights of Marriage between them, then the said Obligation shall be void, otherwise in Force / Sealed & delivered in the presence of Wm. [illegible] Munce Sen. P. / Robert [his X mark] Munce (Seal) / John [his X mark] Miller (Seal)",
+   "new_md5": "756962e7c48895cd4e861117d474a429"
+  },
+  {
+   "photo_id": 2992,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "37de456e719de12d507bea825ded7574",
+   "new_text": "MARRIAGE RECORDS VOL. 36 P. 300 / Photostat of Private book of T. G. Lewis / Originals in possession of Mrs. Mary [illegible], Frederica, Del. / 1861 September 19th James A. Thomas to Eliza A. Fowler [witnesses partly illegible: \"Annie G. Lewis\"] / December 26 Charles Ed. Thomas to Mary Ann Gray / 1862 February 27 James Harris to Rachel Young / 1862 June 11th Thomas Black Jr. to Mary Driblett [surname uncertain] / March [?] Alexander Benson to Lavina Lewis / December 24 [entry partly illegible] / 1863 Jan. the 8th Benjamin McSmith [surname uncertain] to Nicey Emeline Murphy / March 16 Elijah Cook (Col.) to Annie Leff / June the 10th 1863 Washington Spayd[?] to Deborah Darling / Alexander Lewis to Matilda Gibbs / October the 19th Robert G. Weeks to Sallie Lank / 1864 March 1st James B. Ross to Lauretta Porter / **June 25 Morris Mosley to Caroline Hansley** [highlighted entry] / August the 25th George Bowman to Mary Jane Boyer / September the 27th Andrew Tilman to Ellen Gray / October 27 Sarah Beckam [?] to Leah Ann Thompson [entry partly illegible]",
+   "new_md5": "f41a0553d786dcedbbb8a33670f631ce"
+  },
+  {
+   "photo_id": 2995,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "54cd9356a162f72a4c09452e0974b168",
+   "new_text": "[Register of Marriages, p. 26] FULL NAME OF HUSBAND: James H. Munce / OCCUPATION: Farmer / RESIDENCE: Kent Co. / NATION: Amer. / AGE: 25 / BIRTH PLACE: Kent Co. / FULL NAME OF WIFE: Hester A. Cork / RESIDENCE: Kent Co. / BIRTHPLACE: Kent Co. / AGE: 22 / WHEN MARRIED: Oct 14, 1862 / PARENTS OF PARTIES: Robert & Jemina [Munce]; Perry & Hannah [Cork] / NATION: Amer. / RACE: white / BY WHOM MARRIED: Wm Bishop, Methodist Episcopal / WHERE CEREMONY: Smyrna / DATE OF CERT.: Oct 16, 1862 / DATE OF REGISTRATION: Mar 3, 1863",
+   "new_md5": "a8845701380e9e7d10fdba33aec9c2f6"
+  },
+  {
+   "photo_id": 2997,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7f0348c6451d91bb2ce2328f3e866bae",
+   "new_text": "Same register row as photo 2995 (see that section for the full row). The annotation strip reads: \"Husband / Occ / Resident / Nation / Age / Birthplace / Wife / Resident / Birthplace / Age / When Married — James H. Munce, farmer, Kent Co., Amer., 25, Kent Co. — Hester A. Cork, Kent Co., Kent Co., 22 — Oct 14, 1862 — Parents: Robert & Jemina; Perry & Hannah — Nation Amer. — Race white — By Whom Married: Wm Bishop, Methodist Episcopal — Where: Smyrna — Date of Cert. Oct 16, 1862 — Date of Registration Mar 3, 1863.\"",
+   "new_md5": "0b7d1bd34e0e6465c1bf8dfaf08b0a9d",
+   "text_source": "inline (sweep composite statement on the header line)"
+  },
+  {
+   "photo_id": 3001,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4cffa2695f17022bc407fb7bda0ce1ca",
+   "new_text": "Presented To Hester A. Muncey By James H. Muncey her Husband [the surname is written \"Muncey\" here and throughout this Bible, not \"Munce\" as the catalogue filename has it]",
+   "new_md5": "962dcd810aca2e873026fe947a35262d"
+  },
+  {
+   "photo_id": 3002,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "99db903f4874e464c1dfbd4c9a004425",
+   "new_text": "That James H. Muncey of [place name overwritten, illegible] Del. and Hester A. Cork. of Morton Del. WERE UNITED BY ME IN HOLY MATRIMONY At Smyrna Del. on the 14 day of October In the year of our Lord 1869. In Presence of Annie Muncey and [illegible] Muncey. Signed By Rev. Bishop Asbury of Morton Del.",
+   "new_md5": "80b8754c292600d44306b7066af106e9"
+  },
+  {
+   "photo_id": 3003,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3dd67ec530f1e06440845f40fcdb3112",
+   "new_text": "James H. Muncey — Morton, Kent Co., Del — August 20 1837\nHester Annie Muncey — Morton, Del — Jan 14 1841\nPerry T. Muncey — Morton, Del — Aug 15 1855\nIda F. Muncey — Morton — Jan 3 1864\nAlice L. Nuncy [as written] — Morton, Del — Apr 8 1867\nJames T. Muncey — Morton, Del — June 20 1869\nBessie M. Muncey — Millville, Cumb. Co. — Sep 12 1875\nEarl M. Muncey — [place partly illegible], Cumb. Co. — Sep 2 1877\nHester J. Clark — Willow Grove No. 11 [no date entered]\nThelma Ruth Powell — Camden, N.J. — Dec. 7 1920\nBessie Carrie May Powell — Elmer, N.J. — May 31, 1896",
+   "new_md5": "5be1c536cf5bf36644f4c7ee17973272"
+  },
+  {
+   "photo_id": 3004,
+   "verdict": "CREATED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f80d8b80ab42a176d2d5e0816fe415a7",
+   "new_text": "Alice Oct 9 1867 / Perry May 7 1869 / Mother died Aug 23 1904 at [illegible] o'clock / Charley Godfrey Oct 3 1918 age 8 months / Wilbert Newman died July 4 1908, 2 years 9 months / James H. Muncey March 29 1919, age 85 years & 7 months / Joseph P. Newman died Sept 11 1926, age 76 years\nCONFLICT FLAG (inside this same Bible): an age of 85 years 7 months at death on 29 Mar 1919 implies birth about August 1833, but the names table at photo 3003 gives James H. Muncey's birth as August 20, 1837. Flagged, not resolved.",
+   "new_md5": "07c4101cc76d997fbfb780634677285c"
+  },
+  {
+   "photo_id": 3016,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "39f1bd572cc57044732692df60d77f65",
+   "new_text": "STATE OF NEW JERSEY. MARRIAGE RETURN. / 1. FULL NAME OF HUSBAND: James Pennel Muncey / Place of Residence: Newfield, Landis Tp., Cumberland Co., N.J. / 2. Age 24 years [months blank] / Number of his Marriage: 1 / 3. Occupation: Farmer [as written] / Country of Birth: U.S.A. / 4. Name of Father: Jas. H. Muncey / 5. Maiden Name of Mother: Martha A. Cork / 1. FULL MAIDEN NAME OF WIFE: Carrie Anna Boynton / Country of Birth: U.S.A. / 2. Place of Residence: Vineland, Landis Tp., Cumberland Co., N.J. / 3. Age, nearest birthday: 18 / Number of Bride's Marriage: 1 / 5. Name of Father: Alfred Boynton / 6. Maiden Name of Mother: Adaline M. Carey [surname as written] / 1. Date (in full): Jan. 15th 1894 / Place: Vineland, Landis Tp., Cumb. Co. / 2. In presence of James Mason, Willie Mason / 3. Signature of Minister: Rev. Geo. H. Greening, M.E. Church, Malaga, N.J.",
+   "new_md5": "fd7adba2cbe24faee51627450655c4fa"
+  },
+  {
+   "photo_id": 3044,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a67020f4c56fc00caed8cdf847d47bbf",
+   "new_text": "Births: Nicey Perkins, dau. of Thomas & Esther Perkins was born May 29, 1822. / Nashiekill, son of Thomas & Esther Perkins was born Feb. 22, 1824. / Thomas, son of Thomas & Esther Perkins was born July 20, 1827. / William, son of Thomas & Esther Perkins was born July 25, 1830. / Allen Henry, son of Thomas & Esther Perkins was born August 4, 1837 / Charles Perkins, son of Thomas & Esther Perkins was born Apr. 7, 1839 / Edward Johnson Perkins, son of Thomas & Esther was born June 6, 1844.\nMarriages: Married on the 20th of Sept., 1859, John W. Adams to ?.....Johnson. / William G. Cooper & Sarah Jane Perkins were married Jan. 1, 1861. (Sarah Jane Cooper, dau. of Wm. & Sarah Jane, was born Oct. 1, 1861. Sarah Jane (mother) died Oct. 3, 1861 in her 21st yr.) / William Johnson & Nicey Perkins married May 1, 1839. / William Perkins & Elen Ashton married April 22, 1851. / Thomas Perkins & Mary Wright married October 11, 1840.\nBirths (cont.): Sarah Jane Perkins, dau. of Thomas & Esther Perkins was born Feb. 1841. / Joseph Francis was born Feb 20, 1844.",
+   "new_md5": "30f1ae03d0e97e991826cb61bea2f268"
+  },
+  {
+   "photo_id": 3045,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f16e2dc65efd646ccd91628cb1b98f36",
+   "new_text": "Deaths: Maria Elizabeth, dau. of William & Nicey Johnson departed this life March 18, 1844. / Mrs. Esther Perkins departed this life March 8, 1849. / Mr. Thomas Perkins departed this life April 4, 1852. / Mr. William Johnson departed this life Nov. 28, 1852. / Jane Clark Morris died Jan 3, was buried on Monday Jan. 6, in Delaware. Age 83. (Born 1818) (Harmony Chr. Cem.) [no year printed for the death] / Nicey Adams, the wife of John W. Adams, died Jan. 20, 1864. / Reelbeck Sonden? (Rebecca Snowden)? Mother of John W. Adams died Oct. 9, 1865 / John W. Adams, son of John W. Adams, died Jan. 27, 1871. / John W. Adams, Father of Morris Adams, died July 13th, 1898. [followed by his quoted newspaper obituary: \"John Wesley Adams, age 76. The family & friends are respectfully invited to attend the funeral from his late residence: No. 1132 S. 8th St. on Sat. afternoon at 2:00 o'clock. Services at Bethel A.M.E. Chr. at 3:00 o'clock. Interment at Lebanon Cemetery.\"]\nAdams/Morris Family: John W. Adams was Born Aug. 22, 1822. / John W Adams, the son of John W. Adams was Born Dec. 8, 1866. / Morris Adams, the son of John W. Adams was Born Jan. 15, 1869. / Sarah Jane Morris was married to John W. Adams on May 24, 1866 by Rev. J.P. Hamer. / Morris Adams died June 7, 1900, Age 31. / Mr. John Morris was born May 18, 1803 / Sarah Jane Morris was born Jan. 18, 1842. Tues. 6 o'clock. / Edward Morris was born Oct. 9, 1844.",
+   "new_md5": "f6f95722834390f3b82547a4d21207e9"
+  },
+  {
+   "photo_id": 3046,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2cf661225404f156101aee32d1c9cfd2",
+   "new_text": "Eliza Carline Morris was born Sept 7, 184?, Mon. 2 o'clock. (Book dated 1902. New York) / John Wingate Morris was born June 2, 1847. / Emma Morris was born May 31, 1849. / Nathaniel C. Harmon was born March 31, 1845 / Mary E. Morris was born Aug. 9, 1891. (Dau. of John W. Morris) / Samuel H. Jackson was born Oct. 16, 1889. (Son of James Jackson) / Children of Sam & Mary Morris Jackson: Hersel E. Jackson Born: Jan. 18, 1911. / Helen R. Jackson Born: Mar. 3, 1916. / Samuel Herman Jackson Born Aug. 10, 1920. / Arrie Helena Jackson Born: May 2, 1922 / Preston Coolidge Jackson Born: Jan 18, 1924 / James Kermit Jackson Born: Oct. 3, 1926.\n\"This certifys that Nathaniel C. Harmon of Coolspring, Sus. Co. Del. & Eliza C. Morris of Phila., PA. were united in marriage on April 29th, 1880 AD by me. Georgetown, Del., H. Goldagen, Minister of the Gospel.\" / Arlenard Morris & Lydia G. Wright were married Apr. 11, 1906. / Arlenard Morris, Born Dec. 28, 1874. / Lydia G. Wright, Born May 14, 1884. / Elsie A.M. Morris Born Sept. 2, 1900. (Elsie, dau. of Arlenard & Lydia, mar. Albert Hall) Children: Elva M. Hall, Born Oct. 21, 1916. Elena V. Hall, Born March 18, 1918. Everett L. Hall, Born Dec. 2, 1921.\nObituaries: Augustus Wright, 83 yrs. (1879-1963). (Indian Mission Chr. Cem.) / James A. Garfield Harmon, 24 yrs. n.d. / Levi Mosley, nearly 84. n.d. (Milton Chr. Cem.) / Harley E. Johnson, 63 yrs. (1895-1961) (Harmony Chr. Cem.) / Robert J. Conaway, 88 yrs. n.d. / Frederick Harmon, 80 yrs. (1883-1964) (Indian Mission Chr. Cem.) / Asbury Thompson, 86 yrs. n.d. (Indian Mission Chr. Cem.)",
+   "new_md5": "b1c8f520aea1d08eb318a15facac233e"
+  },
+  {
+   "photo_id": 3047,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5f7c1bdbf7bda1b37ba92f811f4b3c70",
+   "new_text": "Edgar C. Morris, Sr. 69 yrs. n.d. (Harmony Chr. Cem.) / Alexander Hanzer, 87 yrs. (1878-1965) (Harmony Chr. Cem.) / Bertha Mabel (Carey) Jackson, 70 yrs. (1895-1960) Widow of Phillip H. Jackson. (Middleford Cem.) / Orlenard Morris, 91 yrs. (1874-1966) (Harmony Chr. Cem.) / Anna E. (Clark) Johnson, 72 yrs. n.d. (Wife of Dorsey Johnson) (Harmony Chr. Cem.) / Levi W. Harmon (1891-1963) (Milton Congregational Chr. Cem.) / Helen R. Harmon, 54 yrs. (1911-1966) (Indian Mission Chr. Cem.) / Sarah Elizabeth Conaway, 51 yrs. n.d. (Old Field AME Chr. Cem.) / Parker Harmon, Sr. 72 yrs. (1889-1962) (Indian Mission Chr. Cem.) / Phillip H. Jackson, Sr., 71 yrs. (1887-1960) (Middleford Cem.) / Oscar B. Sammons, 56 yrs. (1904-1960) (Indian Mission Chr. Cem.) / Asher Thompson, 92 yrs. (1869-1961) (Indian Mission Chr. Cem.) / Lavenia Morris Wright, 84 yrs. n.d. Widow of Fred Wright (Harmony Chr. Cem.) / Irene (Hall) Norwood, 79 yrs. n.d. (Wife of Luther Norwood) (Harmony Chr. Cem.) / Alice Jackson Norwood Webb, 79 yrs. n.d. (Divorced from Luther Norwood) (Widow of George Webb) (S.D.A. Chr. Cem.) / Sarah Adeline (Tingle) Mosley (1887-1965) Wife of Wm. Mosley. (Harmony Chr. Cem.) / Larry L. Johnson, 62 (1897-1959) (Harmony Chr. Cem.) / Francis Muntz, n.d. Wife: Sadie (Johnson) Muntz (Harmony Chr. Cem.) / Warren T. Wright, 96 yrs. (1869-1965) (Indian Mission Chr. Cem.) / Harvey Harmon, 73 yrs. (1890-1963) (Milton Chr. Cem.)",
+   "new_md5": "51ba18bced343f5f7ac1174b75a42350"
+  },
+  {
+   "photo_id": 3062,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "6c89bb8f1dc073813f3415533405a466",
+   "new_text": "Copy of Marriage Certificate. / This is to certify that Mr. Ephraim Pierce of Bridgeton, in the State of New Jersey, and Miss Harriet Bishop, of Black Neck, in the State of New Jersey, were joined together in Holy Matrimony by me, on the 25th day of December, in the year of our Lord One Thousand Eight Hundred and Sixty 6. / (signed) Daniel D. Darker, Minister of the Gospel. / Received in the Clerk's Office of Cumberland County, N.J., the 10th day of November, A.D. 1908, at 10:55 o'clock in the forenoon, and recorded in Book \"B\" of Marriage Records, page 552. / (signed) Samuel M. Sheldon, County Clerk. / The above is a correct copy of the certificate of soldier's marriage to Harriet Bishop, his now widow, and [illegible] Pensioner under Cert. No. 779,221, [illegible] this 21 day of August, 1914, to above named pensioner. / Attest: [illegible], Chief of Section / John [illegible], Chief of Civil War Division / J. L. C. [?] Examiner.",
+   "new_md5": "038ee06b67f752174c62790f57e2a157"
+  },
+  {
+   "photo_id": 3063,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "86e0f7682603415e032c0535ce515f9e",
+   "new_text": "REGISTRY DEPARTMENT. — CITY OF BOSTON. / County of Suffolk, Commonwealth of Massachusetts. / 3 OLD COURT HOUSE. / Boston, August 1, 1902. / I, Edw. W. McGlenen, hereby certify that I hold the Office of City Registrar of the City of Boston, as created by Chap. 314 of Acts of 1892, and have the custody of the Records relating to Births, Marriages and Deaths, in said City: and I further certify that it appears by the said Records, that Philip Pierce and Margaret Carey [middle lines partly illegible in the registrar's hand] were married July 2, 1873, in Boston, by Rev. W. J. Daly, Boston. / #1798 / Edw. W. McGlenen, City Registrar. / [stamp:] PENSION U.S. AUG 8 1902 [Office]",
+   "new_md5": "2028194b9daca355aa857ec9d2cca3e0"
+  },
+  {
+   "photo_id": 3065,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "36ff042002a86fe219fa583f0d539626",
+   "new_text": "THIS IS TO CERTIFY THAT THE FOLLOWING PARTIES WERE UNITED BY ME IN MARRIAGE AT THE TIME AND PLACE HERE SPECIFIED. / 3. MR. PHILIP S. PIERCE ) OF HOPEWELL / MISS ANNA PIERCE ) OF COHANSEY / JULY 28\" 1864. / JAMES M. CHALLIS / STATE OF NEW JERSEY ) SS / CUMBERLAND COUNTY ) / I, L. H. HOGATE, CLERK OF THE COUNTY OF CUMBERLAND, ALSO CLERK OF THE COURT OF COMMON PLEAS IN AND FOR SAID COUNTY, THE SAME BEING A COURT OF RECORD, DO HEREBY CERTIFY THE FOREGOING TO BE A TRUE COPY OF THE RECORD OF THE MARRIAGE THEREIN RECITED AS TAKEN FROM AND COMPARED WITH THE RECORD OF THE SAME AS FOUND RECORDED IN MY OFFICE IN BOOK \"B\" RECORD OF MARRIAGES PAGE 276. / IN WITNESS WHEREOF, I HAVE HEREUNTO SET MY HAND AND AFFIXED THE SEAL OF SAID COUNTY AND COURT THIS 19TH DAY OF JUNE, A.D. 1920. / L. H. Hogate, COUNTY CLERK. / [header note:] Civil War No. 1153954, Susannah wid. of Philip Pierce, U.S. Navy / [stamps:] PENSION OFFICE U.S. JUN 21 1920; JUN 22 1920 [Received]",
+   "new_md5": "35012db586f1c27463eb612f54be0769"
+  },
+  {
+   "photo_id": 3072,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "46c108cd68b9c3a94821818a7c6d6d8b",
+   "new_text": "WHAT THEREFORE GOD Hath Joined together LET NOT MAN PUT ASUNDER / This Certifies that / Mr. Charles M. Pierce / AND / Miss Patience Pierce / WERE JOINED TOGETHER IN HOLY MATRIMONY / at the residence of [illegible] on the Tenth day of December in the year of Our Lord One Thousand Eight Hundred and Seventy Eight, in accordance with the Laws of the State of New Jersey and the usages of the M.E. Church / Witnesses: Pheanas Pierce [uncertain], Pheby Pierce / Lizzie Pierce [uncertain] / Rev. Lamarth Pierce, Elder",
+   "new_md5": "92c99a000454506a283220ebb7dbb258"
+  },
+  {
+   "photo_id": 3144,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0c4ab64238a5406d5ea8e6176f48ce04",
+   "new_text": "James Steward, first son of Theophilus G. and Elizabeth Steward, was born at the head of Walnut Street, Macon, Ga., on the 28th day of July in the year of our Lord one thousand eight hundred and sixty-eight, and was christened by Bp. J. M. Brown, April 4, 1869.\nCharles Steward, second son of Theophilus G. and Elizabeth Steward, was born in the same place on the 16th day of March in the year of our Lord Eighteen hundred and seventy.\nFrank Rudolph Steward was born in Wilmington, Del., Mch. 3d, 1872.\nStephen Hunter Steward was born in Milford, Del., Sept. 22d, 1874.\nBenjamin Gadsden Steward was born in Brooklyn, N.Y., Feby. 4th, 1877.\nTheophilus Bolden Steward was born in Philadelphia, Pa., Aug. 7th, 1879.\nGustavus Adolphus Steward, seventh son of Theophilus G. and Elizabeth Steward, was born in Wilmington, Delaware, November 22d, 1881.\nWalter Hall Steward was born in Philadelphia, Pa., February 8th, 1885. (Eighth Son)",
+   "new_md5": "1caaf657e8c13ca43ad9c5efcbf2ce8d"
+  },
+  {
+   "photo_id": 3145,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f912a867c7a6dd79e35f887de1ffae90",
+   "new_text": "Theophilus Gould Steward and Elizabeth Gadsden were joined in the bonds of Matrimony at the house of her mother near the corner of Spring and Coming Streets, Charleston, South Carolina, on the first day of January in the year of our Lord one thousand eight hundred and sixty-six. Rev. Richard H. Cain, afterwards Bishop, officiated.\nTheophilus Gould Steward and Susan Smith McKinney were joined in the bonds of Matrimony in Brooklyn, N.Y., November 26th, 1896, by Rev. Theodore Gould.",
+   "new_md5": "1223f6fe4fb9dad61622dd471d637287"
+  },
+  {
+   "photo_id": 3146,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "53ae24875d96c5e2465639f7617c0e63",
+   "new_text": "Stephen Hunter Steward died in Brooklyn, N.Y., February 26th, 1876, and was buried in Gouldtown graveyard.\nJames Steward died in Gouldtown, N.J., June 6th, 1893, and was buried in Gouldtown graveyard.\nElizabeth Gadsden Steward, wife of Theophilus G. Steward, died in Fort Missoula, Montana, November 3d, 1893, and was buried in Gouldtown graveyard.\nWalter Hall Steward died in Fort Niobrara, Nebraska, January 13th, 1904, and was buried in Gouldtown Graveyard.",
+   "new_md5": "ead6f250ee66b9e771826879717f0e1d"
+  },
+  {
+   "photo_id": 3427,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "cf95309ff5006d25306fa6ca5d559419",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 8401 [stamp: 1040]. / 1. PLACE OF MARRIAGE: (A) COUNTY Sussex; (B) CITY OR TOWN Lewes; (C) HUNDRED 195-1 / 2. DATE OF MARRIAGE: June 3, 1951, P.M. 3:30 / GROOM — 3. FULL NAME: Charles S. Davis / 4. RESIDENCE: Millsboro, County Sussex / 5. COLOR OR RACE: Negro / 6. AGE LAST BIRTHDAY: 30 / 7. BIRTH DATE: May 25, 1921 / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: 1st / 10. BIRTHPLACE: Millsboro / 11. USUAL OCCUPATION: Mason work [as written] / 12. INDUSTRY OR BUSINESS: [blank] / FATHER — 13. NAME: Charles Davis / 14. NATIVITY: Millsboro, Del. / MOTHER — 15. NAME: Minnie M. Davis / 16. NATIVITY: Millsboro / BRIDE — 17. MAIDEN NAME: Lucille S. Thomas / 18. RESIDENCE: Millsboro, County Sussex / 19. COLOR OR RACE: Negro / 20. AGE LAST BIRTHDAY: 26 / 21. BIRTH DATE: March 15, 1925 / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1st / 24. BIRTHPLACE: Elizabeth, N.J. / 25. USUAL OCCUPATION: Teacher / 26. INDUSTRY OR BUSINESS: [blank] / FATHER — 27. NAME: Linsley Thomas / 28. NATIVITY: Virginia / MOTHER — 29. NAME: Clara Thomas / 30. NATIVITY: Virginia / 31. I HEREBY CERTIFY THAT THE ABOVE ANSWERS WERE GIVEN TO ME PERSONALLY, AND ARE TRUE TO MY BEST KNOWLEDGE. D. J. Prodden (Person performing ceremony) / 33. RESIDENCE: Lewes, Sussex County, Del. / 34. WITNESS OR WITNESSES: Mrs. Ethel Davis; Harry E. Davis — RESIDENCE: Millsboro, Del. / Local Registrar: [signature illegible] / DIST. NO. 3 / FILED 6-12-1951 / [stamp:] STATE BOARD OF HEALTH, VITAL STATISTICS DEPARTMENT, JUL 20 1951",
+   "new_md5": "3d88e41d403d54a31016e7bb9b3dc81f"
+  },
+  {
+   "photo_id": 3428,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f8e88d9cf07e10f8be43b467fc2fba89",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. REGISTERED NO. 634 [top: S-66]. / 1. PLACE OF MARRIAGE: (A) COUNTY Sussex; (B) CITY OR TOWN Millsboro; (C) HUNDRED [blank] / 2. DATE OF MARRIAGE: May 9th 1954, P.M. 4 / GROOM — 3. FULL NAME: Layton S. Davis / 4. RESIDENCE: State Del., County Sussex, City or Town Millsboro / 5. COLOR OR RACE: Negro / 6. AGE LAST BIRTHDAY: 31 / 7. BIRTH DATE: 6/21/22 / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: 1st / 10. BIRTHPLACE: Millsboro, Del. / 11. USUAL OCCUPATION: Store Keeper / FATHER — 13. NAME: Charles M. Davis / 14. NATIVITY: Negro [as written] / MOTHER — 15. NAME: Minnie Mae Davis / 16. NATIVITY: Negro [as written] / BRIDE — 17. MAIDEN NAME: Janice B. Norwood / 18. RESIDENCE: State Del., County Sussex, City or Town Millsboro / 19. COLOR OR RACE: Negro / 20. AGE LAST BIRTHDAY: 19 / 21. BIRTH DATE: 2/13/35 / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1st / 24. BIRTHPLACE: Millsboro / 25. USUAL OCCUPATION: Factory Worker / 26. INDUSTRY OR BUSINESS: Negro [as written] / FATHER — 27. NAME: Richard L. Norwood / 28. NATIVITY: Negro [as written] / MOTHER — 29. NAME: Jannie B. Norwood / 30. NATIVITY: [blank] / 31. [certification] Charles W. D. [surname illegible] (Person performing ceremony), Title (Rev.) / 33. RESIDENCE: Millsboro, Sussex County, Delaware / 34. WITNESSES: William Augusta Davis [reading uncertain]; Frances S. L. Peter [reading uncertain]; Lucille L. Davis — RESIDENCE: Millsboro / Local Registrar: W. H. [illegible], M.D. / [stamp:] MAY 13 1954",
+   "new_md5": "9e3c5b8609a368570b97f8865bdcc15f"
+  },
+  {
+   "photo_id": 3430,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d289a4533328f3ea4f61a85754133bdd",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. REGISTERED NO. 5833. / 1. PLACE OF MARRIAGE: (A) COUNTY New Castle; (B) CITY OR TOWN Wilmington; (C) HUNDRED 4.10 / 2. DATE OF MARRIAGE: November 12, 1942, P.M. / GROOM — 3. FULL NAME: John H. Davis / 4. RESIDENCE: State Pa., City or Town Phila. / 5. COLOR OR RACE: Negro / 6. AGE LAST BIRTHDAY: 54 / 7. BIRTH DATE: June 22, 1887 [year as written] / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: First / 10. BIRTHPLACE: Delaware / 11. USUAL OCCUPATION: Machinist [as written] / FATHER — 13. NAME: Morris Davis / 14. NATIVITY: Delaware / MOTHER — 15. NAME: Eliza Davis / 16. NATIVITY: Delaware / BRIDE — 17. MAIDEN NAME: Ella Harris / 18. RESIDENCE: State Pa., City or Town Phila. / 19. COLOR OR RACE: Negro / 20. AGE LAST BIRTHDAY: 47 / 21. BIRTH DATE: April 21 [year not legible] / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: First / 24. BIRTHPLACE: Virginia / 25. USUAL OCCUPATION: Domestic Work / FATHER — 27. NAME: Jonious Harris [as written] / 28. NATIVITY: Virginia / MOTHER — 29. NAME: Lucy A. Harris / 30. NATIVITY: Virginia / 31. [certification] Rev. William Jarvey (Person performing ceremony) / 33. RESIDENCE: Wilmington, New Castle County, Del. / 34. WITNESSES: Viola Jarvey [as written]; Sarah Johnson [reading uncertain] — RESIDENCE: 809 / 831 Benson [as written] / Local Registrar: D. [illegible] / [stamp:] NOV 18 1942",
+   "new_md5": "556a71125915a5674e7cedb0244c9aa7"
+  },
+  {
+   "photo_id": 3431,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3770930c1b75241c8438beb8e90789f8",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 6212, REGISTERED NO. 103. / 1. PLACE OF MARRIAGE: (A) COUNTY Sussex; (B) CITY OR TOWN Lewes / 2. DATE OF MARRIAGE: 11-20-1946, P.M. 4:15 / GROOM — 3. FULL NAME: Arthur B. Johnson / 4. RESIDENCE: State Del., County Sussex, City or Town Millsboro, Del. / 5. COLOR OR RACE: Negro / 6. AGE LAST BIRTHDAY: 25 / 7. BIRTH DATE: 6-25-21 / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: 1st / 10. BIRTHPLACE: Phila., Pa. / 11. USUAL OCCUPATION: Truck driver / 12. INDUSTRY OR BUSINESS: Carlos Steel [as written] / FATHER — 13. NAME: Nelson Johnson / 14. NATIVITY: Millsboro, Del. / MOTHER — 15. NAME: Gertrude [Johnson] / 16. NATIVITY: Richmond, Va. / BRIDE — 17. MAIDEN NAME: Mildred B. Clark / 18. RESIDENCE: State Del., County Sussex, City or Town Millsboro / 19. COLOR OR RACE: Negro / 20. AGE LAST BIRTHDAY: 19 / 21. BIRTH DATE: 6-18-27 / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1st / 24. BIRTHPLACE: Millsboro, Del. / FATHER — 27. NAME: Joe Tom Clark / 28. NATIVITY: Lewes, Del. / MOTHER — 29. NAME: Elsie Rebecca Clark [surname as written across the line] / 30. NATIVITY: Millsboro / 31. [certification] William M. Lee Jr., Minister (Person performing ceremony) / 33. RESIDENCE: Lewes, Sussex County, Del. / 34. WITNESSES: Eileen Wright; [second witness partly illegible] — RESIDENCE: Millsboro / Local Registrar: Claude B. [illegible] / DIST. NO. 3, Sussex Co. / FILED 11-21-1946 / [stamp:] RECEIVED DEC 12 1946, STATE BOARD OF HEALTH, VITAL STATISTICS",
+   "new_md5": "d649362e283bf8a83f105b48867271a2"
+  },
+  {
+   "photo_id": 3434,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4b1dde45b992161b4c40c212c73d7a00",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 2382. / 1. PLACE OF MARRIAGE: (A) COUNTY Kent; (B) CITY OR TOWN Harrington; (C) HUNDRED Mispillion / 2. DATE OF MARRIAGE: August 8, 1952, A.M. 9:00 / GROOM — 3. FULL NAME: Maurice Allen Mosley / 4. RESIDENCE: State Delaware, County Sussex, City or Town Millsboro / 5. COLOR OR RACE: Negro / 6. AGE LAST BIRTHDAY: 18 / 7. BIRTH DATE: August 15 [year not entered legibly] / 8. PREVIOUS MARITAL STATUS: Single / 10. BIRTHPLACE: Millsboro, Delaware / 12. INDUSTRY OR BUSINESS: Labor / FATHER — 13. NAME: Hersel Davis / 14. NATIVITY: Delaware / MOTHER — 15. NAME: Myrtle Davis / 16. NATIVITY: Delaware / BRIDE — 17. MAIDEN NAME: Ardith P. Harmon / 18. RESIDENCE: State Delaware, County Sussex, City or Town Millsboro / 19. COLOR OR RACE: Negro / 20. AGE LAST BIRTHDAY: 18 / 21. BIRTH DATE: July 22 [year not entered legibly] / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1 / 24. BIRTHPLACE: Millsboro, Delaware / 26. INDUSTRY OR BUSINESS: House wife / FATHER — 27. NAME: Oscar P. Harmon / 28. NATIVITY: Delaware / MOTHER — 29. NAME: Lillian Harmon / 30. NATIVITY: Delaware / 31. [certification] Thaddeus Hackett, Minister (Person performing ceremony) / 33. RESIDENCE: Harrington, Kent County, Del. / 34. WITNESSES: Naomi Cornish [reading uncertain]; Esther Hackett — RESIDENCE: Harrington / Local Registrar: Helen A. Moon [as written] / DIST. NO. 4, Kent Co. / FILED Aug 20, 1952 / [stamp:] STATE BOARD OF HEALTH, VITAL STATISTICS DEPARTMENT, NOV 6 — 1952",
+   "new_md5": "e7ffaa19aa196a0e99a52677e0f764e4"
+  },
+  {
+   "photo_id": 3440,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1ec3f303409897fd7b22a1708e3ccca5",
+   "new_text": "CERTIFICATE OF MARRIAGE, COMMONWEALTH OF VIRGINIA. [State file:] 67 027783 / CLERK'S NO. 1479 / CITY OR COUNTY OF Norfolk / FULL NAME OF GROOM: Willie Edward Lewis / PRESENT NAME OF BRIDE: Margaurite Helen Davis / MAIDEN NAME: Margaurite Helen Davis / GROOM — AGE: 21 / RACE: Negro / SINGLE, WIDOWED, OR DIVORCED: Single / NO. TIMES PREV. MARRIED: None / OCCUPATION: B-4 [as typed] / INDUSTRY OR BUSINESS: U.S. Army / BIRTHPLACE: Bridgetown, Virginia / FATHER'S FULL NAME: Joe Edward Rowley / MOTHER'S MAIDEN NAME: Luvinia Lewis / RESIDENCE: D-Bat., 4th Missile Bat[talion], Fort Story, Va. / BRIDE — AGE: 21 / RACE: Negro / SINGLE: Single / NO. TIMES PREV. MARRIED: None / BIRTHPLACE: Millsboro, Delaware / FATHER'S FULL NAME: George Alonzo Davis / MOTHER'S MAIDEN NAME: Pearl Mae Thompson / RESIDENCE: 216 W. 30th Street, Norfolk, Virginia / Proposed Date of Marriage: August 16th, 1967 / Proposed Place of Marriage: Norfolk, Virginia / Given under my hand this 16th day of August, 1967. Thomas E. Baldwin, Clerk of Corporation Court. / CERTIFICATE OF DATE AND PLACE OF MARRIAGE: I, Vilma E. Smith, a Minister of the United Pentecostal Church [denomination as written], do hereby certify that on the 16 day of August, 1967, in the city of Norfolk, Virginia, under authority of this license I joined together in the Holy State of Matrimony the persons named and described therein. I qualified and gave bond in the city of Norfolk, year 1951, which authorizes me to celebrate the rites of marriage in the Commonwealth of Virginia. Given under my hand this 16 day of August, 1967. Rev. Vilma E. Smith. Address of celebrant: 245 W 28 St.",
+   "new_md5": "165aa1db0ef4a6515e6f508e4b01bf43"
+  },
+  {
+   "photo_id": 3443,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3fe8ec78873ad55abf4060bb156567f4",
+   "new_text": "[Page 298] No. 8229 — Application for License to Wed: A. W. Dolson TO Blanche Smith. STATE OF WASHINGTON, County of Clarke, ss. I, W. W. Ely, being first duly sworn, state that I am personally acquainted with A. W. Dolson of Portland, Ore., and know him to be over the age of twenty-one years; also that I am personally acquainted with Mrs. Blanche Smith of Portland, Ore., and know her to be over the age of eighteen years. I further swear that there is no legal impediment to their marriage, that said parties are not habitual criminals, and that neither has been divorced within the past six months. [signed] W. W. Ely. Sworn to and subscribed before me this 25 day of Feb. 1922. Filed this 25 day of Feb. 1922, and license issued [same date]. J. L. Garrett, County Auditor.\nNo. 8230 — Sidney R. Hall TO Marjorie Converse. Affiant Genevieve Hall, of Washougal, Wash.; groom of Klamath [Falls?], bride Miss Marjorie Converse. Sworn and filed 25 Feb. 1922. J. L. Garrett, County Auditor.\nNo. 8231 — **Harry E. Davis TO Ethel Coyle.** Affiant N. Minsky, of Portland, Ore.; groom Harry E. Davis of Portland, Ore.; bride Miss Ethel Coyle. Sworn and filed 25 Feb. 1922. J. L. Garrett, County Auditor.\nNo. 8232 — Edward P. Brands TO Bessie A. Schaefer. Affiant Martin J. Brands, of Portland, Ore.; bride Miss Bessie A. Schaefer. Sworn and filed 25 Feb. 1922. J. L. Garrett, County Auditor.",
+   "new_md5": "22cd12b9d62781eb6e9133c64f024aba"
+  },
+  {
+   "photo_id": 3519,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c69ab810b5f4e318fcdb97c677263650",
+   "new_text": "RETURN OF A MARRIAGE / In the [blank] of [blank], Sussex County. / Full name of Groom: Samuel Harman / Age: 28 / Color: Black / Nation or State: Delawarean / Residence: Sussex County / Occupation: Farmer / Full name of Bride: Mary C. Davis / Age: 19 / Color: Black / Nation or State: Delawarean / Residence: Sussex County / Name and birthplace of Groom's parents: Bowen [Harman] and Lydia Harman, Del[awareans] / Name and birthplace of Bride's parents: William H. Davis and Nancy Davis, Delawareans / Date of Marriage: Jany 27, 1884 / Number of previous marriages: Of Groom once, Of Bride none / I HEREBY CERTIFY that the marriage of the parties above named was duly solemnized or contracted by or before me, at the time and place stated. / WITNESS my hand this 27th day of Jany, 1884. / Signature: William R. Elis [as written] / Official Designation: Minister P.E. Church / Address: Millsboro, Del. / To the Recorder of Deeds of Sussex County. / [tab:] MARRIAGE RECORDS VOL. 74 P. 283",
+   "new_md5": "a1adffd8802dbd8adca0a2592a6f4b35"
+  },
+  {
+   "photo_id": 3521,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bd8f336a357b3c52aadac328822d86db",
+   "new_text": "RETURN OF A MARRIAGE / In the Town of Milton, Sussex County. / Full name of Groom: Robert B. Harmon / Age: 35 / Color: Collored [as written] / Nation or State: American Delawarean / Residence: Vicinity of Milton, Del. / Occupation: Farmer / Full name of Bride: Elizabeth Mosely / Age: 46 / Color: Collored [as written] / Nation or State: American Delawarean / Residence: Vicinity of Milton / Name and birthplace of Groom's parents: Elbert Harmon and Jolly Hammond, American Delawarean [as written across the lines] / Name and birthplace of Bride's parents: Thomas Morris and Leticia Morris, Delawarean / Date of Marriage: January 8th 1885 / Number of previous marriages: Of Groom X [as written], Of Bride 1 / I HEREBY CERTIFY that the marriage of the parties above named was duly solemnized or contracted by or before me, at the time and place stated. / WITNESS my hand this 8th day of January 1885. / Signature: James H. Ellegood [as written] / Official Designation: Minister / Address: Milton, Sussex Co., Del. / To the Recorder of Deeds of Sussex County. / [tab:] MARRIAGE RECORDS VOL. 75 P. 31",
+   "new_md5": "bf3490ceb222631772aba92d0d4d9f26"
+  },
+  {
+   "photo_id": 3536,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c0fc047964e2d7ba4e855d445cc08cd4",
+   "new_text": "STATE OF DELAWARE, BUREAU OF VITAL STATISTICS, CERTIFICATE OF MARRIAGE. Registered No. 36. / 1 DATE AND PLACE OF MARRIAGE: August 14, 1922, 8 P.M., Lewes, Lewes & Rehoboth Hundred, Sussex County, Del. / GROOM — 2 FULL NAME: Augustus Waples / 3 PRESENT RESIDENCE: Rehoboth, Sussex, Del. / 4 AGE AT LAST BIRTHDAY: 21 / 5 COLOR OR RACE: Col / 6 OCCUPATION: Labor / 7 NATIVITY: Delaware / 8 SINGLE: Single / 9 GROOM'S FATHER: George Waples, NATIVITY Delaware / 10 GROOM'S MOTHER: Emma Waples, NATIVITY Delaware / 11 NUMBER OF GROOM'S MARRIAGE: one / BRIDE — 12 FULL NAME: Amanda Jackson / 13 PRESENT RESIDENCE: Rehoboth, Sussex, Del. / 14 AGE AT LAST BIRTHDAY: 18 / 15 COLOR OR RACE: Col / 16 NATIVITY: Delaware / 17 SINGLE: Single / 18 BRIDE'S MAIDEN NAME: Amanda Jackson / 19 BRIDE'S FATHER: Harry Jackson, NATIVITY Delaware / 20 BRIDE'S MOTHER: Ebbett Jackson [as written], NATIVITY Delaware / 21 NUMBER OF BRIDE'S MARRIAGE: one / 22 [certification] Rev. J. M. Holland (Person performing ceremony) / 23 Residence: Lewes, Sussex, Del. / 25 Witness: John [surname partly illegible], Residence Lewes, Delaware / Filed August 15, 1922 / Local Registrar: [signature illegible] / Dist. No. 3, Sussex Co.",
+   "new_md5": "92c58d0f232e05ec994b6388e38ace0e"
+  },
+  {
+   "photo_id": 3537,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1ffb9ee779dd3581710ada77d4660873",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 1283. / 1. PLACE OF MARRIAGE: (A) COUNTY Belltown, Del. [fields as written]; (B) CITY OR TOWN Sussex / 2. DATE OF MARRIAGE: June 14, 1949, P.M. 4:30 / GROOM — 3. FULL NAME: George Edward Waples / 4. RESIDENCE: State Delaware, County Sussex, City or Town Rehoboth Beach, Del. / 5. COLOR OR RACE: Colored / 6. AGE LAST BIRTHDAY: 18 / 7. BIRTH DATE: Feb. 5, 193[year partly illegible] / 8. PREVIOUS MARITAL STATUS: Single / 10. BIRTHPLACE: Rehoboth Beach, Del. / 11. USUAL OCCUPATION: Labor / FATHER — 13. NAME: Augustus Waples / 14. NATIVITY: Delaware / MOTHER — 15. NAME: Amanda Waples / 16. NATIVITY: Delaware / BRIDE — 17. MAIDEN NAME: Helen Watiass [as written] / 18. RESIDENCE: State Delaware, County Sussex, City or Town Ellendale, Del. / 19. COLOR OR RACE: Colored / 20. AGE LAST BIRTHDAY: 18 / 21. BIRTH DATE: April 23, 1931 / 22. PREVIOUS MARITAL STATUS: Single / 24. BIRTHPLACE: Ellendale, Del. / 25. USUAL OCCUPATION: General House Work / FATHER — 27. NAME: Titus Young / 28. NATIVITY: Delaware / MOTHER — 29. NAME: Elizabeth Young / 30. NATIVITY: New Jersey / 31. [certification] Malachi C. Blakley, Minister (Person performing ceremony) / 33. RESIDENCE: Belltown, Sussex County, Del. / 34. WITNESSES: Linford Waples; Beatrice Waples — RESIDENCE: Rehoboth, Dela. / Local Registrar: Claudia B. Orr [as written] / DIST. NO. 3, Sussex Co. / FILED 6-20-1949 / [stamp:] RECEIVED AUG 5 1949, STATE BOARD OF HEALTH, BUREAU OF VITAL STATISTICS",
+   "new_md5": "5bec9b40e468fd10731615472cfdcabc"
+  },
+  {
+   "photo_id": 3539,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c9eb5f0614ce94d80dfc7b6a12b5ae89",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 497. / 1. PLACE OF MARRIAGE: (A) COUNTY Sussex; (B) CITY OR TOWN Millsboro; (C) HUNDRED 52 [as written] / 2. DATE OF MARRIAGE: April 1, 1952, P.M. 6-19 [time as written] / GROOM — 3. FULL NAME: Everett Lee Hall / 4. RESIDENCE: Millsboro, County Sussex, Del. / 5. COLOR OR RACE: Colored / 6. AGE LAST BIRTHDAY: 24 / 7. BIRTH DATE: 1927 / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: 1 / 10. BIRTHPLACE: Del. / 11. USUAL OCCUPATION: Laborer / FATHER — 13. NAME: Amos Hall / 14. NATIVITY: Del. / MOTHER — 15. NAME: Laura Hall / 16. NATIVITY: Del. / BRIDE — 17. MAIDEN NAME: Betty Bernice Jackson / 18. RESIDENCE: State Del., County Sussex, City or Town Millsboro / 19. COLOR OR RACE: Colored / 20. AGE LAST BIRTHDAY: 20 / 21. BIRTH DATE: 1932 / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1 / 24. BIRTHPLACE: Del. / 25. USUAL OCCUPATION: Factory work / FATHER — 27. NAME: Samuel B. Jackson / 28. NATIVITY: Del. / MOTHER — 29. NAME: Agnes Jackson / 30. NATIVITY: Del. / 31. [certification] Rev. F. R. Richardson, Minister (Person performing ceremony) / 33. RESIDENCE: Millsboro, Sussex County, Del. / 34. WITNESSES: Clarence Warren; Meredith Warren [as written]; Agnes Jackson / Local Registrar: [signature illegible] / FILED Apr 2, 1952",
+   "new_md5": "0a7349ec21b1b8b4d9286cbac1dc201c"
+  },
+  {
+   "photo_id": 3541,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "10a12cd9a5ae14f6af4cc5e33fb07d44",
+   "new_text": "STATE OF DELAWARE, BUREAU OF VITAL STATISTICS, CERTIFICATE OF MARRIAGE. Registered No. 5. / 1 DATE AND PLACE OF MARRIAGE: July 18, 1919, P.M., Marshallton, Del. / GROOM — 2 FULL NAME: Raymond R. Hall / 3 PRESENT RESIDENCE: Marshallton, Del. / 4 AGE AT LAST BIRTHDAY: 23 / 5 COLOR OR RACE: C[ol] / 6 OCCUPATION: Gardner / 7 NATIVITY: Del. / 8 SINGLE: Single / 9 GROOM'S FATHER: Perry Hall, NATIVITY Pa. / 10 GROOM'S MOTHER: Callie Hall, NATIVITY Pa. / 11 NUMBER OF GROOM'S MARRIAGE: One / BRIDE — 12 FULL NAME: Rachel A. Jackson / 13 PRESENT RESIDENCE: Rehoboth, Del. / 14 AGE AT LAST BIRTHDAY: 27 / 15 COLOR OR RACE: C[ol] / 16 NATIVITY: Del. / 17 SINGLE: Single / 19 BRIDE'S FATHER: Charles Jackson, NATIVITY Del. / 20 BRIDE'S MOTHER: Mary Jackson, NATIVITY Del. / 21 NUMBER OF BRIDE'S MARRIAGE: One / 22 [certification] A. H. Bell (Person performing ceremony) / 23 Residence: Wilmington, Del. / 25 Witnesses: Perry Hall; Callie Hall — Residence Marshallton, Del. / Filed 8-5-1919 / Local Registrar: Chas. A. Fletcher [as written] / Dist. No. 1, N. C. Co.",
+   "new_md5": "665fea16ad6be441c01757130d81965d"
+  },
+  {
+   "photo_id": 3542,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9b0c40c32e2c111f075679bda6b7cc21",
+   "new_text": "STATE OF DELAWARE, BUREAU OF VITAL STATISTICS, CERTIFICATE OF MARRIAGE. Registered No. 36. / 1 DATE AND PLACE OF MARRIAGE: August 14, 1922, 8 P.M., Lewes, Lewes & Rehoboth Hundred, Sussex County, Del. / GROOM — 2 FULL NAME: Augustus Waples / 3 PRESENT RESIDENCE: Rehoboth, Sussex, Del. / 4 AGE AT LAST BIRTHDAY: 21 / 5 COLOR OR RACE: Col / 6 OCCUPATION: Labor / 7 NATIVITY: Delaware / 8 SINGLE: Single / 9 GROOM'S FATHER: George Waples, NATIVITY Delaware / 10 GROOM'S MOTHER: Emma Waples, NATIVITY Delaware / 11 NUMBER OF GROOM'S MARRIAGE: one / BRIDE — 12 FULL NAME: Amanda Jackson / 13 PRESENT RESIDENCE: Rehoboth, Sussex, Del. / 14 AGE AT LAST BIRTHDAY: 18 / 15 COLOR OR RACE: Col / 16 NATIVITY: Delaware / 17 SINGLE: Single / 18 BRIDE'S MAIDEN NAME: Amanda Jackson / 19 BRIDE'S FATHER: Harry Jackson, NATIVITY Delaware / 20 BRIDE'S MOTHER: Ebbett Jackson [as written], NATIVITY Delaware / 21 NUMBER OF BRIDE'S MARRIAGE: one / 22 [certification] Rev. J. M. Holland (Person performing ceremony) / 23 Residence: Lewes, Sussex, Del. / 25 Witness: John [surname partly illegible], Residence Lewes, Delaware / Filed August 15, 1922 / Local Registrar: [signature illegible] / Dist. No. 3, Sussex Co.",
+   "new_md5": "92c58d0f232e05ec994b6388e38ace0e",
+   "text_source": "3536 (sweep cross-reference: duplicate image)"
+  },
+  {
+   "photo_id": 3544,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e03fc2c6111d51a49d27cafcaca8245b",
+   "new_text": "RETURN OF A MARRIAGE. / In the State of Del., Sussex County / Full name of Groom: Sidney Clark / Age: 26 / Color: black / Nation or State: Del / Residence: Rehoboth / Occupation: Laborer (Saw Mill) / Full name of Bride: Lillie May Jackson / Age: 19 / Color: black / Nation or State: Del / Residence: Rehoboth / Name and birthplace of bride's parents: Charles & Mary Jackson, Sussex County, Del. / Date of Marriage: May 1st 1898 / Number of previous marriages: Of Groom —, of Bride — / I hereby certify that the marriage of the parties above named was duly solemnized or contracted by or before me, at the time and place stated. / Witness my hand this First day of May 1898. / Signature: J. D. Reese [as written] / Official Designation: Minister / Address: Nassau, Del. / To the Recorder of Deeds of Sussex County. / [tab:] MARRIAGE RECORDS VOL. 77 P. 189",
+   "new_md5": "123d61ce45a977fc1a06a4c12bfda731"
+  },
+  {
+   "photo_id": 3566,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "cb6ac321953b6d328fc057d291c4daf4",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 81. / 1. PLACE OF MARRIAGE: (A) COUNTY Sussex; (B) CITY OR TOWN Georgetown, Del.; (C) HUNDRED Genyelbrig [as written] / 2. DATE OF MARRIAGE: Jan. 20th, 1945, P.M. 9 / GROOM — 3. FULL NAME: George Thompson / 4. RESIDENCE: State Del., County Sussex, City or Town Millsboro, Del. / 5. COLOR OR RACE: Col / 6. AGE LAST BIRTHDAY: 22 / 7. BIRTH DATE: June 14, [19]22 / 8. PREVIOUS MARITAL STATUS: yes [as written] / 9. NUMBER OF THIS MARRIAGE: One / 10. BIRTHPLACE: Del. / 11. USUAL OCCUPATION: Labor / FATHER — 13. NAME: Samuel Thompson / 14. NATIVITY: Del. / MOTHER — 15. NAME: Martha Thompson / 16. NATIVITY: Del. / BRIDE — 17. MAIDEN NAME: Bertha Clark / 18. RESIDENCE: State Del., County Sussex, City or Town Millsboro, Del. / 19. COLOR OR RACE: Col / 20. AGE LAST BIRTHDAY: 19 / 21. BIRTH DATE: May 21, 1925 / 22. PREVIOUS MARITAL STATUS: yes [as written] / 23. NUMBER OF THIS MARRIAGE: One / 24. BIRTHPLACE: Del. / 25. USUAL OCCUPATION: House work / FATHER — 27. NAME: Joseph Clark / 28. NATIVITY: Del. / MOTHER — 29. NAME: Elsie Clark / 30. NATIVITY: Del. / 31. [certification] Rev. C. D. Elliott (Person performing ceremony) / 33. RESIDENCE: Georgetown, Sussex County, Del. / 34. WITNESSES: Dorothy Thompson; Paul Thompson [readings as written] — RESIDENCE: Fairmount, Del. / Local Registrar: Mary P. Carmean [as written] / FILED Jan. 24, 1945 / [stamp:] RECEIVED FEB 16 1945, STATE BOARD OF HEALTH, BUREAU OF VITAL STATISTICS",
+   "new_md5": "d862f40f979fe5c9ac25d13fccd36e9c"
+  },
+  {
+   "photo_id": 3568,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2e23fd1175b62375dbc4d3f87cdab2e0",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 1640. / 1. PLACE OF MARRIAGE: (A) COUNTY Kent; (B) CITY OR TOWN Wyoming; (C) HUNDRED N. Murderkill / 2. DATE OF MARRIAGE: Aug. 25, 1953, P.M. 2:00 / GROOM — 3. FULL NAME: Wilson S. Wright / 4. RESIDENCE: State Del., County Sussex, City or Town Millsboro / 5. COLOR OR RACE: Amer. Indian / 6. AGE LAST BIRTHDAY: 27 / 7. BIRTH DATE: April 6, 1926 / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: 1st / 10. BIRTHPLACE: Millsboro, Del. / 11. USUAL OCCUPATION: Maintenance / 12. INDUSTRY OR BUSINESS: Townsend Inc., Millsboro / FATHER — 13. NAME: Wm. A. Wright / 14. NATIVITY: Del. / MOTHER — 15. NAME: Lottie E. Wright / 16. NATIVITY: Del. / BRIDE — 17. MAIDEN NAME: Bessie E. Morris / 18. RESIDENCE: State Del., County Sussex, City or Town Millsboro / 19. COLOR OR RACE: Amer. Indian / 20. AGE LAST BIRTHDAY: 28 / 21. BIRTH DATE: May 11, 1925 / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1st / 24. BIRTHPLACE: Millsboro, Del. / 25. USUAL OCCUPATION: Poultry / 26. INDUSTRY OR BUSINESS: [ditto] / FATHER — 27. NAME: David Wesley Morris / 28. NATIVITY: Del. / MOTHER — 29. NAME: Eliza Jane Morris / 30. NATIVITY: Del. / 31. [certification] James J. Von Hagel, Rev. (Person performing ceremony) / 33. RESIDENCE: Wyoming, Kent County, Del. / 34. WITNESSES: Virginia Von Hagel; Jean Von Hagel — RESIDENCE: Wyoming, Del. / Local Registrar: Elia C. Taylor [as written] / DIST. NO. 2, Kent Co. / FILED Aug. 28, 1953",
+   "new_md5": "28d2842e3236bddb290395e7bc07953a"
+  },
+  {
+   "photo_id": 3592,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5d8a34a8f1c3803d57a8cc02db7dcd12",
+   "new_text": "STATE OF DELAWARE, BUREAU OF VITAL STATISTICS, CERTIFICATE OF MARRIAGE. Registered No. 18. / 1 DATE AND PLACE OF MARRIAGE: April 3d, 1921, 1 P.M., Harrington, Kent County, Del. / GROOM — 2 FULL NAME: Charles Lawrence Thompson / 3 PRESENT RESIDENCE: Fston [as written; Felton], Kent, Del. / 4 AGE AT LAST BIRTHDAY: 21 / 5 COLOR OR RACE: Colord [as written] / 6 OCCUPATION: Laborer / 7 NATIVITY: Millsboro, Del. / 8 SINGLE: Single / 9 GROOM'S FATHER: John Thompson, NATIVITY Delaware / 10 GROOM'S MOTHER: Mary Elizabeth [Thompson], NATIVITY Delaware / 11 NUMBER OF GROOM'S MARRIAGE: One / BRIDE — 12 FULL NAME: Clara Hix / 13 PRESENT RESIDENCE: Felton, Kent, Del. / 14 AGE AT LAST BIRTHDAY: 28 / 15 COLOR OR RACE: Colored / 16 NATIVITY: Delaware / 17 SINGLE: Single / 19 BRIDE'S FATHER: John Hix, NATIVITY Delaware / 20 BRIDE'S MOTHER: Katie Tribett, NATIVITY Del. / 21 NUMBER OF BRIDE'S MARRIAGE: One / 22 [certification] Rev. William Stuart (Person performing ceremony) / 23 Residence: Harrington, Kent, Del. / 25 Witness: Fred Gunner [as written], Residence Harrington / Filed April 4th, 1921 / Local Registrar: Gordon Riley [as written] / Dist. No. 3, Kent Co.",
+   "new_md5": "763c354bc2747bf59663e62814e95730"
+  },
+  {
+   "photo_id": 3602,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a597413e594a952572851ccce0e856d0",
+   "new_text": "Return of a Marriage. / In the village of Millsboro, Sussex County, Delaware / Full name of Groom: John W. Thompson / Age: 24 years / Color: Black / Nation or State: Delaware / Residence: Indian River Hd. / Occupation: Farmer / Full name of Bride: Mary E. Street / Age: 18 years / Color: Black / Nation or State: Delaware / Residence: Indian River Hd. / Name and birthplace of bride's parents: Wingate B. Street of Del. and Sarah E. Harmon of Del. / Date of Marriage: February 27 1902 / Number of previous marriages: Of Groom —, of Bride — / I hereby certify that the marriage of the parties above named was duly solemnized or contracted by or before me, at the time and place stated. / Witness my hand this 2nd day of April A.D., 1902. / Signature: Lewis W. Wells [as written] / Official Designation: Rector St. Mark's P.E. Ch[urch] / Address: Millsboro, Del. / To the Recorder of Deeds of Sussex County. / [tab:] MARRIAGE RECORDS VOL. 78 P. 25",
+   "new_md5": "96f99bc7d7e10ac637be1279910d762a"
+  },
+  {
+   "photo_id": 3639,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "03faf7975b22e9b9f371b44dc1827e45",
+   "new_text": "APPLICATION FOR MARRIAGE LICENSE, No. F-4, County of Dauphin. We, the undersigned, in accordance with the statement hereinafter contained, the facts set forth wherein we and each of us do solemnly swear are true to the best of our knowledge and belief, do hereby make application to the Clerk of the Orphans' Court of Dauphin County, Pennsylvania, for a license to marry. [signed] Charles M. Coursey; Cecelia Sterrett. / Statement of Male — Full name and surname: Charles M. Coursey / Color: Colored / Relationship of parties: None / Occupation: Guard Factory [as written] / Birthplace: Delaware / Residence: Philadelphia / Age: 22 yrs. / Previous marriage or marriages: No / Is applicant afflicted with any transmissible disease: No / Name and surname of father: Charles L. Coursey; of mother: Carrie May Coursey / Maiden name of mother: Carrie Johnson [written across the surname line as \"Charles Johnson\" corrected to Johnson] / Residence of father: Delaware; of mother: Delaware / Color of father: Colored; of mother: Colored / Occupation of father: Farmer; of mother: House wife / Birthplace of father: Delaware; of mother: Delaware / Is applicant an imbecile, epileptic, of unsound mind…: No / Has applicant, within five years, been an inmate of any county asylum…: No / Is applicant physically able to support a family: Yes / Signature of applicant: Charles M. Coursey. / Statement of Female — Full name and surname: Cecelia Sterrett / Color: Colored / Occupation: Police Dispenser [as written] / Birthplace: Wilmington, Delaware / Residence: 154 Ridge St., Steelton, Pa. / Age: 20 yrs. / Previous marriage or marriages: No / Is applicant afflicted with any transmissible disease: No / Name and surname of father: John A. Sterrett; of mother: Mary L. Sterrett / Maiden name of mother: Mary L. Johnson / Residence of father: 154 Ridge St., Steelton / Color of father: Colored; of mother: Colored / Occupation of father: Minister; of mother: House wife / Birthplace of father: New York; of mother: Delaware / Is applicant an imbecile, epileptic, of unsound mind…: No / Signature of applicant: Cecelia Sterrett. / Sworn and subscribed before me this Thirty-first day of May A.D. 1924. Lillie M. Montgomery, Clerk of the Orphans' Court. / Consent of Mary L. Sterrett, mother of girl, duly attested and acknowledged, to this marriage filed. / In accordance with above application a Marriage License was issued in due form of law, this 31 day of May A.D. 1924. Lillie M. Montgomery, Clerk of the Orphans' Court. / Duplicate Certificate signed by Rev. J. Albert S. Sterrett, certifying to the solemnization of said marriage at Steelton, Pa. on June 1, 1924, received and filed.\n[p. 176, the facing application, summarized:] Charles F. Williams (Color: White; age 48; Occupation: Manager; Birthplace: Liverpool, Nova Scotia; Residence: Hagerstown, Md.; divorced 1920, Boston Courts, \"cruel and abusive treatment\"; father Andrew Williams, Sail Maker, b. Scotland, dead; mother Elmira Williams, maiden name Elmira Stevens, b. Liverpool, N.S., dead) and Anna M. Smith (Color: White; age 45; Occupation: Saleslady; Birthplace: New Brighton, Pa.; Residence: Pittsburgh, Pa.; divorced, Beaver Co. No. 394, Term 1920; father James Smith, Iron Moulder, b. New Brighton, Pa.; mother Katharine Smith, maiden name Katharine Sheridan). Sworn 31 May 1924; Duplicate Certificate signed by Merlo Cope, Alderman, certifying solemnization at Harrisburg, Pa. on May 31, 1924.",
+   "new_md5": "441cabb7cacbe4f8c726b3fe63c4a5d1"
+  },
+  {
+   "photo_id": 3655,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c436874c524242602beaade631eb0124",
+   "new_text": "STATE OF NORTH-CAROLINA, [Granville] County. / Know all men by these presents, That We, Elias Puckram & Moses Jones are held and firmly bound unto Gabriel Holmes, Esquire, Governor, &c. or his successors in office, in the full sum of five hundred pounds, current money, to be paid to the said Governor, his successors or assigns, for the which payment well and truly to be made and done we bind ourselves, our heirs, executors and administrators, jointly and severally, firmly by these presents, sealed with our seals, and dated this 24th day of June A.D. 1824. / THE condition of the above obligation is such, that whereas, the above bounden E. Puckrum hath made application for a license for Marriage to be celebrated between him and Chasey Scott of the county aforesaid: Now, in case it shall not appear hereafter, that there is any lawful cause or impediment to obstruct the said marriage, then the above obligation to be void; otherwise to remain in full force and virtue. / Signed, sealed, and delivered in the presence of Wm. H. [illegible]. / Elias [his X mark] Puckram [seal] / M. Jones Junr [seal]",
+   "new_md5": "53de5f4e6ac7174d0ab3d9669d0586ca"
+  },
+  {
+   "photo_id": 3703,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e60867ee18703a78a7a1a56d39a201bd",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 4339. / 1. PLACE OF MARRIAGE: (A) COUNTY Sussex; (B) CITY OR TOWN Milton; (C) HUNDRED Broadkiln [as written; Broadkill] / 2. DATE OF MARRIAGE: September 16, 1947, P.M. 9:30 / GROOM — 3. FULL NAME: Hersel Davis [written \"Donis\"] / 4. RESIDENCE: State Delaware, County Sussex, City or Town Milton / 5. COLOR OR RACE: calared [as written] / 6. AGE LAST BIRTHDAY: 34 / 7. BIRTH DATE: June 1913 / 8. PREVIOUS MARITAL STATUS: Single / 9. NUMBER OF THIS MARRIAGE: one / 10. BIRTHPLACE: Delaware / 11. USUAL OCCUPATION: Farmer / FATHER — 13. NAME: Morris Davis / 14. NATIVITY: Delaware / MOTHER — 15. NAME: Hester Davis / 16. NATIVITY: Delaware / BRIDE — 17. MAIDEN NAME: Myrtle Mosley / 18. RESIDENCE: State Delaware, County Sussex, City or Town Milton / 19. COLOR OR RACE: calared [as written] / 20. AGE LAST BIRTHDAY: 34 / 21. BIRTH DATE: Sept. 5th 1913 / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: One / 24. BIRTHPLACE: Delaware / 25. USUAL OCCUPATION: House work / FATHER — 27. NAME: Harry Mosley / 28. NATIVITY: Delaware / MOTHER — 29. NAME: Maggie Mosley / 30. NATIVITY: Delaware / 31. [certification] Rev. G. S. Sterling, Pastor (Person performing ceremony) / 33. RESIDENCE: Milton, Sussex County, Delaware / 34. WITNESS: Carrie Sterling — RESIDENCE: Milton, Del. / Local Registrar: Mary P. Carmean [as written] / FILED Sept. 19, 1947 / [stamp:] RECEIVED OCT 17 1947, STATE BOARD OF HEALTH, BUREAU OF VITAL STATISTICS",
+   "new_md5": "d618a826725e5d614a12a577b041d999"
+  },
+  {
+   "photo_id": 3704,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8d12112993f94d7a437b3a4a6955e359",
+   "new_text": "CERTIFICATE OF MARRIAGE, STATE OF DELAWARE, BOARD OF HEALTH. FILE NO. 2382. / 1. PLACE OF MARRIAGE: (A) COUNTY Kent; (B) CITY OR TOWN Harrington; (C) HUNDRED Mispillion / 2. DATE OF MARRIAGE: August 8, 1952, A.M. 9:00 / GROOM — 3. FULL NAME: Maurice Allen Mosley / 4. RESIDENCE: State Delaware, County Sussex, City or Town Millsboro / 5. COLOR OR RACE: Negro / 6. AGE LAST BIRTHDAY: 18 / 7. BIRTH DATE: August 15 [year not entered legibly] / 8. PREVIOUS MARITAL STATUS: Single / 10. BIRTHPLACE: Millsboro, Delaware / 12. INDUSTRY OR BUSINESS: Labor / FATHER — 13. NAME: Hersel Davis / 14. NATIVITY: Delaware / MOTHER — 15. NAME: Myrtle Davis / 16. NATIVITY: Delaware / BRIDE — 17. MAIDEN NAME: Ardith P. Harmon / 18. RESIDENCE: State Delaware, County Sussex, City or Town Millsboro / 19. COLOR OR RACE: Negro / 20. AGE LAST BIRTHDAY: 18 / 21. BIRTH DATE: July 22 [year not entered legibly] / 22. PREVIOUS MARITAL STATUS: Single / 23. NUMBER OF THIS MARRIAGE: 1 / 24. BIRTHPLACE: Millsboro, Delaware / 26. INDUSTRY OR BUSINESS: House wife / FATHER — 27. NAME: Oscar P. Harmon / 28. NATIVITY: Delaware / MOTHER — 29. NAME: Lillian Harmon / 30. NATIVITY: Delaware / 31. [certification] Thaddeus Hackett, Minister (Person performing ceremony) / 33. RESIDENCE: Harrington, Kent County, Del. / 34. WITNESSES: Naomi Cornish [reading uncertain]; Esther Hackett — RESIDENCE: Harrington / Local Registrar: Helen A. Moon [as written] / DIST. NO. 4, Kent Co. / FILED Aug 20, 1952 / [stamp:] STATE BOARD OF HEALTH, VITAL STATISTICS DEPARTMENT, NOV 6 — 1952",
+   "new_md5": "e7ffaa19aa196a0e99a52677e0f764e4",
+   "text_source": "3434 (sweep cross-reference: duplicate image)"
+  }
+ ],
+ "untouched": [
+  {
+   "photo_id": 3429,
+   "pre_state": "PRESENT",
+   "pre_md5": "ce9db254923cee67beb0075f0a5a7eed",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3432,
+   "pre_state": "PRESENT",
+   "pre_md5": "6b1565e16fd4f58a8545d6d066b7f11a",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3433,
+   "pre_state": "PRESENT",
+   "pre_md5": "c5663d344f24240f4b00834192e8f550",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3435,
+   "pre_state": "PRESENT",
+   "pre_md5": "1c72a76f42ee22d5fa4d5c1c8388d1b2",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3469,
+   "pre_state": "PRESENT",
+   "pre_md5": "986b4a823b9ece3638e1389c325c4342",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3470,
+   "pre_state": "PRESENT",
+   "pre_md5": "09172f88def3da86224c96ffd62de2bc",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3471,
+   "pre_state": "PRESENT",
+   "pre_md5": "acea4bae9e96dbe380d702f7dbd4c18f",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3472,
+   "pre_state": "PRESENT",
+   "pre_md5": "2b0ac9e62dea59744a92d315d859fd4c",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3473,
+   "pre_state": "PRESENT",
+   "pre_md5": "8ae1af05f673e6e627d6f19a8f806636",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3480,
+   "pre_state": "PRESENT",
+   "pre_md5": "5912ac761c25e043d5929aaef7b60809",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  }
+ ],
+ "title_fixes": [],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}
