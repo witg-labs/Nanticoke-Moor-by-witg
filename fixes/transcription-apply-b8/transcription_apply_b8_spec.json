@@ -1,0 +1,632 @@
+{
+ "package": "transcription-apply-b8",
+ "slug": "transcription-apply-b8",
+ "built": "2026-12-04",
+ "source_verdicts": "document-sweep/BATCH4i_trees_maps_cards.md + BATCH4j_misc.md (2026-12-03 sweep)",
+ "source_audit": "chore/transcription-apply-audit @ bac57508723f8ef3431e1219a2b2a28de96674f4 (per-record pre-states, cross-checked byte-for-byte against the live photos.json export fetched 2026-12-04; the two agree on all 75 records); global baseline re-armed post-b7 (upc non-empty 873)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 873
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 902
+ },
+ "records": [
+  {
+   "photo_id": 615,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Grace Geneva WILSON\n2nd: Howard Clifton WILSON Sr.; Bessie Alice MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy GRINAGE; James CARTER; Mary GREENAGE; Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (no surname shown) (parents of Catharine MORGAN). Remaining 5th-generation boxes blank.",
+   "new_md5": "625ba75b09147da6d5e60cd870510f0c"
+  },
+  {
+   "photo_id": 912,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Sarah Virginia DURHAM\n2nd: Hewitt DURHAM; Angelica Songo DURHAM\n3rd: Nehemiah DURHAM \"perhaps\"; (mother's box blank); Rev. William DURHAM; Mahala SONGO\n4th: George DURHAM; Susan DURHAM (parents of Rev. William DURHAM); other 4th-generation boxes blank\n5th: Isaiah DURHAM and \"Mary or Maria\" (parents of George DURHAM); Benjamin DURHAM Sr. and Elizabeth Handsor (SP VAR) (parents of Susan DURHAM). Remaining 5th-generation boxes blank.",
+   "new_md5": "807cf5bf7cece5534d27cfa32d1ed62e"
+  },
+  {
+   "photo_id": 1038,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "To all whom it may Concern:\n\nKnow Ye, That Joshua L Gray, a Private of Captain Pyrrhus Woodward Company, (C,) [illegible] Regiment of Foot Vol[unteers], who was enrolled on the 27 day of August one thousand eight hundred and Sixty one to serve Three years or during the war, is hereby Discharged from the service of the United States, this 20 day of December, 1861, at Camp Wickliffe Ky by reason of Physical inability.\n\n(No objection to his being re-enlisted is known to exist.*)\n\nSaid Joshua L Grey was born in Salem County in the State of New Jersey, is 19 years of age, 5 feet 6 inches high, Dark complexion, Blue eyes, Dark hair, and by occupation, when enrolled, a Farmer.\n\nGiven at Camp Wickliffe this 31st day of December 1861.\n\nCapt Pyrrhus Woodward\n\n*This sentence will be erased should there be any thing in the conduct or physical condition of the soldier rendering him unfit for the Army.\n\nGov. Print Office, May 15, 1861\n\n[Red-ink endorsements at lower right are only partly legible; one line appears to record muster-out at Louisville Ky., Dec. 26, 1861, \"By order of Genl. Buell\" — not asserted. A diagonal pencil note at top right is illegible.]",
+   "new_md5": "66acaf17ef61a762f8f96df933e5989f"
+  },
+  {
+   "photo_id": 1266,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Reginald HITCHENS\n2nd: Harvey Eli HITCHENS; Virginia May THOMPSON\n3rd: Joshua S. HITCHENS; Mary Elizabeth COURSEY; (Virginia's father box blank); Sarah Ada F. THOMPSON\n4th: John W. THOMPSON; Sarah Ann HARMON (parents of Sarah Ada F. THOMPSON); other 4th-generation boxes blank\n5th: Clem THOMPSON and Mollie STREET (parents of John W. THOMPSON); John H. HARMON and Lovinia SAMMONS (parents of Sarah Ann HARMON). Remaining 5th-generation boxes blank.",
+   "new_md5": "6c671eb58d06e343b3d75641f099291c"
+  },
+  {
+   "photo_id": 1376,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"The chart reflects the following:\"\n\"1. Jesse Dean, died 1842 is the son of Selah Oakey (Butcher?) and a Dean mother, out of wedlock.\"\n\"2. Thomas S. Butcher is the out-of-wedlock son of Selah Oakey (Butcher?) and a Butcher mother.\"\n\"3. Children of Selah Oakey (Butcher?) and another Dean mother: Rebecca Dean m Daniel Durham, Phebe Dean m Thomas Benson, Mary Dean m Robert Miller and John Dean unmarried.\"\nNote: \"Sex of Selah Oakey undetermined — see discussion below.\"\nDiagram labels: \"Dean mother — out of wedlock — Selah Oakey (Butcher?)\"; below Jesse Dean: \"Jesse Dean died in 1842 after buying land from Thomas Carney in 1840\"; \"Selah Oakey (Butcher?) — out of wedlock — Butcher Mother, marital status unknown but probably out of wedlock\" → \"Thomas S. Butcher\"; \"Postulated Dean Mother, probably out of wedlock\" → \"Rebecca Dean Durham (wife of Daniel); Phebe Dean Benson (wife of Thomas); Mary Dean Miller (wife of Robert); John Dean, unmarried.\"",
+   "new_md5": "a3eee6da8a30606cad06898e3b00a340"
+  },
+  {
+   "photo_id": 1626,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Janice Alicia Morris\n2nd: William K W Mosley-Morris; Leola Beatrice Reed\n3rd: Frankford Mosley; Cora Lela Morgan; Joseph Luther Reed; Beatrice A. Morgan\n4th: Return Mosley; Sophia Mosley; William Henry Morgan; Cora May Carney; Isaac Luther Reed; Rebecca J. Kimmey; Harvey W. Morgan Sr.; Sarah E. Carney\n5th: John M. Mosley and Elizabeth J. Johnson (parents of Return Mosley); Joseph C. Mosley and Margaret A. Carney (parents of Sophia Mosley); Napoleon Bonaparte Morgan and Henrietta F. Durham (parents of William Henry Morgan); James Perry Carney and Harriett N. Durham (parents of Cora May Carney); Edward Reed and Marcy Sammons (parents of Isaac Luther Reed); Joseph H. Kimmey and Nancy H. Mosley (parents of Rebecca J. Kimmey); James Kenneth Morgan and Araminta Sisco (parents of Harvey W. Morgan Sr.); parents of Sarah E. Carney blank.",
+   "new_md5": "0d857591c27bd7ea4521227810d6ecc9"
+  },
+  {
+   "photo_id": 1835,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Willard MOSLEY\n2nd: Levi H. MOSLEY; Elizabeth B. PRITCHETT\n3rd: Alexander MOSLEY; Rebecca Ann MILLER; Alexander PRITCHETT; Annie Mariah CLARK\n4th: Purnell MOSLEY; Rebecca MILLER; Isachar MILLER; Eliza (no surname shown); Samuel PRITCHETT; Jemima (no surname shown); CLARK (surname only, father of Annie Mariah); (mother of Annie Mariah blank)\n5th: John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Purnell MOSLEY); all other 5th-generation boxes blank.",
+   "new_md5": "8114a4f66b50987c61ab18de32e706e4"
+  },
+  {
+   "photo_id": 1919,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Frances I. MORGAN\n2nd: Homer Anthony MORGAN; Emma Caroline MORRIS\n3rd: Napoleon Bonaparte MORGAN; Henrietta F. DURHAM; Oscar Burton MORRIS; Sarah Edith OWENS\n4th: James H. MORGAN Sr.; Henrietta CARTER; Benjamin DURHAM; Sarah Ann HOH (SP VAR); Robert B. MORRIS; Julia CLARK; Caleb or Charles OWENS; Letisha RIDGEWAY\n5th: MORGAN (surname only) and blank (parents of James H. MORGAN Sr.); William CARTY and Elizabeth WYATT (parents of Henrietta CARTER); Handsor DURHAM and Margaret Concealler OC (SP - VAR) (parents of Benjamin DURHAM); Cornelius Hansley OH (SP VAR) and Marie Ann Hansley (SP VAR) (parents of Sarah Ann HOH); MORRIS (surname only) and blank (parents of Robert B. MORRIS); Thomas or Whittington CLARK and Elizabeth MORRIS (parents of Julia CLARK); parents of Caleb or Charles OWENS blank; Tilghman RIDGEWAY and Sina MOSLEY (parents of Letisha RIDGEWAY).",
+   "new_md5": "2fda2e4e8ce61ea8065f632393ef70a1"
+  },
+  {
+   "photo_id": 2046,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Amy Corinne REED\n2nd: Allen Thomas REED; Mary Virginia SAMMONS\n3rd: William Thomas REED; Mary Emma MOSLEY; William Garfield SAMMONS; Ella DURHAM\n4th: William Henry REED; Beulah MORGAN; Charles Henry MOSLEY; Anna Elizabeth DEAN; Nehemiah Morris SAMMONS; Mary Elizabeth Munce (SPEL-VAR); Hewitt DURHAM; Angelica Songo DURHAM\n5th: Allen REED and GIMSON-JEMSON-JENSON-JAME [box text runs to the chart edge and appears truncated] (parents of William Henry REED); John H. MORGAN and Mary Ann COKER (parents of Beulah MORGAN); Wingate MOSLEY and Nancy (parents of Charles Henry MOSLEY); Robert DEAN and Catharine MORGAN (parents of Anna Elizabeth DEAN); Isaac SAMMONS Sr. and Esther Hansley (SP VAR) (parents of Nehemiah Morris SAMMONS); Robert Munce (SPEL-VAR) Jr. and Jemima Handsor (SP VAR) (parents of Mary Elizabeth Munce); Nehemiah DURHAM \"perhaps\" and blank (parents of Hewitt DURHAM); Rev. William DURHAM and Mahala SONGO (parents of Angelica Songo DURHAM).",
+   "new_md5": "99188058f88614e8d2821792f9f1008a"
+  },
+  {
+   "photo_id": 2218,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Luther SAMMONS\n2nd: Luther Mosley SAMMONS Sr.; Bertha Caroline MORRIS\n3rd: Arthur Charles SAMMONS; Rosella M. MOSLEY; Alfred Napoleon MORRIS; Edith Gertrude SAMMONS\n4th: Benjamin H. SAMMONS; Margaret Jane RIDGWAY; Harry C. MOSLEY; Ellen or Ella MOSLEY; Oscar Burton MORRIS; Sarah Edith OWENS; Perry Thomas SAMMONS; Bertha E. DEAN\n5th: Isaac SAMMONS \"perhaps\" and blank (parents of Benjamin H. SAMMONS); William RIDGWAY and Anna Maria Hansor (SP VAR) (parents of Margaret Jane RIDGWAY); Philip H. MOSLEY and Elizabeth Handzor (SP VAR) (parents of Harry C. MOSLEY); Purnell P. MOSLEY and Eliza Jane JOHNSON (parents of Ellen or Ella MOSLEY); Robert B. MORRIS and Julia CLARK (parents of Oscar Burton MORRIS); Caleb or Charles OWENS and Letisha RIDGEWAY (parents of Sarah Edith OWENS); Nehemiah Morris SAMMONS and Mary Elizabeth Munce (SPEL-VAR) (parents of Perry Thomas SAMMONS); William Frank DEAN and Elizabeth MOSLEY (parents of Bertha E. DEAN).",
+   "new_md5": "9d125e888213b9b1c9e51773f5eeb4d5"
+  },
+  {
+   "photo_id": 2222,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Perry William \"Bill\" SAMMONS Sr.\n2nd: Perry Thomas SAMMONS; Bertha E. DEAN\n3rd: Nehemiah Morris SAMMONS; Mary Elizabeth Munce (SPEL-VAR); William Frank DEAN; Elizabeth MOSLEY\n4th: Isaac SAMMONS Sr.; Esther Hansley (SP VAR); Robert Munce (SPEL-VAR) Jr.; Jemima Handsor (SP VAR); Robert DEAN; Catharine MORGAN; Wingate MOSLEY; Nancy (no surname shown)\n5th: John SAMMONS OR SALMONS and Nancy (parents of Isaac SAMMONS Sr.); parents of Esther Hansley blank; Robert Munce (SPEL-VAR) Sr. and \"possibly Margaret\" (parents of Robert Munce Jr.); Nehemiah Handsor (SP VAR) Jr. and blank (parents of Jemima Handsor); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); parents of Nancy blank.",
+   "new_md5": "06da4333720fe54da0212772a2bd810e"
+  },
+  {
+   "photo_id": 2308,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Gertrude Haywood STREET\n2nd: Harry T. STREET; Mary Elizabeth THOMPSON\n3rd: Wingate T. STREET; Sarah Elizabeth HARMON; Jeremiah THOMPSON; Mary A. HANZER\n4th: Theophilus STREET; Patience JOHNSON; William Coard HARMON; Sarah A. Hansor (SP VAR); Wallace THOMPSON; Elizabeth H. (surname cut off in box); John C. HANZER; Mary A. JOHNSON\n5th: Wingate STREET and Nancy Catherine CLARK (parents of Theophilus STREET); Burton JOHNSON (the tanner) and blank (parents of Patience JOHNSON); Emmanuel HARMON and Rachel A. JOHNSON (parents of William Coard HARMON); parents of Sarah A. Hansor blank; parents of Wallace THOMPSON blank; parents of Elizabeth H. blank; Jacob Hansor (SP VAR) and Nancy (parents of John C. HANZER); Burton JOHNSON and Sally (parents of Mary A. JOHNSON).",
+   "new_md5": "7716f962b7cd4aa69b25d8f913339f7b"
+  },
+  {
+   "photo_id": 2322,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Mildred Townson STREET\n2nd: Robert Pernell STREET; Mathilda A. JACKSON\n3rd: David P. STREET; Matilda A. JOHNSON; Robert B. JACKSON; Lydia Ann WRIGHT\n4th: Wingate STREET; Nancy Catherine CLARK; Purnal or Return JOHNSON; Ann BAILEY; William Wesley JACKSON; Elizabeth PALMER; Phillip WRIGHT; Hannah or Anna JOHNSON\n5th: Warren WRIGHT and Maria SOCKUM (parents of Phillip WRIGHT); Robert JOHNSON and Mary (parents of Hannah or Anna JOHNSON); all other 5th-generation boxes blank.",
+   "new_md5": "0b083b8a36a69f3b9fe244ed503c95e2"
+  },
+  {
+   "photo_id": 2362,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: John Asbury THOMPSON\n2nd: John W. THOMPSON; Sarah Ann HARMON\n3rd: Clem THOMPSON; Mollie STREET; John H. HARMON; Lovinia SAMMONS\n4th: Emmanuel HARMON; Rachel A. JOHNSON (parents of John H. HARMON); parents of Clem THOMPSON, Mollie STREET, and Lovinia SAMMONS blank\n5th: all boxes blank.",
+   "new_md5": "d39526c9a9de51bba44f4c4acb1a29d5"
+  },
+  {
+   "photo_id": 2364,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Bartholomew THOMPSON\n2nd: John W. THOMPSON; Sarah Ann HARMON\n3rd: Clem THOMPSON; Mollie STREET; John H. HARMON; Lovinia SAMMONS\n4th: Emmanuel HARMON; Rachel A. JOHNSON (parents of John H. HARMON); parents of Clem THOMPSON, Mollie STREET, and Lovinia SAMMONS blank\n5th: all boxes blank.",
+   "new_md5": "20cad0ff4386415038107138eabbc9d1"
+  },
+  {
+   "photo_id": 2392,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Ida Rheba CARTER\n2nd: George Elwood CARTER; Rheba Dean MOSLEY\n3rd: George William OW CARTER (as printed); Sally Belle CARNEY; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: George Thomas CARTER; Lina MOSLEY; James CARNEY; Anna HARMON; Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of George Thomas CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
+   "new_md5": "10feea62b15befed20be8c0380da1b7e"
+  },
+  {
+   "photo_id": 2449,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "62b8175c6b3e62214023920435cb09a5",
+   "new_text": "NETHER PROVIDENCE HIGH SCHOOL\nWALLINGFORD, PENNSYLVANIA\n\nTHIS CERTIFIES THAT\nHazel Lucretia Chambers\nHAS COMPLETED THE REQUIREMENTS FOR GRADUATION AS APPROVED BY THE BOARD OF SCHOOL DIRECTORS AND IS HEREBY AWARDED THIS\nDIPLOMA\n\nGIVEN THIS THIRTEENTH DAY OF JUNE 1941\n\nDonald C. DeHart, SUPERVISING PRINCIPAL\n[Board of Directors signatures partly illegible.]",
+   "new_md5": "875ebb1a420a987e51679a69fb444ebc"
+  },
+  {
+   "photo_id": 2472,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Clarence W. WILSON\n2nd: Howard Clifton WILSON Sr.; Mabel MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
+   "new_md5": "d9d686df3dc1c4cc580427865412141c"
+  },
+  {
+   "photo_id": 2479,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Howard Clifton WILSON Jr.\n2nd: Howard Clifton WILSON Sr.; Bessie Alice MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
+   "new_md5": "0949850ee4713983c4336e0a702e090c"
+  },
+  {
+   "photo_id": 2491,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Lillian Mae WILSON\n2nd: Howard Clifton WILSON Sr.; Mabel MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
+   "new_md5": "2f95f852d3ff36df4b1657502332f958"
+  },
+  {
+   "photo_id": 2495,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: Lillian Marion PIERCE\n2nd: Mayhew G. PIERCE Sr.; Anna M. GREEN\n3rd: Robert PIERCE; Prudence (no surname shown); Isaac J. GREEN; Mildred Cordelia DRIGGUS\n4th: (parents of Robert PIERCE blank); (parents of Prudence blank); Isaac GREEN; Margaret Annie DURHAM; Robert Mitchell DRIGGUS; Caroline MILLER\n5th: Levi GREEN and Mary ARGO (parents of Isaac GREEN); Elisha DURHAM and Sarah CARNEY (parents of Margaret Annie DURHAM); Alfred DRIGGUS and Mary A. HARMON (parents of Robert Mitchell DRIGGUS); parents of Caroline MILLER blank.",
+   "new_md5": "78705af44308fd32bd32a38546a9e9cf"
+  },
+  {
+   "photo_id": 2659,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ac189d814cacab4e1143b863274a3561",
+   "new_text": "BETHEL AME CEMETERY; Beach Hwy; Broadkill Rd; Route 16; Union St / Union St Ext (Route 5); Route 22B; Route 22A; Morris Ave Ext; Morris Ave; Business Park Ln; Palmer St; Bennett St; Frederic St; Bay Ave; Atlantic Ave; Sussex St; Country Rd; Colwell St; Baywood St; Yew St; Hemlock St; Cedar St; Pine St; Spruce St; Behringer St; Palm St; Willow St; Route 197; Tobin Dr; Betts St; Wagres St [as printed]; Jones Ave; Westside Ave; Tessa Terrace.",
+   "new_md5": "1bb41f11bc0f0e1b076d215b5663227c"
+  },
+  {
+   "photo_id": 2706,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9f437a0eb122a9147bf25d04085ee480",
+   "new_text": "CONGREGATIONAL CEMETERY; Beach Hwy; Milton Ellendale Hwy; Broadkill Rd (Route 16); Union St Ext / Union St (Route 5); Mulberry St Ext; Mulberry St; Lincoln Rd; Business Park Ln; Morris Ave Ext; Morris Ave; Orchard St; Wagres St; Betts St; Tobin Dr; Route 197; N Spinnaker Ln; Spinnaker Ln; Mermaid Ln; Sailor Ln; Garos Ln; Dovay Circle.",
+   "new_md5": "0700e0b0bc2211da3b5ee954f6a8226e"
+  },
+  {
+   "photo_id": 2714,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3a2e0667c035cae449073b83969cfd47",
+   "new_text": "State of Delaware, Kent County, ss: William Corney makes solemn oath that he has made due inquiry concerning the goods chattels and moneys that were of Perry Caulk, dec'd, and that the within is a list of all the goods chattels and moneys that were of Perry Caulk which have come to the knowledge of this deponent.\n\nSworn & subscribed May 3rd 1865 Before [illegible], Register.\n\nWilliam Corney",
+   "new_md5": "2cdd11f81c7d15c6e18469d88fd84e77"
+  },
+  {
+   "photo_id": 2715,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "325599a80a2311ad05748df68d31be93",
+   "new_text": "State of Delaware, KENT COUNTY, SS.\n\nTo Elihu Jefferson & Ephraim Garrison, Judicious and impartial citizens of Kent County, aforesaid, GREETING:\n\nYOU ARE HEREBY APPOINTED APPRAISERS of the goods and chattels of Perry Caulk, late of Little Creek Hundred, deceased, and you are by these presents, authorized and required to appraise all the goods and chattels of the said deceased, as the same shall be inventoried and exhibited, made known, or shown to you by William Corney, Administrator of the deceased, at the true value thereof, in money of the United States, according to the best of your skill and judgment — you having FIRST severally taken, subscribed, and certified the affidavits hereto annexed — each administering to the other the said oath or affirmation, and certifying the same, or having them administered and certified by a Judge or Justice of the Peace. And when you shall have so appraised the said goods and chattels, you are to prefix this warrant, together with your affidavits so as aforesaid regularly taken, subscribed and certified to the said inventory and appraisement, and to WRITE under the said inventory, and date and sign with your respective hands, a certificate of appraisement in the form hereunder given, and deliver the said inventory and appraisement, thus by you authenticated, to the said William Corney, to be by him delivered into the Register's office for Kent County aforesaid, on or before the 17th day of February next. If there be a crop growing or begun, inserted in the inventory, the Administrator may require your advice whether he may finish it or dispose of it, and you are to certify the same upon the inventory; but in this matter you are not to act, unless your advice be required as aforesaid; though you are to appraise the said crop if put in the inventory.\n\nWITNESS, James L. Heverin, Register of Kent County aforesaid, at Dover, this 17th day of August, one thousand eight hundred and Sixty five.\n\nJ. L. Heverin, Register.\n\n[See Revised Statutes of the State of Delaware, pages 300 and 301.]\n\nI, Ephraim Garrison, do solemnly swear that I will appraise the goods and chattels of Perry Caulk, deceased, at the true value thereof in money, according to the best of my skill and judgment; and that I will perform my duty as an appraiser of said goods and chattels faithfully in all things: So help me God. Subscribed and sworn this 21 day of August 1865 before me, the other appraiser. — Ephraim Garrison; Elihu Jefferson.\n\nI, Elihu Jefferson, do solemnly affirm that I will appraise the goods and chattels of Perry Caulk, deceased, at the true value thereof in money, according to the best of my skill and judgment; and that I will perform my duty as an appraiser of said goods and chattels faithfully in all things: So [illegible]. Subscribed and affirmed this 21 day of August 1865 before me, the other appraiser. — Elihu Jefferson; Ephraim Garrison.",
+   "new_md5": "73a7e7830f750c28353fedca5ab66929"
+  },
+  {
+   "photo_id": 2716,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "List of Appraisement of the goods and chattels of Perry Caulk Deceased.\n\n[Left column] Lot of old iron .26; [one line struck through] .05; 4 axes 1.75; 2 hoes .25; Shovel & Fork .25; Iron [?] .20; Frying Pan & Griddle .50; Tea kettle & Stew kettle .50; Fat Pot & Jug .25; 2 Baskets 1.00; Cider Barrel .50; 5 old Barrels .50; 1 Wagon Tire & Chain .50; Set Shools [?] .25; 4 old Chairs & Wheel .10; 2 rush Bottom Chairs .50; 2 Split Bottom Chairs .50; 1 old Desk .50; 1 bed 4.00; 1 bed Stead .50; 1 bureau 3.00; 1 Table .50. Subtotal 16.80.\n\n[Right column] Looking Glass .20; Hand irons & [?] .25; 1 Shot Gun 1.00; 2 hand Saws .40; 5 Chisels .50; 3 augurs & Draw knife .75; Plain & Square .25; Chest .50; Dearborn Wagon 3.00; Milk Cowboard [?] .25; 2 harrows 1.50; 1 old fan .50; Set harness 1.50; Bay Mare 20.00; Plow Gear .50; Corn in the crib 13.50; 1 Shote 8.00; Truck Patches .50; Old ware in the buck [?] .50; ware Bows & [?] .25; 1 Red Bull 12.00; Corn on the Ground 18.00. Subtotal 83.85; total $100.65.\n\nWe the Subscribers, appointed by the Register appraisers of the goods and chattels of Perry Caulk deceased, do on oath and affirmation respectively say, that the goods and chattels in this inventory have been appraised by us at the sums set down opposite to the same respectively, and that said sums are according to the best of our skill and judgment, the true value of said goods and chattels, in money. Dated the 20 day of December 1865. Elihu Jefferson; Ephraim S. Garrison.",
+   "new_md5": "c7a4bf8f765f25af96731b03d9597a66"
+  },
+  {
+   "photo_id": 2717,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9870e7019ed8674f9b5f606b2676277a",
+   "new_text": "[Caption, partly on the preceding page:] To James L. Heverin, Register of Wills in and for Kent [County] — [the administrator] presents and files the following 1st and final a/c of his said [administration].\n\nThe Estate of the Deceased — Dr.\n\n1865 Aug 17: To Paid J. L. Heverin, Register, for Letters & stamps, per rect. 4.50\nAug 21: To Paid Jos. Moor, Auctioneer, per rect. 3.00\nAug 31: To Paid Jacob A. Reeves for funeral [expenses], per rect. 4.96\n[Aug 31]: To Paid R. M. Hopkins for Coffin &c, per rect. 35.00\n[Aug 31]: To Paid Jesse Dean for Digging Grave, per rect. 2.00\nSep 26: To Paid Jacob A. Reeves, proved a/c, per rect. 2.95\nSep 29: To Paid J. H. Hindrichson [?] for [?] Advertising for sale, per rect. .25\nDecem 27: To Paid Dr. J. Jump [?], proved a/c, per rect. 2.95\n1866 [Jan, day cut]: To Paid James L. Moor [?], Clerk at Sale, per rect. 2.00\nJan 1: To Paid E. B. Palmer, proved a/c, per rect. 33.27\nJan 21: To Paid Ephraim S. Garrison, Appr's fee, per rect. 1.00\nFebry 1: To Paid James H. Muncy [?], proved a/c, per rect. 20.20\nFebry [1]: To Paid Elihu Jefferson, Appr's fee, per rect. 1.00\nFebry 2: To Paid Robt M. Hopkins, proved a/c, per rect. 3.20\nFebry 9: To Paid J. W. [?] proved a/c, per rect. 2.40\nFebry 10: To Paid J. Henry Jefferson, proved a/c, per rect. 1.49\nFebry [10]: To Paid J. W. [?] proved a/c, per rect. 6.20\nTo Commissions on $130.34 at 10 per cent 13.03\nTo Stating, passing and filing this a/c, Inventory & Sales 5.36\nTotal 134.87\nTo an overpayment brought down 4.47 — Int. from Aug 17, 1866.",
+   "new_md5": "277b13a704d5cf43987fedd92de93d81"
+  },
+  {
+   "photo_id": 2718,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "fa1a957deb0aa665d3cc63eed73dca0a",
+   "new_text": "[Caption, continued from preceding page:] [Kent] County: William Corney, Admr. of Perry Caulk, deceased, [account] drawn for examination, adjustment and settlement.\n\nContra — Cr.\n\n1866 May 3: By the Inventory and Appraisement on file of this date, the Admr. accounts for 100.65\n\" \": By this sum being excess of Sales as compared with Inventory on file of this date 28.19\n\" \": By this sum of [cash of] H. B. Day [?] in full of account 1.50\nBy an overpayment brought from Dr. side 4.47\nTotal 134.81\n\nExamined, adjusted, allowed, proved and settled May 3rd 1866 Before J. L. Heverin, Reg[ister].",
+   "new_md5": "ab7c176dc1ef6aaa1efe227092efae4d"
+  },
+  {
+   "photo_id": 2719,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5dbc98dcc983a70728bd082d1a47546e",
+   "new_text": "Perry Caulk\nList of Sales\nAmt of Sales $128.84\n[file mark:] PL 555",
+   "new_md5": "ffb7d539d7548c683ab2e841cd9b120e"
+  },
+  {
+   "photo_id": 2720,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "69691c7bdcc3ce6d5d8a1361f22d04ac",
+   "new_text": "A List of Sale of the goods and chattels of Perry Cork dec'd by William Carney Administrator, August 26 /65, Jos. Moor Auctr.\n\nNames — Articles — [price]:\nE. S. Garrison — Chairs & [?] — .15\nWm Williams — Cart Hook &c — .12½\nJohn Sanders — 1 [?] Keg & contents — .12½\nWm Williams — Hatchet & Shovel — .30\nJas. S. Moor — Scythe & [?] — .10\nWm Williams — Plough [?] &c — .06\nWm Carney — Wooden tray & contents — 1.50\ndo do — Quilting Frames — .10\nGeo. Boyer — 4 Chairs — .35\nElijah Durham — 2 Barrels — .03\ndo do — 2 ditty [?] — .15\nWm Williams — 2 ditto — .06¼\nJno. Sanders — 1 Tight Barrel — .25\nWm Carney — 2 Hoes — .50\nJno. Sanders — 2 Kettles — .12½\nWm Carney — Cutting Axe — 1.80\nWm Williams — Shovel — .35\nJoel Durham — 1 Doubletree — .12½\nWm Williams — Broad axe & Griddle — .12½\ndo do — 2 Cutting axes — .06\nR. H. Bishop — 1 Earthen pot — .12½\nJoel Durham — 2 Jugs — .04\nDebby Hughes — 1 Candle Basket [?] — .40\nWm Carney — 1 Bushel [?] — 1.00\nR. H. Bishop — 1 Table — .30\nWm Carney — 2 Saws — .22½\ndo do — 2 Augers — .40\ndo do — 1 [?] & Draw Knife — .55\nJas. Mounce [?] — 1 plane — .20\nJno. Sanders — Powder Horn & [?] — .14\nWm Carney — 1 Lot tools — .22½\ndo do — 1 [?] do — .27½\n[Page total carried:] $10.26¾",
+   "new_md5": "c3929ae5449b026430bd7665273c3b56"
+  },
+  {
+   "photo_id": 2721,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4233f44e3c28776ac39a34067f479e02",
+   "new_text": "[Buyers — Articles — price:]\nWm Carney — 1 Chest — 1.35\nR. H. Bishop — 2 Chains @ 55 — 1.10\nHezekiah Miller [?] — 2 do @ 35 — .70\nGeo. Boyer — Lot Spools [?] — .10\nWm Carney — Frying pan — .30\nAnn Farrow — 1 Small S. Wheel — .25\nWm Williams — 1 Single [?] — 4.00\nJno. Sanders — 1 Dearborn & Harness — 4.00\nWm Williams — 1 Rake — .06¼\ndo do — Snath & Hangings — .22½\nE. S. Garrison — 1 Mare out [?] — .25\nGeo. Boyer — 1 Mare in brick [?] — 1.00\nJno. Sanders — 30½ lbs Feather Bed @ 22½ — 6.86¼\ndo do — 1 Bed stead — .65\nJas. Mounce [?] — 1 Box & Contents — .06¼\nJno Sanders — 1 Walnut Desk — .87½\nWidow — 1 Bureau — 3.00\nDebby Hughes — 1 Looking Glass — .12\nWm Carney — Andirons & Tongs — .10\nJno. Sanders — Pot Trammels — .15\nElijah Durham — 1 Curry Comb — .14\nJno Sanders — 1 pr Reins — 1.00\nWm Carney — 1 Iron Singletree — .25\ndo do — 1 Cultivator — .50\ndo do — 1 Drag Harrow — .65\ndo do — One half of Grain Fan — .62½\nWidow — 1 Hog — 8.00\ndo — Truck patch — .50\nJno. Sanders — 1 Fork — .06¼\nR. H. Bishop — 20 Bus. Corn in the ear @ 83c — 16.60\nJohn Sanders — 1 Bay Mare — 27.50\nE. S. Garrison — Log Hook [?] — .01\nWm Carney — Milk House [?] — .90\n[Subtotal:] $82.09¾",
+   "new_md5": "cb3598dc228c8783cb815c5888d85e6e"
+  },
+  {
+   "photo_id": 2722,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f1fe255769ca9c2312f8d943511465df",
+   "new_text": "Widow — Crop of Corn on ground subject to ⅓ rent — 18.00\nE. S. Garrison — 1 Bull yearling — 13.75\nJno Sanders — 1 set plough Gears — .45\ndo do — 1 Collar — .12½\ndo do — 2½ Bus Corn @ 83c — 2.07\nDebby Hughes — 2½ do @ 83c — 2.07\n[Totals:] $36.47; 82.09¾; 10.26¾; [$128.84]",
+   "new_md5": "2765d41e07b73b771b400a07d8deb642"
+  },
+  {
+   "photo_id": 2746,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4d1ddb79d421a63d5a74643084a79ab8",
+   "new_text": "[Handwritten card, transcribed in full:]\nSACRED\nTo the memory of\nREUBEN CUFF\nwho departed this life\nAPRIL 18 1845\nAged 51 years and 10 days\n\n[The stone itself, as far as legible in the photograph, agrees: \"SACRED / to the memory of / REUBEN CUFF / who departed this life / [illegible]\".]\n\n[Cemetery sign:] CUFF CEMETERY — Est. 1886",
+   "new_md5": "865429374030bb86aac16f743d947447"
+  },
+  {
+   "photo_id": 2806,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "www.Mitsawokett.com",
+   "new_md5": "475c04f9ddbea2dd7eb25f8c331179b1"
+  },
+  {
+   "photo_id": 2813,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "FRONT (Registration Card, Form 1, No. 96): 1. Name in full: Benjamine R Durham [as written]; Age in yrs: 28. 2. Home address: Cheswold, Del. 3. Date of birth: June 18, 1889. 4. Citizenship: Natural-born. 5. Where born: Near Pearson Cor., Del. 7. Present occupation: Farming. 8. By whom employed: Self; where employed: near Cheswold. 9. Dependents: Wife & 4 children. 10. Married or single: Married; Race: Moor. 11. Military service: None. 12. Exemption claimed: \"Stated No 9\" [as written]. Signature: Benjamin R Durham.\nBACK (Registrar's Report, 7-1-1 Kent-A): Height: Medium; Build: Stout; Color of eyes: Hazel; Color of hair: slightly gray; Bald: No. Registrar signature: Gamaliel Garrison [read as written]; Precinct: 2nd of 3rd Rep Dist; County: Kent, Del; Date of registration: June 5, 1917.",
+   "new_md5": "c324540fa150580e9a812b2ac5822109"
+  },
+  {
+   "photo_id": 2814,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "FRONT: Serial Number U 984. 1. Name: Benjamin Robert Durham. 2. Place of residence: Cheswold, Kent, Del. 3. Mailing address: Box 72, Cheswold, Del. 5. Age in years: 53; Date of birth: June 18, 1888. 6. Place of birth: Pierson's Corner, Delaware. 7. Person who will always know your address: Mrs. Anna M. Durham, Cheswold, Del. 8. Employer's name and address: Farmer (For self). 9. Place of employment: Cheswold, Kent, Del. Signature: Benjamin Robert Durham. D.S.S. Form 1 (Revised 4-1-42).\nBACK (Registrar's Report): Race: White (checked); Eyes: Blue (checked); Hair: Gray (checked); Complexion: Light (checked); Height/Weight: not filled in. Other physical characteristics: \"2 scar's from hernia operations.\" Registrar: Mildred C. Mason; Local Board 3, Wil., Del.; Date of registration: Apr. 27, 1942. Board stamp: Local Board No. 3, Wilmington City, 8th & Wollaston Sts., Wilmington, Delaware.",
+   "new_md5": "9f1e22240d4cc3037f589e0870e4447d"
+  },
+  {
+   "photo_id": 2883,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "57e21554afc304a4432d348db5a188ac",
+   "new_text": "(3-1776)\nSERVICE: Del.\nHarmon, Edward\nNUMBER: S. 36000\nCONTENTS: [blank ruled lines]",
+   "new_md5": "d4826ca3e8ae1d164037383402a43112"
+  },
+  {
+   "photo_id": 2884,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "534e3d27e7eeb817cd808b726b58e0d0",
+   "new_text": "District of Delaware ss:\n\nOn this sixteenth day of November one thousand eight hundred and twenty, personally appeared in Open Court in the Court of Common Pleas of the State of Delaware in and for Sussex County (it being a Court of Record, proceeding according to the course of the Common Law, with a jurisdiction unlimited in point of amount, and keeping a record of its proceedings), Edward Harmon, aged about seventy years, resident in Lewes and Rehoboth Hundred in the said County, who being first duly sworn according to law, doth on his oath declare, that he served in the Revolutionary War as follows, in the Delaware Regiment in the Company of Captain Kirkwood. The first declaration made by this deponent was on the twentieth day of April eighteen hundred and eighteen, and the pension he has received has been on the [roll? — word partly obscured] in certificate No. 1790. And I do solemnly swear that I was a resident citizen of the United States on the eighteenth of March eighteen hundred and eighteen, and that I have not since that time by gift, sale or in any manner disposed of my property or any part thereof with intent thereby to diminish it so as to bring myself within the provisions of an Act of Congress, entitled \"An Act to provide for certain persons engaged in the land and naval service of the United States in the Revolutionary War,\" passed on the eighteenth day of March eighteen hundred and eighteen; and that I have not nor has any person in trust for me any property or securities, contracts or debts due to me, nor have I any income, other than what is contained in the Schedule hereto annexed and by me subscribed, to wit:\n\nThree Shoats, of the value of — $3.00\nOne Square Cupboard and all that is in it — 4.00\nOne old writing desk — 0.25\nOne old table — 0.06\nCoopers ware — 0.75\nHollow Ware — 0.50\nOne Old Chest — 0.25\nOne Old Spinning Wheel — 0.50\nOne Square Table — 0.25\nOne Plough and One Harrow — 1.25\nTwo Axes — 1.50\nOne grubbing hoe — 0.50\nOne Old Cask — 0.50\nOne basket — 0.25\nTotal — 13.56\n\nSigned in presence of Jno. L. Wells [?]: Edward Harmon — his X mark.",
+   "new_md5": "9c26b33207b569fe806b23ca8ce9538f"
+  },
+  {
+   "photo_id": 2885,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "24a97a1184ef623db065d22c6ad1404f",
+   "new_text": "And this Deponent further saith that his occupation is that of a farmer, that he is infirm, has a wife named Agnes [first written \"Peggy,\" struck through and \"Agnes\" written above] aged about fifty years, who is sickly, a son Benjamin aged twenty five does not reside with deponent, a son Dirickson aged twenty three, does not live with deponent, and a son Paynter about twenty one, a son Woolsey about twelve and a daughter Eliza about ten years old who live with this Deponent.\n\nSworn and declared by the said Edward Harmon on the sixteenth day of November one thousand eight hundred and twenty.\n\nEdward Harmon — his X mark\n\nNov. 16th 1820. Sworn to & Subscribed in Open Court. Attest: Francis Brown, Proth'y.\n\nI Francis Brown, Prothonotary of the Court of Common Pleas of the State of Delaware, in and for Sussex County, do hereby certify the foregoing oath and the Schedule thereto annexed are truly copied from the Record of the said Court; and I do further certify, that it is the opinion of the said Court that the total amount in value of the property exhibited in the aforesaid Schedule is thirteen dollars and fifty six cents. In testimony whereof I have hereunto set my hand and affixed the Seal of the said Court on this fifth day of December, one thousand eight hundred and twenty.\n\nFrancis Brown, Proth'y [signature]",
+   "new_md5": "c82113a6ffcc948df7f62a6f09870cda"
+  },
+  {
+   "photo_id": 2886,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d6a842d381b474aa14fb88d33fea3e9a",
+   "new_text": "Delaware Rolls — 1796\n\nEdward Harmon, Capt Kirkwood, Private — Delaware line — in the army of the United States during the Revolutionary War.\n\nInscribed on the Roll of Delaware at the rate of 8 Dollars per month, to commence on the 20th of April 1818.\n\nCertificate of Pension issued the 30 of Jan'y 1818 and sent to Pensioner, Georgetown, Sussex Co., Del.\n\nArrears to 4th of Sept 1818 — Semi-annual allowance ending [illegible] — $36.—\n\n{ Revolutionary claim, Act 18th March, 1818. }\n\n[Georgetown,] Sussex County. [A rotated marginal note dated 19 April 1821, Georgetown, Delaware, is only partly legible.]",
+   "new_md5": "bdf622e85d0f8cb1a99b1983ad7e86a7"
+  },
+  {
+   "photo_id": 2887,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9039a609cfd1a4c2e5a05500e9e5c507",
+   "new_text": "36.000\nINVALID.\nRev'y [Revolutionary]\nFile No. 36,000\nEdward Harmon\n[Service:] Del. [illegible]\nAct: 18th March 18[18]\nIndex: Vol. 2, Page 176\n[Arrangement of 1870.]",
+   "new_md5": "f915e7cffbd0a11e49279a3f95e51bf6"
+  },
+  {
+   "photo_id": 2888,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b2a6d242de9bc04a9c21c2fe9d4a84f1",
+   "new_text": "Samuel Paynter, Esqr, Judge, Sussex County, Delaware.\n\n— Correct —\nEdward Harmon [illegible], Delaware line, Revolutionary Claim.\n\nDelaware rolls not received. — The testimony, on oath, of two or more disinterested and credible persons, proving the se[rvice], is required.\n\n[Vertical addition:] The necessary requisites are herein added, be pleased to examin[e them].\n\nThe Judge is desired to certify, under the seal of the Court, that the applicant is in indigent circumstances, and needs the support of his country.",
+   "new_md5": "3c65c995553717040834d2466603bc37"
+  },
+  {
+   "photo_id": 2889,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "538d010f4bfb28eccf70f6b116ae8822",
+   "new_text": "State of Delaware, Sussex County ss:\n\nBe it remembered that on this twentieth day of April in the year of our Lord one thousand eight hundred and eighteen, Edward Harmon, a soldier of the revolution, aged about sixty [illegible], personally appeared before me the subscriber, one of the Associate Judges of the Supreme Court of the State of Delaware, and being duly sworn on the holy evangel of Almighty God did depose and say that in the year seventeen hundred and seventy seven he enlisted under Captain Kirkwood of the first Company of the Delaware Regiment, and continued in the service from that time as a common soldier until the conclusion of the war, when he was discharged by general proclamation, and that from the time of his enlistment to his discharge he served in the Army under the command of General [illegible] and [illegible] Green. And the said Edward Harmon did further depose and say that from his reduced circumstances in life he needs the assistance of his country.\n\nEdward Harmon — his X mark\n\nSworn and subscribed the day and year above written: Saml. Paynter Junr.",
+   "new_md5": "2150c67ed15169244ca34d615355ca84"
+  },
+  {
+   "photo_id": 2890,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bb3cc5c22e90b31b53c430931d21a5b0",
+   "new_text": "State of Delaware, Sussex County ss:\n\nBe it remembered that on this twentieth day of April in the year of our Lord one thousand eight hundred and eighteen, Mitchell Kershaw, Lieut. Colonel of the ninth Regiment of Delaware Militia, aged about sixty years, personally appeared before me Samuel Paynter, one of the Associate Judges of the Supreme Court of the State of Delaware, and being conscientiously scrupulous of taking an oath, being duly affirmed, did depose and say that he knows Edward Harmon, in the foregoing deposition named, an inhabitant of Sussex County, and has known him from the year seventeen hundred and seventy eight or nine, and that he was at that time a soldier in the Delaware Regiment and continued in the said Regiment, to the knowledge of this deponent, until the sixteenth of August seventeen hundred and eighty, when this deponent, who belonged to the said Regiment, was taken prisoner at Gates' defeat, and the Regiment was taken on board the prison ship at Charlestown.\n\nMitchell Kershaw [signature]\n\nAffirmed and Subscribed the day and year above written: Saml. Paynter Junr.",
+   "new_md5": "3d87049f41f85aba0f312c49f4afd0ea"
+  },
+  {
+   "photo_id": 2891,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "50cab8a3baf17645f538f2b8ec26a3a4",
+   "new_text": "State of Delaware, Sussex County ss:\n\nBe it remembered that on this seventeenth day of July in the year of our Lord one thousand eight hundred and eighteen, Hezekiah Lacey, a native born citizen aged fifty four years, personally appeared before me the subscriber, one of the Associate Judges of the Supreme Court of the State of Delaware, and being duly sworn on the holy evangel of Almighty God did depose and say, that Edward Harmon was a boy in the neighbourhood where he lived, that he worked much of his time before he enlisted with this Deponent's Father, that about the year seventeen hundred and seventy seven he the said Harmon enlisted under Captain Kirkwood, and marched off with the Delaware Regiment, that this Deponent never see said Harmon from the time he marched off aforesaid until the year seventeen hundred and eighty three, when he see him with others of the Delaware Regiment, with uniforms and equipments, just as they returned from the Army — at the same time he heard People say to Harmon he was a fool to spend so much time in the army without pay — that Harmon replied he was willing to go again and that he hoped he should get pay at some time.\n\nHezekiah Lacey [signature]\n\nSworn and Subscribed the day and year above written before me: Saml. Paynter Junr.",
+   "new_md5": "6bd6df421a4dde4c2a079545530f1542"
+  },
+  {
+   "photo_id": 2892,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2c19efa498d8c1dbf0f107ce9aae31b4",
+   "new_text": "I do certify that from the foregoing depositions and my long acquaintance with the said Edward Harmon I am fully satisfied that he served in the Revolutionary war against the Common Enemy and that he is entitled to the benefit of the provisions of the Act of Congress entitled \"An Act to provide for certain persons engaged in the land and naval service of the United States in the Revolutionary war.\" That he is in indigent circumstances, and needs the support of his country. Given under my hand at Georgetown in Sussex County this twentieth day of April in the year of our Lord one thousand eight hundred and eighteen.\n\nSaml. Paynter Junr., one of the Associate Justices of the Supreme Court of the State of Delaware.\n\nSussex County, State of Delaware ss: I do hereby certify that Samuel Paynter Esquire is one of the Associate Justices of the Supreme Court of the State of Delaware, and that as such full faith and credit ought to be given to all his acts &c. In Testimony whereof I have hereunto set my hand and Seal of Office at George Town this Twentieth day of April Eighteen hundred & eighteen.\n\nWm Russel, Clk. S.C. [signature]",
+   "new_md5": "d64f49317d22976efbdcaba8b1c59f53"
+  },
+  {
+   "photo_id": 2893,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[Address:] The Hon. J. C. Calhoun, Secretary of War, Washington.\n\n[Postmark:] Geo. Town Del., Dec 6th\n\n[Endorsements, written vertically:] Edward Harmon [illegible]; Delaware; Rec'd 11 Dec. 1820. [Remaining endorsement fragments are illegible.]",
+   "new_md5": "371c0f4443f6de71cbb255d283cafbc8"
+  },
+  {
+   "photo_id": 2915,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dd89c8d34175721fd93e0a644c35de43",
+   "new_text": "The Delawares — LENI-LENAPE, OR 'REAL MEN'\nNEAR GERMANTOWN, PA., 1682.\nON SUSQUEHANNA R., 1742.\nIN EASTERN OHIO, 1751.\nBETWEEN OHIO AND WHITE RIVERS, IND., 1779\n(BY INVITATION OF MIAMI & PIANKESHAW.)\nCounties: HOWARD; GRANT; BLACKFORD; JAY; TIPTON; MADISON; DELAWARE; RANDOLPH; HAMILTON; HENRY; WAYNE; MARION; HANCOCK; RUSH; FAYETTE; UNION; SHELBY; JOHNSON\nTowns: Rushville; Indianapolis; Noblesville; Anderson; Hartford City; Winchester; Newcastle; Greenfield; Shelbyville; Liberty; Greenville; Richmond [partially]",
+   "new_md5": "664557e419c7833fd54e987961571dd2"
+  },
+  {
+   "photo_id": 2930,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "FRONT: Serial Number U 876 (penciled \"67\" above). 1. Name: CHARLES WALTER KALB. 2. Place of residence: 3252 N. Marshall St., Phila., Pa. 3. Mailing address: (Same). 4. Telephone: None. 5. Age in years: 52; Date of birth: 12-31-1889. 6. Place of birth: Phila., Penna. 7. Person who will always know your address: Mrs. Dora Kalb (same address). 8. Employer's name and address: Allegheny Iron Metal Co. [as written]. 9. Place of employment: [illegible] & Lewis Sts., Phila., Pa. Signature: Charles W. Kalb.\nBACK (Registrar's Report): Race: White (checked); Height: 5 ft. 10; Weight: 140; Eyes: Brown (checked); Hair: Black (checked); Complexion: Ruddy (checked). Other physical characteristics: \"Scar on left leg.\" Registrar: Nellie Brierton; Local Board 21, Pgh., Pa; Date of registration: April 27, 1942. Board stamp: Local Board No. 21, City of Pittsburgh, Conroy School, N. S. Pittsburgh, Pa.",
+   "new_md5": "0693d3ec458e6a9197cd384c3c4c6f11"
+  },
+  {
+   "photo_id": 2938,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "50358ff83868faf504bbb473f46256a6",
+   "new_text": "Lawnside Cemetery; Woodstown; Friends Meeting (Woodstown Friends Meeting); Harding Hwy / East Ave (US 40); West Ave / S Main St (NJ 45); County Hwy 616; Tractor Supply Company; Bowen Ave; Beans Coffee Shop; Colson Ct; E Grant St; Broad St; School Ln; Elm St; Lantern Ln; Candle Light Dr; Kingsberry Ln; Township of Pilesgrove; Maple Ct; W Dickinson St; Green St; Church St; Macaltioner Ave [as printed]; Spring Garden St; Hunt St; Chestnut Dr; Friends Dr; Woods Ct; W Millbrooke Ave; E Millbrooke Ave; Memorial Lake; Mill St; Lotus Ave; E Lake Rd; Woodstown-Pilesgrove School District.",
+   "new_md5": "648a313853c65dd08d36ddb79d62b1b9"
+  },
+  {
+   "photo_id": 2946,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f229982cf9c9841c94bfd74770b96f55",
+   "new_text": "MANSHIP CEMETERY; FORK BRANCH CEMETERY; Hammville [as printed]; Bishops Corner; Main St; Cheswold; Seven Hickories Rd (42); N Dupont Hwy / Dupont Hwy (13); Route 1 (Toll road); Scarborough Rd; Del Shire; Bush Manor; Dupont Manor; Carlisle Village; Dupont; Beech Haven; Dover-Kenton Rd; Kenton Rd; Green Roc [partially cut off].",
+   "new_md5": "4d14cc5a0e1d2bbafd2291c5f7822c93"
+  },
+  {
+   "photo_id": 2982,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1c2a00957c4cadc9667b0b6346e45b0c",
+   "new_text": "C.W.Div. W. Org. No 970059\nLevinia Miller; David Miller, Co.K.25,U.S.C.Inf.\n\nSTATE of DELAWARE, COUNTY of KENT SS;\n\nIn relation to the above stated claim of Levinia Miller widow of David Miller.\n\nOn this twenty fourth day of October in the year of our Lord one thousand nine hundred and eleven, personally appeared before me, a Notary Public for the County and State aforesaid, Anna D. Hough, age [blank] years, of Smyrna, Kent County, and State of Delaware, who being duly affirmed according to law, doth depose and say,\n\nThat she was present and saw Louisa (or better known as Levinia) Dean married to David Miller, by her father, Rev. John Hough, on the 12th day of March A.D. 1873, and that she, so far as she knows, is the only person now living that was present and saw them married.\n\nThat her Post-office address is Smyrna, Kent County, Delaware.\n\nAnna D. Hough [signature]\n\nAffirmed and subscribed to before me this 24th day of October A.D. 1911, and I hereby certify that the contents of the above affidavit were fully made known and explained to the affiant before affirming, and that her age is omitted because she refused to give her age, and that I have no interest, direct or indirect, in the prosecution of this claim.\n\nSamuel B. Cooper [signature], Notary Public.",
+   "new_md5": "540e37ef0cac964ee55a68323d09a4dc"
+  },
+  {
+   "photo_id": 3051,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Baby's Name: Ralph Umphrey Carter Jr\nFather: Ralph Umphrey Carter; Birthplace: Lipsic - Del.\nGrandfather: (blank)\nGrandmother: Agnes Letitia Carter Dawlin [second line partly overwritten]\nGreat Grandfather (under Grandfather): (blank)\nGreat Grandmother (under Grandfather): (blank)\nGreat Grandfather (under Grandmother): Hopewell Carter\nGreat Grandmother (under Grandmother): Sara C. Carter",
+   "new_md5": "dfc5b5854368f20c4e5c4e1278ecad79"
+  },
+  {
+   "photo_id": 3052,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Mother: Lyretha [first name overwritten, read as written] Pierce Carter; Birthplace: Gouldtown N.J.\nGrandfather: Anthony L. Pierce\nGrandmother: Louie H. Cuff Pierce\nGreat Grandfather (under Grandfather): Frances L. Pierce\nGreat Grandmother (under Grandfather): Pheby Jane Pierce\nGreat Grandfather (under Grandmother): Samuel Cuff\nGreat Grandmother (under Grandmother): Lucy Cuff",
+   "new_md5": "55b56476f20bfed5c4e682708dccc56f"
+  },
+  {
+   "photo_id": 3148,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "1st: \"no children\"\n2nd: Willis L. STREET; Anna Jane HARMON\n3rd: Harry T. STREET; Mary Elizabeth THOMPSON; Isaac Wilson HARMON; Lavina Ann HARMON\n4th: Wingate T. STREET; Sarah Elizabeth HARMON; Jeremiah THOMPSON; Mary A. HOH (SP VAR); Isaac W. HARMON; Sarah Jane SOCKUME; Theodore P. HARMON; Ellen N. MILLER\n5th: Theophilus STREET and Patience JOHNSON (parents of Wingate T. STREET); William Coard HARMON and Sarah A. Hansor (SP VAR) (parents of Sarah Elizabeth HARMON); Wallace THOMPSON and Elizabeth H. (parents of Jeremiah THOMPSON); John C. HOH (SP VAR) and Mary A. JOHNSON (parents of Mary A. HOH); Ephraim HARMON and Eunice CARMEAN (parents of Isaac W. HARMON); Levin SOCKUME and Eunice W. RIDGEWAY (parents of Sarah Jane SOCKUME); John R. HARMON and Ellen Hanzer (SP VAR) (parents of Theodore P. HARMON); parents of Ellen N. MILLER blank.",
+   "new_md5": "b8d430982ee6403f2ce061480db55922"
+  },
+  {
+   "photo_id": 3150,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0385504c9995e4bf8d4b0d35504c92f5",
+   "new_text": "[No document text. Only text present:] www.Mitsawokett.com",
+   "new_md5": "deb2e30fafe24481871bf606f134131f"
+  },
+  {
+   "photo_id": 3152,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "www.Mitsawokett.com",
+   "new_md5": "475c04f9ddbea2dd7eb25f8c331179b1"
+  },
+  {
+   "photo_id": 3153,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[No text appears on this image; it is a portrait photograph only.]",
+   "new_md5": "696ba4cf1003e27cdc87788fef62de5f"
+  },
+  {
+   "photo_id": 3199,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "11bb1fb465e606525b1c80d390af531a",
+   "new_text": "Section labels as printed: Evergreen; Sunset Terrace; Summit Terrace; Woodlawn Terr.; Summit Hts.; Park Lawn; Sunrise Slope; East Terrace. Direction labels: \"Penns Grove\" (arrow, upper left); \"Salem\" (arrow, left); \"ACME\" (building marked at bottom edge).",
+   "new_md5": "83b1f9f3aa1514dd2937afae84385be7"
+  },
+  {
+   "photo_id": 3453,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3869ea2b7422df5026a74e734d2ee0ff",
+   "new_text": "Red-pencil annotation across top: \"Ivan Davis 11-14-45\" [as read]. Serial Number T 1574; Order Number T 11421. 1. Name: LESTER CHARLES DAVIS. 2. Place of residence: (R.F.D. #3) Millsboro, Sussex, Del. 3. Mailing address: Same. 5. Age in years: 21; Date of birth: 5-25-1920. 6. Place of birth: Sussex, Del. 7. Person who will always know your address: Mr. Charles Davis. 8. Employer's name and address: Mr. Charles Davis (Father). 9. Place of employment: R.F.D. #3, Millsboro, Sussex, Del. Signature: Lester Charles Davis.",
+   "new_md5": "eeafcef0083f13eb1542471d955ad24d"
+  },
+  {
+   "photo_id": 3454,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "385fdc0fca9486b1bc26b944e39e4078",
+   "new_text": "Serial Number 1043; Order Number 521. 1. Name: GEORGE ALONZO DAVIS. 2. Address: R.D. 3, Millsboro, Sussex, Del. 3. Telephone: None. 4. Age in years: 28; Date of birth: May 15, 1912. 5. Place of birth: Millsboro, Delaware. 6. Country of citizenship: U.S.A. 7. Person who will always know your address: Mrs. Pearl Davis; 8. Relationship: Wife; 9. Her address: R.D. 3, Millsboro, Sussex, Delaware. 10. Employer's name: J. J. Davis [initials as written]. 11. Place of employment: R.D. 5, Georgetown, Sussex, Del. Signature: George A. Davis.",
+   "new_md5": "4ad4705787f7d04f629effbc0b12249a"
+  },
+  {
+   "photo_id": 3455,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8b9a1188271eab3ad8b6cec52073bfa1",
+   "new_text": "Serial Number 513; Order Number 3744. 1. Name: Harry Edward Davis. 2. Address: Seaford, Sussex, Delaware. 3. Telephone: None. 4. Age in years: 24; Date of birth: 8-22-1916. 5. Place of birth: Millsboro, Del. 6. Country of citizenship: U.S.A. 7. Person who will always know your address: Mrs. Ethel Davis; 8. Relationship: Wife; 9. Her address: Seaford, Sussex, Del. 10. Employer's name: Dupont Co. [as written]. 11. Place of employment: Seaford, Sussex, Del. Signature: Harry Edward Davis.",
+   "new_md5": "a8ee1b01184d55c6687edb4514853e35"
+  },
+  {
+   "photo_id": 3456,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "cb9c80833e5779df87d6aa08ea829586",
+   "new_text": "Serial Number 1348; Order Number 528. 1. Name: HERSEL RODNEY DAVIS. 2. Address: RFD #3, Millsboro, Sussex, Del. 3. Telephone: Millsboro 3281. 4. Age in years: 25; Date of birth: June 3, 1915. 5. Place of birth: Millsboro, Del. (Sussex). 6. Country of citizenship: USA. 7. Person who will always know your address: Mrs. Hester A. Davis; 8. Relationship: Mother; 9. Her address: RFD #3, Millsboro, Sussex, Del. 10. Employer's name: Self Employed. 11. Place of employment: RFD #3, Millsboro, Sussex, Del. Signature: Hersel R. Davis.",
+   "new_md5": "8beed3d29fac6c7b49111a39f99279fa"
+  },
+  {
+   "photo_id": 3476,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8b895c3ea538cf3383560c3bb5441fdf",
+   "new_text": "FRONT: Serial Number U 837. 1. Name: John Henry Davis. 2. Place of residence: 664 N. 57th St., Phila., Pa. 3. Mailing address: Same. 4. Telephone: Tri. 3351. 5. Age in years: 53 yrs; Date of birth: June 22, 1888. 6. Place of birth: Sussex Co., Delaware. 7. Person who will always know your address: Ella Davis, 664 N. 57th St., Phila., Pa. 8. Employer's name and address: Theodore Presser Co. 9. Place of employment: 1717 Sansom St., Phila., Pa. Signature: John H. Davis.\nBACK (Registrar's Report): Race: Negro (checked); Height: 5-7; Weight: 130; Eyes: Brown (checked); Hair: Gray (checked); Complexion: Dark brown (checked). Other physical characteristics: none. Registrar: Isabel Ransom [signature, read as written]; Local Board 32, Phila., Penn.; Date of registration: Apr. 27, 1942. Board stamp: LOCAL BOARD NO. 32, CITY OF PHILADELPHIA, 26th & York Streets, PHILADELPHIA, PENNA.",
+   "new_md5": "df2bd7e88e6f888dc2cdcc9b484e1793"
+  },
+  {
+   "photo_id": 3482,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "95786ae2cf6c53c23f4a111e4db3439b",
+   "new_text": "FRONT (Registration Card, Form 1, No. 37; stamped 1009 and 3576): 1. Name in full: John H. Davis; Age: 28. 2. Home address: 1934 Wharton St., Phila., Pa. 3. Date of birth: June 22nd, 1888. 4. Citizenship: Natural Born. 5. Where born: Sussex Co., Del., U.S.A. 7. Present occupation: Chauffeur. 8. By whom employed: Dr. E. W. Kirby; where employed: 1704 Spruce St., Phila. 9. Dependents: None. 10. Married or single: Married; Race: African. 11. Military service: none. 12. Exemption claimed: (blank). Signature: John H. Davis.\nBACK (Registrar's Report, 37-6-12 A): 1. Height: Medium; Build: Medium. 2. Color of eyes: Brown; Color of hair: Black; Bald? No. 3. Disability: No. Registrar: Harry A. Patton; Precinct: 8th, 36th; City: Phila.; State: Pa.; Date of registration: 6/5/17.",
+   "new_md5": "5b5c8f485878df9bd5fcf2e79ea0813b"
+  },
+  {
+   "photo_id": 3523,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "281d147838b0fc9379a9c1a5d4a447b6",
+   "new_text": "Serial Number 2159; Order Number 1629. 1. Name: Albert Harmon (no middle name). 2. Address: 307 West Wright Street, Pleasantville, Atlantic, New Jersey. 3. Telephone: None. 4. Age in years: 31; Date of birth: Aug. 31, 1909. 5. Place of birth: Scullville, New Jersey. 6. Country of citizenship: U.S.A. 7. Person who will always know your address: Mrs. Anna Harmon Harmon [surname written in both the middle and last name slots]; 8. Relationship: Wife; 9. Her address: 307 West Wright Street, Pleasantville, Atlantic, New Jersey. 10. Employer's name: Theodore Meyers Estate. 11. Place of employment: 213 South 10th Street, Philadelphia, Pennsylvania. Signature: Albert Harmon.",
+   "new_md5": "6614a429c7f3011ef110625e1b5148b4"
+  },
+  {
+   "photo_id": 3633,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c2f8be02967176c2753ee89edac13d1c",
+   "new_text": "Will Record [Book] \"U No 20\" — [year — name — page]\n1909 Macklin, Sarah A. — 186\n1888 Marshall, James W. — 335\n1908 Megee, William H. (Capt.) (Copy from Phila.) — 462\n1910 Melson, James — 334\n1905 Melson, Lovey E. — 315\n1903 Messick, Lydia Ann — 310\n1909 Messick, Nehemiah J. — 146\n[no year] Mills, Miles T. — 69\n[no year] Milman, Jonathan H. — 55\n1908 Milman, Sallie A. — 500\n1908 Morris, Joshua S. — 359\n1908 Moore, Julia A. — 141\n1905 Moore, Mary J. — 179\n1910 Moore, Peter E. — 246\n1906 Morgan, Martha J. — 447\n1911 Morris, Elma — 494\n[no year] Morris, Harriet M. — 67\n[no year] Morris, John J. — 268\n1908 Morris, Henry B. (Copy from Washington D.C.) — 399\n1906 Munn, H. J. — 162\n1909 Murray, Lovey A. — 43\n1909 Myer, Sophia J. — 219\n\nWill Record [Book] \"U No 21\"\n1911 Macklein, John W. — 208\n1902 Marvel, Sarah A. — 189\n1912 Marvil, Joshua Dallas — 276 [a second number, 292, stands against this or the next line]\n[no year] Massey, Joshua W. — 302\n1911 Matthews, Philip C. — 392\n1899 Maull, Franklin C. — 84\n1913 Maull, Louisa R. — 370\n1914 Meredith, Edward W. — 478\n1912 Metcalf, John W. — 367\n1910 Moore, Henry S. — 60\n1912 Moore, Hatty Ellen — 100\n1910 Moore, William T. — 427\n1902 Morris, James P. — 96\n**1906 Mosley, Levi — 373**\n1911 Mustard, Leila M. — 184\n\n[The foot of the leaf is blank. Row alignment in the middle of the first index is as read in zoom; a small number of year/page pairings there carry minor uncertainty.]",
+   "new_md5": "c68c8cb7ca326b1ea1a56e5df33a344e"
+  },
+  {
+   "photo_id": 3651,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5b09c0f030a2a0e160cb01721a391afe",
+   "new_text": "[Margin:] Thomas Bonner To Elias Pookum\n\nThis Indenture made this 3rd day of February in the year of our Lord 1814 between Thomas Bonner of the County of Granville and State of N. Carolina of the one part & Elias Pookum of said County & State of the other part Witnesseth that the said Thomas Bonner for and in consideration of the sum of Eighty five Dollars to him in hand paid by the said Elias Pookum before the sealing or delivery of these presents the Receipt whereof is hereby acknowledged have granted bargained & sold and delivered & by these presents doth Sell & Confirm unto the said Elias Pookum a Certain parcel or Tract of Land situate lying and being in said County on the waters of the Nap of Reeds Creek. Begining at a Black Jack in Bullocks line thence along Bullocks & Veaseys line to Evan Carys line thence along a dividing line between said Pookum & Cary to a pine on the South side of the long branch in all 261 poles thence East with the said Branch as it meanders 42 poles to an ash on South side of said Branch thence South 15 degrees East to pine said Bullocks line thence South 65 degrees West to the first Station Containing by Estimation Twenty acres & a half be the same more or less. To have and to hold the aforesaid Bargained land and Premises together with all and Singular the appurtenances & every thing in anywise [continues on p. 64, photo 3652].",
+   "new_md5": "4d5b6d4f40aa947ac7cdc7aa891dafc8"
+  },
+  {
+   "photo_id": 3652,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7acf3d5d315cb56ee7989e8f157d531b",
+   "new_text": "ARCHIVAL PAGE HEADER: 64\n--------------------------------------------------------------------------------\nWARRANTY CLAUSE & TESTIMONIUM (VERBATIM):\nappertaining thereunto and the said Thomas Bonner doth for himself his heirs &c warrant & forever defend the Title of said land unto the said Elias Pookum his heirs &c. forever free and clear from himself his heirs &c & all persons Having any lawfull claim thereunto In witness whereof I have hereunto set my hand and seal this day and date first above written\nSigned seald & delivered in the presence of\n    Daniel Gooch\n    Moses H. Bonner\n    Thomas [his x mark] Bonner (Seal)\n--------------------------------------------------------------------------------\nCOURT PROBATE & REGISTRATION RECORD:\nState of N. Carolina\nGranville County   August Court 1818\nThe within deed was duly proven in open Court by the Oath of Daniel Gooch Esqr & ordered to be Registered\n    Test. Step. Sneed Clk\n    Truly Regtd pr L. Gilliam P R",
+   "new_md5": "7acf3d5d315cb56ee7989e8f157d531b"
+  },
+  {
+   "photo_id": 3666,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "81fed288595a1c48cf1edeb4e25fa72f",
+   "new_text": "[Map labels visible on the image:] Nanticoke River; Chicacoan Creek; Chicacoan Town (Nanticokes); Vienna; Barren Creek; Tussocky Branch; Little Creek; Broad Creek; Broad Creek Town (Nanticokes); Wimbesoccon Creek; [lower edge, partly cut off:] [Wicomico?] River; [upper left, partly cut off:] [illegible] Branch.",
+   "new_md5": "5792f01cc7441513d6fc32dcd6456a6d"
+  }
+ ],
+ "untouched": [
+  {
+   "photo_id": 3481,
+   "pre_state": "PRESENT",
+   "pre_md5": "4dd685124ef125c3ba48482868e362b5",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON metadata stub, image_file null)"
+  },
+  {
+   "photo_id": 3578,
+   "pre_state": "PRESENT",
+   "pre_md5": "bccaf26073bc12145616577557f05074",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry JSON metadata stub, image_file null)"
+  },
+  {
+   "photo_id": 3653,
+   "pre_state": "PRESENT",
+   "pre_md5": "276080555ae2f15c6ea9d23192f4ec7a",
+   "reason": "NOT VERIFIABLE in sweep (no image served at the record; FILE_MISSING / HTML fallback)"
+  },
+  {
+   "photo_id": 3661,
+   "pre_state": "PRESENT",
+   "pre_md5": "cde40d0a250c3516b891ff6f95cd704d",
+   "reason": "NOT VERIFIABLE in sweep (no image served at the record; FILE_MISSING / HTML fallback)"
+  },
+  {
+   "photo_id": 3664,
+   "pre_state": "PRESENT",
+   "pre_md5": "6670f0fcd83501e1caa9ab544a63f0df",
+   "reason": "NOT VERIFIABLE in sweep (no image served at the record; FILE_MISSING / HTML fallback)"
+  }
+ ],
+ "title_fixes": [],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}
