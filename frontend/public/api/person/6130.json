@@ -254,24 +254,6 @@
   "photos": [
     {
       "person_id": 6130,
-      "photo_id": 1324,
-      "category": "people",
-      "title_or_caption": "Jackson_Blaine_And_Geri.jpg",
-      "subject_names": "Blaine & Geri Jackson",
-      "married_surname": "Jackson",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Jackson_Blaine_And_Geri.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6130,
       "photo_id": 1341,
       "category": "people",
       "title_or_caption": "Jackson_Gladys_Harmon.jpg",

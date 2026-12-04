@@ -177,26 +177,7 @@
       "rel_name": "Bill Johnson"
     }
   ],
-  "photos": [
-    {
-      "person_id": 3722,
-      "photo_id": 1413,
-      "category": "people",
-      "title_or_caption": "Johnson_James_Franklin.jpg",
-      "subject_names": "James Franklin Johnson",
-      "married_surname": "Johnson",
-      "approximate_year": "1978",
-      "local_image_path": "assets/archive_media/people/Johnson_James_Franklin.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

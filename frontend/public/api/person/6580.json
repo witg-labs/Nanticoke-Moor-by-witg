@@ -164,24 +164,6 @@
   "photos": [
     {
       "person_id": 6580,
-      "photo_id": 1099,
-      "category": "people",
-      "title_or_caption": "Hall_Howard.jpg",
-      "subject_names": "Howard Hall",
-      "married_surname": "Hall",
-      "approximate_year": "1997",
-      "local_image_path": "assets/archive_media/people/Hall_Howard.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6580,
       "photo_id": 1100,
       "category": "people",
       "title_or_caption": "Hall_Ilea.jpg",

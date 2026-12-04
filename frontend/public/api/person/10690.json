@@ -317,24 +317,6 @@
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
-    },
-    {
-      "person_id": 10690,
-      "photo_id": 839,
-      "category": "people",
-      "title_or_caption": "Durham_James_EH_And_Harriett.jpg",
-      "subject_names": "James EH & Harriett Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1867",
-      "local_image_path": "assets/archive_media/people/Durham_James_EH_And_Harriett.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
     }
   ],
   "obituaries": [],

@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2638,
-      "photo_id": 797,
-      "category": "people",
-      "title_or_caption": "Durham_Elsie_Dean.jpg",
-      "subject_names": "Elsie Dean Durham",
-      "married_surname": "Durham",
-      "approximate_year": "1900",
-      "local_image_path": "assets/archive_media/people/Durham_Elsie_Dean.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {
