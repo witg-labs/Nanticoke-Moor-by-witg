@@ -11,17 +11,16 @@
   "citation": "\"John Wesley Cemetery 516.\" Historical Document Record (1981). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/tombstones/John_Wesley_Cem_516.jpg",
-  "line_count": 7,
-  "word_count": 11,
+  "line_count": 6,
+  "word_count": 13,
   "lines": [
-    "JOHN WESLEY",
-    "UNITEDCHURCH",
+    "JOHN WESLEY UNITED CHURCH",
     "SUNDAY",
     "MORNING WORSHIP",
-    "REVYVONNE BRUNSON",
-    "1:00 A.M",
+    "11:00 A.M.",
+    "REV. YVONNE BRUNSON",
     "PRESIDING"
   ],
-  "full_text": "JOHN WESLEY\nUNITEDCHURCH\nSUNDAY\nMORNING WORSHIP\nREVYVONNE BRUNSON\n1:00 A.M\nPRESIDING",
+  "full_text": "JOHN WESLEY UNITED CHURCH\nSUNDAY\nMORNING WORSHIP\n11:00 A.M.\nREV. YVONNE BRUNSON\nPRESIDING",
   "clean_html": null
 }
