@@ -1,0 +1,683 @@
+{
+ "package": "transcription-apply-b7",
+ "slug": "transcription-apply-b7",
+ "built": "2026-12-04",
+ "source_verdicts": "document-sweep/BATCH4g_vital.md + BATCH4h_news_photo.md (2026-12-03 sweep)",
+ "source_audit": "chore/transcription-apply-audit @ bac57508723f8ef3431e1219a2b2a28de96674f4 (per-record pre-states, cross-checked byte-for-byte against the live photos.json export fetched 2026-12-04; the two agree on all 84 records); global baseline re-armed post-b6 (upc non-empty 849)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 849
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 873
+ },
+ "records": [
+  {
+   "photo_id": 262,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "A TRIBUTE published in the pages of Wilmington Morning News, WILMINGTON, DELAWARE, AUG 4 1973\nMemorial Obituary\nEntered Into Eternal Rest Friday, Aug. 3, 1973\nMrs. George Carney\nCHESWOLD — Mrs. Margaret A. Carney, 78, of Cheswold, died Thursday at the home of her son after a brief illness.\nMrs. Carney was a lifelong resident of the Cheswold area. She was a member of the Central Baptist Church near Dover.\nHer second husband, George Carney, died in 1942.\nIn addition to the son with whom she lived, the Rev. Roland Coker of Cheswold, she is survived by another son, James B. Coker of Wilmington; two stepdaughters, Isabelle Carney and Mrs. Gertrude Collins, both of New York City; six grandchildren and four great-grandchildren.\nServices will be at 1 tomorrow afternoon at the Central Baptist Church, Dover-Kenton Road, with interment in Fork Branch Cemetery. Friends may call at the church tonight.",
+   "new_md5": "e62eb381d00e48d8ddde94c563ba0be8"
+  },
+  {
+   "photo_id": 480,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Caption: Mr. and Mrs. Donald C. Coker\nHeadline: HARRIET MORGAN, DONALD C. COKER WED IN AFTERNOON CEREMONY",
+   "new_md5": "7a26b957b1375d83c7822a5b5748f0db"
+  },
+  {
+   "photo_id": 679,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "William Davis remembers more good days than bad ones\nby Clay Lacey\nWilliam Davis waves good-bye after 41 years of service. (Photo by Kevin Moore)\nWilliam Davis, an international military education training specialist working in the accounting division, centralized pay operations, retires Aug. 31 after over 40 years of government service. A native of Smyrna, Del., he attended high school in Dover, graduating in 1946, and served 18 months in the Army Air Corps (which became the U.S. Air Force in 1947), with duty in Japan and Guam. After military service he began his civil service career as a diet cook at the Veterans Administration hospital in Wilmington, Del., a three-year tour during which he developed a lasting interest in cooking (his favorite dish is a 7-Up cake, a yellow cake made with fruit and 7-Up). In 1951 a hometown friend discharged from the Army at Camp Atterbury, Ind., wrote that Indianapolis was a great place; Davis quit the VA hospital job, moved there, and was hired the second day into the kitchen at the Finance School at Fort Harrison. He remembers when Col. Emmett J. Bean was the Finance Center commander and used to come to the school for lunch. In 1953 he moved to USAFAC and a job in the mail room. His wife of many years, Janet, also retires the same day from her position with the Veterans Administration; they plan to relax, live on the city's northeast side, and have three sons and one grandson. Davis enjoys reading, watching major league sports, and attending local sporting events. He notes the past few years brought tremendous change with computers and technology at the Center, and closes by saying he made a mountain of friendships and that \"there have been more good days than bad ones.\"",
+   "new_md5": "fda4a0561c13169adfc6dd54d1256197"
+  },
+  {
+   "photo_id": 1379,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "www.Mitsawokett.com",
+   "new_md5": "475c04f9ddbea2dd7eb25f8c331179b1"
+  },
+  {
+   "photo_id": 1380,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "6ab983f39f8da9c0dac244d723fb8f49",
+   "new_text": "JOHN WESLEY UNITED CHURCH\nSUNDAY\nMORNING WORSHIP\n11:00 A.M.\nREV. YVONNE BRUNSON\nPRESIDING",
+   "new_md5": "f05ab596e11a2cacf1794fe7ee2d47b9"
+  },
+  {
+   "photo_id": 2013,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "University of Toledo Director Shows Value of Education, Inspires Future African-American students\nby Stacy Moeller, Special to The Truth\nWilliam Pierce\nRaised to appreciate the value of education, William Pierce has defied the statistics regarding African-American males and collegiate success. He graduated from The University of Toledo with a B.S. in administrative services in 1999 and first began working as an intermittent call-in entering application data into the system before steadily moving up to his current position, director of freshman admission. (The scan cuts off mid-sentence at the bottom.)",
+   "new_md5": "59f0e8a398df7010a54a1b5767570eda"
+  },
+  {
+   "photo_id": 2014,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "The Sojourner's Truth\nAND YE SHALL KNOW THE TRUTH...\nToledo's African-American Newspaper\nNavigation links: HOME / Media Kit / Advertising / Contact Us / About Us",
+   "new_md5": "b31719355035aecd64e0c9133f037348"
+  },
+  {
+   "photo_id": 2118,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "STATE OF DELAWARE / BUREAU OF VITAL STATISTICS / CERTIFICATE OF BIRTH / [file no.] 3431 / Registered No. 48 / [handwritten note at top:] altered 12/6/60 / [stamp:] POSTAL CARD O.K.\n1 PLACE OF BIRTH: County of Kent; City of R.F.D. Dover\n2 FULL NAME OF CHILD: Anna Elizabeth Ridgway [with \"Anna\" also written above the line]\n3 SEX OF CHILD: Female / 4 Twin, Triplet, or other: Single / 5 Color or Race: Colored / 6 Legitimate: yes / 7 DATE OF BIRTH: 4 — 27 — 1915, 3 A.M.\nFATHER — 8 FULL NAME: Brady Ridgway / 9 RESIDENCE: R.F.D. Dover / 10 COLOR OR RACE: Colored / 11 AGE AT LAST BIRTHDAY: 32 (Years) / 12 BIRTHPLACE: Delaware / 13 OCCUPATION: Laborer\nMOTHER — 14 FULL MAIDEN NAME: Miss Julia Dixon / 15 RESIDENCE: Dover, Del (R.F.D.) / 16 COLOR OR RACE: Colored / 17 AGE AT LAST BIRTHDAY: 19 (Years) / 18 BIRTHPLACE: Delaware / 19 OCCUPATION: Housekeeper\n20 Child's number in family: #2 / 21 Child's number by this mother: #2\n22 Certificate of Attending Physician or Midwife: I hereby certify that I attended the birth of above child, and that it occurred on 4-27, 1915, at 3 A.M. (Signature) Wm. W. M. Henry, M.D., Address Dover, Kent, Del / 23 Filed 4/28 1915 — E. [illegible] Steele, Registrar",
+   "new_md5": "33e5fc2283d750c908e9286b3d576cb4"
+  },
+  {
+   "photo_id": 2273,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "BEFORE THERE WAS DIVERSITY\nTOWNS HAD PIONEERS OF COLOR\nby Zachary Gorchow, Free Press staff writer\nPIONEERS | Black families helped build communities\nWhile in medical school in St. Louis in the 1940s, Lewis Rickman heard that some black residents of Mt. Clemens had written the school in search of a black physician to work in the city. Rickman went, found the city had no black physicians, decided to stay, and founded a medical practice that had a 40-year run and made him the first known black physician in Macomb County. To the southwest, a black family named Simons arrived in Canton Township in the 1890s, a rarity in a then rural, mostly white community; the family would build a legacy in timber, farming, and then the auto repair industries. Detroit is often recognized as rich in black history, from the famed Underground Railroad to the latter-day home of Rosa Parks, but the stories of Rickman and the Simonses are two examples of African Americans from the suburbs making significant contributions to their communities. Earl Rickman said his father, who died in 2000, encountered challenges as the first black physician in the Mt. Clemens community and there was discomfort over a black man setting up his own business. In 1949, St. Joseph's hospital in Mt. Clemens put Rickman on the staff, and on July 4 of that year he delivered the first African-American baby born in a Macomb County hospital. Rickman, originally from Middleport, Ohio, came to Mt. Clemens to practice medicine for all, not just for African Americans: \"He had just as many poor, white patients as he had black patients.\" One of those white patients, Richard Ellis, 61, said Rickman saved his father's hand after a firework exploded in it when other physicians said amputation was necessary. Rickman treated many patients who were so poor they would pay him with chickens and sides of beef, even into the late 1960s. Lewis Rickman went on to become the first black elected official in Macomb County, serving on the Mt. Clemens school board in 1960–84, and was later elected to the board (school board). Dr. Gladstone Payton, a Mt. Clemens physician of Jamaican descent who started practicing in the county in 1968, said Rickman made it possible for subsequent black physicians to practice in Macomb: \"He laid the foundation for the rest of us.\" The Simons family settled in mostly white Canton Township in 1893, emigrating from Ontario; the family photo, likely taken around 1900, shows, from left, Mabel, James, Lucinda, Ben, William, Sarah and Maggie. The history of the Simons family in Canton Township is chronicled in two hours of interviews videotaped in 1995 by the Canton Historical Society with George Simons, now deceased. George Simons was born in Canton in 1926 and lived there most of his life. His grandfather and grandmother, William Henry and Lucinda Simons, moved to Canton in 1893 from Ontario, living on a Geddes Road farm west of Canton Center Road. George's father, William Simons, would farm and participate in the raising of several barns in the area and the building of the old Sheldon Community Hall; William Simons eventually opened an auto repair garage on Michigan Avenue. George Simons said in the video interview about Canton during his youth that everyone was poor, but \"there was a lot of camaraderie.\" David Curtis of the Canton Historical Society said the success of the auto shop was telling: in that time period, a black family that had a business in the township and was able to run it successfully said a lot for the people of the community and the community itself. George Simons' widow, Ypsilanti native Dorothy Simons, moved to Canton when they married in 1951 but has since returned to Ypsilanti; she said other Canton residents were respectful — they patronized the auto shop and she knew of no racial incidents — but the warmth had its limits: though people fondly remember George Simons and his father, the family was not invited to others' homes for social occasions. \"I think they were tolerated,\" Dorothy Simons, 76, said in an interview. \"They never talked about it, but the attitude was more, 'Let's not rock the boat.'\"",
+   "new_md5": "df0ef586b5082320416e94a620074aa2"
+  },
+  {
+   "photo_id": 2440,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Olympic Record-Breaker Makes Father Proud\nOlympic stardust was sprinkled on the Naval Air Material Center as Bill Miller, son of Walt Miller, Shop Planner of X-70 Shop, broke the previous Olympic record in the javelin throw in finishing second to Cy Young of the United States — the U.S.A., which had never previously won the javelin throw in the Olympic Games, took both first and second place, the best javelin result in its history. Bill threw 237 ft. 8.83 ins., but Young's toss of better than 241 ft. relegated him to second place. His father experienced mixed emotions of elation and disappointment; pound for pound, at 5'10½\" and 168 lbs. against Young's 6'5\" and 220 lbs., Bill far outranks any other javelin thrower and is one of the smallest top-notch javelin throwers in history. Bill graduated from Haddon Heights High School in New Jersey, where in addition to the javelin he ran the hurdles and quarter-mile and high jumped. At Arizona State College he concentrated on the javelin, reaching a peak of 239 ft., 10 ins.; in 1952 he won the national AAU crown and the inter-service championship. Bill is now in the Marine Corps and has applied for Officers Candidate School at Quantico, Va. Only 21 years old, he has his sights set on the 1956 Olympics; competition may come from his younger brother, a high schooler who bids fair to match his record — Walt Miller hopes to hear in 1956: \"Final Results of Javelin Throw — 1st place — Miller, U.S.A.; 2nd place — Miller, U.S.A.\"",
+   "new_md5": "31f1f7418e3d3cc73674ab7225ffe14a"
+  },
+  {
+   "photo_id": 2442,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "MISSED OLYMPIC CROWN\nMiller Postpones Title Dream to '56\nby Bob Ortman\nBill Miller shrugged off his disappointing defeat in the Olympic javelin at Helsinki last month and postponed his dream four years; he is pointing now for the 1956 Games at Melbourne, Australia. \"My big ambition still is to win the Olympics,\" he said when he checked back in at Marine Recruit Depot after a protracted tour of Europe. \"I should be near my peak then (in 1956).\" The 22-year-old former Arizona (Tempe) State star was rated the United States' best in this year's Games after he sacked National A.A.U. and Olympic trial titles on successive weekends. However, he fired and fell short as Cy Young surprised him and the world by hurling the spear a record 242 feet 0.79 inches at Helsinki; Miller was second at 237-8.82. \"It took the best throw of his (Young's) career to win,\" he explained. \"It was his birthday and he was pretty well hopped up. He hit a mental peak that day. We've been good friends for 5 years and I was awfully happy that he won.\" The stocky Marine (5-9 and 160) thinks there is a very good chance the United States will have a long reign in the javelin if Young and (Bud) Held continue to throw: \"Neither has reached his peak... Both should have 5 good years ahead of them.\" He warned, however, that the Finns, who long held a stranglehold on the event, are coming up again, with several young athletes who displayed very good style. Miller hopes to stay only long enough for a haircut and a change of clothes, then take off again; he has been invited to accompany a team of Yankee trackmen for a month's tour of Japan starting Sept. 15, if the Marines give their o.k. After the Helsinki Games, Miller competed as a jack of all events at meets in Finland, London and Vienna, tossing the javelin, high jumping, and running the hurdles (occasionally also broad jumping, the 400 meters and the 400-meter relay), finishing first or second almost every time out. He was beaten twice in the javelin, by the Finnish champ and by Held in the British Games; he got off the best throw of his career in Vienna, 242 feet 7⅜ inches. Miller, who has two more years to serve in the Marines, was one of the nation's best high jumpers until he started concentrating on the javelin; at Tempe he had a top mark of 6 feet 7⅞ inches and ran the high hurdles in 14.6. The article closes: \"The lad just naturally is good.\"",
+   "new_md5": "ca6c13cd9ee2db46a02d847ad68321fb"
+  },
+  {
+   "photo_id": 2622,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dd8e14665f153362659805afb47eec51",
+   "new_text": "CHRISTS CHURCH\nNON-DENOMINATIONAL\n[illegible]",
+   "new_md5": "bd5943e6fa3cf6095383e145fd272a93"
+  },
+  {
+   "photo_id": 2623,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1d35b954b7615aa02416e08355652f87",
+   "new_text": "Millsboro\nSeventh Day Adventist\nChurch",
+   "new_md5": "ccf7dad073524bcced368f4bed0794ff"
+  },
+  {
+   "photo_id": 2647,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bca05a3783684533e5d244189e917928",
+   "new_text": "Ho...\nBi...\n[illegible]",
+   "new_md5": "e899755f9243985ccf86873e37597265"
+  },
+  {
+   "photo_id": 2648,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c44944b9e1fe1daf4d8f301367977886",
+   "new_text": "www.Mitsawokett.com",
+   "new_md5": "475c04f9ddbea2dd7eb25f8c331179b1"
+  },
+  {
+   "photo_id": 2649,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "446a834d0a18839c38afb69d075154e4",
+   "new_text": "INDIAN MISSION UNITED METHODIST CHURCH\nIn 1881 the Nanticoke Indian people constructed this church to provide a place to join for religious devotions. Known as \"Johnson's Chapel,\" the church was affiliated with the Methodist Protestant denomination. On March 27, 1884, the land upon which the church had been built was conveyed by Jesse E. and Elizabeth Joseph to Trustees Samuel B. Norwood, Whittington Johnson, David P. Street, James H. Clark, Elisha Wright, William A. Johnson, and John W. Harmon.\nThe church was formally incorporated on May 23, 1915. In 1921 a new building was constructed and named Indian Mission M.P. Church. The Nanticoke people continue to hold their religious services here, and the church continues to provide cohesiveness for the Nanticoke to retain their Native heritage and culture.\nThe oldest marked grave is that of Ann Johnson, who died October 7, 1885. Indian Mission United Methodist Church was listed in the National Register of Historic Places on April 26, 1979.\nDelaware Public Archives – 2002 — SC-122",
+   "new_md5": "a7ed5b5f77f4b387cb9889185723282d"
+  },
+  {
+   "photo_id": 2685,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Return Carter, 22, of RD 5, Dover, Del., died Sunday in Kent General Hospital, Dover, Del.\nSurvivors include: his parents, Mr. and Mrs. Carlton Carter, RD 5, Dover Del.; two brothers, Carlton Jr. and Anthony Eugene, at home; two sisters, Mrs. Ruth L. Ridgeway, Dover and Gloria Ann Carter, at home; paternal grandparents, Mr. and Mrs. Carl Durham, Dover; maternal grandmother, Mrs. Ola Carney, Dover and several relatives in the Bridgeton area.\nFuneral services will be held Wednesday at 1 p.m. at the Immanuel United Methodist Church, Cheswold, Del., with interment at the church cemetery. Friends may call at the church Tuesday from 7 to 9 p.m. Arrangements are by the Donald Durham Funeral Home, Dover, Del.",
+   "new_md5": "2290b8fe55321dabed94253779db5d41"
+  },
+  {
+   "photo_id": 2686,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "CARTER — In Kent General Hospital, Dover, Del., of RD 5, Dover, Del., on November 11, 1973. Return Carter, son of Mr. [line cut off in the clipping] Del. Aged 22 years.\nRelatives and friends are invited to attend the funeral services without further notice on Wednesday, November 14, at 1 p.m., at Immanuel United Methodist Church, Cheswold, Del. Interment at Immanuel Church Cemetery. Friends may call Tuesday evening 7 to 9 p.m. at the church. Funeral Director, Donald Durham, Del.",
+   "new_md5": "00d085dfc6961b1abf4d1491767d060b"
+  },
+  {
+   "photo_id": 2733,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "NEW MEXICO / Bag Limits for / Game Fish / 1949",
+   "new_md5": "fce1440a6c8f47ab06befbe0440d79c9"
+  },
+  {
+   "photo_id": 2734,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "HOLY BIBLE\nNEW MEXICO / Bag Limits for / Game Fish / 1949",
+   "new_md5": "3db7e4fafd92ba0c55a90f2317109600"
+  },
+  {
+   "photo_id": 2748,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2047daa9ccb5becf8b51115076dc8641",
+   "new_text": "CUFF\nEst. 1688\nCEMETERY",
+   "new_md5": "55ec8d1c7063db2ac347ccb10b7af64e"
+  },
+  {
+   "photo_id": 2808,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Wilson DAVIS\nWON CLASS A SINGLES, ALL-EVENTS IN CITY BOWLING TOURNEY!!\nAt upper right, a headline for an adjacent item: BILL BARNSHAW, BETTY HILL ROLLER-SKATED TO STATE SPEED HONORS.",
+   "new_md5": "775ee67d5984103f49799f4286a1fabb"
+  },
+  {
+   "photo_id": 2832,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a18f9e31bc85b5b66c4563072fa744e2",
+   "new_text": "SALEM EVERGREEN CEMETERY CO., INC.\nSALEM, N.J.\nCEMETERY HOURS: MON-FRI 9:00am to 4:00pm / SAT. 9:00am to 2:00pm\nB. SCAFE (609) 935-5013\nG. PATILLO (609) 935-2669",
+   "new_md5": "c2140eb5b38b8074cbf94b5ce6075238"
+  },
+  {
+   "photo_id": 2860,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bcff169e2bcb14502715750030f1b77d",
+   "new_text": "...Saul's father... arise, go seek... Shalisha... through the...",
+   "new_md5": "b56e8b36d5df6dfeab748b0c25bf7ebc"
+  },
+  {
+   "photo_id": 2873,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "8e978992deec088e5a46c309df72de6f",
+   "new_text": "STATE OF NEW JERSEY, ss. / CUMBERLAND COUNTY.\nThis is to certify that the following notice appears in a copy of a Bible which was placed in my hands for my careful examination:\n\"BIRTHS.\"\n\"William Gould Was born August the 3 of 1836.\"\nSaid notice is written in ink, and its present condition indicates that it was placed in the Bible very many years ago, the ink being faded with age, although entirely legible. The Bible bears the imprint of the publisher as follows: \"Philadelphia: Harvey Griffith, No. 584 North Second Street. 1848.\"\nUpon the fly leaf, written in Ink in this Bible are the words, \"Anthony Gould this Book, April the 1 1849\" and the condition and appearance of the ink would indicate that the inscription was written at the time stated.\nCertified to as correct, over my hand and seal this fifth day of August, 1910.\n[signed] Julia F. Maull, Notary Public.\n[stamp:] U.S. PENSION OFFICE — AUG 6 1910",
+   "new_md5": "f41a2add834663cb8bda5a5c5013f654"
+  },
+  {
+   "photo_id": 2903,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Ancient Corn Mortar Made By Delaware Indians Found\nC. A. Weslager Uncovers Rare Relic of State's Early History While Doing Research for Book About 'Moors' and Nanticokes\nAn ancient corn mortar, made by Delaware Indians and still in the possession of a tribal descendant, was uncovered by C. A. Weslager, president of the Archaeological Society of Delaware, while he was gathering data for a new book to be published by the University of Pennsylvania Press, telling the life history of the so-called \"Moors\" of Cheswold and the Nanticokes of Indian River Hundred, Delaware's \"forgotten folk.\" The rare mortar is owned by Perry Hughes, one of the \"Moor\" farmers, a descendant of the Indians who once roamed Kent County; he owns a farm on the outskirts of Cheswold near the site where his ancestors built their wigwams, and many stone Indian relics have been plowed up on his and adjacent farms. The mortar was passed down to him by Perry Cork, his maternal grandfather, \"the last full-blood Delaware Indian to live in Kent County,\" who had inherited it from his forebears about 150 years ago; Mr. Hughes' father, the prior owner, used it during his lifetime and at his death passed it down to his son, who used it himself until a few years ago, when modern invention made it obsolete; it is now carefully stored away in the attic of one of his farm buildings. Now in his late seventies, Hughes is strongly Indian-like in complexion and feature, and well informed on Indian custom and folklore, part of his family traditions. The mortar, chopped from a sturdy gum log, has withstood the ravages of time; the concavity in the log was hollowed out by first burning the wood and then chopping away the charred embers with a stone axe; it is 32 inches high and 51 inches in circumference and taxes a man's strength to lift it. The Indians used the mortar in reducing corn kernels to meal, pounding them with a heavy wood pestle; the meal, or corn flour, was then used to make pone, ash cake, Johnny cake and similar native dishes, and sometimes the mortar was used when removing the outer shells from the corn kernels to obtain hominy or \"grits,\" also used for food. Weslager says the log corn mortar was the forerunner of the water-powered grist mill, and the early Indians taught the whites how to make and use it; a century ago almost every Delaware farmer owned a log mortar, but with the advent of grist mills the mortar was abandoned, and today in Sussex County old corn mortars and smaller coffee mortars of the colonial period may occasionally be found among white farmers, but they are all of white origin and not of ancient Indian manufacture. Under the sub-headline \"350 to 500 Years Old\": the mortar found at Cheswold, according to Dr. Frank G. Speck, noted Indian authority of the University of Pennsylvania, who examined it at Mr. Weslager's request, is probably from 350 to 500 years of age and is typical of the type used by the Delaware Indians prior to the discovery of America; it is of a different shape than those generally made by the early colonists, and is the only one of its type to be recorded in the Delaware Bay region. According to Weslager, Mr. Hughes' people, the \"Moors\" of Cheswold, are related by both blood and political ties to the Nanticokes of Sussex County, and both are mixed-blood Indian survivors; he will discuss the mystery of their origins in his book, which will also contain photographs of Nanticokes and \"Moors\" taken by L. T. Alexander, his collaborator.\nHandwritten annotations on this copy (red ink and pencil, transcribed in full):\nSept 27, 1943 (top right, red)\nPERRY CORK (red, top right)\nSON OF DEBORAH CORK (red, beneath the photo)\nPencil note: This is the only info I could find on Perry Hughes background. He married Sally Jackson (my paternal grandfather's sister). He + Aunt Sally never had children but raised a lot of other people's children including Fred Hughes (father of Karen Hughes from Bridgeton). Do you know her. She too is doing genealogy work + may be able to supply more info on Perry.",
+   "new_md5": "498ad7427e8ba002565c9607eff12cf7"
+  },
+  {
+   "photo_id": 2905,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Ancient Corn Mortar Made By Delaware Indians Found\nC. A. Weslager Uncovers Rare Relic of State's Early History While Doing Research for Book About 'Moors' and Nanticokes\nAn ancient corn mortar, made by Delaware Indians and still in the possession of a tribal descendant, was uncovered by C. A. Weslager, president of the Archaeological Society of Delaware, while he was gathering data for a new book to be published by the University of Pennsylvania Press, telling the life history of the so-called \"Moors\" of Cheswold and the Nanticokes of Indian River Hundred, Delaware's \"forgotten folk.\" The rare mortar is owned by Perry Hughes, one of the \"Moor\" farmers, a descendant of the Indians who once roamed Kent County; he owns a farm on the outskirts of Cheswold near the site where his ancestors built their wigwams, and many stone Indian relics have been plowed up on his and adjacent farms. The mortar was passed down to him by Perry Cork, his maternal grandfather, \"the last full-blood Delaware Indian to live in Kent County,\" who had inherited it from his forebears about 150 years ago; Mr. Hughes' father, the prior owner, used it during his lifetime and at his death passed it down to his son, who used it himself until a few years ago, when modern invention made it obsolete; it is now carefully stored away in the attic of one of his farm buildings. Now in his late seventies, Hughes is strongly Indian-like in complexion and feature, and well informed on Indian custom and folklore, part of his family traditions. The mortar, chopped from a sturdy gum log, has withstood the ravages of time; the concavity in the log was hollowed out by first burning the wood and then chopping away the charred embers with a stone axe; it is 32 inches high and 51 inches in circumference and taxes a man's strength to lift it. The Indians used the mortar in reducing corn kernels to meal, pounding them with a heavy wood pestle; the meal, or corn flour, was then used to make pone, ash cake, Johnny cake and similar native dishes, and sometimes the mortar was used when removing the outer shells from the corn kernels to obtain hominy or \"grits,\" also used for food. Weslager says the log corn mortar was the forerunner of the water-powered grist mill, and the early Indians taught the whites how to make and use it; a century ago almost every Delaware farmer owned a log mortar, but with the advent of grist mills the mortar was abandoned, and today in Sussex County old corn mortars and smaller coffee mortars of the colonial period may occasionally be found among white farmers, but they are all of white origin and not of ancient Indian manufacture. Under the sub-headline \"350 to 500 Years Old\": the mortar found at Cheswold, according to Dr. Frank G. Speck, noted Indian authority of the University of Pennsylvania, who examined it at Mr. Weslager's request, is probably from 350 to 500 years of age and is typical of the type used by the Delaware Indians prior to the discovery of America; it is of a different shape than those generally made by the early colonists, and is the only one of its type to be recorded in the Delaware Bay region. According to Weslager, Mr. Hughes' people, the \"Moors\" of Cheswold, are related by both blood and political ties to the Nanticokes of Sussex County, and both are mixed-blood Indian survivors; he will discuss the mystery of their origins in his book, which will also contain photographs of Nanticokes and \"Moors\" taken by L. T. Alexander, his collaborator.\nHandwritten annotations on this copy (red ink and pencil, transcribed in full):\nSept 27, 1943 (top right, red)\nPERRY CORK (red, top right)\nSON OF DEBORAH CORK (red, beneath the photo)\nPencil note: This is the only info I could find on Perry Hughes background. He married Sally Jackson (my paternal grandfather's sister). He + Aunt Sally never had children but raised a lot of other people's children including Fred Hughes (father of Karen Hughes from Bridgeton). Do you know her. She too is doing genealogy work + may be able to supply more info on Perry.",
+   "new_md5": "498ad7427e8ba002565c9607eff12cf7"
+  },
+  {
+   "photo_id": 2916,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "www.Mitsawokett.com",
+   "new_md5": "475c04f9ddbea2dd7eb25f8c331179b1"
+  },
+  {
+   "photo_id": 2980,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "His mother, Martha Miller, was of half Indian descent, her father being a full Indian, civilized.\nCANTON, June 18 — Last Saturday night William C. Johnson delivered an address at Shimp & Harris' store on the subject \"Greater Love Hath no Man than [he] that Layeth his Life Down for a Friend.\" Mr. Johnson is a member of the Union Evangelist Missionary Association, Springfield, Mass. He is a brother of Mrs. Enoch Durham, with whom he will reside while here. He was born in Lewistown, Sussex county, Del., and is now in his 58th year. His father was William A. Johnson, a Frenchman and a sailor by occupation. His mother was Martha Miller (sentence above). He was married March 11, 1875; his wife died January 30, 1876; her name was Lucinda Denn and she was of English descent. He has remained single ever since, traveling mostly as a missionary — with the Indians in Canada, and Indians and whites in Massachusetts seven years, and in Dakotah seven years, to all peoples. He has traveled much in this country and in foreign lands: he was 17 years old when he spent time in Camden and Camden county; Dresden, Canada, 3 years; Monroe county, Ohio, 1 year; Indianapolis, 1 year; Philadelphia, Pa., 3 years; Baltimore, Md., 1 year; Petersburg, Va., 6 months; Orange, N.Y., 1 year; New York City, 1 year; Boston, Mass., 1 year; Yorkshire, Eng., 6 months; Germany, 2 weeks; Rome, Italy, 3 weeks; Liverpool, 1 week; Chicago, Ill., 6 months; the State of Illinois, 1 year; South Carolina, 3 days (visiting); Alabama, 2 weeks; Florida, near Galveston (where \"snake charmers\" with music go ahead of the orange pickers to protect them from snakes), 6 months; Queen City, N. Carolina, 3 weeks; Fargo, Dakotah, 8 months; Newport, R.I., 1 year; Hartford, Conn., 7 months; Lewisburg, Maine, 7 months; from there to Delaware, thence to Jersey. In seven years of his travels it has cost him $500; in a number of the places he has done much manual labor in addition to his missionary work. Mr. Johnson is a quiet, inoffensive gentleman, liked by all who know him, and seems to be a genuine, practical Christian, going about doing good.",
+   "new_md5": "f17df19a8a63ddd402392f119b71ab0b"
+  },
+  {
+   "photo_id": 2985,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "The remains of Mrs. Deberic Miller, aged about 85 years and a resident of Pittsford for many years, will be brought to Hudson tomorrow from Lenawee county, where she died at the home of a daughter. Services will be held tomorrow at 11 o'clock, at the Wesleyan Methodist church in Pittsford and burial will be in the Pittsford cemetery. Mrs. Miller's husband died about ten years ago and the past few years she has been with a daughter east of Hudson.",
+   "new_md5": "f65a99d3844cdbe8953fb7f945581d25"
+  },
+  {
+   "photo_id": 3058,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2e7c10469331bcca6b4f63716ddb890f",
+   "new_text": "REVEREND EARL SHERMAN PIERCE\nThe Reverend Earl Sherman Pierce-60 died September 24 at home in Petersburg, N.J.\nFather Pierce was the retired Rector of St. Augustine Episcopal Church where he served for 23 years. He received his Master of Divinity (M. Div) degree from the Philadelphia School of the Protestant Episcopal Church. He was also an alumni of Glassboro State College (Rowan University), where he received his Bachelor of Arts degree, and was a graduate of Bridgeton Regional High School. Father Pierce worked as the Affirmative Action Officer for the South Jersey Transportation Authority for more than 10 years. At his death, he held the position as Manager Political Liaison.\nFather Earl Pierce was a strong advocate of Civil Rights and social change in the African-American community. Many years ago, he was led by his heart to seek political office. In Atlantic City, he served as 4th Ward Councilman and one year as President of City Council. Before coming to Atlantic City, he also served as president and board member of the Board of Education, in Lawnside.\nFather Pierce was a member of the United States Selective Service Commission and was the first African-American to serve as Secretary to the Diocese Convention of New Jersey. Father Pierce was the recipient of the \"1990 People to Watch,\" Who's Who in Black America, former member of Affirmative Action Task Force of the New Jersey Casino Control Commission, former member of the City of Atlantic City's Special Improvement District (S.I.D.), Rho Chapter of Alpha Phi Alpha. In addition to the above accomplishments there where also many other honors, awards and accolades bestowed upon him.\nFather Pierce was predeceased by his beloved mother Pauline Boardly and father Earl Sherman Pierce and his grandmother, Mary E. Morris. He leaves to mourn his wife and best friend, Brenda Pierce (nee Rich), daughter Amy Pierce, stationed in South Korea, son Earl Pierce of Camden, N.J.; sisters, Mary Fisher of Quinton, N.J. and Cheryl Pierce of Los Angeles, California, two nieces Jackie Paige and Sherri Pierce, two nephews, Douglas Johnson and Ashley Pierce.\nRelatives and friends may call Friday, October 3 at St. Augustine's Episcopal Church 1709 Artic Avenue, Atlantic City, N.J. from 6-8 p.m. There will be a vigil held 8 p.m.\nOn Saturday, October 4, at Mt. Zion Baptist Church South New Road and Marple Avenue, Pleasantville, N.J., friends may call from 10-10:45 a.m., services will begin at 11 a.m.\nIn lieu of flowers the family requests donations be made to either Mt. Zion Baptist Church or St. Augustine's Episcopal Church.\nFuneral Arrangements made by Edwards and Son Funeral Home.",
+   "new_md5": "8105267856e4efc11ba435895115b00a"
+  },
+  {
+   "photo_id": 3059,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "384ea0db6d346926ef432f9fd430ac1f",
+   "new_text": "Former A.C. council president, pastor dies\nby Bridget Murphy, staff writer\nATLANTIC CITY — The Rev. Earl Pierce, a local black leader whose influence extended from the pulpit to the City Council dais, died at his home Wednesday at age 60. His cause of death was not immediately clear, although the former City Council president was ill and suffering from back and leg pain. His death came a year after he retired as pastor of St. Augustine's Episcopal Church, where he led the congregation for 23 years. Pierce won the 4th Ward City Council seat in 1988 on the strength of three absentee ballots after years of working behind the scenes in support of Mayor James Usry, the city's first black mayor. Pierce's election to council reinforced the power of Usry's political organization, even against a strong challenge from a coalition of other black political leaders, marking what many saw as the first major rift in the city's black political structure. Pierce's political alliances changed from time to time over the years, notably in 1992 when current Mayor Lorenzo Langford defeated the powerful incumbent in a race for the 4th Ward council seat with Usry's support. A few months later, Pierce took a position as affirmative action officer for the South Jersey Transportation Authority, with critics dubbing his hiring as political patronage for his support of then-Mayor James Whelan. Whelan on Thursday called Pierce a \"dynamic figure in Atlantic City both as a pastor and political force,\" pointing out that the two did not start out as allies but found that they agreed upon more than they disagreed upon after working together. Deputy Mayor Ernest Coursey, one of the candidates who opposed Pierce in his first run for the 4th Ward council seat, said Pierce became a mentor for him in the years that followed their contest, even helping sway the vote that led to his appointment to a 3rd Ward council seat vacancy: \"Earl was one who knew how to negotiate, to get things done,\" Coursey said, adding that Pierce also knew how to separate friendships from politics. \"This town has lost a giant.\" Pierce earned a bachelor's degree in education from then-Glassboro State College, now Rowan University, and a master's degree from a long-defunct Philadelphia seminary. Before moving to Atlantic City, he served on the Lawnside Board of Education for six years and also was a chaplain in the New Jersey National Guard. When Pierce retired as pastor of St. Augustine's last year, he said his dual roles as a priest and community activist — for which he won a resume full of awards — complemented each other: \"I've done it all,\" he said. \"I believe that a person should do whatever they can to make a difference.\" Pierce is survived by his wife, Brenda, and his two children, Earl and Amy, who is returning home from her U.S. Army post in Korea for her father's funeral. Family members were planning funeral arrangements Thursday.",
+   "new_md5": "8df28c816510957e828defbc233baa0c"
+  },
+  {
+   "photo_id": 3060,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0c7c89012140912b681010ca97611474",
+   "new_text": "Harold E. Pierce Jr., 84, dermatologist, surgeon\nby Gayle Ronan Sims, Inquirer staff writer\nHarold E. Pierce Jr., 84, a dermatologist and cosmetic surgeon in Philadelphia for more than half a century, died of lung cancer Oct. 25 in Phoenixville Hospital; he was a longtime resident of Wynnewood. He was born in the Art Museum area, and his mother died when he was 7; his father decided the best situation for his son was to be raised by his paternal grandparents in Bridgeton, N.J. He graduated from Bridgeton High School in 1939 and earned a bachelor's degree in science in 1943 from Lincoln University and a medical degree in 1946 from Howard University. He married Constance Ella Mason in 1945 and the couple raised two children; she died in 1987. In the late 1940s, Dr. Pierce was chief of dermatology at the former Mercy-Douglas Hospital and at Holmesburg Prison; he specialized in microdermabrasion, treated complex skin disorders, and performed cosmetic surgery and hair transplants. In 1951, Dr. Pierce joined the Army Air Corps; as a captain, he was head of dermatology at the 1600th U.S. Air Force Hospital, Westover Air Force Base, Mass. After being discharged in 1954, he joined the Reserve; he resigned in 1976 and was promoted to brigadier general in 1987 while in retirement. \"He logged more than 3,800 hours in civilian and military aircraft,\" said daughter Tamara McClinton; he also contributed to the Black Americans in Military Aviation traveling exhibit, displayed in one of the Air Force museums. In the late 1950s, Dr. Pierce founded the West Park Clinic in West Philadelphia, a dermatological practice that focused on African Americans. In the early 1980s, he founded Pierce Cosmetic Surgery Center on City Avenue in Bala Cynwyd, where he participated in some of the first liposuction procedures on African Americans; he eventually moved his practice to Philadelphia College of Osteopathic Medicine on City Avenue in the River Park section of Philadelphia, and retired in 2005. In 1982, Dr. Pierce edited the book Cosmetic Plastic Surgery in Nonwhite Patients. For 17 years starting in the early 1980s, Dr. Pierce traveled to Washington several times a week to teach dermatology surgery at Howard University Medical School, and he taught dermatology at Philadelphia College of Osteopathic Medicine. In 1989, he married Antoinette Samuels; the marriage ended in divorce in 2004. He was a member of many organizations, including the Philadelphia Continental Chapter of the Sons of the American Revolution — he was a descendant of an African American soldier, Adam Pierce, of Cumberland County, N.J., who fought in the Revolutionary War, his daughter said. In 2003, he was given a Lifetime Achievement Award by the National Medical Association; he also belonged to the Olde Philadelphia Club. In addition to his daughter, Mr. Pierce is survived by a son, Gregory; another daughter, Sandra Vause; four grandchildren; a brother; and his former wife. A service was held yesterday; burial is private. Donations may be sent to Harold E. Pierce Jr., M.D., Scholarship Fund, Bank, 125 S. Broadway, Pennsville, N.J. 08070.",
+   "new_md5": "1cd673a8188e54cc2b10cef55e8c5c44"
+  },
+  {
+   "photo_id": 3061,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "6bdb0a77baa482a376453d40033e8ff2",
+   "new_text": "Noted local doctor remembered\nby Amanda Hamm, staff writer\nDr. Pierce (Continued from Page A-1)\nDR. HAROLD ERNEST PIERCE JR.\n\"Not matter where you go, remember where you came from\" — that seemed to be Dr. Harold Ernest Pierce Jr.'s mantra, his daughter, Tamara Pierce McClinton, said recently. An internationally renowned dermatologist and cosmetic surgeon, Pierce graduated from Bridgeton High School in 1939. After many years of schooling, he went on to pioneer such medical procedures as cosmetic facial surgery, chemical facial peeling and dermabrasion in people of color. He also had a distinguished career in the military, and owned his own private medical practice in Philadelphia for 48 years. And in light of all of his successes, McClinton said Pierce, who passed away on Oct. 25, never forgot where he came from: \"He was very much aware of his roots,\" she remarked. Born on April 4, 1922, in Philadelphia, Pierce moved to Bridgeton to live with his grandparents, Lilian and Warren Wood Pierce, when he was 7 years-old, following the death of his 28-year-old mother, Mary Leora Pierce. While he did not live out his adult years in the city, the time he spent in Bridgeton as a child impacted him greatly, McClinton said: \"He always considered Bridgeton his home,\" she said. McClinton said she and her daughter helped organize a tour to the city recently for members of the family; with Pierce acting as the tour guide, he pointed out specific parts of the city he most fondly remembered. \"He really had a sense of the history of our family in the area,\" she said. Most notably, McClinton said she remembered him referencing the home where he grew up, which was located across from Mount Zion AME Church on Vine Street: \"It was where he and his cousin Elaine were raised, really,\" she said. McClinton said Pierce also referenced a \"huge lake\" in the area, although she couldn't remember exactly which one; she did remember he told a story about saving the life of his brother, Larry Pierce, after Larry fell in the lake. The one thing that McClinton truly remembers about Pierce is his spirit of adventure. Even at 78 years old, she said, he was doing things that most people his age would not — like snorkeling: \"I remember when he was 78, he went to an island, and my sister accompanied him,\" McClinton said. \"He was snorkeling ... and my sister was so afraid he was going to get washed out to sea. But he wasn't afraid at all.\" Pierce also enjoyed flying; according to his obituary, he logged more than 3,800 hours in both civilian and military aircraft, and held the airplane speed record between Philadelphia and Washington, D.C. \"He had a pioneering spirit,\" McClinton said. \"He was very adventuresome. Never a dull moment.\" A memorial service was held for Pierce on Nov. 3, but McClinton said his ashes will not be laid to rest for a few more weeks: \"His ashes are going to be flown and spread in a few weeks over the Atlantic Ocean by one of his flying buddies,\" she explained. \"He had done that for one of his friends a while ago, and he told me that's what he wanted.\"",
+   "new_md5": "35bd440fc2a5dbd27d723ae32ebedaf3"
+  },
+  {
+   "photo_id": 3064,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Columns: No. / Date of Marriage / Names, Surnames, and Color of Groom and Bride / Residence of Each at Time of Marriage / Age of Each in Years / Occupation of Each / Place of Birth of Each / Names of Parents / What Marriage, Whether 1st, 2d, 3d, &c. / Name and Official Station of Person by Whom Married.\n83 — June 26th — Patrick Goode (Woburn, 28, Currier, b. Ireland, s. of William & Mary) — Bridget Glynn (Boston, 26, b. Ireland, d. of Patrick & Bridget) — 1st / 1st — Rev. P. O'Beirne, Boston\n84 — May 6th — Franklin Butterfield (Boston, 45, Police Officer, b. Goffstown, N.H., s. of Stephen & Mary) — Mary Lander (Boston, 28, b. [illegible] N.Y., d. of James & Nancy) — 2nd / 1st — Charles Y. [surname illegible], Boston\n85 — March 5th — William M. Fraser (Exeter, N.H., 24, Carriage-builder, b. St. John, N.B., s. of Robert & Mary) — Mary Jane Armstrong (Boston, 23, b. St. John, N.B., d. of James & Isabel) — 1st / 1st — Edward A. [surname illegible], Boston\n86 — March 21st — Joseph T. Crowell (Boston, 22, Printer, b. Provincetown, s. of Anson [?] & Rebecca) — Lavinia Wentworth (Boston, 17, b. Boston, d. of John & Louisa) — 1st / 1st — [ditto]\n87 — March 25th — William H. Spear (Boston, 32, Police Officer, b. Bedford, N.Y., s. of William A. [?] & Sarah) — Elizabeth A. Ottignon [as written] (Boston, 24, b. Boston, d. of William & Mary) — 2nd / 1st — [ditto]\n88 — April 3d — Charles P. Harding (Boston, 23, Merchant, b. Boston, s. of William B. & Elizabeth H.) — Effie E. Wentworth (Boston, 19, b. Boston, d. of John & Eliza L.) — 1st / 1st — [ditto]\n89 — April 3d — Orville Woodsum (Boston, 28, Teamster, b. Waterboro, Me., s. of Peter & Lucretia) — Eunice Chadbourne (Waterboro, Me., 22, b. Waterboro, Me., d. of Joseph C. & Mary A.) — 1st / 1st — [ditto]\n90 — April 27th — James C. Chadwick (Boston, 28, Tailor, b. Sandwich, s. of Joshua T. & Elizabeth) — Anna E. Safford (Boston, 24, b. Enosburgh, Vt., d. of Warner & Eliza) — 1st / 1st — [ditto]\n91 — July 14th — Edmund Roach (Boston, 46, Laborer, b. Ireland, s. of David & Mary) — Margaret Mann (Boston, 40, b. Ireland, d. of Daniel & Mary Sullivan) — 2nd / [ditto] — N. A. Apollonio [as written], Justice of the Peace\n92 — April 7th — Henry B. Evert (Boston, 35, Musician, b. Boston, s. of Henry W. & Wilhelmine) — Ada B. Sladen (Boston, 20, b. Concord, N.H., d. of Byron & Allie) — 2nd / 1st — Rev. Geo. L. Chaney [as written], Boston\n93 — May 8th — George F. Stetson (Somerville, 35, Carpenter, b. Hanover, s. of Roger & Susan) — Harriet E. Roby (Boston, 20, b. Nashua, N.H., d. of David T. & Harriet H.) — 1st / 1st — [ditto]\n94 — July 10th — Edwin R. Nichols (Boston, 28, Clerk, b. Westminster, Vt., s. of Reba [as written] & Elizabeth B.) — A. Eliza Cooke (Boston, 23, b. Boston, d. of Handy & Priscilla) — 1st / 1st — [ditto]\n95 — June 30th — John Markley [as written] (Cambridgeport, 21, Butcher, b. Halifax, N.S., s. of John & Joanna) — Honora McBarrow (Boston, 27, b. Ireland, d. of John & Mary) — 1st / 1st — W. J. Daly, Boston\n96 — July 1st — Patrick J. Kerwin (Portland, Me., 24, Moulder, b. St. Andrews, N.B., s. of Patrick & Elizabeth) — Delia Campion (Boston, 20, b. Ireland, d. of James & Ellen) — 1st / 1st — [ditto]\n97 — July 1st — John Vogel (Quincy, 26, Granite Worker, b. E. Cambridge, s. of Adam & Catharine) — Mary Lyons (Boston, 21, b. Prince Edward Island, d. of Dennis & Margaret) — 1st / 1st — [ditto]\n98 — July 2nd — Philip Pierce (Col'd.) (Boston, 28, Teamster, b. Princeton, N.J., s. of Richard & Permelia) — Margaret Carey (White) (Boston, 24, b. England, d. of Dennis & Ellen) — 1st / 1st — [ditto]\n99 — July 3d — John Minahan (Boston, 27, Laborer, b. Ireland, s. of John & Honora) — Margaret King (Boston, 28, b. Ireland, d. of John & Julia) — 1st / 1st — [ditto]\n100 — July 3d — John Burke (Boston, 26, Teamster, b. Ireland, s. of Thomas & Bridget) — Hannah Duffy (Boston, 28, b. Ireland, d. of Matthew & Mary) — 1st / 1st — [ditto]\n[Attestation:] I hereby certify that the above return is correct, according to the best of my knowledge and belief. [—] Clerk.",
+   "new_md5": "1a95a732f3fcb71496d364cf3f0c276f"
+  },
+  {
+   "photo_id": 3070,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c243b32d710202564838be567f785d2a",
+   "new_text": "PIERCE—In Bridgeton, N. J., Sept. 10, 1918, Alvina, daughter of Eugene and Bertha Pierce, aged 10 years.\nRelatives and friends are invited to attend the funeral at her parents' residence on the Bowentown road on Thursday afternoon, Sept. 12, at 2 o'clock. Interment at Gouldtown. The remains may be viewed from 7 to 9 o'clock Wednesday evening.",
+   "new_md5": "643ecff6ab1d77cfa60dfeadde7107e6"
+  },
+  {
+   "photo_id": 3074,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "6929be3119730332af037816bdf4b1d5",
+   "new_text": "DIED\nPIERCE—In Bridgeton, N. J., Oct 12, 1917, Della B., wife of George W. Pierce, aged 33 years.\nRelatives and friends are respectfully invited to attend the funeral from her husband's residence, 613 East Commerce street, on Sunday afternoon at 12.30 o'clock. Services at Gouldtown church at 1 o'clock. Interment at Gouldtown cemetery.",
+   "new_md5": "85e3b23a543ea239f364aa6f3a34f1d2"
+  },
+  {
+   "photo_id": 3075,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "PIERCE—In Bridgeton, N. J., Jan. 20, 1926, Dorothy, wife of Jonathan E. Pierce, aged 67 years.\nRelatives and friends without further notice are respectfully invited to attend the funeral from her husband's residence, 43 Coral Ave., on Saturday afternoon, Jan. 23, at 1.30 o'clock. Services at Fordsville Church at 2 o'clock. Interment at Gouldtown Cemetery. Friends may call Friday evening from 7 until 9 o'clock.",
+   "new_md5": "13ec69c6e4c57c71e8d4b219760b8dc1"
+  },
+  {
+   "photo_id": 3077,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Columns: No. / Date of Death / Full Name of the Deceased / Sex (and color if other than white) / Condition (single, married, widowed or divorced) / Age (Years, Months, Days) / Disease, or Cause of Death / 1. Residence, 2. Place of Death, 3. Place of Burial / Occupation / Place of Birth / Names and Birthplaces of Parents of Deceased / Date of Record.\n23 — May 15 — Robert McAuliffe — M, Married — 63 — Shock — Randolph / Randolph / Randolph — Laborer — Ireland — Robert McAuliffe (Ireland) & Julia Scollard (Ireland) — Dec. 30\n24 — June 3 — J. Winsor Pratt — M, Married — 75 y. 6 m. 4 d. — Disease of Heart — Randolph / Randolph / Randolph — Retired — Weymouth — Sylvanus Pratt (Weymouth) & Betsy Savory (Plymouth) — \"\n25 — June 8 — Joseph F. McGerigle [as written] — M, Single — 2 y. 3 m. — Meningitis — Randolph / Boston (Carney Hosp.) / Randolph — — Randolph — John McGerigle (Brooklyn, N.Y.) & Nellie F. Printy (Brooklyn, N.Y.) — \"\n26 — June 9 — Sullivan [stillborn infant] — F — — Stillborn — Randolph / Randolph / Randolph — — Randolph — John J. Sullivan (Randolph) & Mary E. Dempsey (Canton) — \"\n27 — June 12 — Mary J. Kennedy (maiden name Gibbons; husband Thomas A. Kennedy) — F, Widowed — 40 — Chronic Bright's Disease — Randolph / Randolph / Randolph — — Randolph — Daniel Gibbons (Canton) & Catharine Coyle (Ireland) — \"\n28 — June 14 — Mahoney [stillborn infant] — — Stillborn — Randolph / Randolph / Randolph — — Randolph — Frank D. Mahoney (Milford) & Emma Thompson (Abington) — \"\n29 — June 17 — Collins [stillborn infant] — — Stillborn — Randolph / Randolph / Randolph — — Randolph — John J. Collins (Ireland) & Mary M. Gogan (Ireland) — \"\n30 — June 30 — Charles E. Pratt — M, Widowed — 64 y. 9 m. 16 d. — Heart Disease — Randolph / Roxbury / Holbrook — Evangelist — Holbrook — Abraham Pratt (Holbrook) & [name blank] Pratt (South Weymouth) — \"\n31 — July 8 — George W. Wales — M, Married — 65 y. 8 m. 4 d. — Heart Disease — Randolph / Randolph / Randolph — Insurance agent — Randolph — Bradford L. Wales (Randolph) & Elizabeth Howard (Boston) — \"\n32 — July 8 — Mary Rodden [surname as written] (maiden name Shields; husband Hugh Rodden) — F, Widowed — 58 — Marasmus — Randolph / Randolph / Randolph — — Ireland — John Sheilds [as written] (Ireland) & Mary Sheilds (Ireland) — \"\n33 — July 18 — Philip Pierce — M, Married — 64 — Heart Disease — Randolph / Randolph / Boston — Laborer — New Jersey — Richard Pierce (Unknown) & Unknown (Unknown) — \"\n34 — July 18 — William J. Conboy — M, Single — 21 — Drowning — Randolph / New Bedford / Randolph — Lineman — Holbrook — Martin Conboy (Ireland) & Ellen A. Riley (Ireland) — \"\n35 — July 26 — Belle R. P. Delano (maiden name Marchant; husband Archie W. Delano) — F, Married — 29 y. 4 m. 8 d. — Phthisis — Randolph / Randolph / Randolph — Wife — Coldbrook, N.S. — John A. Marchant (Goldbrook, N.S.) & Julia A. Ward (Alton [?]) — \"\n36 — July 28 — Josephine F. Baker (maiden name Knox; husband Lemuel Baker) — F, Married — 54 y. 10 m. 18 d. — Softening of Brain — Randolph / Randolph / Randolph — Wife — Berwick, Me. — Augustus Knox (Berwick, Me.) & Eliza Pray (Fort Constitution, N.H. [as written]) — \"\n37 — Aug. 3 — Sarah McCarthy (maiden name Curtis; husband Charles McCarthy) — F, Married — 66 y. 2 m. 12 d. — Cancer of liver — Randolph / Randolph / Randolph — Wife — Canton, now Stoughton [as written] — Daniel Curtis (North Easton) & Zylpha Drake (Ireland) — \"\n38 — Aug. 5 — Mary Kiley (husband Henry Kiley) — F, Widowed — 76 y. 4 m. 10 d. — Cerebral Hemorrhage — Randolph / Randolph / Randolph — Wife — Ireland — Gerald Galvin (Ireland) & Elizabeth Stark (Ireland) — \"\n39 — Aug. 29 — Gilbert A. Tolman — M, Married — 71 y. 11 m. — Cystitis — Randolph / Sunapee, N.H. / Randolph — Retired — Randolph — Thomas Tolman (Randolph) & Sally Alden ([ditto]) — \"\n40 — Oct. 6 — Mary A. Sheridan — F, Single — 39 y. 9 m. 21 d. — Pulmonary Phthisis — Randolph / 14 La Fayette Pl., Boston, Ward 16 / Randolph — Housekeeper — Randolph — Michael Sheridan (Ireland) & Julia Cousins (Ireland) — \"\n41 — Oct. 13 — Charles Dougherty — M, Single — 47 — Bright's Disease, Uremia — Randolph / Brockton Hospital / Dexter, Me. — Electrician — Monson, Me. — D. C. Dougherty (Monson, Me.) & Abigail McIntyre ([ditto]) — \"\n42 — Oct. 14 — Julia Machedon [as written] (maiden name McCarthy; husband Thomas Machedon) — F, Widowed — 72 — Heart Failure — Randolph / Randolph / Randolph — — Ireland — Brian McCarty (Ireland) & Mary McLaughlin ([ditto]) — \"\n43 — Oct. 14 — Patrick Madigan — M, Single — 56 y. 8 m. 27 d. — Uraemic Coma — Randolph / Randolph / Randolph — Boot Maker — Ireland — Patrick Madigan (Ireland) & Ann Gill ([ditto]) — \"\n44 — Oct. 24 — Elizabeth A. Duffy — F, Single — 78 — Pneumonia — Randolph / Cambridge / Randolph — — Ireland — Thomas Duffy (Ireland) & Bridget McElroy ([ditto]) — \"\n[Attestation:] I hereby certify that the above return is correct according to the best of my knowledge and belief. [signed, partly legible:] Joseph [illegible], Town Clerk.",
+   "new_md5": "841269ab5116e1e3f365c5d823e2ecc7"
+  },
+  {
+   "photo_id": 3078,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "98 / July 2nd / Philip Pierce (Col'd.) — Margaret Carey (White) / Residence: Boston — [bride] \" [ditto] / Ages: 28 — 24 / Occupation: Teamster / Place of Birth: Princeton, N.J. — England / Names of Parents: Richard — Permelia / Dennis — Ellen / What Marriage: 1st — \" [ditto]",
+   "new_md5": "97ce87511398ff302f54539c5e82d6f4"
+  },
+  {
+   "photo_id": 3105,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c3d30646e145a957ac179f9f78715b0b",
+   "new_text": "Funeral services for Walter J. \"Peter Rabbit\" Reed, 69, of Cheswold, were held Friday, Feb. 18 in Forest Grove Seventh-day Adventist Church, Dover. Mr. Reed died of cancer Sunday, Feb. 13, 1994, in Kent General.\nMr. Reed worked at Sears in Dover for 42 years. He retired in 1990. He also worked part time for Brooks Armored Car Service, Dover.\nHe was a member of the Forest Grove Seventh-day Adventist Church and the Harrington Moose Lodge. He was a Navy veteran of World War II. He played baseball and basketball while he attended Delaware State College, and enjoyed bowling.\nHis wife, Freida Reed, died in 1984.\nHe is survived by two sisters, Lillian Turner and Virginia Carney, both of Dover.\nInterment was in Forest Grove Churchyard, Dover.",
+   "new_md5": "e38e80099494a0bd7408e7199d39f22f"
+  },
+  {
+   "photo_id": 3121,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1cc1ad47cbe13483581c9fe6c610e0fe",
+   "new_text": "DOVER—Perry W. Sammons Jr., of near Dover, died Friday, Sept. 10, 1982 of an apparent heart attack at Kent General Hospital, Dover. He was 40.\nMr. Sammons retired from Sears in 1980 as a salesman due to poor health. He was a Republican committeeman for the 29th District.\nHe is survived by his mother, Sarah of Dover; a son, Perry III and a daughter, Kimberly, both at home; his fiancee, Linda Coverdale of Dover; a brother, Glendon of Dover; and three sisters, Carlyn Carney and Betty Seeney, both of Dover and Carmella Garcia of Hartly.\nFuneral services will be held at 1 p.m. Tuesday at Immanuel Union United Methodist Church, Cheswold, where friends may call from 7 to 9 p.m. Monday.\nBurial will be in the adjacent church cemetery.\nArrangements were made by Torberts Funeral Home, Dover.",
+   "new_md5": "e38104b2861a7a0a077578417de93b63"
+  },
+  {
+   "photo_id": 3126,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "21c83c7eafd3e1a8c3059a30f489f764",
+   "new_text": "SMYRNA—Alfred P. Sammons, 57, of S. Du Pont Highway died Friday, Dec. 2, 1977, while visiting friends in Salem, N.J. He was a retired truck driver. His wife, Millie, died in 1964.\nSurvivors are two sons, Alfred O., Dover, and Terry, Cheswold; a daughter, Loretta Gourley, Petersburg; his mother, Lettie Sammons, Bridgeton, N.J.; a brother, Charles S., Cheswold; three sisters, Grace Jones, Thelma Pierce, and Dorothy Streets, all of Bridgeton, N.J.; four half-brothers, Bernie Sammons, Bridgeton, N.J.; Sonny Sammons, Connecticut; Herbert Carey, Denver, Colo.; and Robert Carey, Cleveland, Ohio; a half-sister, Eva Mosley, Smyrna; and two grandchildren.\nServices will be Wednesday at 1 p.m. at Immanuel United Methodist Church, Cheswold, where friends may call Tuesday night from 7 to 9 and one hour prior to the services. Interment will be in the adjoining cemetery. Arrangements are by the Torbert Funeral Chapel, Dover.",
+   "new_md5": "6e6d3595a6b1ab2ef690498d632f7711"
+  },
+  {
+   "photo_id": 3127,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2952db2c42d1592a53e86301f6396624",
+   "new_text": "CHESWOLD — Grace C. Sammons of Fulton Street, Cheswold, died of heart failure Sunday, April 16, 1989, in Christiana Hospital, Stanton. She was 75.\nMrs. Sammons was employed at the former W.L. Wheatley Co., Clayton, for 35 years, retiring in 1974.\nShe resided in the Cheswold area for most of her life.\nShe was a member of Central Baptist Church, Dover, where she served as a missionary and pastor's aide.\nHer husband, Oscar Sammons, died in 1961.\nShe is survived by two sons, Herbert L. Carey of Denver, Colo., and Robert L. Carey of Cleveland, Ohio; a sister, Henrietta Johnson of Cheswold; three stepdaughters, Thelma Pierce, Grace Jones, and Dorothy Pierce, all of Bridgeton, N.J.; 16 grandchildren, and 25 great-grandchildren.\nServices will be 1 p.m. Wednesday at the Bennie Smith Funeral Home, 1790 N. DuPont Highway, Dover. Friends may call tonight from 7 to 9 p.m. at the funeral home.\nBurial will be in Fork Branch Cemetery, Dover.",
+   "new_md5": "fb081988783f13a2cd06e1bc78f5770a"
+  },
+  {
+   "photo_id": 3135,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Brother JAMES H. SEENEY, 62, Chairman of the Division of Education and Psychology and Head of the Department of Education at Lincoln University, passed suddenly on Sunday, December 14, 1975 at his home in Jefferson City, Missouri.\nDr. Seeney, was the son of James Clifford and Elizabeth Mosley Seeney. He graduated from Battle Creek High School, received the A.B. from Western Michigan University, where he was elected to Kappa Rho Sigma Honor Society for students of Mathematics and Sciences, the M.S. from the University of Michigan and the Ed.D. from the University of Missouri at Columbia.\nBrother Seeney has been a teacher at Lincoln University since 1940, when he joined the staff of the Laboratory High School as a Science and Mathmatics Instructor and Coach of the High School basketball team which won the Missouri Negro State Interscholastic Athletic Association Championship in 1943. He later served as Principal of the Laboratory High School and Secretary-Treasurer of the MNSIAA.\nAt the time of his death, Dr. Seeney was also Chairman of the Graduate Council, Director of Teacher Education, and a member of numerous commissions and committees.\nBrother Seeney was initiated into Epsilon Chapter at the University of Michigan, April 9, 1936. He was a member and former President of Beta Zeta Lambda Chapter in Jefferson City, Missouri. The University Memorial Services were held at the Baptist Student Center on Wednesday morning, December 17, 1975, and Fraternity Services, Wednesday evening at Buescher Memorial Home. Funeral Services were held at Grace Episcopal Church in Jefferson City. Interment was at Hawthorne Memorial Gardens, Jefferson City, Missouri.\nSurvivors include his wife, Ardis; a daughter, Mrs. Patricia Lawson of Rockville, Maryland; three sons, James Seeney, Jr. of Los Angeles; Charles Seeney (also an Alpha) of Pittsburgh, Pennsylvania; and Kenneth Seeney of Columbia; three brothers, Robert and Richard Seeney, Battle Creek, Michigan; Clifford Seeney, Cheswold, Delaware; four sisters, Ms. Bonnie Allison, Boston, Massachusetts; Mrs. Beverly Phipps, Cincinnati, Ohio; Mrs. Sally Artis, and Mrs. Barbara Sheppard, Battle Creek, Michigan; and three grandchildren.\nDr. Seeney was a member and a former vestryman of Grace Episcopal Church, the National Education Association, Phi Delta Kappa, and the American Association of College Teacher Education.",
+   "new_md5": "82bd329c3f1f49109dbd0702fd6611a6"
+  },
+  {
+   "photo_id": 3147,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4d0211c086d6f6a0ef2665c222465301",
+   "new_text": "RIVERDALE — Anna Jane Street of Riverdale died from complications of Alzheimer's Disease Saturday, March 9, 1991, in her home. She was 89.\nMrs. Street was a homemaker.\nShe was a member of Indian Mission United Methodist Church and the Nanticoke Indian Association, both in Millsboro.\nShe is survived by her husband, Willis L. Street, and several nieces and nephews.\nServices will be 1 p.m. Wednesday in Indian Mission United Methodist Church, Del. 5 in Millsboro. Friends may call from 7 to 9 p.m. Tuesday at Watson Funeral Home, 211 Washington St., Millsboro. The Rev. Douglas Lindsay Hudgins will officiate.\nBurial will be in Indian Mission Cemetery, Millsboro.",
+   "new_md5": "5e32ddfe6567e9b16051e128eb18a893"
+  },
+  {
+   "photo_id": 3157,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "20566e8ac0180eb5c171bfa6c6ca7905",
+   "new_text": "WEBSTER — in Gouldtown, on Sunday evening, September 14, 1958, Helen Marie, sister of Dorothy Webster Vilches, aged 44 years.\nRelatives and friends are invited to attend the funeral service on Thursday morning at 11 o'clock from the Lavely Funeral Home, 85 South Pine street. The Rev. W. G. Johnson will be the officiating minister. Interment will be made in Gouldtown Cemetery. Friends may call Wednesday evening at the Funeral Home from 7 to 9 o'clock.",
+   "new_md5": "b77a0d6486d052e07cde1b619c30ca8a"
+  },
+  {
+   "photo_id": 3167,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4a26c60d1215bcb0dd819dbb135a2042",
+   "new_text": "ENTERED INTO REST\nWRIGHT—In Gouldtown, N. J., on Sept. 1, 1939, Arcurious C. Wright, aged 70 years.\nRelatives and friends are invited to the funeral on Monday morning, Sept. 4, 1939, at 11 o'clock from the residence of his niece, Mrs. Wilson Morris, Gouldtown, N. J. Interment Gouldtown Cemetery. Friends may call Sunday evening, 7 to 9.",
+   "new_md5": "df559ec95c194b1c02446b71bc06bb4b"
+  },
+  {
+   "photo_id": 3173,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "87f2334249d2b88f752a93c9eb923ea9",
+   "new_text": "WYNDER—In Bridgeton, N. J., on November 11, 1944, Cora G., wife of Murray Wynder, aged 60 years.\nRelatives and friends, Wenonah Temple No. 165, I.B.P.E. of W., The Nora F. Taylor Council No. 2, Southern District of N. J., and all other organizations of which she was a member are invited to the funeral on Wednesday afternoon, November 15, at 1 o'clock, from her late residence, 170 Vine street. Services at 2 o'clock in the Trinity A. M. E. Church, Gouldtown. Interment Gouldtown Cemetery. Friends may call Tuesday from 7 to 9.",
+   "new_md5": "21b3106f11832212c557d1cd737ca397"
+  },
+  {
+   "photo_id": 3196,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "This is to certify I send to the record of deeds of Kent County [illegible] all marriages solemnized by me since the 28. of March 1855 to March 29. of 1856, as witness my hand — P. Mansfield, Elder in the M. E. Church. Smyrna 29th. 1856.\n[1855] April 3. William T. Johnson and Catharine Kelley / [Apr.] 5. David S. Lynam [?] and Mary M. Dougherty [?] / 5. William Taylor and Sarah A. Hays / 5. Robert Ratliff and Anna W. Webster / May 24. James Chadwick [?] and Lusender Poor [?] / June 7. George H. Bell and Mary E. Baggs [?] / July 21. Samuel [illegible] and Sarah Sammons [highlighted] / August 3. George Buckew [?] and Anna B. [illegible] / [Aug.] 22. Josiah Newsom [?] and Henrietta Riley / 31. John Holden and Mary Carr / Sept. 6. James Clough and Frances A. [illegible] / [Sept.] 27. William S. Hill and Ruth A. Robinson / Oct. [4?]. Henry Coff and Sarah Butcher / [Oct.] 24. Joseph Walker and Melvina Emery / 25. Jacob Robinson and Matilda Truety [?] / Nov. 20. James Blansfield and Sarah Sammons [highlighted] / [Nov.] 29. Charles [illegible] and Frances Green / 29. Samuel Sipple and Sarah Jorden [?] / William H. [illegible] and Matilda Duff / [Dec.?] 13. James [Greenage?] and Harriet Caulke [highlighted] / 13. John W. Hambleton and Elizabeth Burnes / Samuel Green and Mary A. Gibson / Joseph A. [illegible] and Rachel J. Hambleton / [1856] Isaac Clayton and Temperance A. Harris / Thomas [illegible] and Sarah A. Steel / [Jan.?] 23. Prisly [?] S. Rash and Ellen Vandegrift [?] / 23. John [illegible] and Mary B. Parker / 26. Reuben Wyatt and Anna [illegible] / William S. [illegible] and Sarah C. Kendall",
+   "new_md5": "4e23150064a936a04925fb633cd5d36a"
+  },
+  {
+   "photo_id": 3439,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ba8918b36b6e9114eadbcf47993e0cc6",
+   "new_text": "Know all Men by these Presents, / That We, Morris Davis and Chas. W. Wilson / are held and firmly bound unto the State of Delaware in the sum of Two Hundred Dollars, lawful money of the said State, to be paid to the said State of Delaware, to which payment well and truly to be made we bind ourselves, and each of us, jointly and severally, our and each of our heirs, executors or administrators, firmly by these presents. / Sealed with our seals, and dated this 31 day of Dec. in the year of our Lord one thousand eight hundred and eighty-Six.\nThe Condition of the above written Obligation is such, / That if Morris Davis aforesaid and Eliza Johnson may lawfully unite themselves in marriage, and if there be no legal objections to celebrating the rites of marriage between them, then this obligation shall be void, otherwise to be and remain in force.\nSigned, sealed and delivered in the presence of R. E. Wheatley [as written] / Morris [his X mark] Davis (Seal) / Charles W. Wilson (Seal)",
+   "new_md5": "92e4f53eb09824b43d87a3f044904ca4"
+  },
+  {
+   "photo_id": 3442,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c1bc77bbc86b221c03c7fbb49103c062",
+   "new_text": "INDEX OF MARRIAGES IN NEW JERSEY — 1938. [Columns:] SURNAME OF WIFE BEFORE MARRIAGE | CHRISTIAN NAME | SURNAME OF HUSBAND | CHRISTIAN NAME.\nLeft page, first rows: Cilurso, Teresa — VanGorder, Samuel Jr; Ciluzzi, Helen — DeGirolamo, James H; Cimbala, Anna — Poli, Lawrence L; Ciminale, Anna — Vettese, Anthony P; Ciminello, Yolanda — Pecoraro, Carl; Cimirro, Rose — Giordano, Alfred; Cimitile, Agnes — Wedra, Charles; Cimmello, Marie — D'Apolito, Alfonso F; Cimochowski, Sophie — Tulko, Walter. [The page continues through the Ci– surnames to Clapp, Clare, and the Clark brides.]\nClark brides (verified block; a blank Christian-name cell repeats the name above it): Dorothy — Jeffers, Richard J; [Dorothy] — Rambo, William S. Jr; Elizabeth — Davison, Lawrence; [Elizabeth] — Emann, William F; Elva — Scruggs, Samuel T; Esther — Seiferman, Albert; Ethel — Brower, John A; **[Ethel] — Davis, Harry**; Eugenia — McCoy, Fletcher J. Jr; **Evelyn — Davis, Clarence**; [Evelyn] — Miller, John V; Frances — Spaulding, Edwin T; [Frances] — VanAntwerpen, William; Gwendolyn — Jones, Herman E; Grace — Bogert, Eugene C; Hallie — Turner, Edward; Helen — Gibbins, William A.\nRight page, first rows: Clark, Jean — Kane, Joseph C; Katherine — Munyan, Benjamin F; Lillian — Godfrey, Norman L; Loretta — Greco, Michael; Lucille — Wade, Horace J; Margaret — Geary, Robert T; [Clark] — Hyman, Richard; [Clark] — Kernan, Harry F. [No husband surnamed Davis appears anywhere else on either page; both husband-surname columns were scanned in full.]",
+   "new_md5": "04ab074af6747fc370466779380c3684"
+  },
+  {
+   "photo_id": 3477,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2d884fb5a4ef7aeed05b1b220b187761",
+   "new_text": "Know all Men by these Presents, / THAT WE John M. Davis and B. F. Wagamon [as written] / are held and firmly bound unto the State of Delaware, in the sum of Two Hundred Dollars, lawful money of the said State, to be paid to the said State of Delaware, to which payment well and truly to be made we bind ourselves, and each of us, jointly and severally, our and each of our heirs, executors or administrators, firmly by these presents. / Sealed with our seals, and dated this Twenty fifth day of December in the year of our Lord one thousand eight hundred and eighty-eight.\nTHE CONDITION OF THE ABOVE WRITTEN OBLIGATION IS SUCH, / That if John M. Davis aforesaid and Mary E. Jackson may lawfully unite themselves in marriage, and if there be no legal objections to celebrating the rites of marriage between them, then this obligation shall be void, otherwise to be and remain in force.\nSigned, sealed and delivered in the presence of [blank] / John M. Davis (Seal) / B. Frank Wagamon [as written] (Seal)",
+   "new_md5": "3959fd42979389b8e439b1514ffb9040"
+  },
+  {
+   "photo_id": 3487,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c5ee626e3443dd7d08026276cb6120cd",
+   "new_text": "KNOW all Men by these PRESENTS, That WE Eli Nawood & William Reguar, both of Sussex County, yeomen, are firmly held and bound unto his Excellency Joshua Clayton Esquire, President and Commander in Chief of the Delaware State, in the Sum of five Hundred Pounds good and lawful Money of America, to be paid to the said Joshua Clayton Esquire or his Successors: To the which Payment well and truly to be made, we bind ourselves jointly and severally for and in the whole, our Heirs, Executors and Administrators, firmly by these Presents. Sealed with our Seals, Dated the fourth Day of December in the Year of our Lord One Thousand Seven Hundred and Eighty Nine.\nTHE CONDITION of this OBLIGATION is such, That if there shall not hereafter appear any lawful Let or Impediment, by Reason of any Precontract, Consanguinity, Affinity, or any other just Cause whatsoever, but that the abovementioned Eli Nawood and Anna Rust, both of Sussex County, Single man and Woman, may lawfully marry; and that there is not any Suit depending before any Judge Ecclesiastical or Civil, for or concerning any such Precontract; and also if the said Parties, and each of them, are of the Ages following, to wit, Female of Eighteen, and Male of twenty-one Years, and are not under the Tuition of his or her Parents, or have the full Consent of his or her Parents or Guardians respectively to the said Marriage; and if they or either of them are not indented Servants; and do and shall save harmless and keep indemnified the above-named Joshua Clayton Esquire, and his Successors, for and concerning the Premises; and shall likewise save harmless and keep indemnified the Clergyman, or Minister, who shall join the said Parties in Matrimony, for, or by Reason of his so doing; then this Obligation to be void, and of none Effect; or else to stand and remain in full Force and Virtue.\nSealed and delivered in the Presence of [illegible] Russel / Eli [his X mark] Nawood (Seal) / Wm. Reguar (Seal)",
+   "new_md5": "274801f457dc0deae6e96d43ccd5aec3"
+  },
+  {
+   "photo_id": 3513,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "26601ff13dd5e363b5194f1b308cf175",
+   "new_text": "INDEX OF BIRTHS IN NEW [JERSEY] — 1909. [Columns:] SURNAME | CHRISTIAN NAME OR PARENTS' INITIALS | [place] | [date].\nOpening rows: Denrill, Edward S.; Doernbach, Wm.; Damico, Maria N.; Daudrea, Colato; David, Nicolina; DeSalvo, Concetta I.; DiDomenica, Antonio; Dayton, Mildred E.; Dunn, F. & M.; Daminger, Francis J.; Deagoslino, Mary. [The columns continue through the E, F, and G surnames to the foot of the page; no Harmon or other H-surname entry appears anywhere on the image.]",
+   "new_md5": "eb5e95de72bb05a6e926ba4b991c9ae2"
+  },
+  {
+   "photo_id": 3514,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "50560c71d3b727e35df58bc71770460a",
+   "new_text": "CERTIFICATE OF DELAYED BIRTH REGISTRATION — STATE OF DELAWARE, BOARD OF HEALTH, BUREAU OF VITAL STATISTICS. No. 20174.\n1. PLACE OF BIRTH: County Sussex; City or Village nr. Millsboro; State of Delaware. 2. FULL NAME OF CHILD: Anna Miller Harmon. 3. SEX: Female. 6. WAS MOTHER MARRIED TO FATHER OF THIS CHILD? Yes. 7. DATE OF BIRTH: Sept. 20, 1907.\nFATHER — 8. FULL NAME: Noah Harmon. 9. PLACE OF RESIDENCE AT TIME OF THIS BIRTH: nr. Millsboro, Delaware. 10. COLOR OR RACE: Indian. 11. AGE WHEN CHILD WAS BORN: 37 (years). 12. BIRTHPLACE: Delaware. 13. OCCUPATION: Farmer.\nMOTHER — 14. FULL MAIDEN NAME: Eunice Ellen Johnson. 15. PLACE OF RESIDENCE AT TIME OF THIS BIRTH: nr. Millsboro, Delaware. 16. COLOR OR RACE: Indian. 17. AGE WHEN CHILD WAS BORN: 35 (years). 18. BIRTHPLACE: Delaware. 19. OCCUPATION: Housewife. [Fields 20 and following, number of children, left blank.]\nAFFIDAVIT: I, Anna Miller Harmon, being first duly sworn on oath, testify that the facts concerning my birth set forth above are true and correct. [Signed by her X mark.] I certify that the above person appeared before me and testified as set forth above and in my presence, this 29th day of April 1960. [Signature of Notary Public, partly legible: — Farley]; My commission expires 1-1-62; [Address of Notary Public: Dover, Delaware, partly legible].\nABSTRACT OF EVIDENCE: 1. Family Bible Record which appeared old, authentic and unchanged shows the following entry: Annie M. Harmon Born Sept. 20th, 1907. 2. Home Friendly Insurance Co. Policy #1489605, issued Nov. 23, 1925, verifies: [name] Anna Harmon; birthdate (age given as 19 yrs. age next birthday); and name of mother Eunice Harmon. Evidence reviewed in Bureau of Vital Statistics. [signed] Floyd J. Hudson, M.D., State Registrar. FILED April 28, 1961. [Form: VS-B5 Rev. 10M 7-52 SP.]",
+   "new_md5": "bc26edc3da6a2526508dfadd056deeac"
+  },
+  {
+   "photo_id": 3545,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1fe709c9250b5e83bd0bcfe9df7171fb",
+   "new_text": "[Entry 2728] Rachel Ann Jackson — No. 2728 — [sex: female implied by name; the sex cell carries the \"ALTERED #2226, 1-6-55\" stamp] — Color: Colored [ditto] — Date of Birth: Nov. 13, 1892 — Place of Birth: Rehoboth — Father: Charles Jackson (age and occupation not separately stated) — Mother (maiden name): Mary Ann Harmon — Mother's age: 39 — Child's Number in this Family: Eighth.\nOther entries on the page (No. — child — date — place — father — mother): 2719 — [Not Given] — May 22, 1892 — Lewes — William Carson — Ruth Messick; 2720 — [Not Given] — June 8, 1892 — Lewes — [—] — Ida Wright; 2721 — [Not Given], Male — Aug. 20, 1892 — [ditto] — Joseph Harrison — Sallie Kearney [as written]; 2722 — [Not Given], Female — Aug. 2, 1892 — Rehoboth — Joseph Dean — [—] Dean; 2723 — [Not Given] — Aug. 21, 1892 — Lewes — George Bosher [as written] — Mary E. Marshall; 2724 — Clifton Kelley, Male — Sept. 22, 1892 — [ditto] — James Kelley — May Clifton; 2725 — [Not Given], Female — Oct. 9, 1892 — [ditto] — [—] — Annie Conwell [as written]; 2726 — Edith Salmons — Oct. 16, 1892 — [ditto] — Frank Salmond — Emma Hester Wilson; 2727 — [Not Given] — Nov. 3, 1892 — [ditto] — Frank Seamon — Sallie Lewis; 2729 — [name dittoed] — Nov. 27, 1892 — Lewes — Wm. J. Norman — Emma Marshall; 2730 — [name dittoed], Male — Dec. 25, 1892 — [ditto] — Samuel T. Maull — Alice Johnson; 2731 — Lydia Maggie Fox, Female — Feb. 7, 1893 — Milton — William A. Fox, 24, Merchant — Ida J. Wilson, 19; 2732 — Baby — Dec. 21, 1892 — [place as written, uncertain] — Jas. W. Walls, 29, Farmer — Mary L. Coadin [as written]; 2733 — Fannie May Elliott — March 18, 1893 — Little Creek (Delmar, Dela.) [entry stamped \"ALTERED Corr #1453, 5-14-48\"] — Alexander Elliott, 32 — Mary E. Carlin [as written]; 2734 — Florence Hattie Lowe — [March] 7, 1893 — Laurel — Isaac Samuel Lowe, 35 — Sallie G. Lear, 25; 2735 — Samuel Wiley, Male — Feb. 23, 1893 — Little Creek — Samuel E. Wiley, 29, Mechanic — E. N. Nitch [as written]; 2736 — Still Born — Feb. 17, 1893 — Broad Creek — George E. Curtis, 36 — Matilda Stitch [as written]; 2737 — Matilda Brittingham, Female — Feb. 16, 1893 — Laurel — Charles F. Brittingham, 28, Farmer — Annie V. Elliott, 18; 2738 — Helen Ellen Caroline Austin, Female — Feb. 12, 1893 — [ditto] — Wm. A. Austin, 29, Mason — Annie Bostick, 23; 2739/2740 — James Bailey, Male / Still Born — [dates in the following columns] — W. J. Bailey, 34, Farmer; 2741 — Evelyn Sallie Waller, Female — Charles H. Coulson [as written], 25; 2742 — Burton Cordrey, Male — Wm. H. Cordrey, 28, Farmer; 2743 — Still Born — [—]; 2744 — George Price — Charles A. Hearn, 35, Merchant; 2745 — Sarah Brittingham, Female — John Brittingham, 39. [Several \"ALTERED\" correction stamps appear against entries on the page, e.g. #2226 (1-6-55) at 2728, Corr #1453 (5-14-48) at 2733, #1961 (3/6/53) at 2737.]",
+   "new_md5": "f72255466c48af82f085bc77dcd217e6"
+  },
+  {
+   "photo_id": 3603,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3561cb4d027696ebacc90e64e18d7a40",
+   "new_text": "STATE OF DELAWARE — STANDARD CERTIFICATE OF BIRTH. State File No. 2476.\n1. PLACE OF BIRTH: County Sussex; Hundred Indian River; City or Village Hollyville; State of Delaware. 2. FULL NAME OF CHILD: Jeremiah Thompson. 3. SEX: Male [with \"Colored\" written across the field]. 6. Full term: Yes. 7. LEGITIMATE? Yes. 8. DATE OF BIRTH: May 27th, 1913.\nFATHER — 9. FULL NAME: John W. Thompson. 10. RESIDENCE: Cedarville, W. Va. [as written, with \"Hollyville, Del.\" also entered]. 11. COLOR OR RACE: Colored. 12. AGE AT LAST BIRTHDAY: 53 [corrected in annotation to (36), \"M.R.S.\"]. 13. BIRTHPLACE: Millsboro, Delaware. 14. TRADE: Laborer. 15. INDUSTRY: Farm Work. 16. DATE LAST ENGAGED IN THIS WORK: August 12, 1930 [as written]. 17. TOTAL TIME SPENT IN THIS WORK: 40 (years) [annotated (23)].\nMOTHER — 18. FULL MAIDEN NAME: Mary E. Thompson. 19. RESIDENCE: Cedarville, W. Va. [with \"Hollyville, Del.\" also entered]. 20. COLOR OR RACE: Colored. 21. AGE AT LAST BIRTHDAY: 47 [corrected in annotation to (30), \"M.R.S.\"]. 22. BIRTHPLACE: Millsboro, Delaware. 23. TRADE: Housekeeper. 26. TOTAL TIME SPENT IN THIS WORK: 28 (years) [annotated (4)].\n27. NUMBER OF CHILDREN OF THIS MOTHER (at time of this birth and including this child): 4. (a) Born alive and now living: Yes [as written].\n30. VERIFICATION OF NAME BY PARENT: Jeremiah Thompson [correct name of child]; [signed] John W. Thompson [name of parent].\nCERTIFICATE OF ATTENDING PHYSICIAN OR MIDWIFE: I hereby certify that I attended the birth of this child, who was born alive at [hour not stated] on May 27, 1913. [Signed] John W. Thompson, Father [the \"M.D.\" designation struck]; Sarah E. Street, Midwife; Address: Hollyville, Delaware. (Date of signature) August 12th, 1930. [Registrar's block:] Frank K. Jones [as written], Justice of the Peace [filed date not completed on the form].",
+   "new_md5": "475964e5aff1c52664440cb82e3ab4f5"
+  },
+  {
+   "photo_id": 3634,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d676d9f40ff69d613d4b36258026e03b",
+   "new_text": "Sangford entry: James A. Sangford, of Newton, Mass. — Martha E. Miller (Mosley), of Newton, Mass. [the bride a widow; Miller her former married name, Mosley her maiden name] — married Jan. 6th, 1898, Newton; recorded Mch. 2, 1898. Parents: groom's, Henry and Lizzie (Berry); bride's, Benjamin and Ellen (Hendley). Officiant (by row alignment): F. J. McConnell, 9 High St., Newtonville.\nEstes, Abram S. D. — Holt, Ella M. — Feb. 16, 1898, Newton. Higgins, Patrick — [bride] Annie — Feb. 17, 1898, Newton. Marsden, Charles G. — Ward, Hannah — Feb. 16, 1898, Newton Highlands. Jones, Charles L. — Morrison, Elizabeth — Feb. 2, 1898, Newton. Perrow [as written], Joseph — Bergeron, Filomaine — Feb. 20, 1898, Newton. McGillan [as written], Alexander P. — McKinnon, Sarah — Feb. 20, 1898, Waltham. Conlon, Martin F. — Wetharby [as written], Henrietta B. — Feb. 8, 1898, Boston. Boudreau, Gillis — Boudreau, Jane — Feb. 21, 1898, Newton. Butterfield, Walter H. — Frye, [—] — Feb. 22, 1898, Sanford, Me. Lovejoy, [—] — Mc[—] — Feb. 22, 1898, Newton. Leahy [as written], James — Ryan, Julia — Feb. 22, 1898, West Newton. Chandler, [—] — Burton, [—] — Feb. 15, 1898, West Newton. McDonald, William W. — Evans, Clara M. — Feb. 22, 1898, Melrose. Hooper, Fred — Mahan, Cinda S. — Feb. 21, 1898, Auburndale, Newton. Downing, Thomas W. — Walker, Gertrude D. — Feb. 26, 1898, Newton Upper Falls. Sangford, James A. — Miller, Martha E. (Mosley) — Jan. 6, 1898, Newton. Wyman, Harry — Wentworth, Grace E. — Feb. 24, 1898, Waltham. Mason, Howard P. — Lawton, [—] — Mch. 7, 1898, Newton.\n[Attestation:] \"I hereby certify that the above return is correct…\" [signed] J. F. Kingsbury [as written], City Clerk.",
+   "new_md5": "3f42b0c81b606933f7ef4e4728f2bdf4"
+  },
+  {
+   "photo_id": 3640,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f7076670422f51ccf15fce5a838a15c3",
+   "new_text": "CERTIFICATE OF DELAYED BIRTH REGISTRATION — STATE OF DELAWARE, BOARD OF HEALTH, BUREAU OF VITAL STATISTICS. No. 19710.\n1. PLACE OF BIRTH: County Sussex; Hundred Indian River; City or Village nr. Millsboro; State of Delaware. 2. FULL NAME OF CHILD: Charles Marshall Coursey. 3. SEX: Male. 6. WAS MOTHER MARRIED TO FATHER OF THIS CHILD? Yes. 7. DATE OF BIRTH: Aug. 6, 1902.\nFATHER — 8. FULL NAME: Charles L. Coursey. 9. PLACE OF RESIDENCE AT TIME OF THIS BIRTH: nr. Millsboro, Delaware. 10. COLOR OR RACE: Moor. 11. AGE WHEN CHILD WAS BORN: 32 (years). 12. BIRTHPLACE: Delaware [Sussex County, in pencil]. 13. OCCUPATION: Farmer [in pencil].\nMOTHER — 14. FULL MAIDEN NAME: Carrie Wright. 15. PLACE OF RESIDENCE AT TIME OF THIS BIRTH: nr. Millsboro, Delaware. 16. COLOR OR RACE: Moor. 17. AGE WHEN CHILD WAS BORN: 31 (years). 18. BIRTHPLACE: Delaware [Sussex County, in pencil]. 19. OCCUPATION: Housewife.\n20. NUMBER OF CHILDREN OF THIS MOTHER (at time of this birth and including this child): 2. NUMBER OF OTHER CHILDREN LIVING WHEN THIS BIRTH OCCURRED: 1. NUMBER OF CHILDREN DEAD WHEN THIS BIRTH OCCURRED: 0.\nAFFIDAVIT: I, Charles Marshall Coursey, being first duly sworn on oath, testify that the facts concerning my birth set forth above are true and correct. [Signed] Charles Marshall Coursey. I certify that the above person appeared before me and testified as set forth above and affixed his signature thereto and in my presence, this 26th day of April 1960. [Signature of Notary Public, partly legible: Wilson S. Boyer]; My commission expires 4/7/62; [Address: Millsboro, Delaware]. [Margin note: \"office 4/7/60.\"]\nABSTRACT OF EVIDENCE: 1. United States Coast Guard Identification card in the name of Charles Marshall Coursey, issued June 18, 1942, date of birth August 6, 1902, place of birth Millsboro, Delaware. 2. Statement from the Department of Elections, Sussex County, Georgetown, Delaware, shows that Charles M. Coursey of Millsboro, Delaware, Registered Oct. 18, 1952, and gave his age as 50 yrs. and birthplace, Delaware. Evidence reviewed in Bureau of Vital Statistics. [signed] Floyd J. Hudson, M.D., State Registrar. FILED May 9, 1960.",
+   "new_md5": "b02a4288f36f353c39e0098eec9b602b"
+  },
+  {
+   "photo_id": 3659,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4b349d25d2ee45d936a92d89a0975183",
+   "new_text": "ARTICLE HEADLINE: Letter from a Colored Man.\nPUBLICATION: The Weekly Era (Raleigh, North Carolina)\nDATE & PLACE: Franklinton, Nov. 1, 1872\nAUTHOR: Walter A. Bookram\n--------------------------------------------------------------------------------\nVERBATIM FULL TEXT OF LETTER:\nTo the Editor of the Era:--\nI beg leave for a small space in your paper to say a few words to the colored people as to the manner in which they have been treated, in regard to holding office. I will ask one question, what man can be elected on the Republican ticket in North Carolina, without the vote of the colored men? And if this be so, ought not the colored people be entitled to hold some of the offices that will pay them? I think it is rather hard that whereever any office is to be filled, that it is given to the white man, when it is known that he cannot be elected without the votes of the colored people. When our sheriffs election comes on he will tell us, 'well my good fellows do all you can for me, and I will make some of you my Deputies' but after he is elected he makes white men his deputies although it is the lowest office in the State. As for me I will say I am done fattening frogs for snakes. I say that the colored people are entitled to some of the offices where they can get pay for their labor. I have done as much for the Republican Party as any man in my part of the country, but for the time to come, I shall not say what I shall do. I want you to think over what i have said, and if you will look at it right, you will agree with me.\nWhenever any vacancy occurs for congress, some white man will be nominated and he will say 'well John, or Bill, or Henry, as the case may be,' I am out for Congress, do all you can for me, and if I am elected, I will not forget you, there is some appointments to be filled and I will see that some of you get them, but when the election is over what does he do? Why he gives it to a white man, and gives as a reason that the bond was too heavy for a colored man to give.\nI for one intend to drop such men as I would hot bricks. You will hear some men say that it is too soon for colored men to hold office, I say it is never too soon to do good, nor too late to begin.\nIf something more is not done for the colored men, you will find that when the white men wish to be elected, they will be elected to stay at home. Look out for next Summer, I say what I have because I don't want the Republican Party to go down, but if you don't treat the colored people with more respect, you may look for that time to come. I have spent my time and done all that I could to have the party kept up, but I find that the leaders don't do anything for the colored people, who lose time and money for them. I hope the matter will be looked into and something more done for those who bear the heat and burden of the day.\nWALTER A. BOOKRAM.\nFranklinton, Nov. 1, 1872.",
+   "new_md5": "4b349d25d2ee45d936a92d89a0975183"
+  },
+  {
+   "photo_id": 3660,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "7cf4a18f176714e1c34e45a89fe3ff8d",
+   "new_text": "PUBLICATION: The Weekly Era, Raleigh, North Carolina\nDATE & ISSUE: 23 December 1875, Page 4\nBUSINESS PROPRIETOR: Walter A. Bookram, Master Tanner\nLOCATION: Franklinton, Franklin County, North Carolina\n--------------------------------------------------------------------------------\nVERBATIM TEXT:\nTANNERY.--The tannery of our friend W. A. Bookram, at Franklinton, has the reputation of turning out as good harness, bridle, sole and upper leather as can be found anywhere. This leather took the premium at the State Fair. It always affords us pleasure to notice home enterprise, and we bespeak for Mr. Bookram a liberal patronage.",
+   "new_md5": "7cf4a18f176714e1c34e45a89fe3ff8d"
+  }
+ ],
+ "untouched": [
+  {
+   "photo_id": 3538,
+   "pre_state": "PRESENT",
+   "pre_md5": "597bcb5725525b571ea168694c0bc277",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3540,
+   "pre_state": "PRESENT",
+   "pre_md5": "fe31a1e2452b9d77085c4b131d64fb55",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3567,
+   "pre_state": "PRESENT",
+   "pre_md5": "b6024fc017768f06559e494ce3a8a037",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3569,
+   "pre_state": "PRESENT",
+   "pre_md5": "3862a5ede513f6d29561f8cb5fb0db0a",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3570,
+   "pre_state": "PRESENT",
+   "pre_md5": "ab365df195eab7743ade582e7c9b4ba5",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3571,
+   "pre_state": "PRESENT",
+   "pre_md5": "7fa2f8866ff9981383997f5413f54ba0",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3574,
+   "pre_state": "PRESENT",
+   "pre_md5": "2280b412de19a6ee4a69f33c27cba8de",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3577,
+   "pre_state": "PRESENT",
+   "pre_md5": "dab95babf5ba9b2ad388962c07144c76",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3593,
+   "pre_state": "PRESENT",
+   "pre_md5": "fd71db5a8a1f626163ebb33db62a444f",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3594,
+   "pre_state": "PRESENT",
+   "pre_md5": "57f2daab0eedec43163fadb24f4a41ff",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3605,
+   "pre_state": "PRESENT",
+   "pre_md5": "e65cf11e5413ba3074d41d1f418edd73",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3606,
+   "pre_state": "PRESENT",
+   "pre_md5": "27b00b6b1d0c61bc5095d8a00577cd82",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3607,
+   "pre_state": "PRESENT",
+   "pre_md5": "c92b77d7e45f183aa4de3b5bcf2a93a7",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3628,
+   "pre_state": "PRESENT",
+   "pre_md5": "b9853fab6c75d6224e949e3e80d93a5f",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3629,
+   "pre_state": "PRESENT",
+   "pre_md5": "f745ce2597f1cd9af18fc5b46539af96",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3630,
+   "pre_state": "PRESENT",
+   "pre_md5": "2e480721b4742e12243a5ecb8b7f5fbb",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3631,
+   "pre_state": "PRESENT",
+   "pre_md5": "03461c8286df9948d40b6d6f0816f51d",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3632,
+   "pre_state": "PRESENT",
+   "pre_md5": "4c9af78a2af844c78b6ef7d7356fc591",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3636,
+   "pre_state": "PRESENT",
+   "pre_md5": "6ccf3050a4481dfc0d43ed8e6c6e9af4",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3637,
+   "pre_state": "PRESENT",
+   "pre_md5": "055d6cc358a9dabf12a4ecff3c56c541",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3641,
+   "pre_state": "PRESENT",
+   "pre_md5": "b3e25099e111192bbc68e485b5181de2",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  },
+  {
+   "photo_id": 3642,
+   "pre_state": "PRESENT",
+   "pre_md5": "b4bb577ae8af87fd0b0a8f4fc684fc36",
+   "reason": "NOT VERIFIABLE in sweep (Ancestry metadata stub, no image)"
+  }
+ ],
+ "title_fixes": [
+  {
+   "photo_id": 3442,
+   "subject": "1938 New Jersey bride-index pages; the catalogue title is wrong as to type (not a Federal Census household record) and the Harry Davis association is real (Ethel Clark married Harry Davis), per the sweep",
+   "pre_title_display": "Record Federal Census - Harry Davis Household",
+   "new_title": "Harry_Davis_Marriage_Index_NJ.jpg"
+  },
+  {
+   "photo_id": 3514,
+   "subject": "Delaware Certificate of Delayed Birth Registration No. 20174 for Anna Miller Harmon (b. 20 Sep 1907, near Millsboro); the catalogue title is the boilerplate Federal Census card the sweep flags across the 4g block",
+   "pre_title_display": "Record Federal Census - Anna Miller Harmon Household",
+   "new_title": "Anna_Miller_Harmon_Delayed_Birth_Certificate.jpg"
+  }
+ ],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}
