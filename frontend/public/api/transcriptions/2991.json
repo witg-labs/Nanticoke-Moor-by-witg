@@ -11,20 +11,19 @@
   "citation": "\"John Tombstone Morgan.\" Historical Document Record (2002). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/tombstones/Morgan_John_Tombstone.jpg",
-  "line_count": 10,
-  "word_count": 12,
+  "line_count": 9,
+  "word_count": 27,
   "lines": [
-    "ANOMOSON",
-    "EE1840",
-    "CIVITR VETERAN",
-    "40",
-    "AN.20923",
-    "MHISWER",
-    "AASSASMORGA",
-    "SE291845",
-    "SEPT201928",
-    "OAE nLHOFORCPTD"
+    "JOHN H. MORGAN",
+    "FEB. 17, 1840",
+    "JAN. 20, 1925",
+    "CIVIL WAR VETERAN",
+    "HIS WIFE",
+    "MARY A. MORGAN",
+    "SEPT. 9, 1845",
+    "SEPT. 20, 1923",
+    "GONE BUT NOT FORGOTTEN"
   ],
-  "full_text": "ANOMOSON\nEE1840\nCIVITR VETERAN\n40\nAN.20923\nMHISWER\nAASSASMORGA\nSE291845\nSEPT201928\nOAE nLHOFORCPTD",
+  "full_text": "JOHN H. MORGAN\nFEB. 17, 1840\nJAN. 20, 1925\nCIVIL WAR VETERAN\nHIS WIFE\nMARY A. MORGAN\nSEPT. 9, 1845\nSEPT. 20, 1923\nGONE BUT NOT FORGOTTEN",
   "clean_html": null
 }
