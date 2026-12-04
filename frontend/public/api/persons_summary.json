@@ -1091,8 +1091,8 @@
     "birth_place": "7 Jul 1849",
     "death_place": "16 Aug 1880 (aged 31)",
     "dataset": "lynncjackson",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -5970,7 +5970,7 @@
     "death_place": "Dec 1807",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Lydia_Ann_Wright.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Lydia_Ann_Wright_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -11603,8 +11603,8 @@
     "birth_place": "",
     "death_place": "1811",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Seeney_Hester_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -12450,7 +12450,7 @@
     "death_place": "1685",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Benon_Archie_Jr_And_Betty_Benon_And_Mildred_Benon_And_Ada_Wright_Benon_And_Ron_V.jpg",
+    "primary_photo": "assets/archive_media/people/Elizabeth_Patience_Wright.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -13763,8 +13763,8 @@
     "birth_place": "26 Nov 1909",
     "death_place": "15 Jan 1910 (aged 1 month)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Durham_Elsie_Dean.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -18335,8 +18335,8 @@
     "birth_place": "14 Nov 1863",
     "death_place": "17 May 1864 (aged 6 months)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_James_Franklin.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 6
@@ -25842,7 +25842,7 @@
     "death_place": "19 December, 1940 (Wilmington on 19 December, 1940)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Libby_And_Bobby.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Robby.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -29910,7 +29910,7 @@
     "death_place": "unknown",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hall_Howard.jpg",
+    "primary_photo": "assets/archive_media/people/Hall_Ilea.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -32268,7 +32268,7 @@
     "death_place": "17 Dec 2004 (aged 78\u201379)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Blaine_And_Geri.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Gladys_Harmon.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 8
@@ -32466,7 +32466,7 @@
     "death_place": "11 Jan 1971 (aged 82\u201383)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Clarence.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Ellen_Perkins.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 1
@@ -35256,7 +35256,7 @@
     "death_place": "17 Nov 1944 (aged 87)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Hall_Howard.jpg",
+    "primary_photo": "assets/archive_media/people/Hall_Ilea.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -46631,8 +46631,8 @@
     "birth_place": "1906",
     "death_place": "1961 (aged 54\u201355)",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_William_And_Orda_Wedding.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 8
@@ -46776,7 +46776,7 @@
     "death_place": "9 Mar 1902 (aged 64\u201365)",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Libby_And_Bobby.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Robby.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -48377,8 +48377,8 @@
     "birth_place": "20 Mar 1900 Delaware",
     "death_place": "18 Feb 1933 Ellendale, Sussex, Delaware, USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Edna_Hall.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -48395,8 +48395,8 @@
     "birth_place": "28 August 1924 Ellendale, Delaware, USA",
     "death_place": "USA",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Harmon_Edna_Hall.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -53598,7 +53598,7 @@
     "death_place": "4 January 2000 Millsboro, Sussex County, Delaware, United States of America",
     "dataset": "davis_family_gedcom",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Jackson_Blaine_And_Geri.jpg",
+    "primary_photo": "assets/archive_media/people/Jackson_Gladys_Harmon.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 5
@@ -64470,7 +64470,7 @@
     "death_place": "d. 1968",
     "dataset": "lynncjackson",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Mosley_Mae_Sammons.jpg",
+    "primary_photo": "assets/archive_media/people/Mosley_Milton_And_Mae.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
