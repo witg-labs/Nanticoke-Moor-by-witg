@@ -1,0 +1,577 @@
+{
+ "package": "transcription-apply-b4",
+ "slug": "transcription-apply-b4",
+ "built": "2026-12-04",
+ "source_verdicts": "document-sweep/BATCH4a_funeral.md + BATCH4b_funeral.md (2026-12-03 sweep)",
+ "source_audit": "chore/transcription-apply-audit @ bac57508723f8ef3431e1219a2b2a28de96674f4 (per-record pre-states, cross-checked byte-for-byte against the live photos.json export fetched 2026-12-04; the two agree on all 67 records); global baseline re-armed post-b3 (upc non-empty 785)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 785
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 801
+ },
+ "records": [
+  {
+   "photo_id": 1371,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Celebrating the Life Of James Reynolds Woodall\n[portrait photograph]\nSunrise: March 12, 1948 — Sunset: February 16, 2009\nMemorial Service — Saturday, February 28, 2009, 11:00 a.m. – 1:00 p.m.\nEl-Shaddai Temple of Jesus Christ, 7004-06 Golden Ring Road, Baltimore, MD 21237\nEulogist: Pastor Keith Holley, Senior Pastor\nOfficiate: Pastor Mary Brooks, Lighthouse Ministries, Baltimore, MD",
+   "new_md5": "2af23052029ca555ddd298bf092e4278"
+  },
+  {
+   "photo_id": 1372,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "**Obituary**\n\"Before I formed thee in the belly I knew thee and before thou camest forth out of the womb I sanctified thee and I ordained thee a prophet unto the nations\" (KJV Jeremiah 1:5)\n\nJames Reynolds Woodall was born on March 12, 1948 to the late Holland and Doris Woodall of Milford, DE. He exited this terrestrial terrain after a lengthy illness on Monday, February 16, 2009 at the Upper Chesapeake Medical Center in Bel Air, MD.\n\nJames (affectionately \"Woody\") received his early educational training in the school systems of Magnolia, DE; Philadelphia, PA; Pleasanton, CA and Minneapolis, MN. He received his AA degree in Ministerial and Biblical Studies.\n• 1979 ~ Graduate of the Teller Training Institute of Minnesota where he became a Bonds Bank Teller.\n• 1995 ~ He was a supporter of St. Jude's Children's Hospital.\n• 1996 – present ~ He was the Co-founder of GLAD (God Lives Addiction Deliverance).\n• 1997 – present ~ He was the owner and operator of Wings Transportation Company.\n• 2007 ~ He was a bible instructor of an Associate Program of the Life of Christ Bible Training Program.\n• 2007 ~ He was an Associate of Christian Studies from the Sure Foundation of the Theological Institute.\n\nMinister Woodall gave his heart to the Lord over 30 years ago. He ministered at the Greater Life Fellowship under the auspices of Bishop James Ashley and was a member of Spirit and Life under Pastor Forbes in Elkton, MD.\n\nWoody was so unselfish when he dealt with individuals from all walks of life; rich, poor or indifferent. He gave you his undivided attention and seemed to tap into areas of your life that only God knew you had. Woody was a prayer warrior, an intercessor and an encourager to those who needed it. He could and would get a prayer through. He was a man of men. He was a man of quiet inner strength and peace that people who came into his presence would draw from.\n\nIn the year of 1993, James met his soul mate in the person of Mary Olivia (Parks) Woodall. For the 16 years they walked in unity and strength obeying the instructions and the will of God to the best of their ability.\n\nWoody loved going to the movies, traveling and driving. He enjoyed bowling, shooting pool and of course, studying the Word.\n\nWoody will be missed by everyone who knew him. He leaves to cherish his memory; his soul mate and loving wife, Mary Olivia; 7 children (5 girls, 2 boys); Yolanda (Yssouf) Christian-Kone', Dover, DE; Denise (Christopher) Watters, Easton, MD; Nichole Legros, Dover, DE; Alishia (Robert) Schofield, Havre de Grace, MD; Evangela Parks, Havre de Grace, MD; James Vick, Bel Air, MD; Vernon Parks, Aberdeen, MD; 2 sisters; Carol Mattice, Alexandria, VA; Phyllis (Allan) Brown, Dover, DE; 4 brothers [five names follow as printed]; Reginald (Gloria) Woodall; Larry (EarlLou) Woodall of Delaware; Kenneth (Karen) Woodall of Pennsylvania; Donald Woodall of New York; Anthony Woodall of Texas; 8 grandchildren; 1 great grandchild; 7 sisters-in-law; 1 uncle and 1 aunt; and a host of godchildren, spiritual family members and friends.\n\nHe was preceded in death by his parents Holland and Doris Woodall along with a brother Holland Woodall, Jr. of Texas [handwritten correction on the page: \"Texas\" struck through and \"Magnolia DE\" written in].",
+   "new_md5": "1bc46d89d0878d818ea6173044438b78"
+  },
+  {
+   "photo_id": 1373,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "**Order of Services**\nSaturday, February 28, 2009, 11:00 am\nOfficiating: Pastor Mary Brooks, Lighthouse Ministries, Baltimore, MD\nOrgan Prelude — Musician\nProcessional — Clergy and Family\nOpening Hymn — Congregational\nPrayer of Comfort — Deacon Ralph Demby\nScripture Reading — Old Testament (Isaiah 40:28-31); New Testament (Acts 2:36-42)\nSelection — Mighty Men of Valor\nPoem — written by Denise Watters\nFrom the Children — written by Yolanda Christian-Kone\nSelection — Sisters Joy and Jewel Marshall (\"Jesus Loves Me\")\nWords of Comfort — Visiting Clergy (2 minutes please)\nSelection — Sister Erica Saavedra\nAcknowledgement of Cards and Condolences — Sister Alishia Schofield\nReading of the Obituary — Minister Thelia Holmes\nLiturgical Dance — Sister Demetria Hamilton\nEulogy — Pastor Keith Holley\nClosing Selection — I'll Fly Away\nRecessional — Clergy and Family",
+   "new_md5": "694297b9529d1b4eb0a3c45aeab048e6"
+  },
+  {
+   "photo_id": 1374,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "**I Am Thankful**\nI am thankful for everything I have experienced.\nIn this life of mine, for in all I have found\nThat in His word ~ the answer I find.\n\nI am thankful for all the tears I have cried;\nFor they have taught me to appreciate laughter.\nThey have given me the ability to see\nThe joy that comes after.\n\nI am thankful for the storms I have encountered,\nKnowing that the rainbow is at the end.\nThat within time all will mend.\n\nI have learned that I don't need to be strong,\nFor Jesus Christ supplies strength for me.\nHe shoulders my burdens\nRegardless of what the circumstances may be.\n\nI am thankful for all the relationships,\nFor the good and yes, the bad.\nFor they have given life to my emotions,\nAn appreciation of what I have had.\n\nMy most valuable relations\nIs that with Yahweh, my Father.\nI know I can trust Him like I trust no other.\n\nI understand the greatness of Jesus' love,\nAnd the pain He has suffered for me.\nHow He endured all things\nSo that I could be set free.\n\nMost of all I am thankful for His Grace.\nFor the provisions that it brings,\nHow it has provided for me in all things.\n[two photographs]",
+   "new_md5": "cfcc2aaa1efafcef7a8b415d331b9597"
+  },
+  {
+   "photo_id": 1375,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "**Acknowledgements**\nThe family of the late James Reynolds Woodall would like to take this opportunity to express their deep appreciation for all the acts of kindness shown to them during their time of bereavement. May the favor of God overtake you, the blessings of God be showered down upon you and may God always keep you in His Care.\n\nPerhaps you sent a lovely card or sat quietly in a chair,\nPerhaps you sent a floral piece, if so; we saw it there.\nPerhaps you spoke the kindness words as any friend could say,\nPerhaps you were not there at all, just thoughts of us that day.\nWhatever you did to console our hearts,\nWe thank you so very much, whatever the part.\n\nProfessional Services Entrusted to: LISA SCOTT FUNERAL HOME, P.A., 552 Lewis Street, Havre de Grace, MD 21-78 [ZIP printed \"21-78\"; evidently 21078], 410-939-4940",
+   "new_md5": "270201223d75f965eb1d432a63d65621"
+  },
+  {
+   "photo_id": 2120,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "In Loving Memory of ANNA H. WRIGHT\n[portrait photograph]\n1915 — 1989\nThursday, September 21, 1989, 8:00 P.M.\nCentral Baptist Church, Cheswold, Delaware\nRev. Roland Coker, Pastor\nINTERMENT: Friday, September 22, 1989, 10:00 A.M., Fork Branch Cemetery, Dover, Delaware",
+   "new_md5": "8df2200caa30d732642507563243acaf"
+  },
+  {
+   "photo_id": 2678,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e943e2ed5eb69511862c805f03e9b0f7",
+   "new_text": "CLARENCE \"SPECKS\" CARNEY\nJULY 16, 1914 – DECEMBER 4, 1990\nFUNERAL SERVICES — DECEMBER 7, 1990, 1 PM\nTORBERT FUNERAL CHAPEL, BRADFORD & REED STREET, DOVER, DELAWARE\nOFFICIATING: REVEREND ALVIN WILLINK\nINTERMENT: SHARON HILLS MEMORIAL PARK, DOVER, DELAWARE",
+   "new_md5": "a1811f7ec5ad324c7f346f238768575c"
+  },
+  {
+   "photo_id": 2690,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "03cd1ee7468f1376baffd6b753b0336e",
+   "new_text": "**IN MEMORIAM**\nIn loving memory of my father, Hopewell Carter, who passed away Feb. 13, 1933:\nPeacefully sleeping, resting at last,\nThe world's weary trouble and trials are past.\nIn silence he suffered, in patience he bore,\nTill God called him home to suffer no more.\nSadly missed by daughter, MARY J. BECKETT, And family.\n\n**IN MEMORIAM**\nIn sad but loving memory of Hopewell Carter:\nIn memory of our dear husband and father, who passed away February 13, 1933, a year ago:\nIn my heart your memory lingers, Sweet and gentle, kind and true.\nThere is not a day, dear husband and father, That we do not think of you.\nSadly missed by Wife and Children.",
+   "new_md5": "2f1cd11eebaffefba7fabb5d7a62a04a"
+  },
+  {
+   "photo_id": 2710,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[Front cover] CELEBRATION — Home Going\nOLIVER COOPER, III\n[portrait photograph]\nJANUARY 22, 1949 – APRIL 7, 2011\nService: Saturday, April 10, 2011 – 12:00 P.M. [as printed; April 10, 2011 fell on a Sunday, the program's own weekday/date pairing is inconsistent]\nWhatcoat United Methodist Church, 341 Saulsbury Road, Dover, Delaware 19904\n\n[Back page; photograph of the deceased in military uniform]\n**Native American Prayer**\nI give you this one thought to keep —\nI am with you still — I do not sleep.\nI am a thousand winds that blow,\nI am the diamond glints on snow,\nI am sunlight on ripened grain,\nI am the gentle autumn rain.\nWhen you awake in the morning's hush\nI am the swift, uplifting rush\nOf quiet birds in circled flight.\nI am the soft stars that shine at night.\nDo not think of me as gone —\nI am with you still — in each new dawn.\n\nACKNOWLEDGEMENTS: The family wishes to acknowledge with deep appreciation the many expressions of love, concern and kindness shown to them during these hours of bereavement. May God Bless and Keep You! THE FAMILY OF THE LATE OLIVER COOPER, III\n\nFUNERAL ARRANGEMENTS ENTRUSTED TO: Bennie Smith Funeral Home, 717 W. Division Street, Dover, Delaware 19904, Telephone (800) 296-8889, www.benniesmithfuneralhome.com",
+   "new_md5": "1f7a8b92d5af8f20bc6c07cd2ef91c98"
+  },
+  {
+   "photo_id": 2726,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "TRIBUTES FROM FRIENDS\nCards of Sympathy\nGeo. & Helen Mann\nGlen & Ilah [?] Newton\nW. S. C. S. Methodist Church\nGladys & Ruth Ann Van Altenburg [surname as read; handwriting uncertain]\nMrs. Wm. Mann\nMr. & Mrs. Gallagher\nWomen's Union, Cong. Church\nMrs. Otis H. Tuttle\n[remaining ruled lines blank]",
+   "new_md5": "c87fdadabf6731ab55be47222f261c26"
+  },
+  {
+   "photo_id": 2750,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "971ce890de90c2dab121b7010881480f",
+   "new_text": "CUSTIS—In Bridgeton, N. J., on March 22, 1939, Peter P., aged 73 years.\nRelatives and friends, Samuel J. Roberts Lodge No. 979, I. B. P. O. E. W., P. E. R. Council No. 21, Southern District of New Jersey and all other organizations of which he was a member are invited to the funeral on Monday, March 27, at 1.30 p. m. at his late residence in Gouldtown, N. J. Services at 2 p. m. in Trinity A. M. E. Church. Interment in Gouldtown Cemetery. Friends may call Sunday afternoon after 4.",
+   "new_md5": "a088071eb5d72ee552fe289253ba1034"
+  },
+  {
+   "photo_id": 2804,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3a887ff575734509c94a0b43fc433f98",
+   "new_text": "**Reginald L. Davis**\nLAWNSIDE, N.J. — Reginald L. Davis, 56, of 210 Roberts Ave., formerly of Millsboro, Del., died of aplastic anemia Thursday in Underwood Memorial Hospital, Woodbury.\nMr. Davis was a machine operator for 30 years at Weyerhaeuser Co. in Barrington.\nHe was born and reared in Millsboro, and moved to Philadelphia in 1951.\nHe is survived by his wife, the former Jean D. Morris; two daughters, Olivia Hamilton of Lawnside and Cynthia Thomas of Lindenwold; six brothers, Lester, Layton, William W. and Walter A., all of Millsboro, Clarence of Magnolia and Albert of Somerdale; two sisters, Annie George of Millsboro and Cherita Davis of Portland, Ore.; and four grandchildren.\nServices will be at noon Monday in Harmony United Methodist Church, Delaware 24, east of Millsboro, where friends may call after 10 a.m. Burial will be in Harmony Cemetery, Millsboro.",
+   "new_md5": "7e7044332e68e1a77f71417c6e0c7144"
+  },
+  {
+   "photo_id": 2807,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "6c8176b1d3c7000c51065a93ce9ca3f8",
+   "new_text": "Service in Celebration of the Life of William Henry Davis, Jr.\nNovember 1, 1927 – October 9, 2000\n[portrait photograph]\nServices: 12:00 p.m. Friday, October 13, 2000\nCrown Hill Funeral Home, 700 W. 38th Street, Indianapolis, Indiana\nOfficiating: Rev. Mark Breland",
+   "new_md5": "80c49d94035542ee082e83ca61c0d7f6"
+  },
+  {
+   "photo_id": 2866,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bf51453d9c23026ab98d99485d4ecfb2",
+   "new_text": "GOULD—In Gouldtown, N. J., April 23, 1914, Prudence F. Gould.\nRelatives and friends are invited to attend the funeral from her late residence, on Saturday afternoon at 2 o'clock. Services at the Gouldtown Church. Interment in adjoining cemetery.",
+   "new_md5": "a9eaa2a69722cd3ae6aabe381f793f53"
+  },
+  {
+   "photo_id": 2871,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "311597cb059912138705b63259ccbfa7",
+   "new_text": "ENTERED INTO REST\nGOULD—At rest, Nov. 10, 1936, Arabella G., wife of Stephen Gould, aged 67 years.\nRelatives and friends are invited to attend the funeral services from her husband's residence on the Buckshutem road, Bridgeton, Saturday morning, Nov. 14, at 10 o'clock. Interment in Gouldtown Cemetery. Friends may call Friday evening from 7 until 9 o'clock.",
+   "new_md5": "4972cd542bc2e6e5f12d5f979cd3a68c"
+  },
+  {
+   "photo_id": 2882,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "70e3532af79f925906179f1e6dcf35e5",
+   "new_text": "**The Obituary**\nBishop James E. Hanzer was born in Ellendale, Delaware on January 24, 1922 to Ms. Laura Prettjohn and Mr. James E. Hanzer.\nHe went to and graduated from Ellendale High School. After finishing school he had various jobs such as farm worker to truck driving. In the late 60's he was employed by L.D. Caulk Company. He retired afer [sic] serving 22 years with that company.\nWhen he was about 31 years of age he found Jesus. My father always told us that one Friday night he went to church and sat in the back. The Minister was preaching that \"You must be born again\". Then that Minister had altar call - he got up and he stated \"Something gotten hold of me\". He joined Welcome Full Gospel. First, he served on the Deacon Board. Then, he was an Evangelist from there he became a Minister under the guidelines of Elder David Shockley.\nIn the late 60's he started St. Mary's Holiness Church in Georgetown, Delaware. In the late 70's he became Vice Bishop and in the late 80's became Bishop.\nHe was preceded in death by his daughter Rose Marie Williams, 4 brothers and 1 sister. He left to cherish his memory his wife - Oaden L. Hanzer, and 8 children names as follows: Mary Hanzer of Columbia, SC, Timothy Hanzer of Millsboro, DE, Gladys Johnson of Dover, DE, Lorraine Harris of Dover, DE, James Hanzer Jr. of Felton, DE, Paul Hanzer of Seaford, DE, Bernard Hanzer of Richmond, VA, Barbara Fountain of Seaford, DE and 2 sisters: Betty Winstead of Boston, MA and Margarite of Milton, DE. Also, 1 brother - John Brown of Milford, DE, 3 brother-in-laws: Bermis Duffy of Milton, DE, Coly Winstead of Boston, MA and Lonnie McCrea of Camden, NJ, 1 sister-in-law - Chattie Sabb of Georgetown, DE, 31 grandchildren, 15 great grandchildren and a host of nieces, nephews, cousins, church family and friends.",
+   "new_md5": "b0628f51507f17dd3106cad2f7eb6add"
+  },
+  {
+   "photo_id": 2899,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1caccf0c5059c54ecf90162f5efc91ef",
+   "new_text": "**Obituary**\nHELEN M. MCKELDIN was a fun loving, youthful and vivacious woman who will always be remembered for her sharp style of dress and nurturing personality. She was born on June 25, 1921 to the late Harvey and Susan Carney in Smyrna, Delaware and departed this life on Thursday, March 5, 2009. Helen was the last child from a sibling group that numbered 18.\nShe was educated in the Delaware school system. Helen was a hard-working individual and throughout her life worked many professions. At one time, she worked as a welder and a cook. She received her LPN Nursing Training at Union Memorial Hospital in Baltimore, Maryland and worked as a nurse for over 25 years. Also she worked at the Maryland Cup Company, as a machine technician for 14 years, until her retirement in 1995.\nHelen found Christ at an early age. Throughout the years, she worshipped at Sharon Baptist Church and Manor Bible Church where she was a member. In her later years, she worshipped at her senior facility—Village Oaks with Rev. Ed Neal.\nIn 1948, Helen married the late Charles K. McKeldin. This union was blessed with three children, Charles, Jr., Susan and Juanita. Helen loved her family very much and she would give her last to make sure no one went without. Her hands helped in raising all four of her grandchildren as well as her own three children. You could always count on Helen to set a warm hearty meal on the table and provide advice from what to put in potato salad to what to do for a late night stomachache.\nHelen could easily light up a room with her funny jokes and could dance a person half her age right out of their shoes. She was a woman of pride and believed in organization and cleanliness at all times. They are a couple of the many values she instilled in her children.\nHelen took great care of herself and was able to live a long 87 years and did not look a day of it. She will always be remembered as a compassionate mother, beloved grandmother and a jazzy lady. She has left a mark on all of those souls who had the pleasure of knowing her and she truly will be missed.\nLeft to Honor her life and legacy: one son, Charles, Jr.; two daughters, Susan Hardesty and Juanita McKeldin; two grandsons, Darryl Jones, Jr. and Anthony Brown, Jr.; two granddaughters, Ashley Jones and Tiffany Brown; a host of nieces, nephews and cousins; special friends Marie Gray, Gertrude Stevens, Marie Cotton, Ms. Betty and Ms. Ollie; adopted daughter, Maria Gray Bowie; other relatives and numerous friends.",
+   "new_md5": "d8dcf7019cb37b007c5dcd78d89fd488"
+  },
+  {
+   "photo_id": 2900,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c4227dcd97a850a9c0796c2ead95b277",
+   "new_text": "In Loving Memory of Helen M. McKeldin\n[portrait photograph]\nSunrise: June 25, 1921 — Sunset: March 5, 2009\nFriday, March 13, 2009\nFamily Hour: 10:30 a.m. — Celebration: 11:00 a.m.\nIn the E. Lucille Russ Memorial Chapel\nJoseph L. Russ Funeral Home, 2222 West North Avenue, Baltimore, Maryland\nRev. Ed. Neal, Officiating",
+   "new_md5": "f400ff1d5d05b2cd2103667bdd6cd562"
+  },
+  {
+   "photo_id": 2901,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3dafc0c08f375a7eabc4e20122a93bd6",
+   "new_text": "Interment: Private\nAcknowledgements: The family wishes to express sincere appreciation for the many expressions of loving support, comfort, sympathy and love during these hours of bereavement. May God bless all of you.\nREPAST: Epworth United Methodist Church, 3317 St. Lukes Lane, Baltimore, Maryland 21207\nProfessional Services Entrusted to: Joseph L. Russ Funeral Home, P.A., 2222 West North Avenue, Baltimore, Maryland 21216, (410) 523-3361; 2334 E. Jefferson Street, Baltimore, Maryland 21205, (410) 675-1112\n[printer's mark: www.timeprinters.com]",
+   "new_md5": "c291f56cb9fc6f48b68191feff401ee4"
+  },
+  {
+   "photo_id": 2926,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "HOMEGOING CELEBRATION\n[portrait photograph]\nRaymond Ridgeway Jr.\n\"Jimmy Flicker\" \"Brave Fox\"\nSUNRISE: December 5, 1938 — SUNSET: January 5, 2010\nUntil we meet again... May God hold you in the palm of His hand.\nImmanuel Union United Methodist Church, Cheswold, Delaware",
+   "new_md5": "024b8fdbe82a490c2aa6673cb927c279"
+  },
+  {
+   "photo_id": 2927,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "**Obituary**\nRaymond \"Jimmy Flicker\" Ridgeway, 71 of Bridgeton passed away early Tuesday morning January 5, 2010 at his residence surrounded by his family. He had been in failing health for some time, and was under the care of Hospice.\nBorn in Cheswold, Delaware, he was the son of the late Raymond Sr. and Georgiana (nee Mosley) Ridgeway, and the husband of Rose Marie \"Sweetsie\" (nee Munson) Ridgeway. He had been a resident of the Bridgeton area for the past 41 years after leaving Delaware.\nFlicker was self employed until his health started to fail him in 2000. He was the owner of Flicker's Plumbing and Ridgeways Plumbing and Heating. He was employed several years ago by both Woodruff Oil Co. and A.J. Petrunis. A proud member of the Nanticoke Lenni Lenape Indian Tribe of Bridgeton, he was known as \"Brave Fox\" to many of the tribal members. He was instrumental in the reorganization of the tribe in the early 1970's, and sat on Tribal Council for 10 years. He was also an ordained Spiritual Leader of the Tribe. Flicker was very proud of his Indian ancestry and passed his knowledge of Indian heritage down to his children. He loved to hunt and fish and was a member of the National Rifle Association and the Quinton Sportsman Club.\nHe leaves to cherish his memory his wife of 49 years, Rose Marie Ridgeway, five children Rena Pierce and her husband Albert of Bridgeton, Tangela Ridgeway and Oquindell Timmons of Quinton Twp., Raymond Ridgeway and his wife Rachel of Texas, Wayne Ridgeway and Jodi Johnson of Clayton Delaware, Urie Ridgeway and his wife Saiyida of Toms River, his daughter in law Lisa Mosley, two sisters Sarah Virginia Ridgeway Durham and her husband Marshall, Beatrice Ridgeway Seeney and her husband Wilson Earl Seeney, one brother Greensboro Ridgeway and his wife Diane Carney Ridgeway, his 19 grandchildren Carl, Charles, DeShanda, Raymond III, Raven, Wayne Jr., Ronald, Krystal, Brett, Brad, Shean, Jennah, Lakeisha, Albert Jr., Kevin, Steven, Hassan, Javid, and Jalen, 5 great grandchildren, and a host of nieces, nephews, and cousins.\nBesides his parents he was predeceased by his daughter in August of 2009 Karen E. Green, one sister and brother in law Sadie Mae and Lloyd Carney, and his brother Albert Nemar Ridgeway.",
+   "new_md5": "f38ce3c54283f7cd8d6a8c1d5270004d"
+  },
+  {
+   "photo_id": 2928,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "**Order of Service**\nPROCESSIONAL\nSOLO — One Day at a Time\nINVOCATION — Carol Mitchell\nOld Testament — Genesis 1:1-5\nNew Testament — John 3:16-18\nPrayer of Comfort — Rev. John Gaines\nREADING OF RESOLUTION OF NANTICOKE LENNI-LENAPE INDIANS — Edith Pierce\nACKNOWLEDGEMENTS — Mildred Corney Jackson\nSOLO — Selection by Richard Seeney\nSOLO — Precious Memories\nOBITUARY — Carol Mitchell\nEULOGY — Chief Billy \"Red Wing\" Tayac\nSOLO — John Cadogan\nWORDS OF COMFORT — Rev. Ron Schapy\nFINAL VIEWING\nRECESSIONAL\nINTERMENT — Immanuel Union United Mthodist Church Cemetary [sic, both words as printed]\nREPASS [sic] TO BE HELD AT CHESWOLD VOLUNTEER FIRE HALL",
+   "new_md5": "34d39cfa45ad4793de8a4179db3fa5af"
+  },
+  {
+   "photo_id": 3034,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "522eb5aea08855dc9cacef8f696c1a8c",
+   "new_text": "NORRIS—In Bridgeton, N. J., on Feb. 1, 1949, Henrietta M., wife of Thomas J. Norris, aged 48 years.\nRelatives and friends, Wenonah Temple No. 165, I. B. P. E. of W., Nora F. Taylor Council No. 11, Southern Jurisdiction of New Jersey, and all other organizations of which she was a member are invited to the services on Saturday afternoon, Feb. 5, at 2 o'clock from the Mt. Zion A. M. E. Church, Vine St. Interment in Gouldtown Cemetery. Friends may call Friday evening from 7 to 9 o'clock at the church.",
+   "new_md5": "6f1bf0275d024187d93c8cd9ba36ab20"
+  },
+  {
+   "photo_id": 3035,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "31b57154c1802ca18b54120f810e675b",
+   "new_text": "Catherine E. Norris\nNOVEMBER 19, 1917 – NOVEMBER 16, 2015\n[portrait photograph]\nHarvest of Memories",
+   "new_md5": "5cbd6a0c70b203361426c8b751cbdcca"
+  },
+  {
+   "photo_id": 3036,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "32dda7c1fa98dab9bf57e2efcc1eaaf7",
+   "new_text": "Catherine Elizabeth Morgan Norris, a lifelong Philadelphian, was born at home; 1741 McClellan Street in South Philadelphia on November 19, 1917 to Florence Bowers Morgan and Harvey Napoleon Morgan. She was the second born child of two boys and two girls and the last survivor of her siblings.\nCatherine was educated in the Philadelphia School System, graduated from Overbrook High School, and continued her education by attending night school to learn typing. This enabled her to secure a job as a clerk typist with the federal government for War Assets and the Signal Corp. During the war, she went with a group, to the Stage Door Canteen to visit the troops and also helped start a young woman's group, The Smart Set.\nIn 1946, she met her future husband, Charles Verdelle Norris. They married on June 7, 1947, and later, had two daughters, Catherine (Cathy) and Marcia. After the birth of her first child, Catherine dedicated herself to being a stay at home mom, but still took the time to collect for charities like The March of Dimes and serve as a choir mother, Sunday school teacher and advisor for the Young People's Fellowship at her church. She worked hard at church, organizing and cooking dinners and producing plays for the Sunday school children to perform. She and her husband were both active in church.\nCatherine enjoyed reading magazines and cook books, had a passion for cooking and baking and was known for her delicious homemade meals, fruitcakes, cakes and bread. Her spaghetti and meatballs and lasagna were legendary (according to her older granddaughter). Some of her other loves were music, singing, dancing and spending time with her family and friends.\nCatherine was always a caring person who wanted to help. She helped to care for her parents, brothers, sister, aunt and uncle and took care of her grandchildren (before they were school age) during the day while their parents were at work. When a young neighbor from Africa was having trouble with her homework, Catherine volunteered and helped her for two years.\nWhen her first child was school age, she became active at Dunlap Elementary School, working with the PTA and later becoming PTA President. At Dunlap, she helped organize teachers' luncheons, cake and candy sales. Later, she became president of the PTA at Shaw Jr. High.\nCatherine is survived by two daughters, Catherine Y. Norris Whitehead and Marcia A. Norris; two granddaughters, Kristin J. Whitehead and Dr. Julie K. Whitehead Streeter (Will); cousins, nieces and nephews.",
+   "new_md5": "00dba39b3910ab83c893de512ed0c28b"
+  },
+  {
+   "photo_id": 3037,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f5dcc7ef327909317ef66a514b08b31e",
+   "new_text": "[Handwritten note keying the photographs, left to right]\nL. to R.\n1) Mom (baby) + Leonard\n2) Leonard, Mom, Zelda + Donald\n3) Teenaged Catherine\n4) Young Catherine\n5) Back: Mom; Mom + Dad\n[five family photographs; printed text at left repeats the obituary's final three paragraphs and survivors lines from photo_id 3036]",
+   "new_md5": "81b1bea3f92069ba0645f3f6eb860845"
+  },
+  {
+   "photo_id": 3038,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "458bf542f96760535c1f040835194a62",
+   "new_text": "[Left page: two photographs; then]\n**Psalm 23**\nThe LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: He leadeth me beside the still waters. He restoreth my soul: He leadeth me in the paths of righteousness for His name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for Thou art with me; Thy rod and Thy staff they comfort me. Thou preparest a table before me in the presence of mine enemies: Thou anointest my head with oil; My cup runneth over. Surely goodness and mercy shall follow me all the days of my life: And I will dwell in the house of the LORD Forever.\n\n[Right page]\nMUSICAL SELECTIONS: Abide With Me; Nearer My God to Thee; The King of Love my Shepherd Is; Breathe on Me Breath of God; Amazing Grace\nACKNOWLEDGEMENT: For all the kindness you have shown, We thank you very much. For sympathy in sorrowing days, For friendships healing touch. With gratitude our hearts are full, Though words cannot convey The tender thoughts and thankfulness We hold for you today. — The family of Catherine Elizabeth Norris\nBRINGHURST FUNERAL HOME at WEST LAUREL HILL CEMETERY, BALA CYNWYD, PENNSYLVANIA, (610) 668-9900, www.forever-care.com, William A. Sickel FD, Supervisor. ©2015 BerylMartin™",
+   "new_md5": "186ee44b0c28f2272a9dbffb676206b7"
+  },
+  {
+   "photo_id": 3039,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "82256abc0698739cbb9e05c5db0bc6cd",
+   "new_text": "Life's Journey...\n[portrait photograph]\nCharles Verdelle Norris\nOCTOBER 3, 1919 – JULY 5, 2014",
+   "new_md5": "c5a08ff3fc7ac39a242fe0082be9e03f"
+  },
+  {
+   "photo_id": 3040,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[Photographs only: four portraits of Charles Verdelle Norris at different ages. No printed text on this page.]",
+   "new_md5": "d4845e604adcedf8fd3bb0042763be39"
+  },
+  {
+   "photo_id": 3041,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "fdfed1cf9288035482a1830377b3eb30",
+   "new_text": "[Left page: two photographs; then]\n**Psalm 23**\nThe LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: He leadeth me beside the still waters. He restoreth my soul: He leadeth me in the paths of righteousness for His name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for Thou art with me; Thy rod and Thy staff they comfort me. Thou preparest a table before me in the presence of mine enemies: Thou anointest my head with oil; My cup runneth over. Surely goodness and mercy shall follow me all the days of my life: And I will dwell in the house of the LORD forever.\n\n[Right page]\nMUSICAL SELECTIONS: Abide With Me; Nearer My God to Thee; The King of Love My Shepherd Is; The Strife Is O'er, The Battle Won; Amazing Grace\nPALLBEARERS: Gary Bundy; Kenneth Bundy; G. Christopher Goss; J. Douglas Barton; Will Streeter; Mark Thompson\nACKNOWLEDGEMENT: For all the kindness you have shown, We thank you very much. For sympathy in sorrowing days, For friendships healing touch. With gratitude our hearts are full, Though words cannot convey The tender thoughts and thankfulness We hold for you today. — The family of Charles Verdelle Norris\nBRINGHURST FUNERAL HOME at WEST LAUREL HILL CEMETERY, BALA CYNWYD, PENNSYLVANIA, (610) 668-9900, www.forever-care.com. ©2014 BerylMartin™",
+   "new_md5": "f35af9409103c5f5c3174af8d9f01f50"
+  },
+  {
+   "photo_id": 3053,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9f5038dcf1d7455412776f231eaff8f1",
+   "new_text": "In Loving Memory of Fr. Earl Sherman Pierce\nNovember 29, 1942 – September 24, 2003\n[portrait photograph]\nServices: Saturday, October 4, 2003, Eleven O'clock in the Morning\nMount Zion Baptist Church, South New Road and Marple Avenue, Pleasantville, New Jersey\nReverend Winfred Sanders, Ph.D., Pastor",
+   "new_md5": "79eda908c06a7cc2e73bb2442faf3db8"
+  },
+  {
+   "photo_id": 3054,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "58cca7e2d60272a81fd8f1f671340cf8",
+   "new_text": "**The Obituary**\nFATHER EARL SHERMAN PIERCE was born in Bridgeton, New Jersey on November 29, 1942, to Pauline Boardly and Earl S. Pierce. He was reared by his grandmother, Mary E. Morris, who was a God-fearing woman, who was active in St. John's United Methodist Church in Fordville, New Jersey.\nDeep within him, Earl always knew he was destined to preach the Gospel. The Holy Spirit called to him at an early age. When he was twelve, he was baptized in Laurel Lake and subsequently became a local preacher in the Methodist Church. He went on to receive his B.A. degree from Glassboro State College (Rowan University today) in 1965. During that year, he became the Lay Reader-in-Charge at the Annunciation Episcopal Church in Lawnside, New Jersey. He continued his studies at the Philadelphia Divinity School, where he received the degree of Master of Divinity in 1970. In October 1970, Father Pierce was ordained as Priest and became a Vicar of the Annunciation Episcopal Church in Lawnside.\nFather Pierce was employed as the Affirmative Action Officer for the South Jersey Transportation Authority for more than ten years. At his death, he held the position as Manager Political Liaison.\nA strong advocate of civil rights and social change in the African-American community, Father Pierce was led by his heart to seek political office many years ago. In Atlantic City, he served as Fourth Ward Councilman, and for one year as President of City Council.\nPrior to arriving in Atlantic City, he led an active and diversified life. Forever the champion of the underdog, Father Pierce was a Minister for the Spanish Migrant Workers under the auspices of the Diocese of New Jersey from 1963 until 1973. During his residence in Lawnside, he was also a police officer for the borough; President of the Lawnside Board of Education; a member of Tri-Borough Ministerium; Camden-Woodbury Clericus; Camden Convocation; Diocese of New Jersey; Alpha Phi Alpha Fraternity; Black Elected and Appointed Officials; Black Churchmen and Military Chaplains Association of the United States of America. His community activities and organizations included original Board Member of the Camden O.I.C., the National Association for the Advancement of Colored People, Fire and Ambulance and the Lawnside Community Center. In addition, Father Pierce was the first African-American to serve as Secretary to the Diocese Convention of New Jersey, and also served as Dean of the Atlantic Convocation of the Diocese of New Jersey. He was the recipient of many honors and awards, including the Chapel of Four Chaplains and Atlantic City magazine's \"1990 People to Watch\" Award. Father Pierce served as a member of the United States Selective Service Commission. It must also be noted that after graduating from the United States Army Chaplain School in 1971, he served in the New Jersey National Guard as Chaplain.\nDuring his twenty-three years as Rector of St. Augustine's, two great preachers became part of his life. One, the late Reverend S. Howard Woodson, Jr. of Shiloh Baptist Church, in Trenton, taught him much about church administration and political activism. The other great influence in his life was Reverend Winfred Sanders, Ph.D., pastor of Mt. Zion Baptist Church in Pleasantville. Reverend Sanders helped guide Father Pierce through many difficult periods in his life and has stood by him during those moments of \"mountain experiences\", not just as a minister, but also as a brother and a friend.\nFather Pierce touched so many lives with his belief in faith, truth and fairness. He will be greatly missed by all. He leaves to mourn, his supportive and loving family: his wife, Brenda; daughter, Amy; son, Earl; sisters, Cheryl and Mary; nieces, Jackie and Sherri; nephews, Douglas and Harold; and a host of other relatives, friends and peers.\nLovingly submitted,",
+   "new_md5": "bc18e119a92a5d51124acab9b5553031"
+  },
+  {
+   "photo_id": 3055,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "28630c3af37817171f4b9da2206d7c6f",
+   "new_text": "**Order of Service**\nPresiding, The Reverend Winfred Sanders, Ph.D.\nPresiding, The Rt. Reverend Joseph Morris Doss\nOrgan Prelude — Dr. Beverly Vaughn\nHymn of Comfort — \"It Is Well With My Soul\"\nSelection — Mt. Zion Baptist Choir\nPrayer of Comfort — Bishop Doss\nOld Testament Lesson, Ecclesiastes 3:1-11 — Reverend William L. McClurkin\nNew Testament Lesson, II Timothy 4:6-8 — Reverend Harold Cobb\nSelection — Mt. Zion Baptist Choir\nWords of Comfort\nThe Obituary — Benjamin Fitzgerald\nSelection — \"Peace Be Still\"\nEulogy — Pastor Winfred Sanders\nRecessional\nInterment: Lakeview Memorial Park, Cinnaminson, New Jersey",
+   "new_md5": "90fcd0255053ec38e5c6ddfc88c9035b"
+  },
+  {
+   "photo_id": 3056,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1361e61a32aed1470fad8e40ab70962c",
+   "new_text": "**Safely Home**\nWhen I am gone, release me, let me go.\nYou have so many things to see and do.\nYou mustn't tie yourself to me with tears.\nBe happy that we had these years.\nI gave you my love. You can only guess\nHow much you gave me in happiness.\nI thank you for the love you each have shown,\nBut now it's time I traveled on alone.\nSo grieve a while for me, if grieve you must.\nThen let your grief be comforted by trust.\nIt's only for a while that we must part,\nSo bless the memories within your heart.\nI won't be far away for life goes on.\nSo if you need me, call and I will hear,\nThough you can't see or touch me, I'll be near...\nAnd if you listen with your heart, you'll hear\nAll of my love around you soft and clear.\nAnd then, when you must come this way alone,\nI'll greet you with a smile and \"Welcome Home\".",
+   "new_md5": "c36b017e0711e01830d3b94a0de3854a"
+  },
+  {
+   "photo_id": 3057,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b7607c783ea38aac669f1544a07921c5",
+   "new_text": "[Portrait photograph in a decorative frame]\n\nPrayer of St. Francis of Assisi\nLord, make me an instrument of your peace;\nWhere there is hatred, let me sow love;\nWhere there is injury, pardon;\nWhere there is doubt, faith;\nWhere there is despair, hope;\nWhere there is darkness, light;\nAnd where there is sadness, joy.\nO Divine Master,\nGrant that I may not so much seek to be consoled as to console.\nTo be understood as to understand;\nTo be loved as to love;\nFor it is in giving that we receive;\nIt is in pardoning that we are pardoned;\nAnd it is in dying that we are born to eternal life.\n\nPallbearers\nAlonzo Bailey, B.T. Brandon,\nErnest D. Coursey, Douglas Johnson\nJacques Johnson, Harold Pierce\n\nHonorary Pallbearers\nThe Wardens of St. Augustine's Episcopal Church\nThe Vestry of St. Augustine's Episcopal Church\nEdward Lax, The Reverend Harry Watkins\n\nAcknowledgment\nOur family wishes to express sincere appreciation for all acts of kindness rendered during our time of bereavement.",
+   "new_md5": "1120c6f3e267d140a7c160463db3cdb6"
+  },
+  {
+   "photo_id": 3108,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[Back page]\nPallbearers\nCharles Morris\nDouglas Renggald\nJonathan Swanson\nJerome Baker\nDonald Harris\nSanford Morris Sr.\nAllen Brown\nScott Brown\n\nInterment\nRiverview Cemetery\n33rd and Market\nWilmington, Delaware\n\nAcknowledgement\nThe family would like to take this opportunity to extend their sincere appreciation for the many kind expressions of sympathy extended to us during our time of bereavement.\n\n[Cover]\nHomegoing Service\nfor\nPhyllis Ridgeway-Brown\nMarch 8, 1945 – March 3, 2001\n[oval portrait photograph]\nMarch 9, 2001\n10:00 a.m.\nHarriet R. Tubman Community United Methodist Church\n2200 North Market Street\nWilmington, Delaware 19805",
+   "new_md5": "5c8e8ad3fe3adf9f5e0118b445bae9b0"
+  },
+  {
+   "photo_id": 3109,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "The Obituary\nPhyllis, the daughter of the late Leroy and Viola Ridgeway, was born on March 8, 1945 in Cheswold, Delaware. She departed this life on Saturday, March 3, 2001 at her home.\n\nShe graduated from Booker T. Washington High School currently known as Booker T. Washington Elementary School. Her favorite past time was cooking. She recently retired from T. J. Maxx and Burlington Coat Factory to become a homemaker.\n\nPhyllis leaves to cherish her memory: her husband Ronald E. Brown; her daughters Portia Swanson and Teresa Morris; her son Sanford Morris Jr., and her daughter and son-in-law Ursula and Emmanuel Velasquez; her step daughters Wymesa Brown and Sandra Simmons and a step daughter and son-in-law Cameana and Keith Fleming; her sisters Grace Jackson, Frances Jones, Shirley Morris, Vanessa Abdul-Hadi, Thelma Green, Joanne Baloquin, Elizabeth (Sheena) Ridgeway, and Tammy Ridgeway; her brothers Lervy (Corbett) Ridgeway Jr., Alfred (Tony) Ridgeway, and predeceased brother Leroy (Buddy) Ridgeway, Jr.; 20 grandchildren; a devoted friend that Phyllis considered a sister Doris Newman and a daughter-in-law Terri Patrick; and a host of uncles, aunts, nephews, nieces, and friends.\n\nMatthew 7: 1-2\n\"Judge not, that you be not judged. For with what judgement you judge, you will be judged; and with the same measure you use, it will be measured back to you.....\"\n\nLovingly Submitted, The Family\n\nOrder of Service\nFamily Procession\nOpening Hymn — What A Friend We Have In Jesus\nScripture Reading, 23rd Psalm — Neonta Ridgeway\nPrayer of Comfort — Rev. Glenn James\nTrio — Ashley Morris, Vanessa Morris, Jackie Williams\nAcknowledgements & Resolutions\nRemarks — Rev. Calvin Brown, Rev. Glenn James\nObituary — Doris Newman\nSolo — Dolly Ridgeway-Clark\nEulogy — Rev. James Glenn\nBenediction\nRecessional",
+   "new_md5": "7bf458b6378a47b830852226ea7ef56b"
+  },
+  {
+   "photo_id": 3110,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[Cover]\nIn Loving Memory Of\nFrances V. Jones\nSunrise: December 2, 1943 ~ Sunset: December 13, 2011\n[portrait photograph]\nWednesday, December 21, 2011\n11:00 A.M.\nChapel of the Gardens\n2300 N. Marengo Avenue\nAltadena, CA. 91001\n\n[Obituary]\nFrances Ridgeway-Jones was born on December 2nd, 1943 in Dover Delaware to the late Leroy and Viola Ridgeway. Frances is one of five siblings, Shirley Morris, and Grace Jackson of Kissimmee, Florida; her sister Phyllis Ridgeway-Brown and brother, Leroy Ridgeway Jr. both preceded her in death.\n\nDuring her youth Frances was a proud member of the 4H Club.\n\nIn 1964 she married Willie Benard Jones in Dover, Delaware and is survived by three daughters, Mrs. Carla Stafford of Arcadia, CA, Mrs. Donna Jones Braud of Burbank, CA and Mrs. Karen Eley of Dallas, TX; sons-in-law Phillip Stafford of Arcadia, Roland Braud Jr., and Rev. Ronald W. Eley of Dallas; five grandchildren, Danielle Trim, Roland Braud III, Kayla Braud, Keandria Cunningham, and Rachel Eley; one great grandson, Ansara Thomas III.\n\nFrances worked 20 years for the California-Pacific Annual Conference of the United Methodist Church.\n\nInspiration\nGod saw you getting tired / and a cure was not to be, / so he put his arms around you / and whispered, \"Come to Me\"\nWith tearful eyes we watched you / and saw you pass away, / and although we love you dearly / we could not make you stay.\nA Golden heart stopped beating / hard working hands at rest. / God broke our hearts to prove to us / He only takes the best\nGod knows you had to leave us, / but you didn't go alone, / for part of us went with you, / When God took you home.\n\n[Order of Service]\nSong — \"Opening Hymn\" — Jasmine Williams\nScripture — \"Psalms 23\" — Keandria Cunningham\nPrayer — Rev. Ronald W. Eley\nSong — \"Goin' up Yonder\" — Jesse Martin\nAcknowledgements — Mable Habersham-Flowers\nRemarks — \"2 Minutes Please\"\nEulogy — Dr. Larry R. Hygh Jr.\nObituary\nInspirational Reading — Lauren Thompson\n[youth portrait photograph]\nRepast: Immediately following the ceremony at the home of the Thompson Family at 3515 Loma View, Altadena, CA. 91001\n\n[Back page: photo collage]\nThe family wishes to express its thankfulness to Barbara Benton, Laura Thompson, friends and relatives for all of the prayers and support.\nThe Family\nWith a very heavy heart, this program was created by Frances's adopted daughter, Patricia A. Jones",
+   "new_md5": "e198775383cd1bdba3bb631c877ac7a6"
+  },
+  {
+   "photo_id": 3114,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "59c25515877ce473a345bdf71fbcb5f5",
+   "new_text": "[Cover]\nIn Memoriam\nfor\nJames A. Ridgway\n1914 — 1977\n[cross]\nTunsil Funeral Home\nFriday, September 23rd 1977\n\n[Obituary]\nJames A. Ridgway\nDecember 17, 1914 — September 21, 1977\n\nJames A. Ridgway, son of the late James B. Ridgway and Lillian M. Ridgway, was born December 17, 1914 in Dover, Delaware. He departed this life on Wednesday, September 21, 1977 at Chestnut Hill Hospital, Chestnut Hill, Pa. after a lengthy illness.\n\nHe attended the Palmyra Public School System and was a graduate of the Class of 1934. As a youngster, he attended Mt. Zion A.M.E. Church School, Riverton, N.J. He moved to Philadelphia in 1951. He was united in marriage to Naomi Robinson on August 22, 1959. Naomi has been a loyal and devoted wife especially during her trying times these past seven years.\n\n\"Austin\" as he was known to most Palmyrians retired last year on disability after twenty-five years of service with the State of Pennsylvania. He and his wife had made plans to move to Connecticut in the near future. He was really looking forward to it. We loved him but God loved him best. He leaves to mourn his loving wife Naomi, two sisters - Mrs. Lee Green of Philadelphia, Mrs. Phyllis Scott, of Palmyra, 4 nieces, 1 nephew, 3 great nieces, 1 great nephew, 1 Aunt Mrs. Henrietta Carney of Cheswold, Delaware, many cousins and some very loyal friends, Mr. & Mrs. Lonnie Woodall and Mr. & Mrs. Joseph Simmons who were so kind to help when his family couldn't be there.\n\nSorrowfully submitted,\nThe Family",
+   "new_md5": "387d9b54750e4c542b6f8d864d248cdc"
+  },
+  {
+   "photo_id": 3123,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e9b82f206bcfebd9af5d929e2394594a",
+   "new_text": "Jason Wayne Sammons Sr\nMay 18, 1968 - February 16, 2008\n\nJason W. Sammons Sr. of Cheswold, DE passed away on Saturday, February 16, 2008 at the Delaware Hospital for the Chronically Ill at the age of 39.\n\nBorn on May 18, 1968 he was the son of Charles S. and Dorothy L. Sammons. Jason received his education at the Capital School District in Dover, DE.\n\nHis love for life was his family, friends and working side by side with two of his close friends of many years, Mr. Joe Dugan Sr. and Joe Dugan Jr. to which he worked at Joe Dugan Racing Stables in Dover, DE.\n\nJason was an avid fan of harness racing and any other sport he could involve himself in. He attended Dover Downs and Harrington Raceway on a regular basis until his illness over come him, he then would watch it every Sunday on Post Time, he was sure to keep up with the latest and greatest. He coached Little League in Dover for two of his sons' teams taking them to the championship. Jason enjoyed watching football, his favorite team was the Indianapolis Colts, and he loved Payton Manning [as printed].\n\nHe was preceded in death by his Great Grandmother Esther Hughes, and two Grandfathers Linwood Mosley Sr. and Charles E. Sammons.\n\nHe is survived by his parents Charles and Dorothy Sammons of Cambridge, MD, his three sons to which he adored Rybon D'Jaun May and his wife Tyreeta, Jason W. Sammons Jr both of Dover, and Jay Wayne Ryan-Sammons of Annapolis, MD, 1 grandson Trevon Wooten of Dover, 1 grand daughter Saniyah May, two sisters Stephanie L. McCoy and her husband Victor of Felton, Kimberly Ortiz and her husband Nelson of Lincoln, DE, Godparents Mary Stafford of Millington, MD and Edward Sammons of Dover, 3 Godsisters, Jill, Serena and Sherry, and 1 Godbrother Floyd, His Grandmothers Glendora Sammons and Emma Seeney, A favorite Uncle Zahn Hughes to which he dearly loved an Aunt that meant the world Joyce Sammons, 2 nieces Courtney McCoy and her fiancé Zachary and their son Hunter of Felton, Shannah Ortiz of Lincoln, 4 nephews Justin & Dylan Sammons of Lincoln, Zachary Ortiz of Lincoln and Garrett McCoy of Felton. Also close to Jason's heart are ones that he spoke of often was Joey, Shelton Powell, Darren May, Tony Lewes, Tilicia May, Ann Ryan and to many more friends to name but they know who they are. Jason has his first grand daughter that will be due on his birthday, one to which he was proud to talk about. He has a host of Aunts, Uncles, and cousins who loved him dearly. Reuben & Dorothy May of Dover were like second parents to Jason and he spoke of them frequently.\n\nFuneral services will be held 1 PM on Saturday February 23, 2008 at Immanuel United Methodist Church, 756 Main Street, Cheswold, DE 19936. Friends may call two hours prior. Interment will be in the church cemetery.",
+   "new_md5": "f8f2d24e5002b90e19e0c12bc30759fd"
+  },
+  {
+   "photo_id": 3134,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "97cfc4b332b26a2e0687128bf96a04a6",
+   "new_text": "[Front]\nWe regret to inform you of the death of\nMrs Ida M. Seeney [handwritten]\nwhich occurred on June 9, 1965 at 7:50 A.M. [handwritten]\nViewing June 13, 1965 from 6–8 P.M. [handwritten]\nat Kaighn Ave. Bapt. Church Camden, N.J. [handwritten]\nFuneral Services will be held June 13, 1965 at 8 P.M. [handwritten]\nat Kaighn Ave. Bapt. Camden, N.J. [handwritten]\nInterment Sunset Park Delair, N.J. [handwritten]\nF. T. & Elsie E.\nWALKER FUNERAL HOME\n743-45 Chestnut St., Camden 3, N.J., WO 3-2581\nSouth Main St., Glassboro, N.J., TU 1-6908\nYours Sorrowfully,\nFamily [handwritten]\n\n[Back]\nPOST CARD\nPostmark: CAMDEN, N.J., JUN 10, AM, 1965; slogan cancel \"HIRE THE HANDICAPPED / IT'S GOOD B[USINESS]\"; 4¢ Lincoln U.S. Postage stamp.\nAddressed to: Mrs Agnes Newlin & family, 1929 Wilder St, Phila Pa. [handwritten]",
+   "new_md5": "c4ba5bf1061bfc266c62be0d833e71b0"
+  },
+  {
+   "photo_id": 3137,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "406b47b6288148909506289a7f36ae66",
+   "new_text": "[Front]\nWe regret to inform you the death of\nJames Henry Seeney [handwritten]\nWhich occurred Wednesday December 5, 1945 [handwritten]\nFuneral Services will be held Sunday 1 P.M. [handwritten]\n7th Day Adventist Church, Cheswold, Del. [handwritten]\nRemains may be viewed on Saturday evening from 7–10 [handwritten]\nat 812 Kaighn Ave., Camden, N.J. [handwritten]\nInterment 7th Day Adventist Church, Cheswold, Del. [handwritten]\nTHOMAS FUNERAL HOME\n812 KAIGHN AVENUE\nPHONE 1453, CAMDEN, N. J.\nGEORGE MAYO, JR., LICENSED MANAGER\nNOTARY PUBLIC\nYours Sorrowfully,\nThe Family [handwritten]\n\n[Back]\nPost Card\nPostmark: PHILADELPHIA, PA., DEC 6, 7-PM, 1945; 1¢ George Washington United States Postage stamp.\nAddressed to: Mr & Mrs. Aubrey Newlin, 1929 S. Wilder St, Philadelphia (46) Penna. [handwritten, with overwritten corrections]",
+   "new_md5": "b098ba3b785f39b8eaa00962d3ee3f69"
+  },
+  {
+   "photo_id": 3164,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1c05ed1083ca3014736ffc65aa64dd92",
+   "new_text": "[Cover]\nA Celebration of the Life of\nWilliam Carlos Mosley, Jr.\n[oval portrait photograph]\nSunrise: February 22, 1929 — Sunset: November 30, 2010\nTuesday, December 7, 2010\nWake: 9:30 a.m. — Service: 11:30 a.m.\nReplanted Zion United Methodist Church\n12020 Central Avenue\nRidgely, Maryland\nRev. Dartanyon Hines, Pastor\n\n[Back page]\nPallbearers\nRonald Acree — Truneal Johnson\nMarvin Benson — Bryan Mosley\nDavid Chase — Reginald Brown\n\nFlower Bearers\nLockerman High School\nClass of 1946 & Class of 1949\n\nInterment\nEastern Shore Veterans Cemetery\nHurlock (Beulah), MD\n\nRepast\nReplanted Zion U. M. Church Fellowship Hall\n(Following the interment)\n\nAcknowledgement\nThe family would like to thank each of you for your love and expressions of care, concern, and love during the life of our loved one and now his passing. We ask that you continue to keep us in your prayers.\n\nMinistry of Comfort by\nRyland Funeral Home\n9 West 30th Street\nWilmington, DE 19802",
+   "new_md5": "1903167f0c4a374a7fc899b1899c2330"
+  },
+  {
+   "photo_id": 3165,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "cb16365ff1114092e92c215ed54449ee",
+   "new_text": "The Obituary\n\nWilliam Carlos Mosley, Jr. made his transition into eternal joy on Tuesday, November 30, 2010 at Easton Memorial Hospital after a long and courageous battle with failing health. Born February 22, 1929, he was the son of the late William Carlos Mosley Sr. and Rose Beatrice Stanford Mosley.\n\nHe obtained his education through the Caroline County public school system and graduated from Maryland State College in Princess Anne, Maryland in 1951 with a B.S. degree in Agriculture. After graduation Carlos was hired by the Dorchester County Board of Education to supervise an on-the-job training program for veterans in the field of agriculture. Early in life he developed a mind to work, to save and to give, and he encouraged employees under his supervision to do the same.\n\nOn December 4, 1951 Carlos was inducted into the U.S. Army and served 2 years during the Korean War. Most of his time was spent on the West Coast. Upon returning home he was employed by A.W. Marvel Company. Later Coastal Chocolate Co. acquired A.W. Marvel Co., and Carlos' continued employment became more demanding and required him to travel to Atlanta, GA. He advanced from Production Manager to Plant Superintendent, and also worked as a Service Engineer. His work related travels took him to Orlando, FL; Columbia, SC; and Opelousas, LA. He returned home in 1986 and continued his employment, working as a Day Shift Manager at Clifton Cannery in Queen Anne, MD for one year and as a Repack Supervisor for Saulsbury Bro. in Ridgely for 8 years. Carlos retired February 25, 1994 for the third time. Following his retirement, Carlos served as Chief Election Judge for Caroline County.\n\nOn June 28, 1958 Carlos married the former Doris V. Smith. They built a home in 1960 and 5 years later they had a lovely daughter, Carla Ann. Carlos' hobbies included reading, trap shooting, watching western movies, and riding his tractor. He was a self taught computer wiz, loved to listen to classical music, and he could fix almost anything.\n\nCarlos was a dedicated and devoted member of Replanted Zion U.M. Church where he served as a trustee, Chairperson of Administrative Board, Lay leader and 42 years as the church treasurer. He was also a choir member until his health began to fail. Carlos served as Charge treasurer for 22 years. He sponsored the Carlos' Boys & Men Basketball team. He and his wife rarely missed a game and the team won at least 4 championships.\n\nIn a selfless gesture, Carlos participated in 2 clinical trials at the Greenbaum Cancer Center in Baltimore, MD. It was his hope that through participation in the clinical trials others would benefit from this valuable research.\n\nHe leaves to cherish his memory a devoted wife of 52 years, Doris; one daughter, Carla of Ridgely; one brother, Donald Mosley of Upper Marlboro, MD; one sister, Barbara Holmes (Melvin) of Ridgely; one brother-in-law, Clarence E. Smith of Las Vegas, NV; one sister-in-law, Marva Wilson of Easton; one aunt, Laura Smith of Camden, NJ; a special family friend, Sharon Crossling of Ridgely; and a host of cousins, nieces, nephews and friends. He was preceded in death by a sister, Caroliece M. Dean.\n\nAffectionally Submitted [as printed]\nThe Family",
+   "new_md5": "d1ea3bece8833c69d862fc1857c5ea6f"
+  },
+  {
+   "photo_id": 3200,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "[portrait photograph]\nWe regret to inform you of the passing of\nLawrence A. Jackson\n\"Larry\"\nwhich occurred on Tuesday, February 27, 2013\n\nFUNERAL SERVICES\nWEDNESDAY, MARCH 6, 2013\nService: 10:00 a.m.\nMinshall Shropshire Funeral Home, Ltd.\n608 South Old Middletown Road\nMedia, Pennsylvania 19063\n\nPRIVATE INTERMENT",
+   "new_md5": "f87faf247fdc270098db6f9ea31cea66"
+  },
+  {
+   "photo_id": 3682,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3fed6bc9efa8b4d0faf21355a15f9858",
+   "new_text": "Freeman Jackson, November 25, 1966 - January 16, 2017",
+   "new_md5": "3fed6bc9efa8b4d0faf21355a15f9858"
+  },
+  {
+   "photo_id": 3684,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "437aa855991d70411755a56c198c0820",
+   "new_text": "IN LOVING MEMORY\nOF\nDallas Robert Johnson, Sr.\nSunrise: December 14, 1921 — Sunset: January 14, 2016\n[portrait photograph; semi-truck illustration below]\nService\nSaturday, January 23, 2016 - 12:00 noon\nWilliams Chapel Church\n491 North Cannon Street - Bridgeville, DE 19933\n[spine, vertical] DALLAS R. JOHNSON SR.",
+   "new_md5": "7b49b81b8dfe3bbbc68fb38a6892aecb"
+  },
+  {
+   "photo_id": 3685,
+   "verdict": "VERIFIED",
+   "pre_state": "PRESENT",
+   "pre_md5": "50a0e3d39c715f889e8a798641d1d69b",
+   "new_text": "Dallas R. Johnson was born to Robert Dallas Johnson and Blanche Holmes Hamilton (John Hamilton) on Wednesday, December 14, 1921 in Ridgely, Maryland. He departed this life at the age of 94, on Thursday, January 14, 2016 at his son, Lamonte's home in Seaford, Delaware. He attended schools in Ridgely and enlisted into the United States Army in 1941. He served in the South Pacific and was honorably discharged in 1945. Dallas was employed for over 60 years as a truck driver in Maryland and Delaware, retiring in 2013 at the ripe age of 92. Dallas married Florence Emma Young in 1942 and to the union were born two sons, Dallas Junior Johnson and Robert Ernest Leroy Johnson. Born to the union of Dallas and Vivian Hammond were Lamonte Terry Hammond and Dorcilla Christine Jean-Francois. Dallas enjoyed fishing and hunting and eating with his special friends at Jimmy's Grille in Bridgeville, Delaware. Dallas was preceded in death by Florence Emma Young and Vivian Hammond; his son, Robert Ernest Leroy Johnson and stepfather, John Hamilton. He is survived by two sons, Dallas J. Johnson of Seaside, California (Barbara) & Lamonte Terry Hammond (Jacqueline) of Seaford, Delaware and one daughter, Dorcilla C. Jean-Francois of Bridgeville, Delaware. He is also survived by 10 grandchildren, 33 great-grandchildren, eight great-great grandchildren; and a host of nieces, nephews and riding partner, Anna Mae Hammond. Dallas was loved and will be missed greatly by his family and friends. Lovingly Submitted, The Family",
+   "new_md5": "50a0e3d39c715f889e8a798641d1d69b"
+  },
+  {
+   "photo_id": 3686,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "86dcbfce802cdad430d10e96b67dd8b0",
+   "new_text": "IN LOVING MEMORY\nOF\nGeorge I. Harmon, Sr.\nSunrise May 23, 1948\nSunset November 18, 2014\n[portrait photograph]\nFriday, November 21, 2014 - 12:00 noon\nBennie Smith Funeral Home\n274 N. Rehoboth Blvd.\nMilford, Delaware 19963\nRev. Annie J. Custis, Eulogist\n[spine, vertical] GEORGE I. HARMON SR.",
+   "new_md5": "9383704a3bd9f830941f399ae5cc971c"
+  },
+  {
+   "photo_id": 3687,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f4e1ad571b4b5b5f29cfd1d05bacc30e",
+   "new_text": "Obituary\n\nGeorge I. Harmon was born Sunday, May 23, 1948 to the late Leon and Sarah Harmon, in Lewes, Delaware. He passed away peacefully at home, on the morning of Tuesday, November 18, 2014. He attended school at Rabbit's Ferry in Lewes and the William C. Jason Comprehensive High School in Georgetown, Delaware. George met the love of his life, Mildred Thompson and they married on March 18, 1968. They were blessed with two children. He enjoyed farming and spending time with his family. His life was spent as a truck driver, husband and father.\n\nLater, he became a father and grandfather and great grandfather [sentence spans the page fold]. George is survived by his wife of 46 years, Mildred Harmon, one daughter Mildred (Shannon) Reddix of Lewes, Delaware; one son, George Harmon, Jr. of Lewes, Delaware; three sisters: Marion Harmon of Silver Springs, Maryland, Sarah Snipes and Linda Wheeler of Lewes, Delaware; three brothers: Leon Harmon, Jr. of Milton, Delaware, Rodney Harmon of Lewes, Delaware and Robert Harmon of Virginia; seven grandchildren, Shannon, Jr., George, Quinton and Candace Reddix of Lewes, Delaware, Brittany Avila of Texas and Bridget and Brianna of Lewes, Delaware. seven great-grandchildren: Leah, Jace, Jorden and Lamine Reddix of Lewes, Delaware; Eliana-Rose and Penelope Lucille Avila of Texas, Bella-Elise Harmon of Lewes, Delaware; two brothers-in-law: George and Bruce Thompson of Millsboro, Delaware; three aunts and several nieces, nephews and cousins.\n\nLovingly Submitted, The Family",
+   "new_md5": "163e4b5a9209ff75ef277d8ba4268819"
+  },
+  {
+   "photo_id": 3688,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9cb9eb23745a1aba2081b186d9253697",
+   "new_text": "A Celebration of Life\n[portrait photograph]\nFreeman Nelson Jackson\nSunrise: November 25, 1966\nSunset: January 16, 2017\nSaturday February 4, 2017\nOne O'clock\nNew Beginnings Holiness Ministries\n6559 Epworth Church Road\nBridgeville, DE 19933\nPastor Bishop Harry Turner",
+   "new_md5": "ef47eb6311bca9dee4ee25f2172a42cf"
+  },
+  {
+   "photo_id": 3689,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "c9ea8238021b5a91ca94ca8ae2f27a21",
+   "new_text": "Obituary\n\nFreeman Nelson Jackson, was born November 25, 1966 at Beebe Medical Center in Lewis, DE [as printed]. In his earlier years, Freeman grew up in Millsboro, DE (Thompsonville) area, with his family and friends.\n\nFreeman was a selfless, loving man that always put those around him ahead of himself. He truly did have a heart of gold. He enjoyed being surrounded by good company and would often host big parties that lasted days. He thrived off those memories throughout the years.\n\nThose that really knew Freeman, knew that he was a lover and advocate of boxing. His favorite of all time was Muhammad Ali whom he recognized years before as The Greatest!\n\nFreeman would often attend the \"Boxing Hall of Fame\" where he met and greeted some of the most prominent people in the boxing industry during that time. They included: Don King, Joe Frasier, Ken Norton, and Muhammad Ali to name a few. There remains still some of his memorabilia today.\n\nFreeman was also what some would call a survivor. He was an amputee and a survivor of stage 4 cancer. He was youthful with his routine walks around Coverdale and would let no type of weather or illness slow him down.\n\nIn fact, he could probably walk faster than most and he was on crutches. Freeman was an inspiration and will be missed greatly. His legacy will live on through those that had the opportunity to know him.\n\nFreeman left this world on Monday, January 16, 2017 at Christiana Hospital in Wilmington, Delaware at age 50.\n\nFreeman leaves behind three paternal children [as printed]; Freeinna Jackson 23, Freeman Jackson Jr. 17, Nevada Jackson 16. Two step children; Jason Long Jr. 24, and Desiree Thomas 26. He has one grandchild and one on the way. He also leaves behind two sisters and one brother. Carla Jackson 54, Darlene Kendrick 52, and Keith Jackson 48.\n\nHe also has five nieces, ten nephews and a host of great nieces and nephews.\n\nPreceding him in death his mother Mary Lingard, step father George Lingard, great niece Jade Showell, brother Nelson Jackson a.k.a Toe-Joe, uncle Harry Jackson Jr., grandfather Harry Jackson Sr., and father Nelson Thompson.",
+   "new_md5": "7c211244b1276545563f45b4028d56c5"
+  },
+  {
+   "photo_id": 3690,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2725b9d28ceac6fcc2d6e9138356bc6a",
+   "new_text": "In Loving Memory\nOf\nSylvester Elwood Thompson\nSunrise June 13, 2006 [as printed on the cover; the obituary gives June 13, 1945]\nSunset September 15, 2006\n[portrait photograph]\nFriday, September 22, 2006\nViewing 10:00 AM to 11:00 AM\nService 11:00 AM\nDickerson Chapel A.M.E. Church\n165 South DuPont Highway\nMillsboro, DE. 19966\nReverend Richard H. Worthy, Officiating",
+   "new_md5": "8814e7eb9bee082e6fa4425e8568518d"
+  },
+  {
+   "photo_id": 3691,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "22bc776e3714c06474971259057ef7b0",
+   "new_text": "Obituary\n\nSylvester Elwood Thompson of Millsboro, Delaware was born on June 13, 1945 to Bertha Thompson and the late George Thompson. Sylvester departed this life on September 15, 2006, at Beebe Hospital, Lewes, DE at the age of 61.\n\nSylvester worked for Allen Baker, prior to becoming ill in 1995.\n\nHe was educated in the Millsboro school system and also attended William C. Jason school of Georgetown.\n\nHe is preceded in death by his father George, and a brother, Basil Ronnie Thompson. He leaves to cherish his memory a loving mother Bertha, three daughters, Sylvia, Barbara and Laura Norman, all of Seaford, Delaware, two brothers George and Bruce Thompson of Millsboro, one sister Mildred Harman of Lewes, nine grandchildren and two great-grandchildren, a host of nieces, nephews family and friends.\n\n\"Yet again we hope to meet thee,\nWhen the day of life is fled:\nThen in heaven with joy to greet thee.\nWhere no farewell tears is shed\"\n\nHumbly submitted,\nThe Family",
+   "new_md5": "92207916a83b10031a603a70fc44375d"
+  },
+  {
+   "photo_id": 3692,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "924f7165d527c075535530c2634366dd",
+   "new_text": "Remembering\nSamuel Thompson\nSunrise\nSeptember 27, 1930\nSunset\nApril 11, 2006\n[photograph of Samuel Thompson leaning on a car]\njunior",
+   "new_md5": "8ade02b7e40e7a28cfbaf118a36382e3"
+  },
+  {
+   "photo_id": 3693,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1b6f408902c7d3d451197f6912b5a415",
+   "new_text": "The Obituary\n\nSamuel Thompson jr. was a father, grandfather, brother, uncle and a friend to many. He departed this life on Tuesday, April 11, 2006 at home after being ill.\n\nBorn in Lewes, De on September 27, 1930. He was the son of the late Samuel & Martha Thompson. \"Junior\" as he was called by many loved to do a few things fishing for one and hunting for two.\n\nIn 1959 Samuel met the late Annabelle Joynes the two were united in marriage and they extended this union. Samuel's memories will be with a brother Howdie Thompson Millsboro, De a sister Pearl Davis Dover, De; 7 sons William Harvey (Una), David Thompson (Daisey), Bradley Thompson (Patria), Wydell Thompson, Donnell Thompson, Douglas Thompson (Robbin), all of Millsboro, De; Deroy Thompson of Bridgeville, De; 2 Daughters Mary Cross (Herman) of Salisbury, Md; Shirley Thompson (Tracy) of Rehoboth beach, De. 25 grand, 27 great grand, a host of other family.\n\nPreceding his death his wife, Annabelle Thompson, a son Gerald lee Thompson.",
+   "new_md5": "e09c9f1456eca9fd8af36f40b427d998"
+  },
+  {
+   "photo_id": 3694,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "450a2c9a7ceb5dcea12a0472eb2cb20c",
+   "new_text": "The Service\nMc — Evangelist Violet Handy\nOpening hymn — Bye and Bye\nPrayer — Evangelist Violet Handy\nScripture Reading — Donnell Thompson\nSolo — Robbin Thompson\nEncouraging words — Clergy\nExpressions of love — family* friends [as printed]\nCards* Obituary — Christine Burton\nEulogy — Pastor Sheila Drummond\nViewing — Watson Funeral Services\nInterment — Watson Funeral Services",
+   "new_md5": "82d3f7f36ae7747d963f621f1287a6d1"
+  },
+  {
+   "photo_id": 3695,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f2a4d0067221070ffc9c67d1d7a6d21c",
+   "new_text": "In Loving Memory\nGeorge William Thompson, Jr.\nAge 71\nAugust 24, 1950 ~ June 20, 2022\nFuneral Service\nMonday, 27, 2022 [month not printed on the program]\n10:00 A.M.\nWatson Funeral Home\nMillsboro, Delaware\nOfficiating\nRev. Tambara Stewart\nInterment\nOld Field Cemetery\nMillsboro, Delaware",
+   "new_md5": "7cb14a1b01888b95c51244f84812cd2d"
+  },
+  {
+   "photo_id": 3696,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "29a10c6cfe326bf3eaccc45014fb82f8",
+   "new_text": "~ Obituary ~\n\nNelson Freeman Jackson, was born on September 25, 1963 at Beebe Medical Center, in Lewes, DE. He was born to Mary Elizabeth Lingard and the late Nelson Freeman Thompson, Sr. Mr. Jackson passed away on October 3, 2002, after a long illness.\n\nHe was a long time employee at D and C logging.\n\nHe leaves to mourn one son, Donald Pase of Bridgeville, DE.; Mother, Mary E. Lingard and Stepfather, George A. Lingard, both of Bridgeville, DE.; Two brothers Freeman Nelson Jackson, of Millsboro, DE, and Keith Allen Jackson, of Bridgeville, DE.; Two sisters Carla Burnette Jackson of Bridgeville, DE, who was also his caregiver at the time of illness. Darlene Kendricks of Sanford, Fl.; Two sister-in-laws Selena Jackson of Bridgeville, DE. and Patricia Jackson of Millsboro, DE.; Two brother-in-laws James J. Wakins, Jr., of Bridgeville, DE., and Elder Mack Kendricks of Sanford, Fl. He also leaves behind 5 aunts, 2 living uncles, and 3 uncles that proceeded him in death. He also leaves behind 11 nephews, and 7 nieces, and a host of beloved cousins and friends.",
+   "new_md5": "15732ca336b83088c23a24aebc2a5031"
+  },
+  {
+   "photo_id": 3697,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3d8632ab25f95455e5f9af5ddc3c634a",
+   "new_text": "In Loving Memory\nof\nNelson Freeman Jackson\n[photo collage]\nSeptember 25, 1963 - October 3, 2002 [date line partly covered by the collage]\nSaturday, October 12, 2002, 11:00 p.m. [as printed]\nViewing: 10:00a.m. - 11:00 p.m. [as printed]\nDixon Chapel Church\nMillsboro, Delaware\nOfficiating:\nElder Mack Kendricks\nSanford, Fl.",
+   "new_md5": "8a0e65caf1df636dc428487ec167161c"
+  },
+  {
+   "photo_id": 3698,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ed44e019559a71407172ff5fe964f10d",
+   "new_text": "IN LOVING MEMORY\nANNABELLE THOMPSON\nAge 72\nDate Of Birth\nOctober 28, 1928\nDate Of Death\nAugust 21, 2001\nFUNERAL SERVICES\nSaturday, August 25, 2001\n1:00 P.M.\nDICKERSON CHAPEL A.M.E. CHURCH\nMillsboro, Delaware\nOFFICIATING\nREV. CHARLES BRIDDELL\nINTERMENT\nOLD FIELD CEMETERY\nMillsboro, Delaware\nARRANGEMENTS\nWATSON FUNERAL HOME\nMillsboro, Delaware",
+   "new_md5": "11fddf8701b1de81a0159f97b19f2eac"
+  },
+  {
+   "photo_id": 3699,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e404b01945efdcb6d4519d55ef7711f2",
+   "new_text": "The Order of Service\nPrelude\nProcessional — Clergy & Family\nHymn of Comfort — Bless Assurance - Pg. 450 [as printed]\nPrayer — Minister Jeff Turner from Pilgrim Ministries\nOld Testament — Psalm 23: Bro. Linwood Cannon\nNew Testament — 2 Tim. 4: 1-8 Pastor Francis Wright\nSolo — Pastor Francis Wright from Elohim Ministries\nWords of Comfort — Clergy\nAcknowledgements — Stewardess Board, Class leader Sis. Sabrina Taylor & Bro. Charles Adkins\nExpressions of Love — Stacy Thompson\nObituary — Robbin Thompson\nSelection — Mass Choir\nEulogy — Rev. Charles Briddell\nViewing Selection — Mass Choir\nRecessional — Mass Choir\nInterment — Watson Funeral Services",
+   "new_md5": "bd400d703de753876e9953b65841779f"
+  },
+  {
+   "photo_id": 3700,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ad1accd807a6276e2844ae506653d5d6",
+   "new_text": "The Obituary\n\nAnnabelle Thompson a Devoted mother, grandmother and friend departed this life on Tuesday, August 21, 2001 after a short illness\n\nBorn in Temperanceville, Va on October 28, 1928. She was the only daughter of the late Chaney & Carrie Joynes. She was formerly employed as a domestic worker for the last 15 years until her illness.\n\nShe met and married Samuel Thompson Jr. in 1959 and the family extension began. She leaves to mourn Her Husband Samuel Thompson of Millsboro De., 1 brother Dave Joynes, of Salisbury, Md., 2 Aunts - Lillie and Lucille Justice of Wattsville, Va. 2 Sister-in-laws: Maime Joynes and Georgie Joynes of Salisbury, Md. 7 sons, William Harvey, Deroy Thompson, Bradley Thompson, Wydell Thompson, Douglas Thompson, Donnell Thompson, all of Millsboro, Del. David Thompson from Dover, Del. 2 daughters: Mary Cross of Salisbury, Md. Shirley Thompson of Millsboro, Del. 4 daughter-in-laws: Una Mathis Patria Thompson, Robbin Thompson all of Millsboro, Del. Daisey Thompson of Dover, Del. 2 son-in-laws: Herman Cross of Salisbury, Md., Tracy Felton of Millsboro, Del., 25 grandchildren, 24 great grandchildren & a host of Nephews, Nieces and family. Preceding her death, 1 son, Gerald Lee Thompson, 2 brothers: James & Randolph Joynes.",
+   "new_md5": "e45a01aef3996add027e1c9fd5fedef5"
+  },
+  {
+   "photo_id": 3701,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "622da8bb7b890eecdaabf09f36ba8585",
+   "new_text": "In Loving Memory\nof\nANNABELLE THOMPSON\nSunrise\nOctober 28, 1928\nSunset\nAugust 21, 2001\n[rose illustration; portrait photograph]",
+   "new_md5": "a1a6ba1c834230ca1af8086aedc623de"
+  },
+  {
+   "photo_id": 3705,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2e996c5ffb8cff4a9153a4ae4f7b3a6d",
+   "new_text": "Celebration of Life\nIn Loving Memory\n[portrait photographs]\nMaryland Phoebe Davis\n6.30.1939 – GOD'S APPOINTED TIME – 1.26.2020\nSaturday, February 01, 2020\n11:00 A.M.\nWatson Funeral Home\n211 S. Washington Street, Millsboro, DE 19966\nEulogist Pastor Tambara Stewart ◆ Restoration Worship Center",
+   "new_md5": "14c8e996aa3d4cc55e7a222006b4efa0"
+  },
+  {
+   "photo_id": 3706,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "93fd50fbdff7075559e991fb7491e8b0",
+   "new_text": "Order of Service — Saturday, February 1, 2020 11:00 AM\nOpening Hymn {Leaning on the Everlasting Arms} — Congregation\nPrayer of Comfort — Minister Deborah Hypolite\nAcknowledgement of Holy Scriptures — Old Testament: Deacon James Snead; New Testament: Minister Phillip White\nSolo Ministry — Shirley Turnage\nWords of Comfort — Elder Frank W. Gibbs, II, New Dimensions Family Ministries, Millsboro Campus\nTribute to Aunt Meryl — Tiarra Major\nReflections — Family and Friends\nCards & Obituary Reading — Nataniel Speaks [as printed]\nSolo Ministry — Tyvonne Hall\nEulogy — Pastor Tambara Stewart, Restoration Worship Center, Georgetown, DE\nFinal Viewing — Watson Funeral Home Staff and Associates\nClosing Prayer and Recessional\nInterment — Harmony U.M. Cemetery, 28571 Harmony Cemetery Rd., Millsboro, DE 19966\n\nObituary — Sunrise 1939 / Sunset 2020\n\nMaryland Phoebe Davis of Millsboro, DE transitioned this life on Sunday, January 26, 2020 at her home. She was 80 years old.\n\nMaryland was born in Millsboro, Delaware on June 30, 1939 to the late William Wesley Davis and Phoebe (Thompson) Davis. She was also preceded in death by her companion of 37 years Charles Henry.\n\nMaryland received her education at the Millsboro #204 School and William C. Jason High School. She was employed at Townsend Poultry Plant in Millsboro, Delaware for over 30 years until she was released for medical reasons.\n\nAunt Meryl, as she was affectionately called by everyone in the community, was like the \"BIG MAMA\" of the neighborhood. She made every Sunday feel like Thanksgiving or a Family Reunion. Cooking and baking were her passion. She also enjoyed listening to Music, watching Westerns, Soap Operas, and Cartoons.\n\nMaryland spent quality time with her nieces and nephews. She taught some of the girls how to cook and shared stories of the family history. She never had biological children but she helped raise her only sister Joan's 3 children; Sandra Davis, Jane Davis, and Toney Floyd all from Millsboro, Delaware. She cared for them as if they were her own. Maryland and Joan were inseparable. They spent lots of time together, shopping and enjoying each other's company.\n\nLeft to cherish her memories are 3 Brothers and 1 Sister: William Davis, Jr., Stanley Davis, of Millsboro, DE, Preston Davis of Seaford, DE, and Joan Davis of Millsboro, DE. She loved her family and will be truly missed by her Nieces, Nephews, Cousins, and Neighborhood Friends.",
+   "new_md5": "ca1494bf14c1b7aa5d8482695c020ec9"
+  },
+  {
+   "photo_id": 3707,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "e9e3b302bf837f6a6b270437a6dc1bcf",
+   "new_text": "To Our Family and Friends\nTHANK YOU\nDuring a time as this, we realize how much our family and friends really mean to us. Your expressions of Sympathy, sacrifice and love will always be remembered.\nForever In Our Hearts\nThe Davis Family\n\nPlease join us for repast at Mid-Sussex Rescue Squad\n31738 Indian Mission Rd. Millsboro, DE 19966\n\nServices Provided By\nWATSON FUNERAL HOME\n211 S. Washington Street | Millsboro, DE 19966\nPH: 302.934.7842\n\nPALL BEARERS\nMr. Jequan Davis\nMr. Stanley Davis, Jr\nMr. Toney Floyd, Sr\nMr. Stanley Mumford\nMr. Howdie Thompson\nMr. Preston Tull\nMr. Jeffrey Turner\n\nFLORAL BEARERS\nFamily & Friends\n\nGone but Not Forgotten\n[portrait photograph]\n\nYour Smile\nThough your smile is gone forever and your hands we can no longer touch. Still we have precious memories of you whom we loved so much. Your memory will be our keepsake with which we will never part, God has you in his keeping We have you in our hearts [poem continues past the photographed right edge]",
+   "new_md5": "7c04affb7b78e9e577846abdfb737497"
+  }
+ ],
+ "untouched": [],
+ "title_fixes": [],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}
