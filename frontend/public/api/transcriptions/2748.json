@@ -12,12 +12,12 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/tombstones/Cuff_Cemetery_Sign.jpg",
   "line_count": 3,
-  "word_count": 3,
+  "word_count": 4,
   "lines": [
-    "0",
-    "Est.1688",
-    "EMETER"
+    "CUFF",
+    "Est. 1688",
+    "CEMETERY"
   ],
-  "full_text": "0\nEst.1688\nEMETER",
+  "full_text": "CUFF\nEst. 1688\nCEMETERY",
   "clean_html": null
 }

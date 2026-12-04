@@ -11,22 +11,17 @@
   "citation": "\"Record Federal Census - Mary E Thompson Household.\" Historical Document Record (Record). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection). Original source: https://www.ancestry.com/discoveryui-content/view/300107472:1672.",
   "source_url": "https://www.ancestry.com/discoveryui-content/view/300107472:1672",
   "local_image_path": "assets/archive_media/documents/31297_212270-00481.jpg",
-  "line_count": 12,
-  "word_count": 77,
+  "line_count": 7,
+  "word_count": 297,
   "lines": [
-    "## Record United States Federal Census - Mary E Thompson Household",
-    "**Jurisdiction**: Sussex County, Delaware",
-    "**Archival Citation**: Delaware Public Archives; Dover, Delaware; Collection Number: Birth Certificates - Delayed - 14; Roll Number: 103",
-    "### Individual Classification",
-    "- **Primary Name**: Mary E Thompson",
-    "- **Age in Record**: N/A",
-    "- **Birthplace**: Delaware",
-    "- **Racial Designation**: `Not Specified`",
-    "- **Marital Status**: N/A",
-    "- **Relation to Head of House**: N/A",
-    "---",
-    "*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*"
+    "STATE OF DELAWARE \u2014 STANDARD CERTIFICATE OF BIRTH. State File No. 2476.",
+    "1. PLACE OF BIRTH: County Sussex; Hundred Indian River; City or Village Hollyville; State of Delaware. 2. FULL NAME OF CHILD: Jeremiah Thompson. 3. SEX: Male [with \"Colored\" written across the field]. 6. Full term: Yes. 7. LEGITIMATE? Yes. 8. DATE OF BIRTH: May 27th, 1913.",
+    "FATHER \u2014 9. FULL NAME: John W. Thompson. 10. RESIDENCE: Cedarville, W. Va. [as written, with \"Hollyville, Del.\" also entered]. 11. COLOR OR RACE: Colored. 12. AGE AT LAST BIRTHDAY: 53 [corrected in annotation to (36), \"M.R.S.\"]. 13. BIRTHPLACE: Millsboro, Delaware. 14. TRADE: Laborer. 15. INDUSTRY: Farm Work. 16. DATE LAST ENGAGED IN THIS WORK: August 12, 1930 [as written]. 17. TOTAL TIME SPENT IN THIS WORK: 40 (years) [annotated (23)].",
+    "MOTHER \u2014 18. FULL MAIDEN NAME: Mary E. Thompson. 19. RESIDENCE: Cedarville, W. Va. [with \"Hollyville, Del.\" also entered]. 20. COLOR OR RACE: Colored. 21. AGE AT LAST BIRTHDAY: 47 [corrected in annotation to (30), \"M.R.S.\"]. 22. BIRTHPLACE: Millsboro, Delaware. 23. TRADE: Housekeeper. 26. TOTAL TIME SPENT IN THIS WORK: 28 (years) [annotated (4)].",
+    "27. NUMBER OF CHILDREN OF THIS MOTHER (at time of this birth and including this child): 4. (a) Born alive and now living: Yes [as written].",
+    "30. VERIFICATION OF NAME BY PARENT: Jeremiah Thompson [correct name of child]; [signed] John W. Thompson [name of parent].",
+    "CERTIFICATE OF ATTENDING PHYSICIAN OR MIDWIFE: I hereby certify that I attended the birth of this child, who was born alive at [hour not stated] on May 27, 1913. [Signed] John W. Thompson, Father [the \"M.D.\" designation struck]; Sarah E. Street, Midwife; Address: Hollyville, Delaware. (Date of signature) August 12th, 1930. [Registrar's block:] Frank K. Jones [as written], Justice of the Peace [filed date not completed on the form]."
   ],
-  "full_text": "## Record United States Federal Census - Mary E Thompson Household\n**Jurisdiction**: Sussex County, Delaware\n**Archival Citation**: Delaware Public Archives; Dover, Delaware; Collection Number: Birth Certificates - Delayed - 14; Roll Number: 103\n### Individual Classification\n- **Primary Name**: Mary E Thompson\n- **Age in Record**: N/A\n- **Birthplace**: Delaware\n- **Racial Designation**: `Not Specified`\n- **Marital Status**: N/A\n- **Relation to Head of House**: N/A\n---\n*Source: Ancestry.com Delaware Federal Census Archive & NARA Microfilm Scans.*",
+  "full_text": "STATE OF DELAWARE \u2014 STANDARD CERTIFICATE OF BIRTH. State File No. 2476.\n1. PLACE OF BIRTH: County Sussex; Hundred Indian River; City or Village Hollyville; State of Delaware. 2. FULL NAME OF CHILD: Jeremiah Thompson. 3. SEX: Male [with \"Colored\" written across the field]. 6. Full term: Yes. 7. LEGITIMATE? Yes. 8. DATE OF BIRTH: May 27th, 1913.\nFATHER \u2014 9. FULL NAME: John W. Thompson. 10. RESIDENCE: Cedarville, W. Va. [as written, with \"Hollyville, Del.\" also entered]. 11. COLOR OR RACE: Colored. 12. AGE AT LAST BIRTHDAY: 53 [corrected in annotation to (36), \"M.R.S.\"]. 13. BIRTHPLACE: Millsboro, Delaware. 14. TRADE: Laborer. 15. INDUSTRY: Farm Work. 16. DATE LAST ENGAGED IN THIS WORK: August 12, 1930 [as written]. 17. TOTAL TIME SPENT IN THIS WORK: 40 (years) [annotated (23)].\nMOTHER \u2014 18. FULL MAIDEN NAME: Mary E. Thompson. 19. RESIDENCE: Cedarville, W. Va. [with \"Hollyville, Del.\" also entered]. 20. COLOR OR RACE: Colored. 21. AGE AT LAST BIRTHDAY: 47 [corrected in annotation to (30), \"M.R.S.\"]. 22. BIRTHPLACE: Millsboro, Delaware. 23. TRADE: Housekeeper. 26. TOTAL TIME SPENT IN THIS WORK: 28 (years) [annotated (4)].\n27. NUMBER OF CHILDREN OF THIS MOTHER (at time of this birth and including this child): 4. (a) Born alive and now living: Yes [as written].\n30. VERIFICATION OF NAME BY PARENT: Jeremiah Thompson [correct name of child]; [signed] John W. Thompson [name of parent].\nCERTIFICATE OF ATTENDING PHYSICIAN OR MIDWIFE: I hereby certify that I attended the birth of this child, who was born alive at [hour not stated] on May 27, 1913. [Signed] John W. Thompson, Father [the \"M.D.\" designation struck]; Sarah E. Street, Midwife; Address: Hollyville, Delaware. (Date of signature) August 12th, 1930. [Registrar's block:] Frank K. Jones [as written], Justice of the Peace [filed date not completed on the form].",
   "clean_html": null
 }
