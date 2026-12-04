@@ -1,0 +1,490 @@
+{
+ "package": "transcription-fix-1",
+ "slug": "transcription-fix-1",
+ "built": "2026-12-04",
+ "source_verdicts": "transcription-audit-2026-12-04/GIBBERISH_SCREEN.md (31 ERRORS/NONSENSE replacements + 11 NO TEXT NEEDED clearings) + transcription-audit-2026-12-04/NEWSPAPER_AUDIT.md (2 ERRORS replacements: 2273, 2905)",
+ "source_audit": "corrected texts extracted verbatim from the two audit registers by extract_fix1.py; per-record pre-states armed from a fresh live photos.json export fetched 2026-12-04 (2886 records, 902 non-empty transcriptions, matching the armed baseline)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 902
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 891
+ },
+ "records": [
+  {
+   "photo_id": 23,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "9a8ce099ad3066e454b889a9fa41a38b",
+   "new_text": "[illegible]\nSARAH [illegible]\nDIED [illegible]\nNOV [illegible]\n(watermark) www.Mitsawokett.com",
+   "new_md5": "ce5cb333d3c3cb0bd5acb16d204a38e9"
+  },
+  {
+   "photo_id": 25,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "26c7a8acad0e3aa65c403aaa1017f273",
+   "new_text": "[illegible]\nSARAH [illegible]\nDIED [illegible]\nNOV [illegible]\n(watermark) www.Mitsawokett.com",
+   "new_md5": "ce5cb333d3c3cb0bd5acb16d204a38e9"
+  },
+  {
+   "photo_id": 27,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "[illegible]\n[illegible] THOMPSON\nB Oct [illegible] 18[illegible]\nD [illegible] 19[illegible]\n(watermark) www.Mitsawokett.com",
+   "new_md5": "dc3e16e7316e6a62b3c6863f36739bd3"
+  },
+  {
+   "photo_id": 28,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "0a1660e27ba76d2514d9253f6c6f0056",
+   "new_text": "[illegible]\n[illegible] THOMPSON\n[illegible] 18[illegible]\n[illegible] 19[illegible]\n(watermark) www.Mitsawokett.com",
+   "new_md5": "2d4f85d6d6e28b3a01de184c086ae53e"
+  },
+  {
+   "photo_id": 29,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "[illegible] THOMPSON\nB Oct 16 18[illegible]\nD June 30 191[illegible]\n(watermark) www.Mitsawokett.com",
+   "new_md5": "eb1cae57c32b42f8e881ac773f135205"
+  },
+  {
+   "photo_id": 30,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "4eae35f1b35977a00ebd8086c259d4c9",
+   "new_text": "[illegible] THOMPSON\nB Oct 16 18[illegible]\nD June 30 191[illegible]\n(watermark) www.Mitsawokett.com",
+   "new_md5": "eb1cae57c32b42f8e881ac773f135205"
+  },
+  {
+   "photo_id": 33,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "92f2d2b756c423261b0c3c6e0041adfc",
+   "new_text": "Background stone (partially obscured):\nALBER[illegible]\nMA[illegible]\nFEB[illegible]\nPSAL[illegible]\nForeground stones: [illegible] (one faintly shows SARAH [illegible])\n(watermark) www.Mitsawokett.com",
+   "new_md5": "67ee3a621cefca78b333ea524bf553e9"
+  },
+  {
+   "photo_id": 1124,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "b39bb1c428f18eae6134c780de831fac",
+   "new_text": "[Studio portrait photograph of William Hansor and Harriet Driggett Hansor, captioned on the page:] William Hansor 1857 - 1936 / Harriet Driggett Hansor 1859 - 1924\n\nOBITUARY\n\nWilliam Hansor was born in Delaware June 11, 1857, and departed this life January 24, 1936. He came to Michigan when he was a young man and was married to Harriet Driggett in 1877, who preceded him in death January 30, 1924. To this union were born nine children, five girls and four boys, all of whom are still living. He spent the greater part of his life in and around Milan.\n\nHe was a kind and loving father and will be greatly missed by all.\n\nHe leaves to mourn his loss. His children, 25 grandchildren, 11 great-grand-children, and a host of friends.\n\nCARD OF THANKS\n\nWords cannot express our sincere thanks, to our neighbors and friends for the kindness shown us during our bereavement. Especially do we wish to thank the Friendship class of the M. E. Sunday School and Rev. Abbott and Rev. Johnson for their comforting words.\n\nMr. and Mrs. David Hansor and family.\nMr. John Hansor and family.\nMr. and Mrs. Vete Draper and family.\nMr. and Mrs. Walter Long and family.\nMr. and Mrs. Claude Hansor.\nMr. and Mrs. Frank Crittenden and family.\nMr. and Mrs. George Dressell and family.\nMr. and Mrs. Walter Knox and family.\nMr. and Mrs. Lloyd Hansor.\n\nFUNERAL SUNDAY FOR MRS. HANSOR\n\nINTERMENT IN LONDON TOWNSHIP WHERE SHE HAD RESIDED FOR 25 YEARS\n\nFuneral services will be held Sunday afternoon at 1:00 o'clock at the home and at 2:00 o'clock at the London church for Mrs. Harriet Hansor, wife of William Hansor of London township. Mrs. Hansor passed away at her home near Milan Wednesday after a long illness. Interment will be in the London cemetery.\n\nShe was born March 15, 1859 in New Jersey and has been a resident of London township for the past 25 years. She was a faithful member of the London church and aid society.\n\nMrs. Hansor is survived by her husband, five daughters, Mrs. Vetus Draper and Mrs. George Dressel, Milan; Mrs. Walter L. Long, Maybee; Mrs. Frank Crittenden, Pontiac, and Mrs. Walter Knox, who lives at home; four sons, David and John of London; Claude, Milan, and Lloyd at home; three sisters, Mrs. Gilbert Parrish, Royal Oak; Mrs. Frank Bisby, Milan, and Mrs. H. S. Wilson, Pittsfield; two brothers, William Driggett, Charlevoix and Elisha Driggett, Flat Rock; nineteen grandchildren and a host of nieces and nephews.",
+   "new_md5": "15baf8211abf83ce4276f6c221d091ff"
+  },
+  {
+   "photo_id": 2273,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "NEWSPAPER_AUDIT",
+   "pre_state": "PRESENT",
+   "pre_md5": "df0ef586b5082320416e94a620074aa2",
+   "new_text": "BEFORE THERE WAS DIVERSITY\nTOWNS HAD PIONEERS OF COLOR\nby Zachary Gorchow, Free Press staff writer\nPIONEERS | Black families helped build communities\nWhile in medical school in St. Louis in the 1940s, Lewis Rickman heard that some black residents of Mt. Clemens had written the school in search of a black physician to work in the city. Rickman went, found the city had no black physicians, decided to stay, and founded a medical practice that had a 40-year run and made him the first known black physician in Macomb County. To the southwest, a black family named Simons arrived in Canton Township in the 1890s, a rarity in a then rural, mostly white community; the family would build a legacy in timber, farming, and then the auto repair industries. Detroit is often recognized as rich in black history, from the famed Underground Railroad to the latter-day home of Rosa Parks, but the stories of Rickman and the Simonses are two examples of African Americans from the suburbs making significant contributions to their communities. Earl Rickman said his father, who died in 2000, encountered challenges as the first black physician in the Mt. Clemens community and there was discomfort over a black man setting up his own business. In 1949, St. Joseph's hospital in Mt. Clemens put Rickman on the staff, and on July 4 of that year he delivered the first African-American baby born in a Macomb County hospital. Rickman, originally from Middleport, Ohio, came to Mt. Clemens to practice medicine for all, not just for African Americans: \"He had just as many poor, white patients as he had black patients.\" One of those white patients, Richard Ellis, 61, said Rickman saved his father's hand after a firework exploded in it when other physicians said amputation was necessary. Rickman treated many patients who were so poor they would pay him with chickens and sides of beef, even into the late 1960s. Lewis Rickman went on to become the first black elected official in Macomb County, serving on the Mt. Clemens school board in 1960–84. His son Earl Rickman was later elected to the board as well. Dr. Gladstone Payton, a Mt. Clemens physician of Jamaican descent who started practicing in the county in 1968, said Rickman made it possible for subsequent black physicians to practice in Macomb: \"He laid the foundation for the rest of us.\" The Simons family settled in mostly white Canton Township in 1893, emigrating from Ontario; the family photo, likely taken around 1900, shows, from left, Mabel, James, Lucinda, Ben, William, Sarah and Maggie. The history of the Simons family in Canton Township is chronicled in two hours of interviews videotaped in 1995 by the Canton Historical Society with George Simons, now deceased. George Simons was born in Canton in 1926 and lived there most of his life. His grandfather and grandmother, William Henry and Lucinda Simons, moved to Canton in 1893 from Ontario, living on a Geddes Road farm west of Canton Center Road. George's father, William Simons, would farm and participate in the raising of several barns in the area and the building of the old Sheldon Community Hall; William Simons eventually opened an auto repair garage on Michigan Avenue. George Simons said in the video interview about Canton during his youth that everyone was poor, but \"there was a lot of camaraderie.\" David Curtis of the Canton Historical Society said the success of the auto shop was telling: in that time period, a black family that had a business in the township and was able to run it successfully said a lot for the people of the community and the community itself. George Simons' widow, Ypsilanti native Dorothy Simons, moved to Canton when they married in 1951 but has since returned to Ypsilanti; she said other Canton residents were respectful — they patronized the auto shop and she knew of no racial incidents — but the warmth had its limits: though people fondly remember George Simons and his father, the family was not invited to others' homes for social occasions. \"I think they were tolerated,\" Dorothy Simons, 76, said in an interview. \"They never talked about it, but the attitude was more, 'Let's not rock the boat.'\"",
+   "new_md5": "1421a8143c09f3691203308b1e7e91ee"
+  },
+  {
+   "photo_id": 2515,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "2456a3ce353e5b4b6c61b6ac392df9b2",
+   "new_text": "Appendix, p. 651. [Margin: Black Book No. 11, Letter No. 4.]\nArticles of Peace and Amity concluded and agreed Upon between the Right Honourable Charles Absolute Lord and Proprietor of the Province of Maryland and John Coursey and Chinehopper Chief of the Chicacoan Indians on behalf of themselves and Indians under their Subjection this 24th Day of July 1742.\nImprs. It is agreed upon that from this Day forward to the Worlds End there shall be an Inviolable Peace and Amity between the Right honble the Lord Proprietary of this Province and the Chiefs of Chicacoan Indian Towns upon Articles hereafter in this Treaty agreed upon and that all former Acts of Hostility and Damages whatsoever sustained shall be buried in Perpetual Oblivion.\n2dly. That if any Indian or Indians Subject to the said Chiefs shall Assault beat or kill an English Man or Plot or conspire [to make war] with the English Inhabitants the said Chiefs shall be Obliged to deliver such Indians Up to the Governor of this Province to suffer as the English should do for the like Offence.\n3dly. Forasmuch as the English cannot Easily distinguish one Indian from another that no Indian shall come into any English Plantation Painted and that all the Indians shall be bound to call aloud before they come within one hundred Paces of any English Mans [p. 652] clear Ground and lay down their Arms whether Guns Bows & Arrows or other Weapons & [move a] distance from them that any English Man that shall Appear upon their call may take them up and in Case that no one Appears that they shall leave their said Arms if they come nearer & afterwards call aloud to give notice to the English of their nearer Approach & if any English Man shall kill an Indian that shall come unpainted and give notice & deliver up his Arms as aforesaid he shall dye for it as well as an Indian that shall kill an English Man and in case the Indians and English meet Accidentally in the Woods every Indian shall be bound immediately to throw down his Arms upon call & move from them and if an Indian meeting an English Man shall refuse to throw down his Arms upon call as aforesaid he shall be deemed an Enemy and treated as such.\n4thly. That the said Chiefs shall never claim any Jurisdiction over the Indians of any other Town in Maryland nor shall they suffer any Indian Subject to them to carry a Gun without Licence from his Excellency the Governor of Maryland and if any Indian shall be found with a Gun without such Licence he shall forfeit his Gun and be treated as an Enemy.\n5thly. The Priviledge of Crabbing fowling Hunting & Fishing shall be Preserved to the Indians Inviolably.\n6thly. That every Indian that killeth or stealeth an hogg Calf or other Beast [or any] other goods shall undergoe the same Punishment that an English Man doth for the like Offence.\n7thly. If any Servants or Slaves runaway from their Masters to any of the Indian Towns within the Territories of the said Chiefs their Subjects shall be bound to Apprehend the said Fugitives and convey them to the next English Plantation to be carried to their Masters and if any Indian aforesaid shall Convey or Assist any such Fugitives in their flight out of this Province he shall make the Respective Master or Mistress of such Servants or Slaves such Satisfaction as an Englishman ought to do in the like Case.\n8thly. That the said Chiefs shall not make any Peace with our Enemys nor shall make Warr without the consent of the Governor of this Province for the time being and if they or any of their Subjects shall kill or hurt Jamy Small hominy or any Indian who hath lately confessed a Conspiracy against the English the Guilty person or persons shall be delivered up to be punished with death.\n9thly. That if the said Chiefe or any Indians Subject to them shall kill any Indians or any other in Peace and Amity with the Lord Propry it shall be Esteemed as great an Offence as killing an English man.\n10thly. That neither the said Chiefs or any of the Indians under their Subjection shall at any time hereafter keep or entertain among them or within their Fort any Forreign or strange Indian or know [p. 653] or discover any such to Appear or come into this Province without giving immediate notice thereof to his Excellency the Governour or some Collo or Magistrate of note by whom the same may be communicated with all Expedition to the Governor of this Province for the time being for his directions therein and if such strange Indian shall Endeavour to induce them to destroy the White People or do any Mischief they shall Apprehend & deliver such strange Indian to the English.\n11thly. That if any disputes shall Arise between the said Chief[s or their] Subjects and any other Indian Nation in [Maryland that] they cannot settle between themselves it shall be [referred to] the Governor and Council.\n12thly. That the English and Indians shall hereafter be as one People and shall Assist each other against all Persons whatsoever that shall make Warr with or Attack either of them and if either shall hear that any Persons intend to damage the other Notice shall be immediately given of the danger.\n13thly. [That as a further Testimony of their League Peace and Friendship] with his Lordship the Lord Proprietor of this Province and expect Protection from him & his Government that the said Chiefs and their Successors shall pack and deliver unto the Collo of Dorchester County for the Lord Proprietary his heirs & Successors two Bows and two dozen of Arrows Yearly upon the tenth Day of October as an Acknowledgement of his Lordships Dominion Over them and as a Pledge of Peace also In Confirmation whereof his Excellency Samuel Ogle Esqr Governor in Chief of the Province on behalf of his said Lordship and John Coursey and Chinehopper .... on behalf of themselves and the Indians under their Subjection have signed hereto in presence of his Lordships Council and of several of the Great Men of the Indians the day and Year abovementioned and the Great Seal of this Province is hereunto Affixed. Sam: Ogle. The mark } of John Coursey. The mark C of John Chinehopper.\n[A similar treaty much torn is found in Black Book 11 No 7 between Gov. Ogle and Chiefs Simon and Captain Job (both marksmen) on behalf of the Broad Creek Indian Towns. The treaty differs from the one just given in that the 4th Article contained a lost provision as to \"the Choice of an Emperour,\" and that in the last Article the annual tribute was to be paid to \"the Collo of Somerset County.\" A third treaty also considerably torn is found in Black Book 11 No. 7 between Gov. Ogle and Chiefs Bastobell, John Wittoneris, Jeremy Peake and George Rokahaum on behalf of the Assateague and Pocomoke Towns. Here tribute was to be paid to the Collo of Somerset County and the opening part of the 5th Article is \"that the said Chiefs shall never Join with the Nanticoke Indians [note continues beyond this image].",
+   "new_md5": "bd15f2ea60a6d25a63520645ccd2ed2d"
+  },
+  {
+   "photo_id": 2517,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "026b7067a16dba80aa478330984f6410",
+   "new_text": "p. 654. [Margin: Black Book No. 5, Letter No. 62.] Dorchester County ss. The Examination of Indian Dick aged near thirty year, Taken before me the Subscriber one of Ldship Justices of the Peace for the afsd Coty (Saith) that he was told by an Indian woman belonging to Locus Neck Towne, that the Back Indians to the number of twenty odd more Came Down in May Last to Chickecone Towne in order to agree with these Indians to assist them in killing the English People of this province, and that these Indians Did agree with them so to Do, and promised to Come Down in Apple time. This Examanant further saith that the Reasons the [blank in the printed original] Indians Came from Pokeamoke Swamps was because they understood the English had heard there Dissign against [blank in the printed original] and further Saith not. Taken before me June 29th 1742, Cha. Dickinson. Indian Dick, his X mark.\n[Margin: Letter No. 63.] Maryland ss, Dorchester Co. The Examination of Indian Patrick of the Achawamp Nation belonging to Locust neck Town of Great Choptank River in Dorchester County taken before me one of his Lordships Justices of the peace for the County aforesaid, Saith that about the middle of May past he saw at Chicocone Town on Nanticoke River Twenty three Shawan Indians, and about a fortnight afterwards the Nanticoke Indians sent for him and the rest of the Choptank Indians to folow them to a Certain place near Pokeamoke Swamp where they Came and found all the Somersett County Indians gathered together, And he was told by the Great men that the Shawan Indians was to come down some time this present moon to Joyn them and kill all the English by Surprize in the night but some days afterwards the Great men were affraid and sent [blank in the printed original] and another Chicocone Indian to the Shawan Indians to warn them not to Come down and further saith not. 1742 June the 29, Taken before Henry Trippe. Indian Patrick, his mark.\n[Margin: Letter No. 78.] Maryland ss, Dorchester Co. The Examination of Jacob Pattasahook, one of Nanticoke Indians taken before me one of his Lordships Justices of the peace for the County aforesaid saith about a month ago this Examinant was at Coney Town on Susquehana River and was told by the Indians of said Town that the Senaca and Totra Indians in Con- [image ends here, mid-word]",
+   "new_md5": "ee072ac847edb1fdc69e61b47898a4b4"
+  },
+  {
+   "photo_id": 2668,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "38f3ec27ae388dd17c5748cd8c68b0da",
+   "new_text": "[Elijah's children, continued:] Concilor (Elizabeth widow of Jeremiah) (d)1826, Sarah Miller (Debrix Miller), Elizabeth Concilor (John Durham) and Benj. Concilor (Rachel Sparksman) (b)1779 DE (d)1846 Salem, NJ.\nOn 14 Sept 1809 Charles Counciller married Margaret Teel in Salem Co. NJ. This is the earliest record of the Councilors in Salem Co.\nLetters of administration for Jeremiah Conceler's estate were issued to his widow Elizabeth and his brother Elijah Conceler on 29 Apr 1811. His estate was valued at $731.48. Jesse Dean, John Durham, John Voshall, Benja Sisco, William Sisco, and Abm Pierce were mentioned in the accounting. Jeremiah's widow Elizabeth and children Esther Conselor (Jesse Dean, Elisha Durham) (b) 1794, Elijah Conselor, Hannah Conselor (Perry Cork), Harrietta Conselor and Jeremiah Conselor were heirs. (Liber O, p.237).\nOn 3 Feb 1812 Benjamin Councilor, son of Elijah Councilor and Hannah Durham, married Rachel Sparksman in DE. (Kent Co. Marriage Bonds Vol.18, p.396) children: Stephen, Rachel and Elisha?\nOn 3 July 1813 a son Stephen was born in DE to Benjamin and Rachel Councilor.\nBy 3 Feb 1814 Elizabeth Conselor married her brother-in-law Elijah Conselor. (Kent Co. Marriage Bonds Vol.18, p.374)\nJesse Dean and Esther Canciallar married in DE on 29 Aug 1814. Esther's uncle Benjamin Cancialler cosigned the marriage bond.\nElisha Councilor (Rebecca) was born in DE in 1815. He died in 1861 in Van Buren, Wayne Co., MI. Children: David, Benjamin, William, Thomas, Wilson, John Wesley, Sarah, Rebecca Ann.\nThomas Concealer and David Concelear are listed in the 1817 Duck Creek Hd., Kent Co., DE tax list.\nThomas Concealer and David Concelear are listed in the 1818 Duck Creek Hd., Kent Co., DE tax list.\nBefore 1818 Jesse Dean died and Esther (Hester) Concealler married Elisha Durham. (Kent Co. Orphan's Court Petition 4 Oct 1864)\nOn 24 Apr 1819 Charles Councillor married Rhoda Hogate in Salem Co., NJ.\nIn the 1820 census William Consealor was listed in Broad Creek Hd., Sussex Co., DE. Elijah Conselor and Hannah Conselor were living in Little Creek Hd., Kent Co., DE. Benjamin Consulas Sen. was living in Duck Creek Hd., Kent Co., DE.\nElijah Concelor, Hannah Concelor, Jaremiah Concelor, Benjamin Concelor, and two William Concelor's are listed in the 1824 Little Creek Hd., Kent Co., DE tax list.\nElijah Concelor, Benjamin Concelor, Elijah Concelor Jr., and Hannah Concealor are listed in the 1825 Little Creek Hd., Kent Co., DE tax list.\n[page] 3",
+   "new_md5": "0793759c7124ae846deb7053b7f5d031"
+  },
+  {
+   "photo_id": 2875,
+   "action": "replace",
+   "verdict": "NONSENSE",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "f4ccf0925f6159b56538ebd00ef80a34",
+   "new_text": "[illegible] GOULD\n[illegible]\n[illegible]",
+   "new_md5": "58c2834849d272a14d07e09c402538ee"
+  },
+  {
+   "photo_id": 2894,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "5433345104e00e331efe6a7039c491be",
+   "new_text": "Beginning at a corner in Baucumbig Branch for land of Andrew L. Thomas\nDown Baucumbig Branch [along the branch]\nA. L. Thomas' land\nFrederic Wright's land\nLand of Wm. Hall\nStone in Wm. Hall's line and corner for Fr. Wright\n20 ac. 20 sq. ps. [20 acres, 20 square perches]\nCourses and distances as drawn: S 73½ W 48.5; N 7 W 29.7; N 87½ W 88; S 1 W 82; N 49° E 22; 17.3; 6.5; 16\nBridge [where the road crosses the branch, marked twice]\nSpan. Oak [as written] near side of road\nStake on south side of Road",
+   "new_md5": "7f80c6842ffbf98d64d5c5c15c397ae7"
+  },
+  {
+   "photo_id": 2895,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "5433345104e00e331efe6a7039c491be",
+   "new_text": "Beginning at a corner in Baucumbig Branch for land of Andrew L. Thomas\nDown Baucumbig Branch [along the branch]\nA. L. Thomas' land\nFrederic Wright's land\nLand of Wm. Hall\nStone in Wm. Hall's line and corner for Fr. Wright\n20 ac. 20 sq. ps. [20 acres, 20 square perches]\nCourses and distances as drawn: S 73½ W 48.5; N 7 W 29.7; N 87½ W 88; S 1 W 82; N 49° E 22; 17.3; 6.5; 16\nBridge [where the road crosses the branch, marked twice]\nSpan. Oak [as written] near side of road\nStake on south side of Road",
+   "new_md5": "7f80c6842ffbf98d64d5c5c15c397ae7"
+  },
+  {
+   "photo_id": 2896,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "5433345104e00e331efe6a7039c491be",
+   "new_text": "Beginning at a corner in Baucumbig Branch for land of Andrew L. Thomas\nDown Baucumbig Branch [along the branch]\nA. L. Thomas' land\nFrederic Wright's land\nLand of Wm. Hall\nStone in Wm. Hall's line and corner for Fr. Wright\n20 ac. 20 sq. ps. [20 acres, 20 square perches]\nCourses and distances as drawn: S 73½ W 48.5; N 7 W 29.7; N 87½ W 88; S 1 W 82; N 49° E 22; 17.3; 6.5; 16\nBridge [where the road crosses the branch, marked twice]\nSpan. Oak [as written] near side of road\nStake on south side of Road",
+   "new_md5": "7f80c6842ffbf98d64d5c5c15c397ae7"
+  },
+  {
+   "photo_id": 2897,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "5433345104e00e331efe6a7039c491be",
+   "new_text": "Beginning at a corner in Baucumbig Branch for land of Andrew L. Thomas\nDown Baucumbig Branch [along the branch]\nA. L. Thomas' land\nFrederic Wright's land\nLand of Wm. Hall\nStone in Wm. Hall's line and corner for Fr. Wright\n20 ac. 20 sq. ps. [20 acres, 20 square perches]\nCourses and distances as drawn: S 73½ W 48.5; N 7 W 29.7; N 87½ W 88; S 1 W 82; N 49° E 22; 17.3; 6.5; 16\nBridge [where the road crosses the branch, marked twice]\nSpan. Oak [as written] near side of road\nStake on south side of Road",
+   "new_md5": "7f80c6842ffbf98d64d5c5c15c397ae7"
+  },
+  {
+   "photo_id": 2905,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "NEWSPAPER_AUDIT",
+   "pre_state": "PRESENT",
+   "pre_md5": "498ad7427e8ba002565c9607eff12cf7",
+   "new_text": "Ancient Corn Mortar Made By Delaware Indians Found\nC. A. Weslager Uncovers Rare Relic of State's Early History While Doing Research for Book About 'Moors' and Nanticokes\nAn ancient corn mortar, made by Delaware Indians and still in the possession of a tribal descendant, was uncovered by C. A. Weslager, president of the Archaeological Society of Delaware, while he was gathering data for a new book to be published by the University of Pennsylvania Press, telling the life history of the so-called \"Moors\" of Cheswold and the Nanticokes of Indian River Hundred, Delaware's \"forgotten folk.\" The rare mortar is owned by Perry Hughes, one of the \"Moor\" farmers, a descendant of the Indians who once roamed Kent County; he owns a farm on the outskirts of Cheswold near the site where his ancestors built their wigwams, and many stone Indian relics have been plowed up on his and adjacent farms. The mortar was passed down to him by Perry Cork, his maternal grandfather, \"the last full-blood Delaware Indian to live in Kent County,\" who had inherited it from his forebears about 150 years ago; Mr. Hughes' father, the prior owner, used it during his lifetime and at his death passed it down to his son, who used it himself until a few years ago, when modern invention made it obsolete; it is now carefully stored away in the attic of one of his farm buildings. Now in his late seventies, Hughes is strongly Indian-like in complexion and feature, and well informed on Indian custom and folklore, part of his family traditions. The mortar, chopped from a sturdy gum log, has withstood the ravages of time; the concavity in the log was hollowed out by first burning the wood and then chopping away the charred embers with a stone axe; it is 32 inches high and 51 inches in circumference and taxes a man's strength to lift it. The Indians used the mortar in reducing corn kernels to meal, pounding them with a heavy wood pestle; the meal, or corn flour, was then used to make pone, ash cake, Johnny cake and similar native dishes, and sometimes the mortar was used when removing the outer shells from the corn kernels to obtain hominy or \"grits,\" also used for food. Weslager says the log corn mortar was the forerunner of the water-powered grist mill, and the early Indians taught the whites how to make and use it; a century ago almost every Delaware farmer owned a log mortar, but with the advent of grist mills the mortar was abandoned, and today in Sussex County old corn mortars and smaller coffee mortars of the colonial period may occasionally be found among white farmers, but they are all of white origin and not of ancient Indian manufacture. Under the sub-headline \"350 to 500 Years Old\": the mortar found at Cheswold, according to Dr. Frank G. Speck, noted Indian authority of the University of Pennsylvania, who examined it at Mr. Weslager's request, is probably from 350 to 500 years of age and is typical of the type used by the Delaware Indians prior to the discovery of America; it is of a different shape than those generally made by the early colonists, and is the only one of its type to be recorded in the Delaware Bay region. According to Weslager, Mr. Hughes' people, the \"Moors\" of Cheswold, are related by both blood and political ties to the Nanticokes of Sussex County, and both are mixed-blood Indian survivors; he will discuss the mystery of their origins in his book, which will also contain photographs of Nanticokes and \"Moors\" taken by L. T. Alexander, his collaborator.\nHandwritten annotation on this copy: \"Sept 27, 1943\" in pencil beneath the photo caption. This copy carries none of the red-ink annotations or the long pencil note found on the companion copy (photo 2903).",
+   "new_md5": "1b59203335b8647798ef334710fdeb13"
+  },
+  {
+   "photo_id": 3042,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "e6a148a413622e39385c58e6d2f81db7",
+   "new_text": "George T. Pearce\n\nGeorge T. Pearce, one of the patriarchal colored men of the community, died on Sunday at his home at 624 East Commerce street, across from the city reservoir. He had not been in good health for some time. He leaves two sons, George H., of Bridgeton, and Glendon Pearce, of New York City, and four daughters: Mrs. Flora Hall, of Bridgeton, who made a home for her father; Mrs. Edgar Henderson, of New York City; Mrs. Milton Glover, of Philadelphia, and Mrs. Benoit Isaac, of Orange, N. J. The latter, the wife of Dr. Benoit, was located in Canada on a motor trip with her husband, and with others of the family will be here today. The funeral will be held on Wednesday at 1.30 p. m. from his late residence with services in Trinity A. M. E. Church, Gouldtown, at 2 o'clock and interment in the Gouldtown Cemetery. Friends may call Tuesday evening from 7 to 9 o'clock.",
+   "new_md5": "6b99dbfefeee458bd576ac1e13609b53"
+  },
+  {
+   "photo_id": 3067,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "45313144dcaa0a3df7bdc8d2a8cf32cf",
+   "new_text": "Dr. Harold E. Pierce Jr. GM'48, Philadelphia, a dermatologist and cosmetic surgeon in the Philadelphia area for more than 50 years; Oct. 25. In the late 1940s he was chief of dermatology at the former Mercy-Douglas Hospital and at Holmesburg Prison. He specialized in microdermabrasion, treated complex skin disorders, and performed cosmetic surgery and hair transplants. During the 1950s he founded West Park Clinic in West Philadelphia, a dermatological practice that focused on African Americans. In the early 1980s he founded Pierce Cosmetic Surgery Center in Bala Cynwyd, Pa., where he participated in some of the first liposuction procedures on African Americans. He eventually moved his practice to the Philadelphia College of Osteopathic Medicine, before retiring in 2005. In 1982 he edited the book Cosmetic Plastic Surgery in Nonwhite Patients. For 17 years, beginning in the early 1980s, Dr. Pierce traveled to Washington several times a week to teach dermatology surgery at Howard University Medical School; he also taught dermatology at Philadelphia College of Osteopathic Medicine. In 2003 the National Medical Association honored him with a Lifetime Achievement Award. A member of the Philadelphia Continental Chapter of the Sons of the American Revolution, he was a descendant of Adam Pierce, an African American soldier who fought in the Revolutionary War. Dr. Pierce served in the U.S. Army Air Corps, 1951-54. As a captain, he was head of dermatology at the 1600th U.S. Air Force Hospital at Westover Air Force Base in Massachusetts. He remained a member of the Reserve until retiring in 1976; in 1987 he was promoted to brigadier general while in retirement. \"He logged more than 3,800 hours in civilian and military aircraft,\" said one of his daughters, Tamara. He also contributed to Black Americans in Military Aviation, a traveling exhibit that was displayed in one of the Air Force museums.",
+   "new_md5": "2b31e11f26a7d4274b5527b02ada820e"
+  },
+  {
+   "photo_id": 3120,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "c8b9a11c463a128ed6ae485a457a6832",
+   "new_text": "1840 Indian River Hundred\nJohn Salmons 1001001.. 031001.. (image 1)\nJohn Salmons 1001001.. 0001011 (image 1)\nSaul Sammons 000010 none (image 7)\n\n1840 Nanticoke Hundred\nBelitha L Sammons 300001.. 020001.. (image 5)\nJohn Sammons 30001.. 01001.. (image 11)\nRichard Sammons 000001.. 010001.. (image 7)\nSolomon Sammons 020100 01000 (image 10 - mulatto)\nTheophilus Sammons 11001.. 200101.. (image 13)\nThomas Sammons 110001001.. 000010001.. (image 11)",
+   "new_md5": "1bcd9cc1c18883c65ed298846c94449f"
+  },
+  {
+   "photo_id": 3424,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "25d91267abb201652044351950b9fbed",
+   "new_text": "Name: Joan Davis\nGender: Female\nCitation: The Morning News; Publication Date: 15 Jan 1981; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157224960/?article=e7277a1e-5b56-4857-a1cb-829ffbb8390c&focus=0.7802854,0.3190787,0.936937,0.48905984&xid=3355\nSource: https://www.ancestry.com/search/collections/61843/records/317711907?tid=68065145&pid=40178847521&ssrc=pt",
+   "new_md5": "7a032b71af16722d6e8b7fdd6594da06"
+  },
+  {
+   "photo_id": 3426,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "4bfa81b9d3619b86e17460f85ce34194",
+   "new_text": "Name: Joan\nGender: Female\nCitation: The Daily Times; Publication Date: 22 Dec 1961; Publication Place: Salisbury, Maryland, USA; URL: https://www.newspapers.com/image/291639399/?article=f05eec81-563a-4288-af27-3858af95e9c9&focus=0.14157663,0.38828865,0.26170787,0.51949984&xid=3355\nSource: https://www.ancestry.com/search/collections/61843/records/94838060?tid=68065145&pid=40178847521&ssrc=pt",
+   "new_md5": "ad0bd01d120cea10f2aeb605d870daf1"
+  },
+  {
+   "photo_id": 3429,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "ce9db254923cee67beb0075f0a5a7eed",
+   "new_text": "Name: Delphlne M. Davis\nCollection: Delaware, U.S., Marriage Records\nGender: Female\nCitation: The Daily Times; Publication Date: 10 Sep 1986; Publication Place: Salisbury, Maryland, USA; URL: https://www.newspapers.com/image/281558754/?article=b877d693-c54a-4ce5-9be1-04bb545f085e&focus=0.2015522,0.13106386,0.35845667,0.29183975&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/292480951:61843",
+   "new_md5": "563eed156a2fd1ded30788a15edde333"
+  },
+  {
+   "photo_id": 3432,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "6b1565e16fd4f58a8545d6d066b7f11a",
+   "new_text": "Name: George A. Davis\nCollection: Delaware, U.S., Marriage Records\nGender: Male\nBirth Date: abt 1909\nDeath Date: Abt 1986\nDeath Place: Lewes, Sussex, Delaware, USA\nSpouse: Pearl T. Davis\nChild: Alonzo F. Davis\nCitation: The Daily Times; Publication Date: 10 Sep 1986; Publication Place: Salisbury, Maryland, USA; URL: https://www.newspapers.com/image/281558754/?article=b877d693-c54a-4ce5-9be1-04bb545f085e&focus=0.2015522,0.13106386,0.35845667,0.29183975&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/586068525:61843",
+   "new_md5": "f65830b57d334784313f5af7c58cdc38"
+  },
+  {
+   "photo_id": 3435,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "1c72a76f42ee22d5fa4d5c1c8388d1b2",
+   "new_text": "Name: Hersel Davis\nCollection: Delaware, U.S., Marriage Records\nGender: Male\nSpouse: Myrtle P. Davis\nCitation: Delaware Wave; Publication Date: 16 Jun 2015; Publication Place: Bethany Beach, Delaware, USA; URL: https://www.newspapers.com/image/109877340/?article=53df8499-485c-4231-8ee2-9d14800f8d5d&focus=0.64890885,0.20245476,0.97198516,0.4932615&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/715233979:61843",
+   "new_md5": "68e6d90757f8f6d14cebb650539c7d90"
+  },
+  {
+   "photo_id": 3538,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "597bcb5725525b571ea168694c0bc277",
+   "new_text": "Name: Amanda Waples\nCollection: Delaware, U.S., Marriage Records\nGender: Female\nBirth Date: abt 1903\nDeath Date: Abt 1994\nSpouse: Augustus Waples\nChild: Gertrude Grin-nage\nCitation: The News Journal; Publication Date: 26 Jun 1994; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/155207583/?article=672c7036-5726-4203-bd99-a0fc3bdfc460&focus=0.5238714,0.4291364,0.68178856,0.54766464&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/603467069:61843",
+   "new_md5": "ade80641fba964b3035989baf9ca62f1"
+  },
+  {
+   "photo_id": 3571,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "7fa2f8866ff9981383997f5413f54ba0",
+   "new_text": "Name: George Thompson\nCollection: Delaware, U.S., Marriage Records, 1750-1954\nGender: Male\nAge: 22\nBirth Date: abt 1923\nMarriage Date: 20 Jan 1945\nMarriage Place: Georgetown, Sussex, Delaware, USA\nSpouse: Bertha Clark\nSource: https://www.ancestry.com/discoveryui-content/view/66051:61368",
+   "new_md5": "dd9a12497c0d7ee431916f5c067cd035"
+  },
+  {
+   "photo_id": 3628,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "b9853fab6c75d6224e949e3e80d93a5f",
+   "new_text": "Name: Anna Mosley\nCollection: Delaware, U.S., Marriage Records\nGender: Female\nBirth Date: abt 1901\nDeath Date: Abt 1987\nBurial Place: Cheswold, Kent, Delaware, USA\nSpouse: John H.\nChild: Horace\nCitation: The Morning News; Publication Date: 11 Feb 1987; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157575609/?article=1e93f703-c8bf-40b9-b0fd-193ab35902cf&focus=0.20400065,0.2675705,0.35569397,0.4057148&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/578999525:61843",
+   "new_md5": "edbcdcfe9153aac12ade12445f6dd106"
+  },
+  {
+   "photo_id": 3629,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "f745ce2597f1cd9af18fc5b46539af96",
+   "new_text": "Name: Doris Durham\nCollection: Delaware, U.S., Marriage Records\nGender: Female\nCitation: The Morning News; Publication Date: 11 Feb 1987; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157575609/?article=1e93f703-c8bf-40b9-b0fd-193ab35902cf&focus=0.20400065,0.2675705,0.35569397,0.4057148&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/259118496:61843",
+   "new_md5": "d9df426a1484a3c6c7abea93bd160bdd"
+  },
+  {
+   "photo_id": 3630,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "2e480721b4742e12243a5ecb8b7f5fbb",
+   "new_text": "Name: John H.\nCollection: Delaware, U.S., Marriage Records\nGender: Male\nSpouse: Anna Mosley\nCitation: The Morning News; Publication Date: 11 Feb 1987; Publication Place: Wilmington, Delaware, USA; URL: https://www.newspapers.com/image/157575609/?article=1e93f703-c8bf-40b9-b0fd-193ab35902cf&focus=0.20400065,0.2675705,0.35569397,0.4057148&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/258243467:61843",
+   "new_md5": "6ef6cfed83bc7a3f27273901caa08721"
+  },
+  {
+   "photo_id": 3631,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "03461c8286df9948d40b6d6f0816f51d",
+   "new_text": "Name: Maurice Allen Mosley\nCollection: Delaware, U.S., Marriage Records, 1750-1954\nGender: Male\nAge: 18\nBirth Date: abt 1934\nMarriage Date: 8 Aug 1952\nMarriage Place: Harrington, Kent, Delaware, USA\nSpouse: Ardith P. Harmon\nSource: https://www.ancestry.com/discoveryui-content/view/108763:61368",
+   "new_md5": "a259ef884fb06642697557f37ca9d34b"
+  },
+  {
+   "photo_id": 3632,
+   "action": "replace",
+   "verdict": "ERRORS",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "4c9af78a2af844c78b6ef7d7356fc591",
+   "new_text": "Name: Maurice Mosley\nCollection: Delaware, U.S., Marriage Records\nGender: Male\nCitation: Delaware Wave; Publication Date: 16 Jun 2015; Publication Place: Bethany Beach, Delaware, USA; URL: https://www.newspapers.com/image/109877340/?article=53df8499-485c-4231-8ee2-9d14800f8d5d&focus=0.64890885,0.20245476,0.97198516,0.4932615&xid=3355\nSource: https://www.ancestry.com/discoveryui-content/view/715542159:61843",
+   "new_md5": "34a0ae65bd0425de0f848873c0bf7fbe"
+  }
+ ],
+ "cleared": [
+  {
+   "photo_id": 18,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "49733e29d5a2726516b7dc619683a63f",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 22,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "74f5050a03d5446d198124c1d5dd4e3d",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 24,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "88a32708a2805a2f3eb7f3247ae55160",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 32,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "2cf2f8e0ebe80cd792b174bf79b7e5f3",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 34,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "1a5c5bab16b656b08e08b2fdbcd23b4d",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 1312,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 1379,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 2648,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 2806,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 2916,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "",
+   "new_md5": "NONE"
+  },
+  {
+   "photo_id": 3152,
+   "action": "clear",
+   "verdict": "NO TEXT NEEDED",
+   "source": "GIBBERISH_SCREEN",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "",
+   "new_md5": "NONE"
+  }
+ ],
+ "untouched": [],
+ "title_fixes": [],
+ "files_to_remove": [
+  "frontend/public/assets/archive_media/transcriptions/1379.pdf",
+  "frontend/public/assets/archive_media/transcriptions/2648.pdf",
+  "frontend/public/assets/archive_media/transcriptions/2806.pdf",
+  "frontend/public/assets/archive_media/transcriptions/2916.pdf",
+  "frontend/public/assets/archive_media/transcriptions/3152.pdf"
+ ],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}
