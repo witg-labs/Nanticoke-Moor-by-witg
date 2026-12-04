@@ -1,0 +1,1114 @@
+========================================================================
+GENDER MEASUREMENT AUDIT (READ-ONLY)
+Database: /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db
+========================================================================
+
+1. BASELINE COUNTS
+   - persons: 3846 (expected 3846)
+   - facts: 25906 (expected 25906)
+   - citations: 35489 (expected 35489)
+   - relationships: 3920 (expected 3920)
+   - person_photos: 3209 (expected 3209)
+   - person_obituaries: 122 (expected 122)
+
+2. STEP 0: SCHEMA REALITY & WHERE GENDER SIGNAL EXISTS
+   - persons columns (13): person_id, name, source_page, birth_info, death_info, notes, dataset_source, first_name, middle_name, maiden_name, married_last_name, evidence_level, suffix
+   - Any column matching sex/gender/male/female across all 38 tables/views: NONE (0 columns)
+   - Distinct fact_type values (18): Affiliation(1), Birth(3798), Burial(1869), Census(3543), Companion(1), Death(2982), Document Mention(3420), Education(1), Employment(1), Land(1), Marriage(3774), Name(3987), Nickname(6), Occupation(3), Racial Classification(353), Residence(2), Social Security Application(2163), Tax(1)
+   - Distinct relationship_type values (6): associated(1), child_of(1514), cross_dataset_match(98), parent_of(1152), spouse(1147), spouse_of(8)
+   - Where gender signal can exist today: (1) persons.maiden_name & persons.married_last_name, (2) Honorifics ('Mrs.'/'Miss'/'Mr.') on persons.name and Name facts, (3) Family-role prose/markers ('mother'/'father'/'his wife'/'wife of'/'her husband'/'husband of'/'daughter of'/'son of'/'widow'/'widower') in facts, citations.evidence_text, and relationships.evidence_text, (4) Linked obituary full_text pronouns via person_obituaries -> obituaries.full_text, and (5) Given names in first_name / name.
+   - SCHEMA NOTE (F2): persons lacks a general last_name/surname column, so married_last_name stores ordinary surnames for 3,835/3,846 profiles (both men and women; naive raw married_last_name != '' and != maiden_name fires on 3677 profiles). Therefore F2 is measured strictly where BOTH maiden_name and married_last_name are non-empty and differ (N=64).
+   - SCHEMA NOTE (F5/M3): person_obituaries joins cleanly to obituaries.full_text via obituary_id=obituaries.id (122 rows; some obituaries link multiple people at lower confidence).
+
+3. CLASSIFICATION BUCKETS (N=3,846; mutually exclusive)
+   - FEMALE-STRONG :  261 (6.79%)
+   - MALE-STRONG   :  110 (2.86%)
+   - CONFLICT      :   12 (0.31%)
+   - WEAK-ONLY     : 2437 (63.36%) [Female=1270 (33.02%), Male=1167 (30.34%)]
+   - UNKNOWN       : 1026 (26.68%)
+
+4. PER-SIGNAL FIRE COUNTS (profiles)
+   - F1 (maiden_name non-empty)                      : 223
+   - F2 (maiden_name & married_last_name both != '' & differ): 64 [raw naive=3677]
+   - F3 (parent called mother / spouse wife pointer) : 29
+   - M1 (called father / spouse husband pointer)     : 69
+   - F4 (daughter of / widow / Mrs. / Miss)          : 4
+   - M2 (son of / widower / Mr.)                     : 7
+   - F5 (obituary she/her dominant)                  : 29
+   - M3 (obituary he/him dominant)                   : 47
+   - W  (given-name dict match)                      : 2744 [W-F=1358, W-M=1386]
+
+5. CONFLICT BREAKDOWN (top 5 colliding signal pairs)
+   - F1 vs M1: 8 profiles
+   - F3 vs M1: 2 profiles
+   - F5 vs M1: 1 profiles
+   - F1 vs M3: 1 profiles
+
+6. UNKNOWN & SPOUSE-UNSIGNALED METRICS
+   - UNKNOWN profiles with zero facts: 1 / 1026
+   - Profiles with spouse/spouse_of row but NO strong signal (WEAK-ONLY or UNKNOWN): 843
+   - UNKNOWN breakdown by dataset_source:
+     * mitsawokett_delaware: 632
+     * davis_family_gedcom: 250
+     * lynncjackson: 85
+     * mitsawokett_obituaries: 25
+     * moors_delaware: 19
+     * mitsawokett_photos: 5
+     * nativeamericanroots: 2
+     * familysearch: 2
+     * gmike_harmon_lineage: 2
+     * smithsonian_nmai_speck: 1
+     * gedcom: 1
+     * findagrave: 1
+     * watsonfh: 1
+
+7. GIVEN-NAME DICTIONARY USED FOR WEAK SIGNAL (W)
+   - FEMALE (294): ada, addie, adelaide, adele, agnes, alberta, alice, almeda, almira, alta, alverta, amanda, amelia, amy, angeline, anita, ann, anna, annabell, annabelle, anne, annette, annie, arlena, arzelia, augusta, aurelia, barbara, beatrice, bernadine, bernice, bertha, bessie, betty, beulah, blanche, brenda, carol, caroline, carolyn, carrie, catharine, catherine, celeste, celia, charlotte, cheryl, christina, christine, clara, clarissa, claudette, colleen, constance, cora, cordelia, cornelia, cynthia, daisy, deborah, delia, della, delores, delphine, diane, dianne, dolly, dolores, donna, dora, doris, dorothea, dorothy, edith, edna, effie, eileen, elaine, eleanor, elisabeth, eliza, elizabeth, ella, ellen, elmira, eloise, elsie, elvira, emily, emma, estella, estelle, esther, ethel, etta, eugenia, eula, eunice, eva, evelyn, fannie, fanny, faye, flora, florence, frances, francine, frieda, genevieve, georgia, geraldine, gertrude, gladys, gloria, goldie, grace, gwendolyn, hannah, harriet, harriett, hattie, hazel, helen, henrietta, hester, hilda, hortense, ida, inez, irene, iris, isabel, isabella, isabelle, iva, jane, janet, janice, janine, jeanette, jeannette, jennie, jennifer, joan, joann, joanne, josephine, joyce, juanita, judith, judy, julia, julie, june, karen, kate, katherine, kathleen, kathryn, katie, laura, lavinia, leah, lena, leona, lethia, lida, lillian, lillie, lilly, linda, lisa, lizzie, lois, lorena, loretta, lorraine, louisa, louise, lucia, lucille, lucinda, lucretia, lucy, lula, lydia, mabel, mable, madeline, mae, maggie, mahala, mamie, marcella, margaret, marguerite, maria, mariah, marie, marilyn, marjorie, martha, mary, matilda, maud, maude, may, maybelle, mildred, minnie, miriam, mollie, molly, myrtle, nadine, nancy, naomi, natalie, nellie, nettie, nina, nora, norma, odessa, ola, oleeta, olga, olive, olivia, opal, pamela, patience, patricia, paula, pauline, pearl, peggy, phebe, phoebe, phyllis, priscilla, rachel, rebecca, regina, rhoda, rita, roberta, rosa, rosalie, rose, rosella, rosetta, rosie, ruby, ruth, sabina, sadie, sallie, sally, sandra, sara, sarah, selma, sharon, shirley, sophia, sophie, stella, sue, susan, susanna, susannah, suzanne, sylvia, tabitha, teresa, thelma, theresa, tillie, vera, verna, veronica, victoria, viola, violet, virginia, vivian, wanda, wilhelmina, willa, wilma, winifred, yvonne, zelda
+   - MALE (278): aaron, abel, abraham, adam, adolphus, albert, alexander, alfred, allen, alonzo, alvin, amos, andrew, anthony, archibald, archie, arnold, arthur, asa, aubrey, augustus, austin, barney, barry, benjamin, bennett, bernard, bert, billy, bobby, bowen, bradley, brady, brian, bruce, byron, caleb, calvin, carl, cecil, charles, charlie, chester, clarence, clark, claude, clayton, cleveland, clifford, clifton, clinton, clyde, cornelius, curtis, cyrus, daniel, david, dean, delbert, dennis, donald, douglas, earl, earnest, edgar, edmund, edward, edwin, elbert, eldon, eli, elias, elijah, elisha, elliott, ellis, elmer, elwood, emanuel, emerson, emil, emmanuel, emory, enoch, enos, ephraim, ernest, eugene, evan, everett, ezra, felix, ferdinand, floyd, forrest, francis, frank, franklin, frazier, fred, frederick, gardiner, garfield, garrett, gary, george, gerald, gilbert, glenn, gordon, grant, gregory, grover, gus, guy, harold, harrison, harry, harvey, henry, herbert, herman, herschel, hershel, hezekiah, hiram, homer, hopewell, horace, howard, hubert, hugh, ira, irvin, irving, isaac, isaiah, israel, ivan, jack, jacob, james, jasper, jay, jeremiah, jerome, jerry, jesse, jimmy, joel, john, johnny, jonathan, joseph, joshua, josiah, julian, julius, kenneth, kevin, larry, lawrence, lemuel, leo, leon, leonard, leroy, lester, levi, levin, lewis, linford, lloyd, louis, lowell, lucas, luther, mahlon, major, malcolm, manuel, marcus, mark, marshall, martin, marvin, mason, matthew, maurice, melvin, michael, miles, milton, mitchell, morris, moses, nathan, nathaniel, nehemiah, nelson, nicholas, noah, norman, obed, obediah, oliver, orlando, orville, oscar, otto, owen, patrick, paul, peregrine, perry, peter, philip, phillip, pierce, purnell, ralph, randolph, ray, raymond, reuben, rex, richard, robert, rodney, roger, roland, ronald, roscoe, roy, ruben, rudolph, rufus, russell, samuel, sherman, silas, simon, solomon, spencer, stanley, stephen, sterling, steven, stewart, stuart, sylvester, theodore, thomas, timothy, tobias, vernon, victor, vincent, virgil, wade, wallace, walter, warren, wayne, webster, wendell, wesley, wilber, wilbert, wilbur, wiley, wilford, wilfred, william, wm, woodrow, zachariah, zachary
+   - AMBIGUOUS / NO SIGNAL (44): alex, avery, billie, bobbie, carey, carroll, chris, clair, courtney, dale, dana, ferris, frankie, gale, gene, jan, jean, jessie, jody, jordan, joy, kelly, kim, lee, leslie, lin, linden, lonnie, lynn, marion, merle, morgan, ora, pat, robin, sandy, shannon, sidney, stacy, terry, tracey, tracy, val, willie
+
+========================================================================
+REGISTER 1: GENDER CONFLICTS (12 rows)
+========================================================================
+[CONFLICT] id=18 | name=John Jackson | F=[F5=[obituaries=[150](she/her=2,he/him=0)]] | M=[M1=[cit#12579(fact#13777):'father']] | weak=W-M('john')
+[CONFLICT] id=232 | name=Jesse Dean Sr | F=[F1=[persons.maiden_name='Dean']] | M=[M1=[cit#11970(fact#13168):'father']] | weak=W-M('jesse')
+[CONFLICT] id=295 | name=Daniel III | F=[F1=[persons.maiden_name='Daniel']] | M=[M1=[cit#445(fact#445):'father', cit#446(fact#446):'father', cit#447(fact#447):'father']] | weak=W-M('daniel')
+[CONFLICT] id=324 | name=John Durham Jr | F=[F1=[persons.maiden_name='Durham']] | M=[M1=[cit#12313(fact#13511):'father']] | weak=W-M('john')
+[CONFLICT] id=613 | name=James Dean Sr | F=[F1=[persons.maiden_name='Dean']] | M=[M1=[cit#11942(fact#13140):'father']] | weak=W-M('james')
+[CONFLICT] id=702 | name=John Durham Sr | F=[F1=[persons.maiden_name='Durham']] | M=[M1=[cit#12315(fact#13513):'father']] | weak=W-M('john')
+[CONFLICT] id=3904 | name=Cordelia Mosley Carney | F=[F3=[cit#12336(fact#13534):'mother']] | M=[M1=[cit#12336(fact#13534):'father']] | weak=W-F('cordelia')
+[CONFLICT] id=6872 | name=Benjamin Jr | F=[F1=[persons.maiden_name='Benjamin']] | M=[M3=[obituaries=[175](he/him=5,she/her=0)]] | weak=W-M('benjamin')
+[CONFLICT] id=10395 | name=Daniel David Durham | F=[F3=[cit#13879(fact#15077):'mother']] | M=[M1=[cit#12319(fact#13517):'father']] | weak=W-M('daniel')
+[CONFLICT] id=10492 | name=Daniel Durham Jr | F=[F1=[persons.maiden_name='Durham']] | M=[M1=[cit#12320(fact#13518):'father']] | weak=W-M('daniel')
+[CONFLICT] id=11576 | name=Jesse Dean Jr | F=[F1=[persons.maiden_name='Dean']] | M=[M1=[cit#11974(fact#13172):'father']] | weak=W-M('jesse')
+[CONFLICT] id=11972 | name=Jesse Hedgepeth | F=[F1=[persons.maiden_name='Hedgepeth']] | M=[M1=[rel#32116(parent_of):'father', rel#32120(parent_of):'father']] | weak=W-M('jesse')
+
+========================================================================
+REGISTER 2: GENDER UNKNOWN (1026 rows)
+========================================================================
+[UNKNOWN] id=34 | name=Barsheba Dean
+[UNKNOWN] id=50 | name=Leslie Muncey
+[UNKNOWN] id=73 | name=Gene Carty
+[UNKNOWN] id=76 | name=Hall Thomas
+[UNKNOWN] id=79 | name=Lola Mosley
+[UNKNOWN] id=106 | name=Abner Coker
+[UNKNOWN] id=130 | name=Sherry Carney
+[UNKNOWN] id=138 | name=Lorrine Green
+[UNKNOWN] id=143 | name=Angie Bell Coker
+[UNKNOWN] id=175 | name=Debrix Miller
+[UNKNOWN] id=178 | name=Bayman Williams
+[UNKNOWN] id=184 | name=HesterEsther Concilor
+[UNKNOWN] id=193 | name=Concilor Thomas
+[UNKNOWN] id=298 | name=Letters of Administration
+[UNKNOWN] id=327 | name=Whittenton Durham
+[UNKNOWN] id=334 | name=Letitia Durham
+[UNKNOWN] id=335 | name=Lacount Thomas
+[UNKNOWN] id=347 | name=Norris Edward Durham
+[UNKNOWN] id=348 | name=Araminta Morgan
+[UNKNOWN] id=349 | name=Diana Pierce
+[UNKNOWN] id=354 | name=Albeda Clark
+[UNKNOWN] id=405 | name=Derham Thomas
+[UNKNOWN] id=412 | name=Lovenia Prudence Norwood
+[UNKNOWN] id=413 | name=Mattie Jackson
+[UNKNOWN] id=414 | name=Eldridge Johnson
+[UNKNOWN] id=445 | name=Lynn Christine Jackson
+[UNKNOWN] id=451 | name=Wingate Perkins
+[UNKNOWN] id=455 | name=Angea Mosley
+[UNKNOWN] id=470 | name=L. Durham Wilson
+[UNKNOWN] id=478 | name=Zaddock Muncey
+[UNKNOWN] id=481 | name=Unice Durham
+[UNKNOWN] id=491 | name=Robt B. Jackson
+[UNKNOWN] id=494 | name=Leamond Morgan
+[UNKNOWN] id=503 | name=Araminta Sisco
+[UNKNOWN] id=510 | name=Leomond Morgan
+[UNKNOWN] id=514 | name=Marion Durham
+[UNKNOWN] id=519 | name=Creed Morgan
+[UNKNOWN] id=520 | name=Dorthy Mosley
+[UNKNOWN] id=528 | name=Leticia Hughes
+[UNKNOWN] id=542 | name=Ulysses Owens
+[UNKNOWN] id=544 | name=Elmia Carty
+[UNKNOWN] id=553 | name=Angelina Muncey
+[UNKNOWN] id=581 | name=Araminta Morgan Jackson
+[UNKNOWN] id=589 | name=Angelica Muncey
+[UNKNOWN] id=615 | name=Jessie Dean
+[UNKNOWN] id=631 | name=Aminidab Hanzer
+[UNKNOWN] id=634 | name=Gilico A. Hanzer
+[UNKNOWN] id=653 | name=DanielDavid Francisco
+[UNKNOWN] id=672 | name=Robt. Deen
+[UNKNOWN] id=673 | name=Amindab Handzer
+[UNKNOWN] id=692 | name=Sisco Thomas
+[UNKNOWN] id=710 | name=Iassc Puckham
+[UNKNOWN] id=721 | name=Ephrim Sisco
+[UNKNOWN] id=756 | name=Barnard Johnson
+[UNKNOWN] id=759 | name=Bud Davis
+[UNKNOWN] id=761 | name=Lottie Wright
+[UNKNOWN] id=770 | name=Lavalle Harmon
+[UNKNOWN] id=771 | name=Leston Harmon
+[UNKNOWN] id=782 | name=Dave Wright
+[UNKNOWN] id=789 | name=Nicey Wright
+[UNKNOWN] id=955 | name=Ezekiel Durham
+[UNKNOWN] id=958 | name=Mr Harmon
+[UNKNOWN] id=986 | name=J Harmon Thomas
+[UNKNOWN] id=987 | name=Parker Durham
+[UNKNOWN] id=998 | name=Adonijah Harmon
+[UNKNOWN] id=1009 | name=Marvel Durham
+[UNKNOWN] id=1012 | name=Woolsey Harmon
+[UNKNOWN] id=1016 | name=Wingate Harmon
+[UNKNOWN] id=1019 | name=Tilghman Ridgeway
+[UNKNOWN] id=1020 | name=Garretson Harmon
+[UNKNOWN] id=1027 | name=Parker E Durham
+[UNKNOWN] id=1029 | name=Elsey Hitchins Mosley
+[UNKNOWN] id=1036 | name=Zadock Harmon
+[UNKNOWN] id=1044 | name=Ronse Ridgeway
+[UNKNOWN] id=1048 | name=Burton Harmon
+[UNKNOWN] id=1055 | name=Wingate Mosley
+[UNKNOWN] id=1065 | name=Purnel Mosley
+[UNKNOWN] id=1067 | name=Mr Seeney
+[UNKNOWN] id=1075 | name=Coard Harmon
+[UNKNOWN] id=1682 | name=Snowden Asher Thompson
+[UNKNOWN] id=1683 | name=Bartholomew Thompson
+[UNKNOWN] id=1692 | name=Ebenezer Davis
+[UNKNOWN] id=1707 | name=Gardner R. Street
+[UNKNOWN] id=1709 | name=Custis Johnson
+[UNKNOWN] id=1844 | name=Berrys Chapel Burying Ground
+[UNKNOWN] id=1874 | name=Lorenzo Gould
+[UNKNOWN] id=1883 | name=MontsonMunson Thomas
+[UNKNOWN] id=1889 | name=Hosea Pierce
+[UNKNOWN] id=1890 | name=JeremiahJediahJedediah Pierce
+[UNKNOWN] id=1922 | name=DE-to-MI Migration
+[UNKNOWN] id=1937 | name=Remembering Ned Heite
+[UNKNOWN] id=1939 | name=Internet Resources
+[UNKNOWN] id=1942 | name=Powhatan Renape Nation
+[UNKNOWN] id=1996 | name=Concealer Elijah
+[UNKNOWN] id=2001 | name=Many William Conselors
+[UNKNOWN] id=2005 | name=Chief Tamanend
+[UNKNOWN] id=2052 | name=Beckett Charles
+[UNKNOWN] id=2054 | name=Beckett William
+[UNKNOWN] id=2058 | name=Consellor Elijah
+[UNKNOWN] id=2060 | name=Consellor Jeremiah
+[UNKNOWN] id=2114 | name=Isolate Communities
+[UNKNOWN] id=2127 | name=Greensbury Beckett
+[UNKNOWN] id=2148 | name=Mc Carty
+[UNKNOWN] id=2151 | name=Sisco Fransisco
+[UNKNOWN] id=2158 | name=Ebenezer Cloak
+[UNKNOWN] id=2161 | name=Jas. L. Heverin
+[UNKNOWN] id=2165 | name=E.S. Reed
+[UNKNOWN] id=2167 | name=Jordan Argoe
+[UNKNOWN] id=2168 | name=Greenberry Beckett
+[UNKNOWN] id=2169 | name=Tilghman Jack
+[UNKNOWN] id=2177 | name=E.S. Reed Isaac
+[UNKNOWN] id=2179 | name=Greensberry Beckett
+[UNKNOWN] id=2183 | name=Perrygrine Beckett
+[UNKNOWN] id=2185 | name=Nocholas Powell
+[UNKNOWN] id=2187 | name=Iml. Stout
+[UNKNOWN] id=2189 | name=Immanuel Stout
+[UNKNOWN] id=2195 | name=Comfort Beckett
+[UNKNOWN] id=2196 | name=Nich. Powell
+[UNKNOWN] id=2197 | name=M.B. Jones
+[UNKNOWN] id=2200 | name=Corneliea Ann
+[UNKNOWN] id=2203 | name=D.C. Goodwin
+[UNKNOWN] id=2204 | name=Gustavus Carney
+[UNKNOWN] id=2206 | name=Myers Miller
+[UNKNOWN] id=2218 | name=Risdon Bishop
+[UNKNOWN] id=2222 | name=Denny Thomas
+[UNKNOWN] id=2227 | name=Jno Lowber
+[UNKNOWN] id=2228 | name=An-- McCall
+[UNKNOWN] id=2238 | name=Presley Spruance
+[UNKNOWN] id=2241 | name=Presley Spruance Enoch Spruance
+[UNKNOWN] id=2258 | name=Harrieta Conselor
+[UNKNOWN] id=2260 | name=Keziah Dean
+[UNKNOWN] id=2262 | name=Keith Thomas
+[UNKNOWN] id=2264 | name=Jessee Dean
+[UNKNOWN] id=2267 | name=Prince Powell
+[UNKNOWN] id=2270 | name=Thos Carney
+[UNKNOWN] id=2275 | name=Stidham Wilson
+[UNKNOWN] id=2280 | name=Jessey Jones
+[UNKNOWN] id=2291 | name=Sewell Green
+[UNKNOWN] id=2295 | name=Jno Green
+[UNKNOWN] id=2296 | name=Jessee Jones
+[UNKNOWN] id=2302 | name=Obadiah Voshall Thomas Butcher
+[UNKNOWN] id=2306 | name=L. Butcher Thomas
+[UNKNOWN] id=2308 | name=Thos Butcher
+[UNKNOWN] id=2312 | name=Rebecca Durham Thomas
+[UNKNOWN] id=2319 | name=Benson Thomas
+[UNKNOWN] id=2322 | name=Testament of Jesse Dean
+[UNKNOWN] id=2338 | name=P.L. Barcus
+[UNKNOWN] id=2339 | name=Eben Cloak
+[UNKNOWN] id=2345 | name=Bailey Thomas
+[UNKNOWN] id=2346 | name=Maron Bailey
+[UNKNOWN] id=2352 | name=Ulysses Grant Dean
+[UNKNOWN] id=2356 | name=Ulysses G. Dean
+[UNKNOWN] id=2373 | name=Lottie A. Durham
+[UNKNOWN] id=2379 | name=Harris Edward Horman
+[UNKNOWN] id=2381 | name=Prudy Sammons
+[UNKNOWN] id=2384 | name=Amila Harmen
+[UNKNOWN] id=2386 | name=Myras Sammons
+[UNKNOWN] id=2390 | name=Mitchel Sammons
+[UNKNOWN] id=2396 | name=Myers Sammons
+[UNKNOWN] id=2398 | name=Georgianna Sammons
+[UNKNOWN] id=2400 | name=Milly Sammons
+[UNKNOWN] id=2403 | name=Prudy Copeland
+[UNKNOWN] id=2412 | name=Whittington Clark
+[UNKNOWN] id=2414 | name=Hetty Drain
+[UNKNOWN] id=2420 | name=Paynter Harman Nicey Harmon
+[UNKNOWN] id=2421 | name=Harman Clark
+[UNKNOWN] id=2424 | name=Nicey Harmon
+[UNKNOWN] id=2442 | name=Final Accounting
+[UNKNOWN] id=2467 | name=Captain Ephraim Charles Harmon
+[UNKNOWN] id=2481 | name=Responses are welcome
+[UNKNOWN] id=2491 | name=Physical description
+[UNKNOWN] id=2499 | name=Cary Hanzer
+[UNKNOWN] id=2500 | name=Elihu Ridgeway
+[UNKNOWN] id=2506 | name=Capt W. H. Lingo
+[UNKNOWN] id=2536 | name=Ancestry.com link
+[UNKNOWN] id=2569 | name=Addison Elisha Durham
+[UNKNOWN] id=2570 | name=Addison Elisha
+[UNKNOWN] id=2580 | name=Howell Calvin
+[UNKNOWN] id=2601 | name=Darrell David
+[UNKNOWN] id=2643 | name=Doretor Perkins
+[UNKNOWN] id=2656 | name=Angelica Songo Durham
+[UNKNOWN] id=2685 | name=Jean Morris Davis
+[UNKNOWN] id=2705 | name=Clarece Mosley
+[UNKNOWN] id=2706 | name=Marian Goldsboro
+[UNKNOWN] id=2707 | name=Elva Morris
+[UNKNOWN] id=2743 | name=Geneva Mae Cuff Durham
+[UNKNOWN] id=2747 | name=Huey Durham
+[UNKNOWN] id=2756 | name=Bordley Durham
+[UNKNOWN] id=2769 | name=Orsen Green
+[UNKNOWN] id=2775 | name=Don Edwards
+[UNKNOWN] id=2778 | name=Romaine Cuff
+[UNKNOWN] id=2791 | name=Thorpe Durham
+[UNKNOWN] id=2817 | name=Maddie Rae
+[UNKNOWN] id=2824 | name=Hi John
+[UNKNOWN] id=2850 | name=Babe Mosley
+[UNKNOWN] id=2880 | name=Lawrence Wheeler Gould
+[UNKNOWN] id=2902 | name=Carter Wright
+[UNKNOWN] id=2919 | name=Lynns great-grandparents
+[UNKNOWN] id=2966 | name=Waldon Kenneth Kenny Beckett
+[UNKNOWN] id=2999 | name=Laurent Shawn BASS
+[UNKNOWN] id=3006 | name=Arriving in N.C.
+[UNKNOWN] id=3028 | name=Bass graduated
+[UNKNOWN] id=3097 | name=Roslyn. Afterward
+[UNKNOWN] id=3116 | name=Forge Council
+[UNKNOWN] id=3122 | name=Little League
+[UNKNOWN] id=3135 | name=Contact staff writer
+[UNKNOWN] id=3194 | name=Ned Heite
+[UNKNOWN] id=3224 | name=Sueden Dr Beavercreek
+[UNKNOWN] id=3228 | name=Chuck Conselor
+[UNKNOWN] id=3232 | name=Michelle Pierce
+[UNKNOWN] id=3242 | name=Greensbury Ridgeway
+[UNKNOWN] id=3243 | name=Seeney Sullivan
+[UNKNOWN] id=3252 | name=Counsellors homestead
+[UNKNOWN] id=3258 | name=Chuck Martin
+[UNKNOWN] id=3265 | name=Mom Doris Bard
+[UNKNOWN] id=3271 | name=Marianna Sissy
+[UNKNOWN] id=3279 | name=Katus R. Blakey
+[UNKNOWN] id=3281 | name=Katus Reginald Blakey
+[UNKNOWN] id=3283 | name=College Of Dentistry
+[UNKNOWN] id=3286 | name=D.C. Thursday
+[UNKNOWN] id=3304 | name=Urban Affairs
+[UNKNOWN] id=3307 | name=Academic Reinforcement
+[UNKNOWN] id=3328 | name=Port Antonio
+[UNKNOWN] id=3334 | name=Jeffrey Norman
+[UNKNOWN] id=3343 | name=Blair Durham
+[UNKNOWN] id=3349 | name=Bessellieu Mosley
+[UNKNOWN] id=3355 | name=Thurston Bessellieu Thomas
+[UNKNOWN] id=3356 | name=Johnathan Andrews
+[UNKNOWN] id=3357 | name=Brittany Bernice Hovington Morgan
+[UNKNOWN] id=3360 | name=Nicole Hettinger
+[UNKNOWN] id=3361 | name=Lyn Hettinger
+[UNKNOWN] id=3365 | name=Michelle Mast
+[UNKNOWN] id=3372 | name=Civil War Vet
+[UNKNOWN] id=3376 | name=Addison Reed
+[UNKNOWN] id=3396 | name=Dawson Carney
+[UNKNOWN] id=3398 | name=Dawson Blanshe Carney
+[UNKNOWN] id=3400 | name=Clement Carney
+[UNKNOWN] id=3456 | name=Clement Ted Carney
+[UNKNOWN] id=3459 | name=Fondela Burton
+[UNKNOWN] id=3477 | name=Marian Ramona Durham Carney
+[UNKNOWN] id=3480 | name=Glendon Marian Carney
+[UNKNOWN] id=3522 | name=Duke Durham
+[UNKNOWN] id=3527 | name=Zed Carney
+[UNKNOWN] id=3528 | name=Hariett Durham Carney
+[UNKNOWN] id=3534 | name=Wilmore Carey
+[UNKNOWN] id=3542 | name=Susie Carey Clark
+[UNKNOWN] id=3544 | name=Lulu Carey Clark
+[UNKNOWN] id=3546 | name=Chris Wimmer
+[UNKNOWN] id=3550 | name=Abd al-Hakeem Carney
+[UNKNOWN] id=3557 | name=College of Bard
+[UNKNOWN] id=3566 | name=Studies in London
+[UNKNOWN] id=3573 | name=Professor at Providence
+[UNKNOWN] id=3593 | name=Willis Johnson
+[UNKNOWN] id=3594 | name=Lulu Rae Carey
+[UNKNOWN] id=3595 | name=Carey Jackson
+[UNKNOWN] id=3649 | name=Through George Whaleys leadership
+[UNKNOWN] id=3661 | name=Dee Ellis
+[UNKNOWN] id=3679 | name=Napoleon Bonaparte Morgan
+[UNKNOWN] id=3692 | name=Dancing Spirit
+[UNKNOWN] id=3693 | name=Jamison wrote
+[UNKNOWN] id=3696 | name=Essie Marie Dorsey
+[UNKNOWN] id=3703 | name=Trent Carpenter
+[UNKNOWN] id=3705 | name=Judtih Cuyet
+[UNKNOWN] id=3717 | name=Kelly Ann
+[UNKNOWN] id=3718 | name=Effilinda Reed Carney
+[UNKNOWN] id=3721 | name=Seeney Ridgeway
+[UNKNOWN] id=3723 | name=Bill Johnson
+[UNKNOWN] id=3724 | name=Lola Ridgeway Seeney
+[UNKNOWN] id=3744 | name=Islamic audiences
+[UNKNOWN] id=3746 | name=Professor at Providence College
+[UNKNOWN] id=3749 | name=Shadrack Shade
+[UNKNOWN] id=3751 | name=Bishops Corner
+[UNKNOWN] id=3855 | name=Shadrack Shade Carney
+[UNKNOWN] id=3861 | name=Munce Miller
+[UNKNOWN] id=3863 | name=Middle James Muncey
+[UNKNOWN] id=3867 | name=Councilor Cork
+[UNKNOWN] id=3876 | name=Munceys grave Cork
+[UNKNOWN] id=3877 | name=Jemima Handsor Muncey
+[UNKNOWN] id=3885 | name=Chambers Wilson
+[UNKNOWN] id=3886 | name=Alva Durham Chambers
+[UNKNOWN] id=3913 | name=Millie Durham Carney
+[UNKNOWN] id=3920 | name=Elmirah Morgan Durham
+[UNKNOWN] id=3921 | name=Jim Mosley
+[UNKNOWN] id=3925 | name=Pritchett Durham
+[UNKNOWN] id=3952 | name=Gene Coker
+[UNKNOWN] id=3960 | name=Constance Johnson
+[UNKNOWN] id=3963 | name=Jackie Coker
+[UNKNOWN] id=3964 | name=Winfred Winnie Sammons
+[UNKNOWN] id=3968 | name=Linwood Woody Johnson
+[UNKNOWN] id=3976 | name=Carlee Coker
+[UNKNOWN] id=3977 | name=Linwood Johnson
+[UNKNOWN] id=3979 | name=Alphonzo Grisbey
+[UNKNOWN] id=3981 | name=Deletha Saunders Mosley
+[UNKNOWN] id=3982 | name=Attix. Carney
+[UNKNOWN] id=3984 | name=Winfred Sammons Ridgway Seeney
+[UNKNOWN] id=3986 | name=Purcell Durham
+[UNKNOWN] id=3987 | name=Presley Babe Ridgway
+[UNKNOWN] id=3992 | name=Elmer Durham
+[UNKNOWN] id=4003 | name=Pal Carter
+[UNKNOWN] id=4017 | name=Corinne Clark
+[UNKNOWN] id=4019 | name=Bernetta Clark
+[UNKNOWN] id=4026 | name=Benon Davis
+[UNKNOWN] id=4030 | name=Seever Wright
+[UNKNOWN] id=4052 | name=Heldia Speed Clark
+[UNKNOWN] id=4068 | name=Boswell Meehan
+[UNKNOWN] id=4090 | name=Crofton Clark Drain
+[UNKNOWN] id=4094 | name=Shimmy Carter
+[UNKNOWN] id=4106 | name=Marian Delores Durham Carter
+[UNKNOWN] id=4120 | name=Dorsey Johnson
+[UNKNOWN] id=4148 | name=Morgan Dean
+[UNKNOWN] id=4154 | name=Selenar Coker
+[UNKNOWN] id=4157 | name=Cassius? MOSLEY
+[UNKNOWN] id=4163 | name=Albeda Coker
+[UNKNOWN] id=4167 | name=Mosleys memories
+[UNKNOWN] id=4168 | name=Angea Coker
+[UNKNOWN] id=4182 | name=Bulletin No
+[UNKNOWN] id=4185 | name=W.C. Jason
+[UNKNOWN] id=4193 | name=Angie Mosley
+[UNKNOWN] id=4207 | name=Rheba Mosley
+[UNKNOWN] id=4209 | name=Rheba Dean Mosley Carter
+[UNKNOWN] id=4228 | name=Letter to James Coker
+[UNKNOWN] id=4233 | name=Italy is a very
+[UNKNOWN] id=4238 | name=Write when you
+[UNKNOWN] id=4252 | name=Sean Conselor
+[UNKNOWN] id=4253 | name=Trevor Conselor
+[UNKNOWN] id=4254 | name=Marissa Conselor
+[UNKNOWN] id=4256 | name=Joshepine Danner Counceller
+[UNKNOWN] id=4261 | name=REMAINDER OF Folks
+[UNKNOWN] id=4267 | name=Cecelia McNulty
+[UNKNOWN] id=4268 | name=Josh Gray aka Harry
+[UNKNOWN] id=4269 | name=Joe Berenyi
+[UNKNOWN] id=4274 | name=Bobbi McIntyre
+[UNKNOWN] id=4275 | name=Diana Scott Conselor
+[UNKNOWN] id=4277 | name=Debra Craig West
+[UNKNOWN] id=4278 | name=Pat Counceller Craig
+[UNKNOWN] id=4283 | name=Vickie Conselor
+[UNKNOWN] id=4285 | name=Stephanie Jacobs Conselor
+[UNKNOWN] id=4286 | name=Chanceller Thomas Conselor
+[UNKNOWN] id=4287 | name=Matt Barton
+[UNKNOWN] id=4290 | name=Coombs Coward
+[UNKNOWN] id=4311 | name=Lottie Bowles
+[UNKNOWN] id=4318 | name=Lily Mosley
+[UNKNOWN] id=4322 | name=Nemar Mar Durham
+[UNKNOWN] id=4334 | name=Elva nee Miller Pritchett
+[UNKNOWN] id=4347 | name=Cuff Durham
+[UNKNOWN] id=4351 | name=Alma Mickie
+[UNKNOWN] id=4363 | name=New Castle Courier
+[UNKNOWN] id=4370 | name=Councellor Thomas
+[UNKNOWN] id=4412 | name=Geneva Cuff
+[UNKNOWN] id=4424 | name=Canton N.J.
+[UNKNOWN] id=4429 | name=R. Cuff Thomas
+[UNKNOWN] id=4439 | name=Hazella Sammons Coker
+[UNKNOWN] id=4469 | name=Coleen Davis
+[UNKNOWN] id=4478 | name=Chambers Durham
+[UNKNOWN] id=4481 | name=Young Hazel Chambers
+[UNKNOWN] id=4502 | name=Cecilia Sterrett Coursey
+[UNKNOWN] id=4507 | name=Hope Smith Sterrett
+[UNKNOWN] id=4512 | name=Cecilia Sterrett
+[UNKNOWN] id=4513 | name=Coursey Batty
+[UNKNOWN] id=4531 | name=Attix Carter
+[UNKNOWN] id=4555 | name=Birdella Ridgway
+[UNKNOWN] id=4557 | name=Terri Carter
+[UNKNOWN] id=4567 | name=Alisa Rodriguez
+[UNKNOWN] id=4569 | name=Paige Morgan
+[UNKNOWN] id=4570 | name=Brandon Carter
+[UNKNOWN] id=4590 | name=Son-in-law Peter Parker Custis
+[UNKNOWN] id=4596 | name=Children of Parker Custis
+[UNKNOWN] id=4603 | name=Parker Custis
+[UNKNOWN] id=4611 | name=Munce Dean
+[UNKNOWN] id=4621 | name=Beaverdam Rd -- Johnson
+[UNKNOWN] id=4630 | name=Lewes area
+[UNKNOWN] id=4632 | name=Cornell Harmon
+[UNKNOWN] id=4634 | name=Macklin Harmon
+[UNKNOWN] id=4641 | name=Robby Davis
+[UNKNOWN] id=4646 | name=Libby Davis
+[UNKNOWN] id=4653 | name=Pinkett Davis
+[UNKNOWN] id=4660 | name=Homi Amir Homayouni
+[UNKNOWN] id=4664 | name=Soraya L. Homayouni
+[UNKNOWN] id=4670 | name=Powder Mill Road
+[UNKNOWN] id=4671 | name=Beltsville. MD on Tuesday
+[UNKNOWN] id=4729 | name=Northampton counties
+[UNKNOWN] id=4785 | name=Sabrina Berkley Davis
+[UNKNOWN] id=4790 | name=Drain Miller
+[UNKNOWN] id=4809 | name=Kimberly Cain
+[UNKNOWN] id=4814 | name=Duplesis Wright
+[UNKNOWN] id=4820 | name=Sally Carney Carter
+[UNKNOWN] id=4829 | name=U.S. Marines
+[UNKNOWN] id=4836 | name=Mina Miller
+[UNKNOWN] id=4856 | name=S. Davis Wilson
+[UNKNOWN] id=4857 | name=Bea Davis Hunter
+[UNKNOWN] id=4861 | name=Hunter Davis
+[UNKNOWN] id=4878 | name=Lebanon Rd
+[UNKNOWN] id=4884 | name=Sonja Durham
+[UNKNOWN] id=4887 | name=Freida Russell Durham
+[UNKNOWN] id=4900 | name=Corrine Naomi Durham
+[UNKNOWN] id=4902 | name=Iona Phillena Ikey Durham
+[UNKNOWN] id=4921 | name=Carlton Hilda Durham
+[UNKNOWN] id=4936 | name=Burton Dean
+[UNKNOWN] id=4948 | name=Ned Davis
+[UNKNOWN] id=4954 | name=Orda Arbana Durham Davis
+[UNKNOWN] id=4975 | name=Wilson Seville Davis
+[UNKNOWN] id=4978 | name=Prince Georges
+[UNKNOWN] id=5008 | name=Harlan Leroy Durham
+[UNKNOWN] id=5014 | name=Glendon Peggy Lisa
+[UNKNOWN] id=5016 | name=Livid Durham
+[UNKNOWN] id=5017 | name=Lenora Alice Gavin Durham
+[UNKNOWN] id=5026 | name=Leshia Kelly Durham
+[UNKNOWN] id=5034 | name=GREEN. Wilson
+[UNKNOWN] id=5036 | name=Eveline Durham
+[UNKNOWN] id=5038 | name=Alva Durham
+[UNKNOWN] id=5040 | name=Lulu Durham
+[UNKNOWN] id=5043 | name=Geoffrey A. Garfield Mosley
+[UNKNOWN] id=5060 | name=Howell Calvin Durham
+[UNKNOWN] id=5095 | name=Lishia Ann Kelly
+[UNKNOWN] id=5099 | name=Lishia Marcella DURHAM
+[UNKNOWN] id=5115 | name=Casper DURHAM
+[UNKNOWN] id=5122 | name=Boo MOSLEY
+[UNKNOWN] id=5158 | name=Songo Durham
+[UNKNOWN] id=5169 | name=Carlton William Davis
+[UNKNOWN] id=5172 | name=Noelle Spencer
+[UNKNOWN] id=5173 | name=Melanie Gross Newbrough
+[UNKNOWN] id=5174 | name=Baraka David Noel
+[UNKNOWN] id=5175 | name=Gigi Loraine Gross
+[UNKNOWN] id=5183 | name=Stephanie May Bowers
+[UNKNOWN] id=5185 | name=Rock Anthony Davis
+[UNKNOWN] id=5189 | name=Beverly Gross Spencer
+[UNKNOWN] id=5196 | name=Dominique Ellysse Gross
+[UNKNOWN] id=5197 | name=Belinda Gross Broadus
+[UNKNOWN] id=5199 | name=Paris Ariel Broadus
+[UNKNOWN] id=5200 | name=Kim Overall Mott
+[UNKNOWN] id=5203 | name=Tonye Smith Gross
+[UNKNOWN] id=5204 | name=Milan Kira Broadus
+[UNKNOWN] id=5214 | name=Orda Arbana Durham
+[UNKNOWN] id=5244 | name=McKinley Durham
+[UNKNOWN] id=5250 | name=Colanthe Durham
+[UNKNOWN] id=5261 | name=Rock Davis
+[UNKNOWN] id=5269 | name=Ramada Inn
+[UNKNOWN] id=5271 | name=Marian Durham Cuyjet
+[UNKNOWN] id=5276 | name=Carter Durham
+[UNKNOWN] id=5290 | name=Geneva Wilson Davis
+[UNKNOWN] id=5296 | name=Lebanon Road
+[UNKNOWN] id=5301 | name=Fran Terry
+[UNKNOWN] id=5357 | name=Terry Phillips of Columbia
+[UNKNOWN] id=5367 | name=Colette Carney
+[UNKNOWN] id=5370 | name=Facts Challenged
+[UNKNOWN] id=5374 | name=Bill Stradley
+[UNKNOWN] id=5387 | name=Freddie Wing
+[UNKNOWN] id=5388 | name=Fletcher White
+[UNKNOWN] id=5390 | name=Oria Obyrant
+[UNKNOWN] id=5429 | name=Brett Alan Durham
+[UNKNOWN] id=5460 | name=Jacqueline Durham Briggs
+[UNKNOWN] id=5462 | name=Sandy Bordley
+[UNKNOWN] id=5464 | name=Bonnie Durham Rain
+[UNKNOWN] id=5466 | name=Robin Durham
+[UNKNOWN] id=5467 | name=Beth Burrell
+[UNKNOWN] id=5493 | name=Eveline Durham Green
+[UNKNOWN] id=5517 | name=Buddy Loatman
+[UNKNOWN] id=5518 | name=Gene Cuff
+[UNKNOWN] id=5536 | name=Joe Durham
+[UNKNOWN] id=5539 | name=Thanks to Meghan
+[UNKNOWN] id=5578 | name=Faulkner Dean
+[UNKNOWN] id=5581 | name=Greer Simms Faulkner
+[UNKNOWN] id=5582 | name=Faulkner Durham
+[UNKNOWN] id=5584 | name=Jim Faulkner
+[UNKNOWN] id=5602 | name=WERD in Atlanta
+[UNKNOWN] id=5605 | name=Mutual Network
+[UNKNOWN] id=5608 | name=FAULKNER
+[UNKNOWN] id=5614 | name=Greer SIMMS
+[UNKNOWN] id=5619 | name=Freida Johnson-Gregg
+[UNKNOWN] id=5630 | name=Alma Faulkner Collins
+[UNKNOWN] id=5631 | name=Long Tall Lean Larry Dean
+[UNKNOWN] id=5633 | name=Gould Mosley
+[UNKNOWN] id=5660 | name=Gould Steward
+[UNKNOWN] id=5661 | name=Freeman Pierce
+[UNKNOWN] id=5662 | name=Steward Pierce
+[UNKNOWN] id=5677 | name=Angela Gaines Lamma
+[UNKNOWN] id=5678 | name=Gaines McNatt
+[UNKNOWN] id=5684 | name=Neocia Mae
+[UNKNOWN] id=5685 | name=Pettyjohn Harmon
+[UNKNOWN] id=5692 | name=Bishop James E. Hanzer
+[UNKNOWN] id=5693 | name=Duker Harmon
+[UNKNOWN] id=5699 | name=Jean Mosley Hall
+[UNKNOWN] id=5705 | name=Plain Dealer
+[UNKNOWN] id=5755 | name=Lincoln Harmon
+[UNKNOWN] id=5767 | name=Bill Richardson
+[UNKNOWN] id=5781 | name=Richardson Sammons
+[UNKNOWN] id=5783 | name=PRUDENCE Sammons
+[UNKNOWN] id=5792 | name=Sam Stewart Harmon
+[UNKNOWN] id=5796 | name=Vina Harmon
+[UNKNOWN] id=5798 | name=Willie Ann
+[UNKNOWN] id=5799 | name=Vina Ann
+[UNKNOWN] id=5812 | name=W. Harmon Thomas
+[UNKNOWN] id=5871 | name=Gross Lawson
+[UNKNOWN] id=5872 | name=Mott Thomas
+[UNKNOWN] id=5891 | name=Radia Hall
+[UNKNOWN] id=5910 | name=Madge Street Harmon
+[UNKNOWN] id=5996 | name=Mosely. Raymond Green Durham
+[UNKNOWN] id=6003 | name=Del. He didnt
+[UNKNOWN] id=6023 | name=Can’t seem
+[UNKNOWN] id=6043 | name=Knox Green
+[UNKNOWN] id=6053 | name=Gaines Harmon
+[UNKNOWN] id=6063 | name=New York
+[UNKNOWN] id=6070 | name=Susie Blunt Harmon
+[UNKNOWN] id=6073 | name=Fedora Harmon
+[UNKNOWN] id=6079 | name=Bud Street
+[UNKNOWN] id=6081 | name=Burton Street
+[UNKNOWN] id=6093 | name=Hilton Thomas Dean
+[UNKNOWN] id=6097 | name=Neva Harmon
+[UNKNOWN] id=6099 | name=Hobson Loatman
+[UNKNOWN] id=6101 | name=Brewster Harmon
+[UNKNOWN] id=6121 | name=Children of Robert
+[UNKNOWN] id=6129 | name=Blaine Jackson
+[UNKNOWN] id=6132 | name=Geri Jackson
+[UNKNOWN] id=6133 | name=Layton Jackson
+[UNKNOWN] id=6142 | name=Bill Hart
+[UNKNOWN] id=6143 | name=Punch Hart
+[UNKNOWN] id=6147 | name=Tall Cedar Willard Morris Hughes
+[UNKNOWN] id=6163 | name=Layman Jackson
+[UNKNOWN] id=6165 | name=Pam Durham
+[UNKNOWN] id=6167 | name=Celestine Wright
+[UNKNOWN] id=6169 | name=So Murderkill Hd
+[UNKNOWN] id=6170 | name=Frederic Wright
+[UNKNOWN] id=6171 | name=Celena Wright
+[UNKNOWN] id=6179 | name=Some of William Henry
+[UNKNOWN] id=6197 | name=Lauren Reichard
+[UNKNOWN] id=6198 | name=Abby Reichard
+[UNKNOWN] id=6206 | name=Coolidge Jackson
+[UNKNOWN] id=6210 | name=Janie Jackson
+[UNKNOWN] id=6213 | name=Meredith Earl
+[UNKNOWN] id=6250 | name=Beach Highway
+[UNKNOWN] id=6267 | name=Mattie Jackson Johnson
+[UNKNOWN] id=6269 | name=Megan Johnson
+[UNKNOWN] id=6280 | name=Araminta Jackson
+[UNKNOWN] id=6281 | name=Morgan Jackson
+[UNKNOWN] id=6287 | name=Eastern Star honoree
+[UNKNOWN] id=6292 | name=P.H.A. Honors Sis. Dorothy Johnson
+[UNKNOWN] id=6301 | name=Exa Draine
+[UNKNOWN] id=6328 | name=Dorann Smiling Heart Harmon
+[UNKNOWN] id=6338 | name=Jess Holder
+[UNKNOWN] id=6343 | name=Terry Ferguson
+[UNKNOWN] id=6352 | name=Mr Loatman
+[UNKNOWN] id=6353 | name=Mrs Loatman
+[UNKNOWN] id=6357 | name=Harley Johnson
+[UNKNOWN] id=6360 | name=Fern Bliss
+[UNKNOWN] id=6362 | name=Monts Mosley
+[UNKNOWN] id=6364 | name=Anthalinda Carney Loatman
+[UNKNOWN] id=6374 | name=Agnas Loatman Hobson
+[UNKNOWN] id=6380 | name=Brett Steven Massari
+[UNKNOWN] id=6382 | name=Rivera Massari
+[UNKNOWN] id=6388 | name=C. Ridgeway Morris
+[UNKNOWN] id=6389 | name=Elva Carter
+[UNKNOWN] id=6399 | name=Shining Spirit Gourley
+[UNKNOWN] id=6400 | name=Travis Sammons
+[UNKNOWN] id=6401 | name=Terry Dream Wanderer Sammons
+[UNKNOWN] id=6404 | name=Drummer Morris
+[UNKNOWN] id=6408 | name=Bear Gaines
+[UNKNOWN] id=6410 | name=Eyes Hughes Gaines
+[UNKNOWN] id=6413 | name=Marion Parrish Coker
+[UNKNOWN] id=6415 | name=Seeney
+[UNKNOWN] id=6431 | name=Vennie Mosley Morgan
+[UNKNOWN] id=6439 | name=Radia Hall Morris
+[UNKNOWN] id=6463 | name=Willis Milton Johnson
+[UNKNOWN] id=6474 | name=Ardella Johnson Durham
+[UNKNOWN] id=6482 | name=Adeline Hanzer Morris
+[UNKNOWN] id=6486 | name=Roxanne Radcliffe
+[UNKNOWN] id=6487 | name=Brooke Ashley Boyd
+[UNKNOWN] id=6517 | name=Henny Carey Johnson
+[UNKNOWN] id=6530 | name=Adeline Seeney Mosley
+[UNKNOWN] id=6531 | name=Proud Pony Mosley
+[UNKNOWN] id=6545 | name=DuPont Mosley
+[UNKNOWN] id=6563 | name=Paris Mosley
+[UNKNOWN] id=6595 | name=Paris MOSLEY
+[UNKNOWN] id=6606 | name=Elva Perry Mosley
+[UNKNOWN] id=6607 | name=Kermit Mosley
+[UNKNOWN] id=6608 | name=Elva Mosley
+[UNKNOWN] id=6621 | name=Teen Mosley
+[UNKNOWN] id=6635 | name=Dick Gilbert
+[UNKNOWN] id=6648 | name=Sterrett Henderson Mosley
+[UNKNOWN] id=6650 | name=Lola May Seeney Mosley
+[UNKNOWN] id=6659 | name=Wynder Munson
+[UNKNOWN] id=6686 | name=Lulu Durham Mosley
+[UNKNOWN] id=6693 | name=Dick Carter
+[UNKNOWN] id=6697 | name=Morgan Mosley
+[UNKNOWN] id=6706 | name=Both Annie
+[UNKNOWN] id=6710 | name=Geoffrey A. Ree
+[UNKNOWN] id=6756 | name=Rheba Dean Mosley
+[UNKNOWN] id=6762 | name=Kyongsuk Han Mosley
+[UNKNOWN] id=6764 | name=Han Mosley
+[UNKNOWN] id=6767 | name=Heather Sessomes
+[UNKNOWN] id=6775 | name=Wythena Marie
+[UNKNOWN] id=6778 | name=Renee Muntz
+[UNKNOWN] id=6784 | name=Brittany Elaine
+[UNKNOWN] id=6785 | name=Dakota Richard
+[UNKNOWN] id=6786 | name=Cody Fleming
+[UNKNOWN] id=6788 | name=Jenna Fleming
+[UNKNOWN] id=6789 | name=Justin Fleming
+[UNKNOWN] id=6790 | name=Valerie Susann
+[UNKNOWN] id=6792 | name=Domonic Matteo
+[UNKNOWN] id=6793 | name=Kristina Matteo
+[UNKNOWN] id=6794 | name=Willard Mosley
+[UNKNOWN] id=6795 | name=Prudence Gould Mosley
+[UNKNOWN] id=6797 | name=Leola Reed Morris
+[UNKNOWN] id=6811 | name=Letitia Carter Newlin
+[UNKNOWN] id=6823 | name=Delilah Jackson Norwood
+[UNKNOWN] id=6833 | name=Bill Northern
+[UNKNOWN] id=6868 | name=Jaunita Mosley
+[UNKNOWN] id=6885 | name=Janie Harmon Norwood
+[UNKNOWN] id=6897 | name=Olin Carney
+[UNKNOWN] id=6903 | name=Parrish Miller
+[UNKNOWN] id=6928 | name=Roosevelt Perkins
+[UNKNOWN] id=6936 | name=Kimberly Sammons Ortiz
+[UNKNOWN] id=6939 | name=Lamar Pierce
+[UNKNOWN] id=6946 | name=Ree Mosley
+[UNKNOWN] id=6958 | name=Mabins Parrish
+[UNKNOWN] id=6962 | name=Parrish Durham
+[UNKNOWN] id=6964 | name=Marion Louise
+[UNKNOWN] id=6975 | name=Btry A Fa
+[UNKNOWN] id=6976 | name=Hon disch
+[UNKNOWN] id=6978 | name=Marbache Sector
+[UNKNOWN] id=7006 | name=Maymie Prettyman
+[UNKNOWN] id=7022 | name=Bliss Ricketts
+[UNKNOWN] id=7024 | name=Galya Cooper
+[UNKNOWN] id=7034 | name=IDs anyone
+[UNKNOWN] id=7050 | name=Sina Mosley Ridgeway
+[UNKNOWN] id=7069 | name=Ikey DURHAM
+[UNKNOWN] id=7078 | name=Shanna REED
+[UNKNOWN] id=7089 | name=Emelyn Harris Pierce
+[UNKNOWN] id=7103 | name=Blonnie Sammons McCall
+[UNKNOWN] id=7105 | name=Young Blonnie
+[UNKNOWN] id=7108 | name=Kaye Sammons
+[UNKNOWN] id=7120 | name=Cott Ridgeway
+[UNKNOWN] id=7142 | name=Palmer Ridgeway
+[UNKNOWN] id=7166 | name=Concealler Sammons
+[UNKNOWN] id=7171 | name=Lorenzo Sammons
+[UNKNOWN] id=7175 | name=Em Pierce
+[UNKNOWN] id=7178 | name=Bowles Stith Pierce
+[UNKNOWN] id=7180 | name=Dorcas Ann Ridgway
+[UNKNOWN] id=7188 | name=Ulysses Emery Sammons
+[UNKNOWN] id=7194 | name=Stacey Bliss
+[UNKNOWN] id=7203 | name=Theo Braunskill
+[UNKNOWN] id=7238 | name=Munce Sammons
+[UNKNOWN] id=7258 | name=Jackie Johnson
+[UNKNOWN] id=7268 | name=SP Var
+[UNKNOWN] id=7294 | name=Overstreet Hughes
+[UNKNOWN] id=7299 | name=Bhatty Hughes
+[UNKNOWN] id=7313 | name=Daisey in England
+[UNKNOWN] id=7317 | name=Arbana Birdella Ridgway Ridgeway
+[UNKNOWN] id=7318 | name=Arbana Birdella
+[UNKNOWN] id=7324 | name=Arbana Birdella Ridgeway
+[UNKNOWN] id=7325 | name=Alan Ridgeway
+[UNKNOWN] id=7326 | name=Birdella Ridgeway
+[UNKNOWN] id=7329 | name=Jody Pophan Ridgeway
+[UNKNOWN] id=7335 | name=Jackie Johnson Ridgeway
+[UNKNOWN] id=7336 | name=Debra Ridgeway
+[UNKNOWN] id=7341 | name=Lee Sammons
+[UNKNOWN] id=7350 | name=Tom Reed
+[UNKNOWN] id=7355 | name=Winfred Sammons
+[UNKNOWN] id=7368 | name=Tommy Reeds
+[UNKNOWN] id=7398 | name=Lola Mae
+[UNKNOWN] id=7408 | name=Perkins Sammons
+[UNKNOWN] id=7425 | name=Sterrett Coursey Batty
+[UNKNOWN] id=7429 | name=Willis Alexander Sterrett
+[UNKNOWN] id=7430 | name=Cecilia Eugenia Sterrett
+[UNKNOWN] id=7434 | name=Paris Vaughn Sterrett
+[UNKNOWN] id=7435 | name=Hope Smith
+[UNKNOWN] id=7436 | name=Vaughn Sterrett
+[UNKNOWN] id=7437 | name=Paris Sterrett
+[UNKNOWN] id=7462 | name=Jill Ridgeway
+[UNKNOWN] id=7464 | name=Butch Street
+[UNKNOWN] id=7475 | name=Ina Seeney
+[UNKNOWN] id=7477 | name=Mavis Seeney
+[UNKNOWN] id=7478 | name=Beverley Seeney Phipps
+[UNKNOWN] id=7519 | name=Elnora J. Street Berry
+[UNKNOWN] id=7602 | name=Sir John Hawkins
+[UNKNOWN] id=7689 | name=Eunicey Sockum
+[UNKNOWN] id=7714 | name=Chas Palmer
+[UNKNOWN] id=7736 | name=Hamilton W. Sockum
+[UNKNOWN] id=7812 | name=Asher Thompson
+[UNKNOWN] id=7833 | name=Reginald Hitchens
+[UNKNOWN] id=7834 | name=Layton Hitchens
+[UNKNOWN] id=7837 | name=Susie Hitchens
+[UNKNOWN] id=7840 | name=Mitzie Alexander Ward
+[UNKNOWN] id=7866 | name=Michelle Sammons
+[UNKNOWN] id=7878 | name=Bart Thompson
+[UNKNOWN] id=7900 | name=Colette Carney Wheatley
+[UNKNOWN] id=7907 | name=Al Morris
+[UNKNOWN] id=7911 | name=Renee Johnson Wimmer
+[UNKNOWN] id=7912 | name=Christopher Joseph Daniel Wimmer
+[UNKNOWN] id=7914 | name=Marian Christine Meyer
+[UNKNOWN] id=7919 | name=Rebekah Ann Wimmer
+[UNKNOWN] id=7928 | name=Fredrick Wright
+[UNKNOWN] id=7960 | name=Terry Wilson Davis
+[UNKNOWN] id=7965 | name=Joe STRICKLAND
+[UNKNOWN] id=7972 | name=Lavenia Caroline Jackson Wright
+[UNKNOWN] id=7979 | name=Reba Wright
+[UNKNOWN] id=7989 | name=Talbert Wright
+[UNKNOWN] id=8011 | name=Wynona Jamieson Wright
+[UNKNOWN] id=8013 | name=Whittington Wright
+[UNKNOWN] id=8015 | name=Jamison Wright
+[UNKNOWN] id=8018 | name=Winona Jamison Wright
+[UNKNOWN] id=8037 | name=Geneva Wilson
+[UNKNOWN] id=8075 | name=Bettys retirement dinner
+[UNKNOWN] id=8076 | name=Wittenberg College
+[UNKNOWN] id=8087 | name=Beth Terry
+[UNKNOWN] id=8088 | name=Phillips Thomas
+[UNKNOWN] id=8102 | name=Meghan Phillips
+[UNKNOWN] id=8104 | name=Seth Terry
+[UNKNOWN] id=8109 | name=Barsheba DEAN Mc
+[UNKNOWN] id=8122 | name=Libby Webster Pierce
+[UNKNOWN] id=8123 | name=Billye Pierce Cuff
+[UNKNOWN] id=8124 | name=Deano Cuff
+[UNKNOWN] id=8132 | name=Jamie Adkins
+[UNKNOWN] id=8168 | name=Primrose Elizabeth Thompson
+[UNKNOWN] id=8170 | name=Dale Thompson
+[UNKNOWN] id=8180 | name=Basil Ronnie Thompson
+[UNKNOWN] id=8184 | name=Howdy Thompson
+[UNKNOWN] id=8187 | name=Alsup Davis
+[UNKNOWN] id=8188 | name=Margarite Davis
+[UNKNOWN] id=8194 | name=Lulu Rae Clark
+[UNKNOWN] id=8195 | name=Carlisie Clark
+[UNKNOWN] id=8207 | name=Arlie Benjamin Clark
+[UNKNOWN] id=8209 | name=Corlezia Flower Keeper Cobb Clark
+[UNKNOWN] id=8210 | name=Millie Clark
+[UNKNOWN] id=8215 | name=Leprum Pierce
+[UNKNOWN] id=8216 | name=Lora Pierce
+[UNKNOWN] id=8217 | name=Sherine Pierce
+[UNKNOWN] id=8222 | name=Ferdando E. Davis
+[UNKNOWN] id=8248 | name=Sheila Kathleen Davis
+[UNKNOWN] id=8249 | name=Margarete Davis
+[UNKNOWN] id=8250 | name=Dwayne Davis
+[UNKNOWN] id=8260 | name=Ren A Thompson
+[UNKNOWN] id=8264 | name=Gerald Lee Thompson
+[UNKNOWN] id=8269 | name=Dionne Thomas
+[UNKNOWN] id=8334 | name=Margret Jackson
+[UNKNOWN] id=8340 | name=Preston Morris
+[UNKNOWN] id=8341 | name=Granville Morris
+[UNKNOWN] id=8343 | name=Uscar Morris
+[UNKNOWN] id=8346 | name=Jessie Morris
+[UNKNOWN] id=8349 | name=Delema Street
+[UNKNOWN] id=8352 | name=Wydell Thompson
+[UNKNOWN] id=8354 | name=Layton Thompson
+[UNKNOWN] id=8356 | name=Clarance Thompson
+[UNKNOWN] id=8357 | name=Reggie Thompson
+[UNKNOWN] id=8371 | name=Helena J Thompson
+[UNKNOWN] id=8376 | name=Emeline Thompson
+[UNKNOWN] id=8384 | name=Margurite Thompson
+[UNKNOWN] id=8429 | name=Armenia Thompson
+[UNKNOWN] id=8431 | name=Hansford Goldsborough
+[UNKNOWN] id=8433 | name=Flossie Goldsborough
+[UNKNOWN] id=8439 | name=Lockey Mead Wilson
+[UNKNOWN] id=8450 | name=Philadelphia Johnson
+[UNKNOWN] id=8521 | name=JOHANNA Davis
+[UNKNOWN] id=8535 | name=Reason Davis
+[UNKNOWN] id=8541 | name=Marion C Davis
+[UNKNOWN] id=8545 | name=N Davis Thomas
+[UNKNOWN] id=8552 | name=Shionn John Davis
+[UNKNOWN] id=8614 | name=Katherina Davis
+[UNKNOWN] id=8617 | name=Negro Morris Thomas
+[UNKNOWN] id=8624 | name=Willaum Arthur Morris
+[UNKNOWN] id=8629 | name=Jost Henry Davis
+[UNKNOWN] id=8638 | name=Melisa Molly Street
+[UNKNOWN] id=8639 | name=Clemmon Thompson
+[UNKNOWN] id=8685 | name=Noble Morris
+[UNKNOWN] id=8790 | name=Ardith P Harmon
+[UNKNOWN] id=8814 | name=Adela Davis
+[UNKNOWN] id=8826 | name=Margriet Davis
+[UNKNOWN] id=8829 | name=Andries Davidsen Davis
+[UNKNOWN] id=8838 | name=Leslie Pierce
+[UNKNOWN] id=8842 | name=Rachael Thompson
+[UNKNOWN] id=8844 | name=Betsy Thompson
+[UNKNOWN] id=8845 | name=Littleton Thompson
+[UNKNOWN] id=8850 | name=Ellender Thompson
+[UNKNOWN] id=8853 | name=Lettie Shepard Thompson
+[UNKNOWN] id=8876 | name=Wally Thompson
+[UNKNOWN] id=8877 | name=Coard Thompson
+[UNKNOWN] id=8880 | name=Edmond M Jackson
+[UNKNOWN] id=8894 | name=Mitchel Davis
+[UNKNOWN] id=8910 | name=Leticia Morris
+[UNKNOWN] id=8916 | name=Carlos B Morris
+[UNKNOWN] id=8928 | name=Johanna Josephine Harmon
+[UNKNOWN] id=8941 | name=Winnie Ann Wright
+[UNKNOWN] id=8986 | name=Chaney Thomas
+[UNKNOWN] id=8989 | name=Warner Johnson
+[UNKNOWN] id=9084 | name=Melissa Wright
+[UNKNOWN] id=9098 | name=Lorannah Morris
+[UNKNOWN] id=9143 | name=Laymond William Clark
+[UNKNOWN] id=9145 | name=Benton C Street
+[UNKNOWN] id=9146 | name=Reginald Leon Davis
+[UNKNOWN] id=9169 | name=Bartholamew Thompson
+[UNKNOWN] id=9181 | name=Willis W Wright
+[UNKNOWN] id=9188 | name=Ebenezer Miller
+[UNKNOWN] id=9193 | name=Rebekah Johnson
+[UNKNOWN] id=9277 | name=Rushin Thomas
+[UNKNOWN] id=9294 | name=Ebenezer Wright
+[UNKNOWN] id=9301 | name=Otis Harmon
+[UNKNOWN] id=9362 | name=Netta Green
+[UNKNOWN] id=9396 | name=Snooty Mosley
+[UNKNOWN] id=9477 | name=Otelia Green
+[UNKNOWN] id=9479 | name=Wilmer F Green
+[UNKNOWN] id=9490 | name=Reburn Johnson
+[UNKNOWN] id=9493 | name=Willis Milton Bill Johnson
+[UNKNOWN] id=9508 | name=Ulysses G. Thompson
+[UNKNOWN] id=9563 | name=Temperance Jackson
+[UNKNOWN] id=9568 | name=Lulu Birdetta Harmon
+[UNKNOWN] id=9576 | name=Marris J Reed
+[UNKNOWN] id=9584 | name=Virgel Cottman
+[UNKNOWN] id=9609 | name=Coulter Joseph Harmon
+[UNKNOWN] id=9611 | name=Parnelpa A Penelope Clark
+[UNKNOWN] id=9658 | name=Marian Street
+[UNKNOWN] id=9668 | name=Ceathew Harmon
+[UNKNOWN] id=9696 | name=Dallas Robert Johnson
+[UNKNOWN] id=9703 | name=L.D. Mosley
+[UNKNOWN] id=9708 | name=Sean Carney
+[UNKNOWN] id=9709 | name=Alan Fulton Morris
+[UNKNOWN] id=9715 | name=Stellar Harmon
+[UNKNOWN] id=9754 | name=Felonise Norwood
+[UNKNOWN] id=9772 | name=Ashley Harmon
+[UNKNOWN] id=9798 | name=Francise Harmon
+[UNKNOWN] id=9803 | name=Adelia Harmon
+[UNKNOWN] id=9830 | name=Burton Johnson
+[UNKNOWN] id=9831 | name=Nicy E. Johnson
+[UNKNOWN] id=9833 | name=Minerva E. Johnson
+[UNKNOWN] id=9837 | name=Dorsey E. Johnson
+[UNKNOWN] id=9870 | name=Wingate T Street
+[UNKNOWN] id=9883 | name=Dehlia E Harmon
+[UNKNOWN] id=9913 | name=Elena V. Morris
+[UNKNOWN] id=9916 | name=Salina A. Harmon
+[UNKNOWN] id=9918 | name=Hamrilton W. Harmon
+[UNKNOWN] id=9930 | name=Granville G Harmon
+[UNKNOWN] id=9948 | name=Linia L. Clark
+[UNKNOWN] id=9949 | name=Sydora J. Clark
+[UNKNOWN] id=9950 | name=Faunse H. Clark
+[UNKNOWN] id=9955 | name=Alphonso Clark
+[UNKNOWN] id=9956 | name=Dorman Clark
+[UNKNOWN] id=9960 | name=Maryann Wright
+[UNKNOWN] id=9963 | name=Arabella B. Wright
+[UNKNOWN] id=9989 | name=Hoyt C Morris
+[UNKNOWN] id=9991 | name=Madge Helena Morris
+[UNKNOWN] id=10024 | name=Freeman Nelson Jackson
+[UNKNOWN] id=10050 | name=Vigire Mae Thompson
+[UNKNOWN] id=10071 | name=Burton Dickerson
+[UNKNOWN] id=10072 | name=Ezekiel W Dickerson
+[UNKNOWN] id=10074 | name=Araminta Dickerson
+[UNKNOWN] id=10079 | name=Jean Wright
+[UNKNOWN] id=10098 | name=Donnell Thompson (Biggie)
+[UNKNOWN] id=10100 | name=Comfort Clark
+[UNKNOWN] id=10101 | name=Lavenia Clark
+[UNKNOWN] id=10102 | name=Whittinton Clark
+[UNKNOWN] id=10104 | name=MURDERED Clark
+[UNKNOWN] id=10131 | name=Christopher Ridgeway
+[UNKNOWN] id=10134 | name=Tammy Mosley
+[UNKNOWN] id=10249 | name=Maryann Thompson
+[UNKNOWN] id=10260 | name=Adjoniah R. Harmon
+[UNKNOWN] id=10261 | name=Wingate Ephraim Harmon
+[UNKNOWN] id=10280 | name=Burton H Johnson
+[UNKNOWN] id=10366 | name=Noke Norwood
+[UNKNOWN] id=10374 | name=Jemima Harmon
+[UNKNOWN] id=10422 | name=Wittington Clark
+[UNKNOWN] id=10429 | name=Sina Mosley
+[UNKNOWN] id=10430 | name=Letisha Letty Jack Ridgeway
+[UNKNOWN] id=10438 | name=SylvesterJack Ridgeway
+[UNKNOWN] id=10441 | name=Sinia Jack Ridgeway
+[UNKNOWN] id=10444 | name=Greensbury B. Jack Ridgeway
+[UNKNOWN] id=10458 | name=Noble Noke Norwood
+[UNKNOWN] id=10485 | name=Joanah Durham
+[UNKNOWN] id=10489 | name=Ellenor Durham
+[UNKNOWN] id=10494 | name=Mag Durham
+[UNKNOWN] id=10502 | name=Margaruett Hanzer
+[UNKNOWN] id=10504 | name=Gene O Hanzer
+[UNKNOWN] id=10511 | name=Weldon Hanzer
+[UNKNOWN] id=10515 | name=Minta Harmon
+[UNKNOWN] id=10528 | name=Irine Harmon
+[UNKNOWN] id=10531 | name=Ollie Harmon
+[UNKNOWN] id=10540 | name=Job Harmon
+[UNKNOWN] id=10544 | name=Sheppard Harmon
+[UNKNOWN] id=10547 | name=Shepherd Harmon
+[UNKNOWN] id=10548 | name=Keisiah Harmon
+[UNKNOWN] id=10553 | name=Brent Durham
+[UNKNOWN] id=10576 | name=Bettie J Harmon
+[UNKNOWN] id=10577 | name=Doughas H Harmon
+[UNKNOWN] id=10579 | name=Elmar Harmon
+[UNKNOWN] id=10582 | name=Dewitt Harmon
+[UNKNOWN] id=10662 | name=Oatis Harmon
+[UNKNOWN] id=10683 | name=Juan Johnson
+[UNKNOWN] id=10692 | name=Tay Johnson
+[UNKNOWN] id=10697 | name=Herry Johnson
+[UNKNOWN] id=10705 | name=S. Wright Wilson
+[UNKNOWN] id=10710 | name=Lenis H Hanzer
+[UNKNOWN] id=10712 | name=Manoir Elizabeth Morris
+[UNKNOWN] id=10713 | name=Weldon Lyston Hanzer
+[UNKNOWN] id=10720 | name=Alma Thompson
+[UNKNOWN] id=10729 | name=Blenda A. Jackson
+[UNKNOWN] id=10748 | name=Elsa Harmon
+[UNKNOWN] id=10806 | name=Lindsey Thomas
+[UNKNOWN] id=10808 | name=Rosalind J Davis
+[UNKNOWN] id=10809 | name=Tyrone Evans Davis
+[UNKNOWN] id=10810 | name=Alphonso G Davis
+[UNKNOWN] id=10812 | name=Cherita Davis
+[UNKNOWN] id=10814 | name=Layton Sylvester Davis
+[UNKNOWN] id=10820 | name=Lonenzo Thomas
+[UNKNOWN] id=10848 | name=Gaynor Waters Green
+[UNKNOWN] id=10851 | name=Eulalie Loatman Steward
+[UNKNOWN] id=10883 | name=Sean Ahshapanek
+[UNKNOWN] id=10905 | name=Bailey Elmira Green
+[UNKNOWN] id=10906 | name=Bailey Evelyn Mae Dickerson
+[UNKNOWN] id=10911 | name=Bundy Sr. Wayne Joseph
+[UNKNOWN] id=10912 | name=Burton John Jack
+[UNKNOWN] id=10919 | name=Ellsworth Buddy Coombs
+[UNKNOWN] id=10928 | name=Lular Shuler Dantzler
+[UNKNOWN] id=10930 | name=Ethelda Street Dean
+[UNKNOWN] id=10941 | name=Valerie Goldsboro
+[UNKNOWN] id=10947 | name=Abijah Gould IV
+[UNKNOWN] id=10964 | name=Adella Naomi Hughes
+[UNKNOWN] id=10966 | name=Luella Durham Huntsinger
+[UNKNOWN] id=10975 | name=Gail Street McCall
+[UNKNOWN] id=10978 | name=Preston Lee Morris
+[UNKNOWN] id=10979 | name=Murray Mury Isaac Nichols
+[UNKNOWN] id=10994 | name=Stacey Ridgway-Miller
+[UNKNOWN] id=10999 | name=Edison Emerson Steward
+[UNKNOWN] id=11005 | name=Theressa Corney Swift
+[UNKNOWN] id=11007 | name=Channing Richard Tucker
+[UNKNOWN] id=11010 | name=Millie L Draine Warren
+[UNKNOWN] id=11013 | name=Ord Victor Winrow
+[UNKNOWN] id=11031 | name=Lucetta Pierce
+[UNKNOWN] id=11032 | name=Marietta Pierce
+[UNKNOWN] id=11040 | name=Dale D Turner
+[UNKNOWN] id=11061 | name=Ambrose Turner
+[UNKNOWN] id=11064 | name=H Turner Harmon
+[UNKNOWN] id=11065 | name=Rena Turner
+[UNKNOWN] id=11066 | name=Malinda Turner
+[UNKNOWN] id=11071 | name=Kenn Turner
+[UNKNOWN] id=11074 | name=J. Carmean Thomas
+[UNKNOWN] id=11087 | name=Johnsie Edward Carmean
+[UNKNOWN] id=11093 | name=Sidney Carmean
+[UNKNOWN] id=11095 | name=Malinda Carmean
+[UNKNOWN] id=11097 | name=Tamsey Carmean
+[UNKNOWN] id=11099 | name=Pearson Carmean
+[UNKNOWN] id=11103 | name=Isiac Carmean
+[UNKNOWN] id=11110 | name=Pearsen Carmean
+[UNKNOWN] id=11112 | name=Prudence Carmean
+[UNKNOWN] id=11115 | name=Keziah Carmean
+[UNKNOWN] id=11116 | name=Elmyra Carmean
+[UNKNOWN] id=11117 | name=Zebediah Carmean
+[UNKNOWN] id=11121 | name=Hettie Carmean
+[UNKNOWN] id=11123 | name=Carlton Ingram
+[UNKNOWN] id=11126 | name=Holsey Turner
+[UNKNOWN] id=11128 | name=Willie George Turner
+[UNKNOWN] id=11131 | name=Chauncey Turner
+[UNKNOWN] id=11133 | name=Luke Turner
+[UNKNOWN] id=11135 | name=E Ingram Thomas
+[UNKNOWN] id=11136 | name=R Ingram Thomas
+[UNKNOWN] id=11145 | name=Gardner I. Ingram
+[UNKNOWN] id=11150 | name=Betina Turner
+[UNKNOWN] id=11157 | name=Asrena Turner
+[UNKNOWN] id=11159 | name=Wilmer Turner
+[UNKNOWN] id=11160 | name=Willard Turner
+[UNKNOWN] id=11161 | name=Love Jane Carmean
+[UNKNOWN] id=11164 | name=Harris A Ingram
+[UNKNOWN] id=11165 | name=Bell Ingram
+[UNKNOWN] id=11190 | name=Lincoln Harmon Sr.
+[UNKNOWN] id=11205 | name=Maymie R. Johnson
+[UNKNOWN] id=11207 | name=Harley E. Johnson
+[UNKNOWN] id=11209 | name=L. Clinton Johnson
+[UNKNOWN] id=11210 | name=Lela Morris
+[UNKNOWN] id=11214 | name=Orlenard Morris
+[UNKNOWN] id=11216 | name=Ina Mosley
+[UNKNOWN] id=11225 | name=Georgianna Ridgeway
+[UNKNOWN] id=11231 | name=Burton C. Street
+[UNKNOWN] id=11245 | name=Junior Turner
+[UNKNOWN] id=11249 | name=Boen Clark
+[UNKNOWN] id=11253 | name=Maryland Phoebe Davis
+[UNKNOWN] id=11254 | name=Sidney Clark
+[UNKNOWN] id=11256 | name=Marietta Harmon
+[UNKNOWN] id=11257 | name=Hetty Johnson
+[UNKNOWN] id=11258 | name=Whittington Johnson
+[UNKNOWN] id=11465 | name=Jeffery Hettinger
+[UNKNOWN] id=11472 | name=Unice Palmer
+[UNKNOWN] id=11531 | name=Lorrine Greenage
+[UNKNOWN] id=11662 | name=Job Friend
+[UNKNOWN] id=11665 | name=Isreal Jackson
+[UNKNOWN] id=11666 | name=Polly Handsor
+[UNKNOWN] id=11764 | name=Whittington Durham
+[UNKNOWN] id=11873 | name=Burt Schroeder
+[UNKNOWN] id=11874 | name=Lola Durham
+[UNKNOWN] id=11876 | name=Michelle Bosligo
+[UNKNOWN] id=11878 | name=Cassius Mosley
+[UNKNOWN] id=11879 | name=Cleo Durham
+[UNKNOWN] id=11890 | name=Aldridge J Moore
+[UNKNOWN] id=11897 | name=Emmett C Moore
+[UNKNOWN] id=11899 | name=Geo. H. Moore
+[UNKNOWN] id=11900 | name=R. Jackson Moore
+[UNKNOWN] id=11905 | name=SAM Moore
+[UNKNOWN] id=11907 | name=Robinson Moore
+[UNKNOWN] id=11909 | name=Marita Moore
+[UNKNOWN] id=11917 | name=Nurmala Moore
+[UNKNOWN] id=11918 | name=Loleon Moore
+[UNKNOWN] id=11925 | name=Robt E Moore
+[UNKNOWN] id=11927 | name=Carroll Moore
+[UNKNOWN] id=11935 | name=Kandii Saddler-Moore
+[UNKNOWN] id=11936 | name=T. M. Moore
+[UNKNOWN] id=11938 | name=W. H. Moore
+[UNKNOWN] id=11939 | name=W. C. Moore
+[UNKNOWN] id=11940 | name=M. E. Moore
+[UNKNOWN] id=11942 | name=Texanna Moore
+[UNKNOWN] id=11943 | name=Washington Moore
+[UNKNOWN] id=11946 | name=MOMMA MOORE
+[UNKNOWN] id=11947 | name=unknown slave man Moore
+[UNKNOWN] id=11949 | name=Permelia "Milly" Moore
+[UNKNOWN] id=11951 | name=Cretty Moore
+[UNKNOWN] id=11952 | name=Kittie Moore
+[UNKNOWN] id=11953 | name=Irina June Moore
+[UNKNOWN] id=11956 | name=Lu Moore
+[UNKNOWN] id=11957 | name=F Moore
+[UNKNOWN] id=11962 | name=Marry E Moore
+[UNKNOWN] id=11963 | name=Gladis C Moore
+[UNKNOWN] id=11982 | name=Gavin Bookram
+[UNKNOWN] id=11990 | name=Rena Bookram
+[UNKNOWN] id=12007 | name=Whittington Clark (1812-1927)
+[UNKNOWN] id=12010 | name=Latin Clark
+[UNKNOWN] id=12026 | name=Debrix Miller (died before 1845)
+[UNKNOWN] id=12029 | name=Delorix Miller
+[UNKNOWN] id=12033 | name=Comfort Harmon
+[UNKNOWN] id=12035 | name=Lavina Ann Harmon
+[UNKNOWN] id=12059 | name=Glendon Mosley
+[UNKNOWN] id=12060 | name=Amiel Lee Durham Sr
+[UNKNOWN] id=12063 | name=Liza/Eliza Morris

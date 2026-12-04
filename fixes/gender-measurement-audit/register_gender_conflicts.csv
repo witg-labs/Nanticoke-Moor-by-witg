@@ -1,0 +1,13 @@
+person_id,name,f_signals,m_signals,weak_signal
+18,John Jackson,"F5=[obituaries=[150](she/her=2,he/him=0)]",M1=[cit#12579(fact#13777):'father'],W-M('john')
+232,Jesse Dean Sr,F1=[persons.maiden_name='Dean'],M1=[cit#11970(fact#13168):'father'],W-M('jesse')
+295,Daniel III,F1=[persons.maiden_name='Daniel'],"M1=[cit#445(fact#445):'father', cit#446(fact#446):'father', cit#447(fact#447):'father']",W-M('daniel')
+324,John Durham Jr,F1=[persons.maiden_name='Durham'],M1=[cit#12313(fact#13511):'father'],W-M('john')
+613,James Dean Sr,F1=[persons.maiden_name='Dean'],M1=[cit#11942(fact#13140):'father'],W-M('james')
+702,John Durham Sr,F1=[persons.maiden_name='Durham'],M1=[cit#12315(fact#13513):'father'],W-M('john')
+3904,Cordelia Mosley Carney,F3=[cit#12336(fact#13534):'mother'],M1=[cit#12336(fact#13534):'father'],W-F('cordelia')
+6872,Benjamin Jr,F1=[persons.maiden_name='Benjamin'],"M3=[obituaries=[175](he/him=5,she/her=0)]",W-M('benjamin')
+10395,Daniel David Durham,F3=[cit#13879(fact#15077):'mother'],M1=[cit#12319(fact#13517):'father'],W-M('daniel')
+10492,Daniel Durham Jr,F1=[persons.maiden_name='Durham'],M1=[cit#12320(fact#13518):'father'],W-M('daniel')
+11576,Jesse Dean Jr,F1=[persons.maiden_name='Dean'],M1=[cit#11974(fact#13172):'father'],W-M('jesse')
+11972,Jesse Hedgepeth,F1=[persons.maiden_name='Hedgepeth'],"M1=[rel#32116(parent_of):'father', rel#32120(parent_of):'father']",W-M('jesse')
