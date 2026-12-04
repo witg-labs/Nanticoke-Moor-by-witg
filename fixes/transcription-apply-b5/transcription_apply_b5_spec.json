@@ -1,0 +1,781 @@
+{
+ "package": "transcription-apply-b5",
+ "slug": "transcription-apply-b5",
+ "built": "2026-12-04",
+ "source_verdicts": "document-sweep/BATCH4c_document_page.md + BATCH4d_tombstone.md (2026-12-03 sweep)",
+ "source_audit": "chore/transcription-apply-audit @ bac57508723f8ef3431e1219a2b2a28de96674f4 (per-record pre-states, cross-checked byte-for-byte against the live photos.json export fetched 2026-12-04; the two agree on all 95 records); global baseline re-armed post-b4 (upc non-empty 801)",
+ "baseline_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 801
+ },
+ "expected_post_counts": {
+  "persons": 3846,
+  "facts": 25906,
+  "citations": 35489,
+  "relationships": 3920,
+  "sources": 2720,
+  "person_photos": 3209,
+  "person_obituaries": 122,
+  "personas": 23477,
+  "person_persona_links": 23477,
+  "unified_photo_catalog": 2886,
+  "photo_catalog": 2886,
+  "upc_transcription_nonempty": 845
+ },
+ "records": [
+  {
+   "photo_id": 19,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "bcba081d06168fc00d34140e2658f19c",
+   "new_text": "JOHNSON",
+   "new_md5": "12bf8a78374a596eb6cbbd994b73e2b0"
+  },
+  {
+   "photo_id": 20,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3915768fc6cb0ad3eaf1baac57c42bae",
+   "new_text": "HARMON\nREESE B. — AUG. 9, 1928 — FEB. 26, 2001\nMILDRED B. — JUNE 18, 1927 (no death date carved)",
+   "new_md5": "e8b8b0a7dd9efd3808bebc6b165d5a79"
+  },
+  {
+   "photo_id": 21,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "ca64421beb181003c50f8e61015828ce",
+   "new_text": "JOSEPH M.\nSON OF\nJ.W. & S. [illegible] HARMON\n1926 — 1939",
+   "new_md5": "60e5393ce63c6ab10355321c2a9d696e"
+  },
+  {
+   "photo_id": 35,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d9ed7ac0b797b548c3aa562c8e81ee2b",
+   "new_text": "STREET",
+   "new_md5": "78fce82336bbbdca7f6da7564b8f9325"
+  },
+  {
+   "photo_id": 36,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f0fc86fa1bafcff93b5abfc7ad3fceb0",
+   "new_text": "MARY E.\nAUG. 20, 1890\nJUNE 12, 1975",
+   "new_md5": "6ff3d0d3f62a7e07e38eaa9ccab2b64b"
+  },
+  {
+   "photo_id": 37,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "62a2c1faeeb982610a122d40221fc678",
+   "new_text": "HARRY\nNOV. 25, 1885\nAPRIL 7, 1971",
+   "new_md5": "7e244c3133caabf99697dbcc70d5c69b"
+  },
+  {
+   "photo_id": 38,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d53886ff040876fd222c655dfad4434b",
+   "new_text": "MERVIN EARL\nJUNE 1, 1921\nJULY 15, 1939",
+   "new_md5": "0bd3faf3820d8f539d6bce44c8b49abb"
+  },
+  {
+   "photo_id": 39,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "352af15d813839be4a0581e0a0030aa6",
+   "new_text": "HOWARD N.\nDEC. 4, 1920\nDEC. 5, 1984\nEpitaph across the monument: BEYOND THE SUNSET (partly out of frame here). The surname panel at the monument's base is hidden behind a floral wreath in both photos 39 and 40: surname [illegible].",
+   "new_md5": "e4cdf5ee9562f36407f3b3e7081e453d"
+  },
+  {
+   "photo_id": 40,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3cb197967037d1e405c33338767ba22d",
+   "new_text": "LILLIAN H.\nJAN. 21, 1915\nMAY 12, 1987\nEpitaph: ...THE SUNSET (see photo_id 39). Surname panel obscured by the wreath: [illegible].",
+   "new_md5": "069d05568f451ae112ef5d32e2a63adc"
+  },
+  {
+   "photo_id": 41,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "14c74e84c351dce3e32bfdebe1155ffd",
+   "new_text": "MAULL",
+   "new_md5": "65273a9e6be6ac14908fe117b9baad1a"
+  },
+  {
+   "photo_id": 115,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Text on the flyer: \"SAVE THE DATE! / Haven United Methodist Church / Historical Committee / 1006 S. Main St., Woodstown, NJ 08098 / presents / 'Remembering Berry's Chapel, Quinton, NJ and Honoring Our Ancestors Who Worshipped There' / Saturday, April 18th, 2009 at 5 p.m. / Haven United Methodist Church / More details to follow. / For additional information contact: / Ruth Pierce at [phone number printed on the flyer] / E-mail: [committee e-mail address printed on the flyer]\" (contact details are on the image; not repeated in this report's summary).",
+   "new_md5": "6ec78c3e6ec65710c95c1c93a7d4cd6e"
+  },
+  {
+   "photo_id": 276,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Legible text: \"47 / BLOOMER / Scale 2 Inches to the Mile\" and the inset caption \"Phoebe Carney Miller w/Enoch\". The dozens of small parcel-owner names printed on the plat are below reliable reading size in this scan and are not transcribed; the highlighted parcel's hand label reads \"Phoebe [surname illegible]\".",
+   "new_md5": "5e9ff0a0480e440dccb6225a3ce16936"
+  },
+  {
+   "photo_id": 295,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Text: \"ISLAMIC HOUSE OF WISDOM / Login | Register / SITE SEARCH / 1995\" (seal text: \"ISLAMIC HOUSE OF WISDOM 1995\", with Arabic script).",
+   "new_md5": "c829e781d48b998dea351a1bba2987e0"
+  },
+  {
+   "photo_id": 296,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Text: \"In the Name of God / Assalamu Alaykum, / A Memorial Service will be held in the honor of our late and beloved, Sheikh Abdul Hakim Carney, on Thursday July 19, 2007 at 8:00pm in the Islamic House of Wisdom. / We ask the Almighty God to bless his soul and welcome him to His Heaven. Amen / Islamic House of Wisdom / 22575 Ann Arbor Trail, Dearborn Heights, MI 48127 / Tel: (313) 359-1221 / www.ihwonline.com\" (the announcement is headed by the IHOW masthead: \"Islamic House of Wisdom — Dearborn Heights, Michigan\").",
+   "new_md5": "0449005ad45ceb65dca6c4944594cd6e"
+  },
+  {
+   "photo_id": 409,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Text: \"332 / CHESWOLD COLORED SCHOOL, CHESWOLD, DELAWARE / Frame building, 34' x 26', with a frame addition 18' x 12'. The school contains two class rooms, and two small cloak rooms. There are two small porches. The building is on a concrete foundation and has a shingle roof. The interior walls and ceilings are of plaster board. The floors are of wood. The building is heated by stoves and is lighted by electricity. There are two outside privies. / There are 2.61 acres of land with the school. / Valuation: Land $261.00; Building $2,500.00; Furniture $100.00. Total $2,861.00.\"",
+   "new_md5": "3618002415ae54cacd9db5248afdd496"
+  },
+  {
+   "photo_id": 939,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Typed text transcribed in full: \"DURHAM FAMILY REUNION — JULY 29, 1934 — MILLSBORO, DELAWARE (ON THE STEPS OF THE HOME OF MR. & MRS. BENJAMIN WINKLEMAN — RUTH (STREET) WINKLEMAN, DAUGHTER OF ELMER & HESTER STREET) / DURHAMS, HARMONS, STREETS, SOCKUMS, JOHNSONS, DAVISES, WRIGHTS / 1 Joseph Davis; 2 Robert Davis; 3 Hester (Morris) Davis; 4 William Street, son of Elmer R. Street; 5 Janie (Sockum) Harmon, wife of John A. Harmon; 6 Margaret (Street) Wright, wife of William A. Wright; 7 Lulu Street; 8 Harvey Durham; 9 Mrs. Harvey (Sadie) Durham; 10 Elmer R. Street; 11 Hester (Thompson) Street, wife of Elmer R. Street; 12 James Muntz (Brother to Sadie); 13 Clarence Johnson; 14 Leston Harmon, son of Wilbur & Madgie Harmon; 15 William A. Wright; 16 Annie (Harmon) Wright, wife of John Wright, son of Elwood Wright; 17 Lena Durham, 2nd wife of Elmer Durham; 18 John Wright; 19 Wilbur Harmon (Cobbler); 20 Isaac Harmon, son of John & Sarah (Sockum) Harmon; 21 Elmer Durham; 22 Walter Durham, son of Harvey Durham; 23 John A. Harmon; 24 Walter E. Durham; 25 James Harmon (Hunter & Trapper); 26 Harvey Durham; 27 Sara Jane (Sockum) Harmon, wife of Isaac Harmon; 28 Robert Harmon, son of John A. & Janie Harmon; 29 Mildred Harmon; 30 Wilbur Harmon, son of Wilbur & Madgie Harmon; 31 Madgie (Street) Harmon, wife of Wilbur Harmon; 32 Lillian Draine Wright, wife of Charles (Bill) Wright; 33 Dorothy Davis; 34 Sadie (Street) Norwood, wife of Clarence Norwood; 35 Eunice Harmon, daughter of Isaac & Sara Jane Harmon; 36 Ruth (Street) Winkleman, daughter of Elmer R. & Hester Street; 37 Annie C. Wright; 38 Alberta Coursey, daughter of Robert Harmon; 39 Madeline Harmon; 40 Ethel Harmon, daughter of Wilbur & Madgie Harmon; 41 Eliza (Street) Durham, wife of Elmer Durham; 42 Isaac Harmon, son of Levin & Rebecca Harmon; 43 Margaret Harmon, daughter of Isaac & Sara Jane Harmon; 44 Beatrice Harmon, daughter of Isaac & Sara Jane Harmon; 45 Alberta (Wright) Miller, daughter of William A. Wright; 46 Madeline Hitchens; 47 Madeline Harmon; 48 Dorothy (Street) Harmon, wife of Sylvester Harmon; 49 Robert Draine; 50 Eunice (Harmon) Draine, wife of Robert Draine; 51 Doris Davis, daughter of Robert & Lillie Davis; 52 Lillie Davis, daughter of Hester (Morris) Davis; 53 Ardell Durham, son of Elmer & Eliza Durham; 54 Howard Wright, son of John & Annie Wright; 55 Madeline Harmon, daughter of Wilbur & Madgie Harmon; 56 Doris (Street) Burton, daughter of Elmer R. & Hester Street; 57 Walter Durham (baby), son of Walter E. & Lena Durham; 58 Eliza Harmon, daughter of Isaac & Sara Jane Harmon; 59 Etta (Miller) Street, wife of Lawrence Street; 60 Arzie (Clark) Harmon, wife of Walter Harmon; 61 Lillie May (Johnson) Davis, wife of Robert Davis; 62 Sara Jane (Davis) Kirby, daughter of Robert & Lillie May Davis; 63 Helen Wright, daughter of John & Annie Wright; 64 Hilda Street, daughter of Elmer R. & Hester Street; 65 Eunice Wright, daughter of John & Annie Wright.\" Handwritten margin names around the photograph (partial, as legible): \"Harvey Durham\", \"Joseph, Robert, + Hester Davis\", \"James Muntz\", \"Sara Jane Sockum (wife Issac) [Harmon]\", \"Janie (Sockum) Street\", \"Lena Durham (2nd wife of Elmer)\", \"Walter Durham\", \"Margaret Street\", \"Elmer + Lena Durham\"; the remaining penciled labels are too faint to read reliably and are marked [illegible].",
+   "new_md5": "efc7dd0603277aa8541ab9e1752cbe8d"
+  },
+  {
+   "photo_id": 1028,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Cover text: \"DIARY OF A CONTRABAND / The Civil War Passage of a Black Sailor / WILLIAM B. GOULD IV\".",
+   "new_md5": "27915ec56bad207e3abfee414c20c7ce"
+  },
+  {
+   "photo_id": 1031,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Cover text: \"He Came From Gouldtown… / To Become a Philadelphia Star / of the Negro Baseball Leagues / The story of Negro League Baseball player Harold Gould and his conversations on baseball and life with Dr. Bob Allen\". A signature on the shirt in the cover photo is illegible.",
+   "new_md5": "60ccbd92e62ef76ea744ee6f98ddc224"
+  },
+  {
+   "photo_id": 1124,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "William Hansor's obituary is fully legible: \"WILLIAM HANSOR / William Hansor, a highly respected colored citizen of Townsend, died at his home in that place Friday morning, Jan. 24, 1936, after a short illness. He was born in Delaware June 11, 1857, the son of Thomas and Margaret Hansor. / He married Miss Harriet Driggett Nov. 21, 1878. He leaves to survive him his wife, Mrs. Harriet Hansor, four sons, Marshall Hansor, Townsend, Del.; Robert Hansor, Odessa, Del.; Alec Hansor, Philadelphia, Pa.; Lewis Hansor, West Grove, Pa.; two daughters, Mrs. Neva Johnson, Smyrna, Del.; Mrs. Margaret Wright, Kirkwood, Del.; one sister, Mrs. Henrietta Jones, of Philadelphia; 27 grandchildren and 10 great grandchildren. / Mr. Hansor was a member of the M. E. Church at Taylors Bridge, and had been a class leader for 50 years. His funeral will be held Monday afternoon at 1 o'clock in Taylors Bridge M. E. Church. Interment will be in the adjoining cemetery. Friends may call Sunday evening at his late residence.\" \"CARD OF THANKS / We wish to thank our friends and neighbors for their kindness and sympathy shown us during the illness and death of our beloved husband and father, William Hansor. / Mrs. Harriet Hansor and Family.\" Mrs. Hansor's clipping (line beginnings cropped by the frame; facts as legible): headed \"Funeral Sunday for Mrs. Hansor\"; Mrs. Harriet Hansor of Townsend, widow of William Hansor; funeral at Taylors Bridge M. E. Church Sunday at 2:30 o'clock, Rev. [illegible] H. Brown officiating; interment in the adjoining cemetery; friends may call at the home of her son Marshall in Townsend Saturday [evening]. She was born Harriet Driggett in New Jersey [March] 15, 1859, a daughter of [illegible] Driggett and Mar[illegible]; married William Hansor Nov. 21, [1878]; spent most of her life at Townsend; a member of Taylors Bridge M. E. Church. Survivors: four sons (Marshall, Townsend; Robert, [Odessa]; Alec, Philadelphia; [Lewis], West Grove, Pa.), daughters Mrs. Neva Johnson [Smyrna] and Mrs. Margaret Wright [Kirkwood], 31 grandchildren and [illegible] great-grandchildren; she was preceded in death by a [son? — cropped] Hansor.",
+   "new_md5": "b39bb1c428f18eae6134c780de831fac"
+  },
+  {
+   "photo_id": 1310,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "new_text": "MARY A. JACKSON\n1846 — 19[illegible]\nEDMUND M. JACKSON\n1914 — 1933\nAT REST",
+   "new_md5": "327364176c79dca1b83abdab54e9f618"
+  },
+  {
+   "photo_id": 1311,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "762ba5f7878627c28916f73f55646717",
+   "new_text": "MOTHER\nGRANDSON",
+   "new_md5": "01d263f63711cb11435e5272a3dfb95f"
+  },
+  {
+   "photo_id": 1471,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading transcribed verbatim: \"FACES OF THE CONTEMPORARY AMERICAN NEGRO\". Body text: full-substance summary only (in-copyright magazine text, and partly outside the frame): the text discusses a Chicago family group (the Faulkner family) and the men's work and circumstances in Chicago; the balance of the column is cut off in the scan and cannot be transcribed from this image.",
+   "new_md5": "5bbb09ad219fedd93020b58e28113d9e"
+  },
+  {
+   "photo_id": 1628,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "0c817ef71949c60c49b897da67b3dbc8",
+   "new_text": "Top caption: \"Left to right: Jaclyn 'Quiet Spirit' McNatt; Leola 'Smiles-A-Lot' Morris, her last PowWow, 2002; Paige 'Morning Glory' McNatt.\" Article caption: \"HONOR THY MOTHER: Modern times met ancient tradition Thursday as the friends and family of the late Leola 'Smiles-A-Lot' Morris dedicated a tree to her memory outside Dover's Modern Maturity Center. Morris, who passed away Feb. 12, 2003, was a member of the Nanticoke-Lenni Lenape Tribe and a regular at the MMC, where she was a member of the Steppin' Seniors. The tree was dedicated by Morris' son, Bruce 'Little Drummer' Morris, in a traditional Native American ceremony. 'It is representative of Little Drummer's mother, so she will be part of Mother Earth for all eternity,' explained Morris' friend and fellow celebrant Bob 'Little Eagle' Smith. Shown are Smith, Leola Morris' daughter, Janice Durham, Bruce 'Little Drummer' Morris, Al Sammons, Terry Sammons, Yvonne 'Bright Sparrow' Gourley, John 'Small Bear' Gaines, Sonja Tunnell, Tony Durham and Loretta Gourley. Photo by Jeff Brown.\"",
+   "new_md5": "d0252a226ff9712c37ecf9eee003cc0c"
+  },
+  {
+   "photo_id": 1922,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Handwritten notes, as legible (uncertain words bracketed): above the heads: \"Norma?\", \"Flora?\", \"Rodney Edwards\", \"Mrs (Agnes?) [Green] Pearce Cousins\", \"Ethel ?\", \"Howard Edwards\", \"Henderson 'Pat' Pearce (Uncle)?\", \"Chester Edwards? Uncle\", \"Betty?\", \"M Victor Thomas [Puerto Rican]\", \"Judith Herrod? Privately adopted into family by Pearce descendant\", \"George Jr — my Aunt Emma's husband is probably the hat behind Hazel's head. They had two children [illegible] Carolyn & George Thomas Pearce 1948? [illegible] 25, 1946\"; at the bottom: \"Pearce Family of Bridgeton\" and a further note beginning \"Hey Hall…\" [remainder illegible]. Several pencil words cannot be read reliably and are not guessed.",
+   "new_md5": "3e8970dcf3168fdbfdc7f50949f31791"
+  },
+  {
+   "photo_id": 1933,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "d246979d23cda31192152ad6a44c0b2c",
+   "new_text": "Photo captions verbatim: \"LEVIN SOCKUM AND WIFE, EUNICE RIDGEWAY\" / \"DR. FRANK G. SPECK\". Body text (in-copyright published article; full-substance summary): the article recounts Nanticoke history — harassment by the Iroquois of central New York and encroachment by whites drove the Nanticoke to take refuge among the Iroquois; it quotes the Iroquois policy of adopting subjugated peoples (with a quoted 17th-century passage ending \"…give them a Push. We will secure and defend you against them,\" notes 17–18); it criticizes published sources for silence on the Nanticoke in the critical period and for overemphasis on origin legends (descent from Moorish sailors wrecked off the Atlantic coast, or from an Irish mother and a Negro father, notes 23–24); it cites William H. Babcock's 1899 visit and Frank G. Speck's observations that the community's physical types ranged \"from the European, the mulatto, and the Indian through all the usual gradations.\"",
+   "new_md5": "e359fdb80c42306b165b8c33e1d88c20"
+  },
+  {
+   "photo_id": 1935,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "031963560e518a9ac6496487700ee7dd",
+   "new_text": "Photo captions verbatim: \"HOLLYVILLE SCHOOL\" / \"NANTICOKE INDIAN SCHOOL\" / \"JOHNSON SCHOOL, WARWICK #203\" / \"HARMON SCHOOL\" / \"JOHNSON'S CHAPEL, OLD INDIAN MISSION CHURCH\" / \"INDIAN MISSION CHURCH\" / \"HARMONY CHURCH\" / \"HISTORIC SCENE ON STEPS OF CAPITOL [remainder of this caption is cut off at the page edge]\". Body text (full-substance summary): the article discusses how remnant Indian groups absorbed aboriginal practices into their own cultural frame (quoted passage, note 31); the Nanticoke Indian Association's success and activity until 1936, when the last powwow was held for lack of funds, leaving only churches and schools to hold the community together; economic motives for out-migration; and the author's 1976–1977 fieldwork finding a renewed effort to recapture Indian heritage despite the loss of traditional (especially non-material) traits.",
+   "new_md5": "90c1bce60fdd32a10f8ad794520845c5"
+  },
+  {
+   "photo_id": 1939,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5cee8a6b2c56ee7f33b8a994663e31f7",
+   "new_text": "Heading: \"Nanticoke Craftsmanship and Natural Culture\". Captions: \"YELLOW PINE / FOUR INCH WIDTHS AND SPLIT INTO SPLINTS AT THE LEFT / YELLOW PINE SPLINTS WILL BE SHAVED DOWN INTO SPLINTS TO BE WOVEN INTO UPRIGHTS AND FILLING OF BASKET-WORK EEL POT / STAGE OF YELLOW PINE SPLIT / PINE SPLINT EEL POT / EEL POT ON REVOLVING MOLD / COMPLETED EEL POT / JAMES HARMON, A BASKET MAKER, EXAMINES A BOX TRAP HE HAS MADE\". Second section heading: \"TYPES OF DWELLINGS IN THE COMMUNITY\"; captions: \"LOG HOUSE BUILT BY ISSAC HARMAN'S FATHER / CLARENCE NORWOOD'S HOME / JANIE HARMON STREET'S HOME IN WARWICK, MARYLAND / A BRICK RANCHER / THE BUNGALOW OF WILLIAM AND PATIENCE JOHNSON\".",
+   "new_md5": "ece57e085c89cdc3e696e35a82e6fd7a"
+  },
+  {
+   "photo_id": 1941,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"Changing Architecture within the Community\". Captions: \"HISTORIC HOME OF ISAAC HARMON, NOW OWNED BY JAMES HARMON / HOME OF THEODORE AND ANNIE HARMON / WATERFRONT RESIDENCE ON INDIAN RIVER / HARMAN HOMESTEAD, OCCUPIED BY ISSAC HARMAN / RESIDENCE AT FORK LANDING / LLOYD JOHNSON HOUSE / ISAAC HARMAN'S FARM / JANIE (STREET) HARMON'S HOME / HOME OF THEODORE P. HARMAN\".",
+   "new_md5": "eeadc81754fcb229cb8c1040b20387cf"
+  },
+  {
+   "photo_id": 1943,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"Agricultural Activity\". Captions: \"TOBACCO GROWING ON DELAWARE FARMS IN THE 1880's / THEODORE HARMAN THRESHING WHEAT ON THE ISAAC HARMAN FARM / EPHRAIM LINCOLN HARMAN, SON OF ISAAC HARMAN / NOAH S. HARMON, PUTTING UP HAY AT INDIAN RIVER / THEODORE P. HARMAN (LEFT) WITH BROTHER-IN-LAW LEROY HANDY, COMBINING GRAIN / THE ISAAC HARMAN FARM / ISSAC HARMAN'S FARM / FARMER ISSAC HARMAN AND HIS SON / ISSAC HARMAN AT WORK ON HIS FARM\".",
+   "new_md5": "6e9bb13789ac31a66f769bba0ce09d09"
+  },
+  {
+   "photo_id": 1945,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"Revivalism\" / \"The Families\" / \"BARRANTINE\" / \"BURTON\". Captions: \"CAMP MEETING AT WARWICK, MARYLAND / CAMP MEETING TIME AT WARWICK, MARYLAND / HARMON'S CHAPEL, WARWICK, MARYLAND / ALFRED BARRANTINE, BROTHER-IN-LAW OF ISSAC HARMAN / THOMAS BURTON, HUSBAND OF FONDELLA BURTON / THOMAS BURTON'S STORE / FONDELLA BURTON / FAMILY OF FONDELLA BURTON\".",
+   "new_md5": "f90148320186e600da9e4c129f3f4399"
+  },
+  {
+   "photo_id": 1947,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"COURSEY\". Captions: \"RIDGEWAY MORRIS [top edge, partial] / MRS. IDA CLARK, WIFE OF ISSAC CLARK, AND HER DAUGHTER, ANNA JOHNSON / WILLIAM RUSSELL CLARK (WYNIACC), INDIAN CHIEF / WALTER CLARK, HUSBAND OF ARZIE CLARK / ARZIE CLARK AND CHILDREN: WALTER, WILMER, WILBUR, HILDA, RALPH, HILDA CLARK'S SON, STANLEY / ARZIE CLARK, WIFE OF WALTER CLARK, DAUGHTER OF ISSAC AND SARA JANE HARMON / BILLY CLARK, SON OF WALTER & ARZIE CLARK / HELDIA (SPEED) CLARK, WIFE OF NORMAN CLARK / LILLIE (CLARK) HARMON, DAUGHTER OF RUSSELL CLARK, WIFE OF WESLEY HARMON / NORMAN CLARK — SON OF WALTER AND ARZIE CLARK / MELVIN COURSEY, CECELIA COURSEY (MOTHER), MARSHALL (SONNY) COURSEY AND (BABY) JOHN COURSEY / TAKEN AT BEAVER DAM — FIRST ROW: LILLIAN BATTY, CHARLES COURSEY, MARSHALL COURSEY; SECOND ROW: PARIS STERRETT, SR., JOHN STERRETT, HOPE STERRETT; THIRD ROW: JOHN COURSEY, PARIS STERRETT, JR., BUTCH COURSEY / AMOS COURSEY, BROTHER OF MARSHALL COURSEY\".",
+   "new_md5": "afb937833b60424611fbbc182fc04931"
+  },
+  {
+   "photo_id": 1950,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"DAVIS\". Captions: \"CLARENCE DAVIS, SON OF CHARLES & MINNIE DAVIS / WALTER DAVIS — GRANDSON OF HESTER M. DAVIS / DORIS DAVIS — DAUGHTER OF ROBERT AND LILLIE DAVIS, DENTAL TECHNICIAN AND ARTIST / CONSTANCE, ARDITH, OSCAR, JR., SHIRLEY — CHILDREN OF LILLIAN (DAVIS) AND OSCAR HARMON; SYLVIA, DORIS DAVIS — DAUGHTERS OF ROBERT & LILLIE DAVIS / SYLVIA (DAVIS) PINKETT / BARBARA DAVIS, SABRINA JOHNSON, SHERRI HOPKINS, DENISE JOHNSON, MAUREEN MOSLEY, WANDA HOPKINS / HESTER (MORRIS) DAVIS, DAUGHTER OF HATTIE MORRIS / LILLIAN DAVIS, DAUGHTER OF ROBERT AND LILLIE DAVIS / HARRY, ETHEL, AND DAUGHTER, SHEILA DAVIS WITH AN INDIAN FRIEND AT CHEROKEE, N.C. / REGINALD DAVIS — BROTHER OF WALTER DAVIS AND MACKLIN C. HARMON, SON OF WILBUR AND MADGIE HARMON / CARRIE DAVIS / HERSEL DAVIS, SON OF HESTER (MORRIS) DAVIS / LILLIE MAY (JOHNSON) DAVIS, SON — WILLIAM H. DAVIS, ROBERT H. DAVIS / SARA JANE (DAVIS) KIRBY, SISTER OF ROBERT DAVIS AND ANNIE C. WRIGHT\".",
+   "new_md5": "81720f85411c579468fd0e86d80a3130"
+  },
+  {
+   "photo_id": 1952,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"DRAIN\" / \"DRAINE\" / \"HALL\". Captions: \"HELEN (DRAIN) MAULL, SISTER TO CLARENCE DRAIN / CLARENCE DRAIN, HIS WIFE, LOUISE (MAZE) AND CHILDREN, JOSEPH, WILTON, NANCY & JESSE / THE JACOB DRAINE FAMILY — EDWARD, LILLIAN, MURIEL, BUD, LOUISE, NELLIE, HILDA, DONELDA / AMOS AND LAURA HALL / RADIA (HALL) MORRIS, DAUGHTER OF AMOS AND LAURA HALL / DORIS (HALL) JOHNSON, DAUGHTER OF AMOS AND LAURA HALL / JOSEPH HALL, GRANDCHILD OF AMOS AND LAURA HALL / JACKIE MORRIS, GRANDCHILD OF AMOS AND LAURA HALL / EDNA (HALL) HARMON, DAUGHTER OF AMOS AND LAURA HALL / EVERETT HALL, SON OF AMOS AND LAURA HALL, AND BETTY (JACKSON) HALL, HIS WIFE\".",
+   "new_md5": "5824baaa69f5b0cdf8affa2cdd1851a3"
+  },
+  {
+   "photo_id": 1954,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"HANZER\" / \"HARMON\". Captions: \"ANN PERKINS, HARRIET HANZER, MARSHALL HANZER, ROBERT HANZER, ALEC HANZER / FERDINAND HARMON, EPHRAIM HARMON'S SON / SUSIE (BLUNT) HARMON, WIFE OF FERDINAND HARMON / ROBERT HARMON, FATHER OF JOSEPH W. HARMON / HARVEY HARMON / MARY (GAMES) HARMON, MOTHER OF JOSEPH W. HARMON / WESLEY HARMON, SON OF ISAAC AND SARAH HARMON / ISAAC HARMON, SON OF LEVIN & REBECCA HARMON / NEVA HARMON, DAUGHTER OF HARRIET HANZER / CHARLIE HARMON / NOAH HARMON, SON OF ISAAC AND SARAH HARMON, OWNER OF NOAHS PARK — OWNED AND OPERATED A GRIST MILL AND GROCERY STORE\".",
+   "new_md5": "836e18653e09d73268927c1b1fc9eed1"
+  },
+  {
+   "photo_id": 1956,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"HARMON\". Captions: \"LEVIN T. HARMON, SON OF ISAAC AND SARA HARMON / CORA HARMON, DAUGHTER OF HARRIET HANZER / ELIZA JANE HARMON, 1893– 1918, MOTHER OF HELEN R. HARMON AND GLADYS JACKSON, MARRIED TO RALPH B. HARMON / REBECCA (JACKSON) HARMON, WIFE OF LEVIN T. HARMON / JOSEPH W. HARMON / ISAAC WILLIE HARMAN, HUSBAND OF VINA, FARMER AND LAND OWNER / GOLDIE HARMON / VINA HARMAN — WIFE OF ISAAC WILLIE HARMAN, DAUGHTER OF THEODORE HARMON / RALPH BUMBRAY, JR., GRANDSON OF ISAAC AND SARAH HARMON / ELMER HARMON, SON OF HARRIET HANZER / RALPH B. HARMAN, SON OF ISAAC WILLIE AND VINA HARMAN\".",
+   "new_md5": "45e2f13e7caf7e91442ae7aa717677b5"
+  },
+  {
+   "photo_id": 1958,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"HARMON\". Captions: \"WILLIS STREET AND WIFE, ANNA JANE (HARMON) / THEODORE PARKER HARMAN, SON OF ISAAC WILLIE & VINA, HUSBAND OF ANNIE JOHNSON / ANNIE PATIENCE JOHNSON HARMON, DAUGHTER OF PATIENCE AND WILLIAM ARTHUR JOHNSON / HELEN R. HARMON, DAUGHTER OF ELIZA & RALPH HARMON, HER SON, WILSON AND GRAND DAUGHTER, BEVERLY JEAN / GRANVILLE MORRIS, PHYLLIS (HARMON) MORRIS, JEANETTE HARMON, WANDA (HARMON) RADISH, FRANCIS (HARMON) NORWOOD, FAYE (HARMON) BLANKS / FEDORA HARMON AND SONS, GREGORY, GERALD, JOSEPH, LEONARD / JAMES HARMAN, HUNTER & TRAPPER, MADGIE (STREET) HARMAN AND HER HUSBAND WILBUR (COBBLER) / RACHAEL HARMON, ANNIE P. HARMON, ROHNEER HARMON, KENNETH HARMON / ANNA JOHNSON HARMON AND THEODORE HARMON / FRED HARMON / LESTON A. HARMON (SHORTY), SON OF WILBUR AND MADGIE HARMON / MYRTLE (SAMMONS) HARMON, DAUGHTER OF SADIE RIDGEWAY & GEORGE SAMMONS, MOTHER OF 13 CHILDREN: CECILE, MYRTLE, LORRAINE, ELENA, BETTY, JAN, MARIAN, BEATRICE, JUNE & CONRAD / SYLVESTER HARMON AND WIFE, DOROTHY (NORWOOD); ROBERT DRAINE AND WIFE, EUNICE (HARMON), THEIR GRANDSON, DELANO / RONALD ORTIZ AND HIS WIFE DEBORAH (JACKSON) AND SON, ANDREW\".",
+   "new_md5": "7779d0a4e7ca2e33f958a545208fb606"
+  },
+  {
+   "photo_id": 1960,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"HITCHENS\" / \"JACKSON\". Captions: \"MILDRED HITCHENS NORWOOD, 4 YEARS OLD TAKEN AT FRIENDSHIP CAMP MEETING, DAUGHTER OF DONALD HITCHENS / JOSHUA HITCHENS, INDIAN RIVER HUNDRED, FATHER OF JOHN ROBERT HITCHENS / DONALD HITCHENS, SON OF EDITH HITCHENS / EDITH (WRIGHT) HITCHENS, DAUGHTER OF DAVID WRIGHT AND HER DAUGHTER MADLINE HITCHENS / SARAH STREET, GRANDMOTHER OF JANIE JACKSON AND EMILINE, HER DAUGHTER / JAMES JACKSON, SON OF WESLEY JACKSON, BROTHER OF ROBERT JACKSON / MARY ELIZABETH (JACKSON) DAVIS / JOHN A. JACKSON, 1840–1915 / LYDIA ANN (WRIGHT) JACKSON, SISTER OF DAVE WRIGHT AND PATIENCE (WRIGHT) JOHNSON, WIFE OF ROBERT JACKSON\".",
+   "new_md5": "c94a0ee5a8161fbb88cd4c9fdfd97eb3"
+  },
+  {
+   "photo_id": 1962,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"JACKSON\". Captions: \"ELENA MORRIS AND HER MOTHER, MARY (JACKSON) MORRIS / GLADYS (HARMON) JACKSON, WIFE OF BLAINE JACKSON / LAYTON JACKSON, BROTHER TO BLAINE JACKSON / LAYMAN JACKSON, SON OF JANIE JACKSON / ORVILLE JACKSON, SON OF JANIE JACKSON / DELILAH, SAMUEL B. MEREDITH, WILLIAM EARL AND THEIR MOTHER, JANIE JACKSON / BLAINE JACKSON, AND HIS DAUGHTER, GERI / CAROLINE (JACKSON) WRIGHT, SALLY (JACKSON) HUGHES, ALICE (JACKSON) WEBB, REBECCA (JACKSON) REED, PERRY HUGHES, DANIEL JACKSON, LEVIN JACKSON, ARTHUR JACKSON / PRESTON, SON OF SAMUEL H. AND MARY JACKSON\".",
+   "new_md5": "6fb26ac7d74c22d623a80864d251113b"
+  },
+  {
+   "photo_id": 1964,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"JOHNSON\". Captions: \"VIOLA MUNTZ, DAUGHTER OF FRANCIS MUNTZ AND SADIE (JOHNSON) MUNTZ / FANNIE (JOHNSON) RAYMOND, DAUGHTER OF EVA & CHARLES JOHNSON / MARTHA MUNTZ, DAUGHTER OF FRANCIS MUNTZ AND SADIE (JOHNSON) MUNTZ / CLIFFORD JOHNSON / YVONNE (RAYMOND) BERNADINA, DAUGHTER OF ALDIS (TOADY) AND FANNIE RAYMOND / RETURN JOHNSON / CLARENCE GILBERT JOHNSON, SON OF DORSEY & ANNA (CLARK) JOHNSON / WILHEMINA JOHNSON PIERCE / CLINTON JOHNSON, CUSTIS JOHNSON, ELLA JOHNSON, CHILDREN OF PATIENCE & WILLIAM ARTHUR JOHNSON / MABLE JOHNSON, LEON JOHNSON, CHILDREN OF ELIZA & WILLIAM HOWARD JOHNSON / ANNA (CLARK) JOHNSON 1892–1965, HER HUSBAND, DORSEY E. JOHNSON 1892–1969, AND CAROLINE (JACKSON) WRIGHT 1877– 1961\".",
+   "new_md5": "99c8abd005eba3da93858a89ba151899"
+  },
+  {
+   "photo_id": 1966,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"JOHNSON\". Captions: \"WILLIAM ARTHUR JOHNSON, SON OF WHITTINGTON JOHNSON, A FOUNDER OF INDIAN MISSION CHURCH / NELSON JOHNSON, SON OF PATIENCE AND W.A. JOHNSON, AND HIS BRIDE, LOTTIE WRIGHT, DAUGHTER OF SARAH & WILLIAM WRIGHT / PATIENCE (WRIGHT) JOHNSON, SISTER OF DAVE WRIGHT / SARAH JANE (JOHNSON) BURTON, DAUGHTER OF ELLA & ED JOHNSON / ELIZA ANN (HARMON) JOHNSON, DAUGHTER OF ISAAC HARMON AND SARA JANE SOCKUM / ELDRIDGE JOHNSON, MARRIED TO MATTIE JACKSON / LAURA & FLORENCE JOHNSON, DAUGHTERS OF EMMA JANE AND SAMUEL JOHNSON / MATTIE JACKSON (JOHNSON) / HARLEY E. JOHNSON, BARNARD JOHNSON, SON OF ELIZA ANN & WILLIAM HOWARD JOHNSON / WILLIAM HOWARD JOHNSON, SON OF WILLIAM ARTHUR AND PATIENCE JOHNSON, MARRIED TO ELIZA ANN HARMON / LUCY JOHNSON / HELEN JOHNSON\".",
+   "new_md5": "32c69f7827e76fdb9ced669a09f763a6"
+  },
+  {
+   "photo_id": 1967,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"MILLER\" / \"MORRIS\". Captions: \"SALLY (MILLER) CLARK, DAUGHTER OF MARY (MILLER) DRAIN, FREDERICK MILLER'S AUNT / MRS. ROSIE MILLER & MR. WILL MILLER, PARENTS OF: ROLAND MILLER, ELSIE (MILLER) JACKSON, ETTA (MILLER) STREET, DELIMA (MILLER) HARMON / MARY MILLER DRAIN, MOTHER OF SALLY (MILLER) CLARK, FREDERICK MILLER'S GRANDMOTHER / SARAH ADELINE MORRIS, MOTHER OF MARY MORRIS JACKSON AND CHARLIE MORRIS / EDGAR MORRIS AND HIS COUSIN, MARY (MORRIS) JACKSON / CHARLIE MORRIS / DAVID MORRIS, SON OF EARL & BETTY MORRIS / HATTIE MORRIS / EARL MORRIS, SON OF DAVID MORRIS & LIZA (JOHNSON) MORRIS / ROY MORRIS / DAVID MORRIS / ELLEN G. MORRIS, HER MOTHER, SARAH JANE (HARMON) MORRIS AND SISTER ALBERTA COURSEY, WITH HER DAUGHTER, RHONDA\".",
+   "new_md5": "8e506fdde2f540f7ec67c00947574263"
+  },
+  {
+   "photo_id": 1968,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"MOSLEY\". Captions: \"DUPONT MOSLEY / RAYMOND MOSLEY, SON OF HARRY & MAGGIE MOSLEY / LILLIE MOSLEY, DAUGHTER OF HARRY & MAGGIE MOSLEY / MAMIE MOSLEY, OSCAR WRIGHT, MABEL JOHNSON / ELLA (MOSLEY) BURTON / CHARLES MOSLEY, STORE KEEPER — MARRIED TO BERTHA WRIGHT / RUFUS MOSLEY, BROTHER TO CHARLES MOSLEY, BERTHA DAVIS / TEEN MOSLEY, MOTHER OF CHARLES & WILL MOSLEY / MYRTLE MOSLEY / DELORES HOOPER, THE GRAND-DAUGHTER OF HARRY MOSLEY / NORA MOSLEY, BESSIE MORRIS / ADDIE MOSLEY, WIFE OF WILL MOSLEY / WILL MOSLEY, BROTHER TO CHARLES MOSLEY, JAMES STREET, SON OF ETTA & LAWRENCE STREET / MAURICE MOSLEY FAMILY: MAURYM MAURICE, MAUREEN, ARDITH, MAURICE / CARLTON MOSLEY, SON OF HARRY & MAGGIE MOSLEY\".",
+   "new_md5": "bea67befca174556f73e6cb85d151bd8"
+  },
+  {
+   "photo_id": 1970,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"NORWOOD\". Captions: \"FREDERICK NORWOOD, SON OF RICHARD & JANIE NORWOOD / ROBERT NORWOOD, BROTHER OF LUTHER NORWOOD, SHIP CAPTAIN, HUDSON RIVER, NEW YORK / ARTHUR HILL NORWOOD, SON OF GEORGE NORWOOD / SARAH NORWOOD, DAUGHTER OF LUTHER NORWOOD / JANIE (HARMON) NORWOOD, AND HUSBAND, RICHARD LUTHER NORWOOD / CLARENCE NORWOOD, SON OF GEORGE NORWOOD / VINCENT NORWOOD, NEPHEW OF LUTHER NORWOOD / LUTHER NORWOOD, SON OF SAMUEL B. NORWOOD / THOMAS NORWOOD, SON OF GEORGE NORWOOD / CORA, AGNES, DELORES, HILDA, DAUGHTERS OF CLARENCE & LORETTA NORWOOD, ALL SCHOOL TEACHERS / ROBERT SYLVESTER NORWOOD\".",
+   "new_md5": "37bacc16e9cf3c9cbfee4d3e75686bb2"
+  },
+  {
+   "photo_id": 1972,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"PRETTYMAN\" / \"RIDGEWAY\" / \"SAMMONS\" / \"SOCKUM\". Captions: \"MAYMIE PRETTYMAN, DAUGHTER OF JAMES & PRISCILLA PRETTYMAN / JAMES AND PRISCILLA PRETTYMAN, PARENTS OF MAGGIE MOSLEY / RHODA RIDGEWAY, GRANDMOTHER OF MYRTLE HARMON / SADIE (RIDGEWAY) (SAMMONS) MORRIS AND ELSIE RIDGEWAY, DAUGHTERS OF RHODA RIDGEWAY; SADIE MORRIS — MOTHER OF GEORGE SAMMONS, MYRTLE HARMON AND ARZIE CLARK / IDA (WRIGHT) SAMMONS, DAUGHTER OF DAVID WRIGHT, CHARLIE SAMMONS, HER HUSBAND, CHILDREN, OSCAR AND HELEN (JOHNSON) / GEORGE SAMMONS, SON OF SADIE (RIDGEWAY) SAMMONS-MORRIS AND GEORGE SAMMONS / WILL AND EDITH SAMMONS, GEORGE SAMMONS' BROTHER, AND BABY, MYRTLE HARMON'S UNCLE / VIRGINIA (STREET) SAMMONS, DAUGHTER OF ELMER STREET / STEVEN SOCKUM / MAMIE SOCKUM SEARLES / SARAH SOCKUM, WIFE OF ISSAC HARMON\".",
+   "new_md5": "cb15bd5a0cf1f7e2d31c2927e2637825"
+  },
+  {
+   "photo_id": 1974,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"STERRETT\" / \"STREET\". Captions: \"JOHN ALBERT STERRETT / SUSAN STERRETT, GRANDMOTHER OF CECELIA COURSEY / LILLIAN STERRETT, PARIS STERRETT, LINDA (MOSLEY) STERRETT, MOTHER, CECELIA STERRETT, WILLIS STERRETT, AND JACK STERRETT / AMELIA STREET / DAVID P. STREET / ARZELIA (STREET) HARMON, DAUGHTER OF AMELIA STREET / MARVIN HARMON, FEDORA HARMON, GARDINER STREET, JR., ALMEDA STREET, HOLDING THELMA HARMON, GARDINER STREET, LYDIA NORWOOD, BUD STREET, HATTIE STREET, BURTON STREET / SARAH DAISEY, FLORINE STREET'S MOTHER / BENJAMIN A., RICHARD C., HAROLD C. AND WILDON A. AND FATHER, ELMER R. STREET — FATHER OF 27 CHILDREN — SON OF DAVID R. STREET, A FOUNDER OF INDIAN MISSION CHURCH / BURTON STREET, SON OF ROBERT & MATILDA STREET / MARY THOMPSON STREET AND DAUGHTER BEATRICE / HATTIE STREET, ROBERT STREET, MATILDA STREET / MILDRED STREET, DAUGHTER OF ROBERT & MATILDA STREET\".",
+   "new_md5": "4d7466874d56adfbd4cdc48236991b50"
+  },
+  {
+   "photo_id": 1976,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"STREET\". Captions: \"EVERETT STREET AND CHILDREN: / BUTCH, / RICKY, / LUCY / HELEN STREET ALEXANDRA, DAUGHTER OF DAVID STREET / MITZIE WARD, DAUGHTER OF HELEN STREET ALEXANDER / WINGATE AND SARAH STREET / ISABELLE STREET HARMON, WIFE OF JOSEPH W. HARMON / LAWRENCE & ETTA STREET AND THEIR SON, VINCENT, AT HASKELL INSTITUTE — LAWRENCE, KANSAS / LEVI STREET, SON OF HOWARD & MARY STREET / CLARENCE STREET, SON OF DAVID STREET, & JAMES STREET, SON OF LAWRENCE STREET / HARRY STREET AND HIS WIFE, MARY (THOMPSON) / LINDA JOHNSON, DAUGHTER OF BEATRICE (STREET) JOHNSON, HONOR GRADUATE FROM SOUTHERN CALIF. UNIV., LOS ANGELES LAW SCHOOL / MELVIN STREET, SON OF MARTHA & ALBERT STREET AND PATIENCE G. HARMON\".",
+   "new_md5": "bb002c7e6c302707e46c31f4fa226337"
+  },
+  {
+   "photo_id": 1978,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headings: \"THOMPSON\" / \"WRIGHT\". Captions: \"ASBURY THOMPSON, BROTHER OF ASHER & BARTH THOMPSON / SARAH AND JOHN THOMPSON, PARENTS OF ADDIE THOMPSON / ASHER THOMPSON, FATHER OF MARY (THOMPSON) STREET / ADDIE THOMPSON, MAY (THOMPSON) HITCHENS (DAUGHTER OF ADDIE THOMPSON); CHILDREN OF MAY HITCHENS: REGINALD, LAYTON, THELMA, SARA, SUSIE / BARTHOLOMEW THOMPSON, BROTHER OF ASHER & ASBURY THOMPSON / LOTTIE (WRIGHT) JOHNSON AND NEICE [sic] EXA (HARMON) DRAINE / REBA WRIGHT, DAUGHTER OF ELWOOD & CAROLINE WRIGHT / LOTTIE WRIGHT AND HER MOTHER SARAH WRIGHT / LAURA (CARNEY) WRIGHT, WIFE OF AUGUSTUS WRIGHT / AUGUSTUS WRIGHT, OWNER OF BEAVER DAM PARK\".",
+   "new_md5": "b46528b2b08841d620ec8ce94e6229cd"
+  },
+  {
+   "photo_id": 1980,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"WRIGHT\". Captions: \"GERTRUDE WRIGHT, SARAH NORWOOD, ANNIE C. WRIGHT / IDA PATIENCE (JOHNSON) WRIGHT, WIFE OF WARREN T. WRIGHT AND GREAT- GRANDDAUGHTERS CONCHITA & LILLIE WRIGHT / ALBERTA (WRIGHT) MILLER, AND SONS, DAUGHTER OF WILLIAM & SARAH WRIGHT / MARSHALL WRIGHT — 1904–1926, SON OF ELWOOD & CAROLINE WRIGHT / MARIE, LILLIE, BERTHA, WARREN, IDA, ROBERT, ROY AND WILLIAM WRIGHT / WILLIAM A. WRIGHT, MARRIED TO SARAH WRIGHT / WILL WRIGHT AND SON ALDEN / RETURN WRIGHT, SON OF WILLIAM & SARAH WRIGHT / WESLEY, ALBERTA, AGNES, AND CHARLES (BILL) WRIGHT, CHILDREN OF ELWOOD & CAROLINE WRIGHT\".",
+   "new_md5": "d9b89b911800a8ece853c66059f1f0cd"
+  },
+  {
+   "photo_id": 1982,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Heading: \"WRIGHT\". Captions: \"WALTER T. WRIGHT AND DAUGHTER JUNE / LILLIAN (DRAINE) WRIGHT, WIFE OF CHARLES (BILL) WRIGHT / ROBERT C. WRIGHT / HARRY WRIGHT, SON OF SARAH AND WILLIAM A. WRIGHT / HOWARD J. WRIGHT, SON OF WILL WRIGHT / CONSUELA DUPLESIS, DAUGHTER OF AUGUSTUS WRIGHT / ANNA C. DAVIS WRIGHT, WIFE OF WALTER B. WRIGHT / WALTER B. WRIGHT, SON OF DAVID WRIGHT, OLDEST LIVING ASSOCIATION MEMBER / RONNEY WRIGHT, GRANDSON OF WILL WRIGHT / WILLIAM E. WRIGHT, GRANDSON OF WILL WRIGHT\".",
+   "new_md5": "3fdb418b50fb4ea7cbccea5d166c3227"
+  },
+  {
+   "photo_id": 2271,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Caption: \"MRS. LYDIA SHEPPARD, Daughter of Benjamin and Phoebe Gould, Who Lived to be 102 Years Old, and Was the Head of Her Son's Household Till the Last Day of Her Life.\"",
+   "new_md5": "7c56fd3a17e766483433ff1d38dc32f0"
+  },
+  {
+   "photo_id": 2295,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Caption: \"JAMES STEWARD. Taken when Visiting His Daughter, Mrs. Felts, in Wilmington, Delaware.\"",
+   "new_md5": "9209b909b585bd85bfc4325809c0c515"
+  },
+  {
+   "photo_id": 2296,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Caption: \"MRS. REBECCA STEWARD, Daughter of Benjamin and Phoebe Gould, Wife of James Steward, and Mother of the Steward Group of Three Sons and Three Daughters.\"",
+   "new_md5": "4bdc37ca1ce00a93dd48c4546c236a20"
+  },
+  {
+   "photo_id": 2297,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Caption: \"MRS. WILLIAM STEWARD.\"",
+   "new_md5": "5c6826a69b89ea075ef893a6f17b9dcc"
+  },
+  {
+   "photo_id": 2335,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Cover text: \"SURVIVING INDIAN GROUPS OF THE EASTERN UNITED STATES / BY / WILLIAM HARLEN GILBERT, Jr. / Library of Congress, Washington, D. C. / FROM THE SMITHSONIAN REPORT FOR 1948, PAGES 407–438 / (PUBLICATION 3974) / SMITHSONIAN INSTITUTION / WASHINGTON / D. C.\" The seal reads \"FOR THE INCREASE AND DIFFUSION OF KNOWLEDGE AMONG MEN — SMITHSONIAN INSTITUTION, WASHINGTON 1846.\"",
+   "new_md5": "7c1d836b7e3acd305c27d027d223a117"
+  },
+  {
+   "photo_id": 2351,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Title page: \"ANNALS OF PHILADELPHIA AND PENNSYLVANIA IN THE OLDEN TIME: OR, MEMOIRS, ANECDOTES, AND INCIDENTS OF PHILADELPHIA AND ITS INHABITANTS FROM THE DAYS OF THE FOUNDERS. BY WILLIS P. HAZARD. PHILADELPHIA: EDWIN S. STUART, 9 SOUTH NINTH STREET.\" Excerpt 1, \"The Last of the Lenapes, p. 161\" (summary of the public-domain text): the Lenni Lenapes and the Mengwes (Iroquois) were the two great nations of the continent; the Lenapes, migrating eastward, defeated the Alligwes (from whom \"Alleghany\" derives), then joined the Mengwes to expel them; the Lenapes divided into the Turtle (Unamis), Turkey (Unalachtgo), and Wolf (Minsi) tribes, and into many sub-tribes including the Shawnees, Nanticokes, Susquehannas, and Shackamaxons; after years of war the Mengwes formed the Five (later Six) Nations confederation, which conquered or disarmed the Lenapes; those near New Jersey and Pennsylvania were called Delawares by the English; the Iroquois compelled their removal from the Delaware in 1744; many went to Ohio (Delaware County), then crossed the Mississippi to Kansas, and in 1869 were removed to the Indian Reservation and partly incorporated with the Cherokees; Tamenend was not the last of the Lenni Lenapes, nor did the tribe die out. Excerpt 2, \"Governor Morris and Indian Scalps, p. 166\" (summary): in 1756 Governor Robert Hunter Morris offered a reward of seven hundred pieces of eight, raised by subscription among the inhabitants of Philadelphia, for the heads of Shingas and Captain Jacobs, chiefs of the Delaware nation, and in April offered $130 for every male or female Indian prisoner over ten years old, $130 for the scalp of every male Indian above ten, and $50 for every female scalp; the text notes this was Governor Morris's own act, not the Penn family's, and quotes Thomas Penn's letter of July 10, 1756 regretting that war had not been declared against the Delaware Indians and preferring attacks in small parties with women and children taken prisoners over scalp bounties, \"as it encourages private murder.\"",
+   "new_md5": "6472d13721f95307070ef888976a68ca"
+  },
+  {
+   "photo_id": 2677,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "2f2992c7021e1185b54e0c40d6b3dee4",
+   "new_text": "WM. [illegible]ARNEY\nCO. F.\n32 U.S.C.T.\n(The surname's first letter is worn smooth; it is consistent with the catalogued CARNEY but cannot be confirmed from this image alone.)",
+   "new_md5": "91982409271d16c8a591dce933eddca8"
+  },
+  {
+   "photo_id": 2702,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "a7718eef7a82fc3eda5c7497ef115d80",
+   "new_text": "MOTHER\nSARAH COKER\nThe broken stone fragments at left (a different stone, only partly in frame) read: ...DIED APRIL 22ND 1919 / AGE 72 YEARS and WAS BORN / APRIL [illegible] / 18[illegible].",
+   "new_md5": "a0264d6bde753f26dfc4ed88246d0a1e"
+  },
+  {
+   "photo_id": 2817,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b1a028c774093ffbf8db19e6f0fe3219",
+   "new_text": "ELISHA DURHAM\nSon of\nJoel Durham\nDied\nJuly 17, 1891\nAged\n54 yrs. & 9 mos.",
+   "new_md5": "ccaf83f25564022b2fc2011e2fb6da01"
+  },
+  {
+   "photo_id": 2822,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headline and photo captions verbatim: \"AMERICA'S OLDEST NEGRO COMMUNITY / Gouldtown traces its history back 250 years, began with an interracial marriage / Deserted log cabin built in colonial times is mute reminder of early history of storied New Jersey community, now a 250-year-old settlement whose 3,000 inhabitants are light-skinned descendants of original settlers. / Modern five-room house is home of textile worker Nelson Gould, his wife and daughter, Matilda, three of 800 living descendants of Gould, the 'black coachman' for whom the settlement was named. According to legend, most Goulds in U. S. had origin in town. / Garageman Clayton R. Gould also farms 15-acre plot, leaves village only to take vacations. / Oldest citizen Mrs. Emma Gould Durrisoe, 82, has never left settlement, spends much of time on veranda in 200-year-old rocker. / Foundry moulder Fenwick Wright bears name after Gouldtown founder John Fenwick, who arrived in America in 1675. / Model Bernice Herrod commutes to Philadelphia where she is employed at Temple University School of Fine Art.\" Body text (in-copyright magazine article; full-substance summary): Gouldtown, N.J., a farm community 40 miles from Philadelphia, is presented as possibly the oldest colored settlement in America; the land was bought by founder John Fenwick in 1675, and the community took its name from a Black man named Gould who married Elizabeth Fenwick, the wealthy colonist's granddaughter — a union that caused a scandal; over 800 Goulds still live in the five square miles, with 1,000 Pierces, 300 Murrays, 200 Cuffs, and 100 Wrights (the five principal family names); the town reared a Methodist bishop, one of the first colored chaplains in the U.S. Army, and Seneca Bishop, probably the first colored postmaster in the country.",
+   "new_md5": "93362194dbdf5b5c8e9ca04f5a9bfa19"
+  },
+  {
+   "photo_id": 2823,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headline and photo captions verbatim: \"AMERICA'S OLDEST NEGRO COMMUNITY / Gouldtown traces its history back 250 years, began with an interracial marriage / Deserted log cabin built in colonial times is mute reminder of early history of storied New Jersey community, now a 250-year-old settlement whose 3,000 inhabitants are light-skinned descendants of original settlers. / Modern five-room house is home of textile worker Nelson Gould, his wife and daughter, Matilda, three of 800 living descendants of Gould, the 'black coachman' for whom the settlement was named. According to legend, most Goulds in U. S. had origin in town. / Garageman Clayton R. Gould also farms 15-acre plot, leaves village only to take vacations. / Oldest citizen Mrs. Emma Gould Durrisoe, 82, has never left settlement, spends much of time on veranda in 200-year-old rocker. / Foundry moulder Fenwick Wright bears name after Gouldtown founder John Fenwick, who arrived in America in 1675. / Model Bernice Herrod commutes to Philadelphia where she is employed at Temple University School of Fine Art.\" Body text (in-copyright magazine article; full-substance summary): Gouldtown, N.J., a farm community 40 miles from Philadelphia, is presented as possibly the oldest colored settlement in America; the land was bought by founder John Fenwick in 1675, and the community took its name from a Black man named Gould who married Elizabeth Fenwick, the wealthy colonist's granddaughter — a union that caused a scandal; over 800 Goulds still live in the five square miles, with 1,000 Pierces, 300 Murrays, 200 Cuffs, and 100 Wrights (the five principal family names); the town reared a Methodist bishop, one of the first colored chaplains in the U.S. Army, and Seneca Bishop, probably the first colored postmaster in the country.",
+   "new_md5": "93362194dbdf5b5c8e9ca04f5a9bfa19"
+  },
+  {
+   "photo_id": 2825,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Photo captions verbatim: \"Children of Gouldtowners in every generation are lighter in color than inhabitants in most all-Negro towns. Until recently Negro, white and Indian mixtures married only within clan, but tendency now is to seek mates outside. Strong local patriotism is vanishing. / A 250-year-old cradle, which now holds dolls of Judy Herrod, rocked babies of George T. Pierce family for six generations. Pierce line began with marriage of two West Indian brothers to their Dutch indentured servants. / Fire Chief Ralph Carter heads fire station which is unit of Fairfield Township fire department. For many years community was divided into two sections, Gouldtown and Pierce-town. Both sections united and accepted the name of Gouldtown. (The truck is lettered 'FIRE CO. NO. 2 GOULDTOWN.') / Gouldtown's two policemen are Patrolman Benjamin Mayhew and Patrolman Reuben Custis. Custis, who has reputation for strictness, has been traffic cop 23 years. Both are also members of Fairfield Township police department. / Carpenter Ralford Pierce, 73, is son of a carpenter and has plied carpentry trade in settlement for over 47 years. / School principal is Mrs. Jeanette Gould Wright. Goulds are quiet, conservative people, strongly influenced by Quakers. / Sergeant Hubert Gould received Bronze Star for heroism in Korea, was member of now disbanded 24th Infantry Regiment. / Republican Shield Pierce is GOP committeeman in area, is a Bridgeton city employe. / Continued on Next Page — 43.\"",
+   "new_md5": "43c711bffb0778f4a4375ecbc6332370"
+  },
+  {
+   "photo_id": 2827,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headline and photo captions verbatim: \"MOST GOULDS IN U. S. CAME FROM GOULDTOWN, CLAN SAYS / Shoemaker E. H. Owens stands with wife Hilda Pierce Owens, in front of their modest repair shop. Gouldtown family names are usually retained after marriage. Frequent clan meetings, which are extravagant affairs, help keep family pride alive. (Shop sign: 'SHOE REPAIRING.') / Old stone church built in 1713 was worship place of Gouldtown founders. Village has two churches, the 150-year-old Trinity A.M.E. in center of town and supported by Goulds and M.E. Church in district dominated by Pierces. / Young Gouldtown couple, the Howard Edwards, are motorcycle enthusiasts. Edwards is local cabinetmaker and volunteer fireman. Many villagers now seek employment in nearby factories, others work in Philadelphia and other large eastern cities. / General store is run by the Bryants who married outside the tight clan pattern. Charles L. Bryant was born in New York, educated at Pratt Institute in Brooklyn. His wife is a Gouldtown woman, born and bred. They met in Long Island in 1914.\" Body text (full-substance summary): old Gouldtowners claim most Goulds in the United States descend from the marriage of a white woman to a Black man named Gould, a claim the article notes has not been accurately established; hundreds of Goulds and Pierces light enough to pass for white have disappeared from the region over the last 50 years; the community's men volunteered heavily in the Revolutionary War and, in the Civil War, the community offered President Lincoln a regiment of colored men, was rejected, and many men quietly joined the Union Army as white men; the bulk of the community still lives from the land farmed by their ancestors for over 200 years, though the soil is lean and younger men increasingly work in factories and in Philadelphia.",
+   "new_md5": "7c503541c89d8eff346b8c8f48fcdb2a"
+  },
+  {
+   "photo_id": 2829,
+   "verdict": "CREATED",
+   "pre_state": "NONE",
+   "pre_md5": "NONE",
+   "new_text": "Headline and photo caption verbatim: \"GOULDTOWN TRACES HISTORY BACK TO FIRST INTERMARRIAGE / Farmer Irving Fisher and daughter Marcella harvest okra crop on their Gouldtown acreage. Bulk of community still ekes out living from land, now poor from over 200 years of tilling. Crops are marketed in adjoining towns but profits are lean.\" Body text (full-substance summary): the article traces Gouldtown's origin to the restoration of the Stuart monarchy in 1660; Charles II granted the Dutch-held lands in America to the Duke of York, who granted part to John Lord Berkely, who sold to John Fenwick; Fenwick, \"Lord Proprietor of West New Jersey,\" owned no slaves but employed seven Negroes; his granddaughter Elizabeth fell in love with a Black coachman named Gould, a Fenwick servant, and married him over her family's bitter opposition — Johnson's History of Fenwick's Colony (1839) is quoted that nothing distressed Fenwick more than \"the base and abandoned conduct of his granddaughter, Elizabeth Adams, who had attached herself to a citizen of color,\" and Fenwick's will disinherited her (\"I do except against Elizabeth Adams of having any the least part of my estate… unless the Lord open her eyes to see her abominable transgression against Him, me and her good father, by giving her true repentance, and forsaking that black that hath been the ruin of her\"); the Christian name of Elizabeth's husband cannot be found in the public records; their one son, Benjamin Gould, married a Finnish woman; Gouldtown has since been dominated alternately by Goulds and Pierces.",
+   "new_md5": "6865ad22bd4e87092a5c0c94a4e44a35"
+  },
+  {
+   "photo_id": 2854,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "9357cb2f06de76207882e6e686d16718",
+   "new_text": "WILLIAM GOLDSBORO\nPRIVATE CO. F\n22ND REGT. U.S. COL. TROOPS\nDIED AUG. 15TH 1887",
+   "new_md5": "46aaafc6618ac3f268bc4ddc10a63268"
+  },
+  {
+   "photo_id": 2857,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "66293c656d7254a5a16928434e954584",
+   "new_text": "CHARLES GOLDSBOROUGH\nCO. K\n22 U.S. COL'D INF.",
+   "new_md5": "2dd034fff097e000a03d152bab7db061"
+  },
+  {
+   "photo_id": 2872,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "dc6f6d1c45137c8b7074fff3313d26ab",
+   "new_text": "HANN[illegible] C. GOULD.\n[illegible] 1841.\nJAN. 20. 1912.",
+   "new_md5": "230c763ded8178edd23e7993f69f17f6"
+  },
+  {
+   "photo_id": 2929,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "f4dc1a2d2d88844f78409717d10a6a8b",
+   "new_text": "ALF'D JOHNSON\nCO. A.\n25 U.S.C.I.",
+   "new_md5": "9a50da91ead226e1b063201a05bdfabe"
+  },
+  {
+   "photo_id": 2991,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "39b9a7aa027843c189782d6aa6b0a471",
+   "new_text": "JOHN H. MORGAN\nFEB. 17, 1840\nJAN. 20, 1925\nCIVIL WAR VETERAN\nHIS WIFE\nMARY A. MORGAN\nSEPT. 9, 1845\nSEPT. 20, 1923\nGONE BUT NOT FORGOTTEN",
+   "new_md5": "8813f718c9aee6406dc40b2d59e38c0e"
+  },
+  {
+   "photo_id": 2999,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3a25c12d7dad44da5bc3c6d5cc3d0677",
+   "new_text": "HESTER A.\nWIFE OF\nJAMES H. MUNGY\nBorn Jan. 14, 1837\nDied Aug. 29, 1904\nAge 67 years",
+   "new_md5": "6d433f2e8b9d6d5e7e59ce13a8b8c4f9"
+  },
+  {
+   "photo_id": 3023,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "4b3bc70f221f4a792c9f53f8930320a6",
+   "new_text": "JAMES MUNSON\nPRIVATE CO. C. 22 REGT\nU.S. COL. TROOPS\nDIED AUG. 2[illegible], 1905\nAGED 54 YEARS",
+   "new_md5": "807d727185f0c6ed8ab4f85f54275fac"
+  },
+  {
+   "photo_id": 3025,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "3b6c7c173e15d35015e2025b2dd7983c",
+   "new_text": "WILLIAM MURRAY\nPRIVATE CO. G. 15 REG.\nU.S. COLORED VOL. INF.",
+   "new_md5": "877cde906bc3b6ca51959d5834352f07"
+  },
+  {
+   "photo_id": 3050,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "adb03cad88861afcc08fa2069ba75613",
+   "new_text": "MARK PIERCE\nCo. K. 23rd Regt U.S.C. Troops\nDied May 11, 1909\nAged 78 Years\nAt Rest",
+   "new_md5": "100c4ea0892ee962f7e5e1d31cab59c1"
+  },
+  {
+   "photo_id": 3073,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "03c80463ef87db8781a69572444a95a8",
+   "new_text": "CHARLES M. PIERCE\nCO. U. U.S.C.B. GEORGIA\n1844 — 1922",
+   "new_md5": "dbcee690309f39a8e57ce67b15125a40"
+  },
+  {
+   "photo_id": 3096,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "029c96286b063106c95f560226d4ceef",
+   "new_text": "CORPL.\nALLEN REED\nCO. F\n19 U.S.C. INF.",
+   "new_md5": "c64d16524bfaf314405c47fdae7da76e"
+  },
+  {
+   "photo_id": 3112,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "70fef7cb5e02c19cba18e1025e18f595",
+   "new_text": "C RIDGEWAY\nPVT CO C\n8 USCI\nMAR 28 1842\nMAR 31 1918",
+   "new_md5": "cdd78b410cf2497e01a0337fb40b164c"
+  },
+  {
+   "photo_id": 3122,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "148f7099d7261921a4bf390e9dd36d8d",
+   "new_text": "[J]AMES SAMMON[S]\nDIED APRIL 30, 1881\nAGED 45 YEARS\n5 MOS 22 DAYS\nMEMBER OF CO. C, 1ST REG. U.[S.]\nCOLORED TROOPS D.C.",
+   "new_md5": "e007457386a80ad528a2893388215d67"
+  },
+  {
+   "photo_id": 3170,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "1a37266d5f293eca54bab9d5067740fd",
+   "new_text": "FRANKLIN WRIGHT\nCO. C\n1 U.S.C.H.A.",
+   "new_md5": "844afc08a93e1d4bff2b850d923ef4b1"
+  },
+  {
+   "photo_id": 3172,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "861e31f97a5734d04dcacb36d04849b5",
+   "new_text": "MOTHER\nSARAH WRIGHT\n1875 — 1941\nAT REST",
+   "new_md5": "d62ba46bf59b028233cd2ffad86fb935"
+  },
+  {
+   "photo_id": 3175,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "b9e3b00c47c6484744d88874dc604f37",
+   "new_text": "ZADOCK MUNTZ\nDied\nJune 2, 1905\nAged [illegible] Years",
+   "new_md5": "c045483d0e405378228b7301b89d9c1d"
+  },
+  {
+   "photo_id": 3662,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "5f4a80486cc511d2a690d1a2768d97b3",
+   "new_text": "The plate's actual printed text, verbatim: \"CONTR. MUS. AMER. INDIAN / VOL. II, NO. 4, PL. II / NANTICOKE TYPES / (THE UPPER PORTRAITS ARE FULL-FACE AND PROFILE OF THE SAME BOY)\".",
+   "new_md5": "c7baa14c021b57094939e7a8367f2a6e"
+  },
+  {
+   "photo_id": 3663,
+   "verdict": "CORRECTED",
+   "pre_state": "PRESENT",
+   "pre_md5": "aa1b66e985d653431ec0db74eb2a4043",
+   "new_text": "The plate's actual printed text, verbatim: \"CONTR. MUS. AMER. INDIAN / VOL. II, NO. 4, PL. VIII / NANTICOKE TYPES / (THE UPPER TWO ARE PORTRAITS OF THE SAME WOMAN)\".",
+   "new_md5": "d683861df6459b15312d89009c2cb23f"
+  }
+ ],
+ "untouched": [
+  {
+   "photo_id": 18,
+   "pre_state": "PRESENT",
+   "pre_md5": "49733e29d5a2726516b7dc619683a63f",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 22,
+   "pre_state": "PRESENT",
+   "pre_md5": "74f5050a03d5446d198124c1d5dd4e3d",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 23,
+   "pre_state": "PRESENT",
+   "pre_md5": "9a8ce099ad3066e454b889a9fa41a38b",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 24,
+   "pre_state": "PRESENT",
+   "pre_md5": "88a32708a2805a2f3eb7f3247ae55160",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 25,
+   "pre_state": "PRESENT",
+   "pre_md5": "26c7a8acad0e3aa65c403aaa1017f273",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 27,
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 28,
+   "pre_state": "PRESENT",
+   "pre_md5": "0a1660e27ba76d2514d9253f6c6f0056",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 29,
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 30,
+   "pre_state": "PRESENT",
+   "pre_md5": "4eae35f1b35977a00ebd8086c259d4c9",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 32,
+   "pre_state": "PRESENT",
+   "pre_md5": "2cf2f8e0ebe80cd792b174bf79b7e5f3",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 33,
+   "pre_state": "PRESENT",
+   "pre_md5": "92f2d2b756c423261b0c3c6e0041adfc",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 34,
+   "pre_state": "PRESENT",
+   "pre_md5": "1a5c5bab16b656b08e08b2fdbcd23b4d",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 1312,
+   "pre_state": "PRESENT",
+   "pre_md5": "475c04f9ddbea2dd7eb25f8c331179b1",
+   "reason": "NOT VERIFIABLE in sweep"
+  },
+  {
+   "photo_id": 2875,
+   "pre_state": "PRESENT",
+   "pre_md5": "f4ccf0925f6159b56538ebd00ef80a34",
+   "reason": "NOT VERIFIABLE in sweep"
+  }
+ ],
+ "title_fixes": [
+  {
+   "photo_id": 1945,
+   "subject": "Survey plate page (Revivalism / The Families: Barrantine, Burton). The catalogue title names the sitter \"Ondella Burton\"; the printed caption reads \"FONDELLA BURTON\" (sweep TYPE verdict exception).",
+   "pre_title_display": "Thomas Burton, Ondella Burton & Barrentine Family Portraits",
+   "new_title": "Thomas Burton, Fondella Burton & Barrentine Family Portraits"
+  }
+ ],
+ "pdf_dir_in_branch": "frontend/public/assets/archive_media/transcriptions",
+ "pdf_asset_prefix": "assets/archive_media/transcriptions"
+}

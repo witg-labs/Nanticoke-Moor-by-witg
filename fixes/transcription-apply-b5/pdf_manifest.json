@@ -1,0 +1,488 @@
+{
+ "19": {
+  "asset_path": "assets/archive_media/transcriptions/19.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/19.pdf",
+  "bytes": 1979,
+  "md5": "67bcc34bcbf87f99dc9a3c3944e79f05"
+ },
+ "20": {
+  "asset_path": "assets/archive_media/transcriptions/20.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/20.pdf",
+  "bytes": 2073,
+  "md5": "ef64f65596493c438832bfe6017eb373"
+ },
+ "21": {
+  "asset_path": "assets/archive_media/transcriptions/21.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/21.pdf",
+  "bytes": 2062,
+  "md5": "942a643abb0ec0a2a81a1c519ca42cdf"
+ },
+ "35": {
+  "asset_path": "assets/archive_media/transcriptions/35.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/35.pdf",
+  "bytes": 1977,
+  "md5": "d6a2ff71382dff442fab36785eca29c3"
+ },
+ "36": {
+  "asset_path": "assets/archive_media/transcriptions/36.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/36.pdf",
+  "bytes": 2022,
+  "md5": "d520aece8d4137db8a2909e210a2225a"
+ },
+ "37": {
+  "asset_path": "assets/archive_media/transcriptions/37.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/37.pdf",
+  "bytes": 2021,
+  "md5": "1ec12d33887fcdc7f73fd766dcccecce"
+ },
+ "38": {
+  "asset_path": "assets/archive_media/transcriptions/38.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/38.pdf",
+  "bytes": 2023,
+  "md5": "20d2e5ff3811ed620c4791714c6f21f2"
+ },
+ "39": {
+  "asset_path": "assets/archive_media/transcriptions/39.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/39.pdf",
+  "bytes": 2194,
+  "md5": "f6e0e5ed5748adcb16279aa448b33247"
+ },
+ "40": {
+  "asset_path": "assets/archive_media/transcriptions/40.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/40.pdf",
+  "bytes": 2121,
+  "md5": "7ee172bb82b21ab31c031923f8f5deb7"
+ },
+ "41": {
+  "asset_path": "assets/archive_media/transcriptions/41.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/41.pdf",
+  "bytes": 1977,
+  "md5": "6c1fb50bf6d8a2227b065a6b2ab28e57"
+ },
+ "115": {
+  "asset_path": "assets/archive_media/transcriptions/115.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/115.pdf",
+  "bytes": 2403,
+  "md5": "cea0380bef3eb89ee13b3860d6548a52"
+ },
+ "276": {
+  "asset_path": "assets/archive_media/transcriptions/276.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/276.pdf",
+  "bytes": 2232,
+  "md5": "a5d76feb36b216e872d75fa500d7b4aa"
+ },
+ "295": {
+  "asset_path": "assets/archive_media/transcriptions/295.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/295.pdf",
+  "bytes": 2105,
+  "md5": "358c54452bb30c888c6942f4edfaf359"
+ },
+ "296": {
+  "asset_path": "assets/archive_media/transcriptions/296.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/296.pdf",
+  "bytes": 2380,
+  "md5": "4196424f5b28a7ecac25345925fc8994"
+ },
+ "409": {
+  "asset_path": "assets/archive_media/transcriptions/409.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/409.pdf",
+  "bytes": 2393,
+  "md5": "e4f1dc53eeff9c4d5be4906460d6b0c8"
+ },
+ "939": {
+  "asset_path": "assets/archive_media/transcriptions/939.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/939.pdf",
+  "bytes": 3669,
+  "md5": "1831e5e1d21cf9e48cec2c4c045f9cd0"
+ },
+ "1028": {
+  "asset_path": "assets/archive_media/transcriptions/1028.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1028.pdf",
+  "bytes": 2063,
+  "md5": "3b8754610e857473a5bb5b0b48a6ae8a"
+ },
+ "1031": {
+  "asset_path": "assets/archive_media/transcriptions/1031.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1031.pdf",
+  "bytes": 2186,
+  "md5": "2d256582f3de5950d34a72f2d070902f"
+ },
+ "1124": {
+  "asset_path": "assets/archive_media/transcriptions/1124.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1124.pdf",
+  "bytes": 3301,
+  "md5": "97ecc38aae944d8039efc97a8afc76b2"
+ },
+ "1310": {
+  "asset_path": "assets/archive_media/transcriptions/1310.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1310.pdf",
+  "bytes": 2066,
+  "md5": "d1956f4d21d700330529a66e11de53ec"
+ },
+ "1311": {
+  "asset_path": "assets/archive_media/transcriptions/1311.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1311.pdf",
+  "bytes": 2000,
+  "md5": "db86cabf65ffd78f8cb4d16a5fc777cf"
+ },
+ "1471": {
+  "asset_path": "assets/archive_media/transcriptions/1471.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1471.pdf",
+  "bytes": 2273,
+  "md5": "e9eae3d97dfcbb3b7ca13f0b78d7fb86"
+ },
+ "1628": {
+  "asset_path": "assets/archive_media/transcriptions/1628.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1628.pdf",
+  "bytes": 2730,
+  "md5": "aef60191dc0ccf91d1a5fee7b7f6de64"
+ },
+ "1922": {
+  "asset_path": "assets/archive_media/transcriptions/1922.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1922.pdf",
+  "bytes": 2545,
+  "md5": "1600c4eaa7552abbb8071929566511fd"
+ },
+ "1933": {
+  "asset_path": "assets/archive_media/transcriptions/1933.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1933.pdf",
+  "bytes": 2740,
+  "md5": "93cf4aadff907129b3b5cefbac692f27"
+ },
+ "1935": {
+  "asset_path": "assets/archive_media/transcriptions/1935.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1935.pdf",
+  "bytes": 2696,
+  "md5": "85fedd50f6fd8174f04926d0f9198002"
+ },
+ "1939": {
+  "asset_path": "assets/archive_media/transcriptions/1939.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1939.pdf",
+  "bytes": 2541,
+  "md5": "cf1e80c60d0e52d551ab71f8a05cedfd"
+ },
+ "1941": {
+  "asset_path": "assets/archive_media/transcriptions/1941.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1941.pdf",
+  "bytes": 2306,
+  "md5": "c7611885141f201b15ed69dfced201a1"
+ },
+ "1943": {
+  "asset_path": "assets/archive_media/transcriptions/1943.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1943.pdf",
+  "bytes": 2315,
+  "md5": "8160588424b5f1a7448a490dfe871ea4"
+ },
+ "1945": {
+  "asset_path": "assets/archive_media/transcriptions/1945.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1945.pdf",
+  "bytes": 2261,
+  "md5": "4e2a545d186c6f8a646f054cbb825975"
+ },
+ "1947": {
+  "asset_path": "assets/archive_media/transcriptions/1947.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1947.pdf",
+  "bytes": 2615,
+  "md5": "cfbb793c41f46b4f2fec2f91e3e5aa65"
+ },
+ "1950": {
+  "asset_path": "assets/archive_media/transcriptions/1950.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1950.pdf",
+  "bytes": 2596,
+  "md5": "313acaf89597646868fe5a9ca8e58f42"
+ },
+ "1952": {
+  "asset_path": "assets/archive_media/transcriptions/1952.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1952.pdf",
+  "bytes": 2429,
+  "md5": "a146d349ddfd15ccf4bfcd482e50e2c5"
+ },
+ "1954": {
+  "asset_path": "assets/archive_media/transcriptions/1954.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1954.pdf",
+  "bytes": 2400,
+  "md5": "e5d6c7f9bdda0345c2e57845881fe1bf"
+ },
+ "1956": {
+  "asset_path": "assets/archive_media/transcriptions/1956.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1956.pdf",
+  "bytes": 2384,
+  "md5": "74e52207e8321eca49082043a5bdb90d"
+ },
+ "1958": {
+  "asset_path": "assets/archive_media/transcriptions/1958.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1958.pdf",
+  "bytes": 2792,
+  "md5": "11544604de0c1f2e50dbe23d503e2309"
+ },
+ "1960": {
+  "asset_path": "assets/archive_media/transcriptions/1960.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1960.pdf",
+  "bytes": 2428,
+  "md5": "0ed5fc6c9efd41d60022ca6ff6f1198e"
+ },
+ "1962": {
+  "asset_path": "assets/archive_media/transcriptions/1962.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1962.pdf",
+  "bytes": 2368,
+  "md5": "841eb9f2f1b0aac4eab6788609390495"
+ },
+ "1964": {
+  "asset_path": "assets/archive_media/transcriptions/1964.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1964.pdf",
+  "bytes": 2446,
+  "md5": "8d1a1891e2670014fa645a1add340058"
+ },
+ "1966": {
+  "asset_path": "assets/archive_media/transcriptions/1966.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1966.pdf",
+  "bytes": 2475,
+  "md5": "39bd8392636602a3bb81fab794cbab42"
+ },
+ "1967": {
+  "asset_path": "assets/archive_media/transcriptions/1967.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1967.pdf",
+  "bytes": 2480,
+  "md5": "9c57e0582f4527282bae21cf74e27b0f"
+ },
+ "1968": {
+  "asset_path": "assets/archive_media/transcriptions/1968.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1968.pdf",
+  "bytes": 2433,
+  "md5": "8bffc6d842122f9b949c777eb4a17385"
+ },
+ "1970": {
+  "asset_path": "assets/archive_media/transcriptions/1970.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1970.pdf",
+  "bytes": 2349,
+  "md5": "dc67d6025351dc8849e8ea331673c3b7"
+ },
+ "1972": {
+  "asset_path": "assets/archive_media/transcriptions/1972.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1972.pdf",
+  "bytes": 2504,
+  "md5": "bc9b5af70a35006686fcee8da9451a27"
+ },
+ "1974": {
+  "asset_path": "assets/archive_media/transcriptions/1974.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1974.pdf",
+  "bytes": 2566,
+  "md5": "05e1710d5342145b86f76ef3ef7e489f"
+ },
+ "1976": {
+  "asset_path": "assets/archive_media/transcriptions/1976.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1976.pdf",
+  "bytes": 2500,
+  "md5": "08873a6dcdd83dbc6724e07d3d6ab7a6"
+ },
+ "1978": {
+  "asset_path": "assets/archive_media/transcriptions/1978.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1978.pdf",
+  "bytes": 2453,
+  "md5": "f814be92767b1e3c85a5bd9c9d2556f6"
+ },
+ "1980": {
+  "asset_path": "assets/archive_media/transcriptions/1980.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1980.pdf",
+  "bytes": 2436,
+  "md5": "cc26f383c2bc37dd76c50da8b07ee84c"
+ },
+ "1982": {
+  "asset_path": "assets/archive_media/transcriptions/1982.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/1982.pdf",
+  "bytes": 2354,
+  "md5": "ee8e3aeaed7265be2cb19dba2aa0095a"
+ },
+ "2271": {
+  "asset_path": "assets/archive_media/transcriptions/2271.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2271.pdf",
+  "bytes": 2125,
+  "md5": "fc51a753d57f3e3b91f3b73f4567668f"
+ },
+ "2295": {
+  "asset_path": "assets/archive_media/transcriptions/2295.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2295.pdf",
+  "bytes": 2064,
+  "md5": "dde7b1abfe037b2579a3ef6010fad808"
+ },
+ "2296": {
+  "asset_path": "assets/archive_media/transcriptions/2296.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2296.pdf",
+  "bytes": 2101,
+  "md5": "9b75f5f2e35a6d184636f592b3ef69a0"
+ },
+ "2297": {
+  "asset_path": "assets/archive_media/transcriptions/2297.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2297.pdf",
+  "bytes": 2010,
+  "md5": "57b8dac5e1553064c6dda731d5a861a7"
+ },
+ "2335": {
+  "asset_path": "assets/archive_media/transcriptions/2335.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2335.pdf",
+  "bytes": 2321,
+  "md5": "d85349ea081b5eedbde5571ceeeb6400"
+ },
+ "2351": {
+  "asset_path": "assets/archive_media/transcriptions/2351.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2351.pdf",
+  "bytes": 3426,
+  "md5": "fa86c02039d509bc7714591f04ff97d9"
+ },
+ "2677": {
+  "asset_path": "assets/archive_media/transcriptions/2677.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2677.pdf",
+  "bytes": 2169,
+  "md5": "c08f2231effaa934193b5ced8eef9d4b"
+ },
+ "2702": {
+  "asset_path": "assets/archive_media/transcriptions/2702.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2702.pdf",
+  "bytes": 2168,
+  "md5": "19c62ecd76de4bb85015f1f7a02d3733"
+ },
+ "2817": {
+  "asset_path": "assets/archive_media/transcriptions/2817.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2817.pdf",
+  "bytes": 2109,
+  "md5": "725cdf2a1b91dcee0588d5f5140050ae"
+ },
+ "2822": {
+  "asset_path": "assets/archive_media/transcriptions/2822.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2822.pdf",
+  "bytes": 3265,
+  "md5": "782a090904ffa899e860bc33b2cf0cbe"
+ },
+ "2823": {
+  "asset_path": "assets/archive_media/transcriptions/2823.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2823.pdf",
+  "bytes": 3269,
+  "md5": "bcb135d295aedba89214189d40647fca"
+ },
+ "2825": {
+  "asset_path": "assets/archive_media/transcriptions/2825.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2825.pdf",
+  "bytes": 3047,
+  "md5": "d479bd34c631b81041797f4edddbffc9"
+ },
+ "2827": {
+  "asset_path": "assets/archive_media/transcriptions/2827.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2827.pdf",
+  "bytes": 3306,
+  "md5": "49672c3e73c6f1b3dd10086a5c17e354"
+ },
+ "2829": {
+  "asset_path": "assets/archive_media/transcriptions/2829.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2829.pdf",
+  "bytes": 3151,
+  "md5": "a0920408847526df691b3bbd5f42a08d"
+ },
+ "2854": {
+  "asset_path": "assets/archive_media/transcriptions/2854.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2854.pdf",
+  "bytes": 2091,
+  "md5": "4d09eeafe36623fb641f8610388d3d57"
+ },
+ "2857": {
+  "asset_path": "assets/archive_media/transcriptions/2857.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2857.pdf",
+  "bytes": 2053,
+  "md5": "4ae2c1d874cf5e255f2cb9fe868ea16e"
+ },
+ "2872": {
+  "asset_path": "assets/archive_media/transcriptions/2872.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2872.pdf",
+  "bytes": 2049,
+  "md5": "32e7fee538f66b9a4f4817c4207e38e7"
+ },
+ "2929": {
+  "asset_path": "assets/archive_media/transcriptions/2929.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2929.pdf",
+  "bytes": 2033,
+  "md5": "665e59e98aa2be9fbb2327e23d02cfb5"
+ },
+ "2991": {
+  "asset_path": "assets/archive_media/transcriptions/2991.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2991.pdf",
+  "bytes": 2155,
+  "md5": "57e25561ad798bc52606d31fe7f9f956"
+ },
+ "2999": {
+  "asset_path": "assets/archive_media/transcriptions/2999.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/2999.pdf",
+  "bytes": 2111,
+  "md5": "a3954dcfe859afdb7a0ae8f99fa9093c"
+ },
+ "3023": {
+  "asset_path": "assets/archive_media/transcriptions/3023.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3023.pdf",
+  "bytes": 2109,
+  "md5": "eebbf026a04040510a2bd3659f6c27c9"
+ },
+ "3025": {
+  "asset_path": "assets/archive_media/transcriptions/3025.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3025.pdf",
+  "bytes": 2063,
+  "md5": "3c83de7aec09122894a792f87ca1c3eb"
+ },
+ "3050": {
+  "asset_path": "assets/archive_media/transcriptions/3050.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3050.pdf",
+  "bytes": 2089,
+  "md5": "03a6f2ff35f7c84c7f884a74a8c6149f"
+ },
+ "3073": {
+  "asset_path": "assets/archive_media/transcriptions/3073.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3073.pdf",
+  "bytes": 2050,
+  "md5": "cb5dc370f5e59557ed92a22a16830d6d"
+ },
+ "3096": {
+  "asset_path": "assets/archive_media/transcriptions/3096.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3096.pdf",
+  "bytes": 2039,
+  "md5": "50084503931334f581a57378489f88b1"
+ },
+ "3112": {
+  "asset_path": "assets/archive_media/transcriptions/3112.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3112.pdf",
+  "bytes": 2066,
+  "md5": "de0f44bb9b7d42372a2fe0b597bc322c"
+ },
+ "3122": {
+  "asset_path": "assets/archive_media/transcriptions/3122.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3122.pdf",
+  "bytes": 2135,
+  "md5": "e49801d9b605434fd187695cbcaa034b"
+ },
+ "3170": {
+  "asset_path": "assets/archive_media/transcriptions/3170.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3170.pdf",
+  "bytes": 2036,
+  "md5": "a0655538d73a66276b0802ebcde6a678"
+ },
+ "3172": {
+  "asset_path": "assets/archive_media/transcriptions/3172.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3172.pdf",
+  "bytes": 2043,
+  "md5": "36e011821f4f2917d3a0d7db3abf2e3e"
+ },
+ "3175": {
+  "asset_path": "assets/archive_media/transcriptions/3175.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3175.pdf",
+  "bytes": 2066,
+  "md5": "51173be4e912198267226a9a5f1a277f"
+ },
+ "3662": {
+  "asset_path": "assets/archive_media/transcriptions/3662.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3662.pdf",
+  "bytes": 2200,
+  "md5": "5f9cb251fb47053ebf5a7c37fb9e7936"
+ },
+ "3663": {
+  "asset_path": "assets/archive_media/transcriptions/3663.pdf",
+  "branch_path": "frontend/public/assets/archive_media/transcriptions/3663.pdf",
+  "bytes": 2190,
+  "md5": "ca5ef0cfdb3f3a654cd1be39b5cf363b"
+ }
+}
