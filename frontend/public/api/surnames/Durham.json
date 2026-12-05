@@ -2439,7 +2439,7 @@
       "approximate_year": "1875",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5242,
+      "person_id": null,
       "person_name": "Emma Snyder Durham"
     },
     {
@@ -4066,7 +4066,7 @@
       "birth_info": "unknown",
       "death_info": "11 Dec 1898",
       "notes": "Ingested from RidgewayLewis.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/11784967/cynthia-ridgeway",
-      "photo_count": 4
+      "photo_count": 2
     },
     {
       "person_id": 10395,
@@ -4534,7 +4534,7 @@
       "birth_info": null,
       "death_info": "1 Sept. 1888",
       "notes": "Ingested from DurhamWilliamMcKinley.htm | FindAGrave: no match",
-      "photo_count": 9
+      "photo_count": 8
     },
     {
       "person_id": 2742,
@@ -6526,7 +6526,7 @@
       "birth_info": "1865",
       "death_info": "29 Oct 1884 (aged 18\u201319)",
       "notes": "Ingested from ThorpeOriettaDurham.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/301281862/t-durham",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 481,
@@ -6718,7 +6718,7 @@
       "birth_info": null,
       "death_info": "11 Jan. 1871",
       "notes": "Ingested from DurhamAnthony.htm | FindAGrave: no match",
-      "photo_count": 6
+      "photo_count": 5
     },
     {
       "person_id": 3247,

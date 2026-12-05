@@ -161,26 +161,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2791,
-      "photo_id": 2372,
-      "category": "people",
-      "title_or_caption": "Thorpe_Etta_Durham.jpg",
-      "subject_names": "Etta Durham Thorpe",
-      "married_surname": "Thorpe",
-      "approximate_year": "1917",
-      "local_image_path": "assets/archive_media/people/Thorpe_Etta_Durham.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {

@@ -6978,7 +6978,7 @@
     "death_place": "9 Feb 1842 (aged 76\u201377)",
     "dataset": "moors_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Carney_John_And_Mabel_Mosley_And_Others.jpg",
+    "primary_photo": "assets/archive_media/people/Reed_John_Allen.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -14447,8 +14447,8 @@
     "birth_place": "1865",
     "death_place": "29 Oct 1884 (aged 18\u201319)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Thorpe_Etta_Durham.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -15131,8 +15131,8 @@
     "birth_place": "1871",
     "death_place": "17 Feb 1938 (aged 66\u201367)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ward_Mitzie_Alexander.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -19559,8 +19559,8 @@
     "birth_place": "1784",
     "death_place": "May 1859 (aged 74\u201375)",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Libby_And_Bobby.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": true,
     "has_citations": true,
     "connections_count": 0
@@ -24510,7 +24510,7 @@
     "death_place": "8 Oct 1882 (aged 45\u201346)",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Davis_Libby_And_Bobby.jpg",
+    "primary_photo": "assets/archive_media/people/Davis_Robert_And_Libby_2.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -24527,8 +24527,8 @@
     "birth_place": "unknown",
     "death_place": "6 Mar 1846",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Pinkett_Sylvia_Davis.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -33042,7 +33042,7 @@
     "death_place": "23 April, 1893",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Johnson_Eldridge.jpg",
+    "primary_photo": "assets/archive_media/people/Johnson_Mattie_Jackson.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 0
@@ -33492,7 +33492,7 @@
     "death_place": "19 May 1943",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Holder_David.jpg",
+    "primary_photo": "assets/archive_media/people/Holder_Jess_And_Ellen.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 4
@@ -41789,8 +41789,8 @@
     "birth_place": "unknown",
     "death_place": "9 Jul 1874",
     "dataset": "mitsawokett_delaware",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wilson_William_Russell.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 2
@@ -42420,7 +42420,7 @@
     "death_place": "Jul 1922",
     "dataset": "mitsawokett_delaware",
     "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Wright_David_W.jpg",
+    "primary_photo": "assets/archive_media/people/Wright_Oscar_Whittington.jpg",
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3
@@ -56045,8 +56045,8 @@
     "birth_place": "Nov 1858 Sussex, Delaware, United States",
     "death_place": "1900 Record, Apurimac, Peru",
     "dataset": "davis_family_gedcom",
-    "has_photo": true,
-    "primary_photo": "assets/archive_media/people/Ridgeway_William_Edgar_Sr_And_Emma_Eliza_Durham_And_Paul_Jror_Sr.jpg",
+    "has_photo": false,
+    "primary_photo": null,
     "has_obituary": false,
     "has_citations": true,
     "connections_count": 3

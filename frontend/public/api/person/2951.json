@@ -180,26 +180,7 @@
     }
   ],
   "relationships": [],
-  "photos": [
-    {
-      "person_id": 2951,
-      "photo_id": 2386,
-      "category": "people",
-      "title_or_caption": "Ward_Mitzie_Alexander.jpg",
-      "subject_names": "Mitzie Alexander Ward",
-      "married_surname": "Ward",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Ward_Mitzie_Alexander.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [],
   "ancestry": {
