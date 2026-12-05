@@ -1,0 +1,73 @@
+{
+  "package": "harmony-cemetery-atlas",
+  "armed_at": "2026-12-04",
+  "audit_reference": "chore/combined-audit-detach-harmony-treehide @ 3010b2e89a3984e372e0c8c00496278fcaaa146b",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 3165,
+    "unified_photo_catalog": 2886,
+    "fact_quality_flags": 79,
+    "upc_transcription_nonempty": 891,
+    "cemeteries": 13,
+    "tombstone_cemetery_links": 111
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 3165,
+    "unified_photo_catalog": 2886,
+    "fact_quality_flags": 79,
+    "upc_transcription_nonempty": 891,
+    "cemeteries": 14,
+    "tombstone_cemetery_links": 111
+  },
+  "source_place_89": {
+    "place_id": 89,
+    "name": "Harmony United Methodist Cemetery",
+    "standardized_name": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware",
+    "place_type": "cemetery",
+    "parent_place_id": 30,
+    "county": "Sussex",
+    "state": "DE",
+    "country": "USA",
+    "latitude": 38.612,
+    "longitude": -75.215,
+    "historical_notes": "Historic cemetery of Harmony United Methodist Church in Indian River Hundred."
+  },
+  "burial_facts_count_place_89": 13,
+  "existing_cemetery_count": 13,
+  "existing_cemetery_place_ids": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87
+  ],
+  "new_row": {
+    "name": "Harmony United Methodist Cemetery",
+    "locality": "Millsboro / Indian River Hundred",
+    "county": "Sussex",
+    "state": "DE",
+    "latitude": 38.612,
+    "longitude": -75.215,
+    "affiliation": "United Methodist",
+    "historical_notes": "Historic cemetery of Harmony United Methodist Church in Indian River Hundred.",
+    "place_id": 89
+  },
+  "arming_digest_sha256": "24143dfdbd93a5a9f90f5e9a90880fcf167320d210becc9b4bca681a3e9aa68b"
+}
