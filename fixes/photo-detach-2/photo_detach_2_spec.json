@@ -1,0 +1,824 @@
+{
+  "package": "photo-detach-2",
+  "ruling_date": "2026-12-04",
+  "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 3164,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 3130,
+    "person_obituaries": 122,
+    "personas": 23477,
+    "person_persona_links": 23477,
+    "fact_quality_flags": 79,
+    "cemeteries": 14,
+    "unified_photo_catalog": 2867,
+    "photo_catalog": 2867,
+    "upc_transcription_nonempty": 872
+  },
+  "links_to_detach": [
+    {
+      "row_id": 206298,
+      "person_id": 765,
+      "person_name": "Clarence Jackson",
+      "photo_id": 1333,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "d666aa3dbd9d0b7bc3bee61c6bec6c09a0bda1922daea71a66ee7826dc9d5b42"
+    },
+    {
+      "row_id": 206829,
+      "person_id": 9967,
+      "person_name": "Gladys Mae Jackson",
+      "photo_id": 1352,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "8b8cae5ffa0acdda1c4f916979b05150a6fa9bee50a20296f58f48afd90b3d48"
+    },
+    {
+      "row_id": 207062,
+      "person_id": 6130,
+      "person_name": "Gladys Harmon Jackson",
+      "photo_id": 1352,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "a43e9096c520704f7c6877f0847dd9acf26ff37fbdb530aafc50092702da22bf"
+    },
+    {
+      "row_id": 205428,
+      "person_id": 5887,
+      "person_name": "Amos Hall",
+      "photo_id": 1390,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "f3dc3e79a687e232f178a829eb3019c256ff1c252f6c8c5d583468a10b55f9d6"
+    },
+    {
+      "row_id": 205825,
+      "person_id": 6267,
+      "person_name": "Mattie Jackson Johnson",
+      "photo_id": 1397,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "875cd4b0efae6443d93edd2475f5fd6782b2eaaa5dd11e4fcb3e14ca0cfed3af"
+    },
+    {
+      "row_id": 205246,
+      "person_id": 4217,
+      "person_name": "Harriet Morgan Coker",
+      "photo_id": 1570,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "3a26271cab66a9c0ac8aeb1da19e2ba8f9f46976a54b7dcd7c2a0a15072a8083"
+    },
+    {
+      "row_id": 206325,
+      "person_id": 5887,
+      "person_name": "Amos Hall",
+      "photo_id": 1639,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "18d880793df1e906776bd97fb1365cc40e301edcb0d19921676367009d2b2b45"
+    },
+    {
+      "row_id": 205266,
+      "person_id": 4501,
+      "person_name": "Anna Elizabeth Dean Mosley",
+      "photo_id": 1715,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "f143f7dd54943c0e14723c324693b95fa5c1e6c4d7b6e678203b83801801b576"
+    },
+    {
+      "row_id": 205288,
+      "person_id": 10689,
+      "person_name": "Anna Mosley",
+      "photo_id": 1715,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "7ffe748c210de86282d88462325963d0b7e73aa1482e2e8984158c06c9dd4231"
+    },
+    {
+      "row_id": 204766,
+      "person_id": 10689,
+      "person_name": "Anna Mosley",
+      "photo_id": 1792,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "055ce57f2302bdb8f9ffe1ca439e76349e5a5e8e3b42375241c66d546079182d"
+    },
+    {
+      "row_id": 205697,
+      "person_id": 4501,
+      "person_name": "Anna Elizabeth Dean Mosley",
+      "photo_id": 1792,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "438be1de74dc90c93e6f96793c204f573c25de4c6f48e5805ed6bb65e8e94546"
+    },
+    {
+      "row_id": 207521,
+      "person_id": 7041,
+      "person_name": "Cynthia Durham Ridgeway",
+      "photo_id": 2140,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "82df80ee6958f1ab99f93492358e32f1dba1869d0740f80a5abf7a78cfe22d67"
+    },
+    {
+      "row_id": 204958,
+      "person_id": 7041,
+      "person_name": "Cynthia Durham Ridgeway",
+      "photo_id": 2142,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "d4299b78242f6d031e567a2d51300459005f48c82d38ab6fc0ff597420411d0f"
+    },
+    {
+      "row_id": 205408,
+      "person_id": 5242,
+      "person_name": "Emma Snyder Durham",
+      "photo_id": 2164,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "79cb3303e5840b5b9023cc698501850cbba33becad436882a9b83585a7bb0a6a"
+    },
+    {
+      "row_id": 206880,
+      "person_id": 10440,
+      "person_name": "Eliza Jane Jack Ridgeway",
+      "photo_id": 2164,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "d6aa3112f13c86c9fc24633745b88e2d63509c83187a849b163fa9c1aabcea62"
+    },
+    {
+      "row_id": 207276,
+      "person_id": 7035,
+      "person_name": "Emma Ridgeway",
+      "photo_id": 2164,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "08896e2396bbe2089336b31f245d2b5f61e9ae7b59c936416616c237dd0f180b"
+    },
+    {
+      "row_id": 206279,
+      "person_id": 2951,
+      "person_name": "Alexander Ward",
+      "photo_id": 2386,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "7ae795b272aa887d5c5a577c077131d07f1fb81554ec83c349ca917b862d081a"
+    },
+    {
+      "row_id": 204925,
+      "person_id": 7941,
+      "person_name": "Emily C. Johnson Wright",
+      "photo_id": 2529,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "c0b9d920d6e8e6f5c9f8239d54a473c0e0282f2d69c5457d1a017ad0789070d9"
+    },
+    {
+      "row_id": 207674,
+      "person_id": 11238,
+      "person_name": "Caroline Wright",
+      "photo_id": 2534,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "a61cfdb84d83f23722895e0ea5d33c5632888a30e32a9e433d4761982ce86032"
+    },
+    {
+      "row_id": 205249,
+      "person_id": 7880,
+      "person_name": "Anna H. Ridgeway Wright",
+      "photo_id": 2567,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "620260c56a45eccda59c5c9901d0493b750499000bd680eddea68e44a8e0bac1"
+    },
+    {
+      "row_id": 207405,
+      "person_id": 3170,
+      "person_name": "Anna Catherine Davis Wright",
+      "photo_id": 2567,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class A",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "d233c4af91bf9927ec7195e2d2413b8af176c14f60588efdfe39e8b42cb89d34"
+    },
+    {
+      "row_id": 205725,
+      "person_id": 1046,
+      "person_name": "John H Mosley",
+      "photo_id": 243,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "4068226e68580e5d04710d113f7785e5f8c189d025896b118b173910f732028d"
+    },
+    {
+      "row_id": 205224,
+      "person_id": 3962,
+      "person_name": "Robert Bobby",
+      "photo_id": 629,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "406e2a3ff9db1a536bbd43349690668030680e1a17be799104a0c7eb36bcfc43"
+    },
+    {
+      "row_id": 206373,
+      "person_id": 4646,
+      "person_name": "Libby Davis",
+      "photo_id": 629,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "f04bb64e53f874af441ae86a8db8711e4e73ca367daebcbabf2ce69ee6b0fa3e"
+    },
+    {
+      "row_id": 204792,
+      "person_id": 6334,
+      "person_name": "Ellen Terry Holder",
+      "photo_id": 1268,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "a9e32142cdbd40fc3599359a3fc8134d7be47b04b95a3a68185de164f418111f"
+    },
+    {
+      "row_id": 206190,
+      "person_id": 4653,
+      "person_name": "Pinkett Davis",
+      "photo_id": 2015,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "6ec349218d4afc55897ab11aed80262712d2537144cdac6ef053611176fb277d"
+    },
+    {
+      "row_id": 205534,
+      "person_id": 7185,
+      "person_name": "Allen Reed Jr",
+      "photo_id": 2081,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "3835b2b337721c434ed49b2ae5bc421d8876e3f4d73a58f0e57932f8a60f2ec7"
+    },
+    {
+      "row_id": 204918,
+      "person_id": 7351,
+      "person_name": "Mary E. Mosley Reed",
+      "photo_id": 2084,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "786fa94dd93120f4e6ab5440e6e2723bcbd324c829a6f4e2d8337761078d6b19"
+    },
+    {
+      "row_id": 205453,
+      "person_id": 7372,
+      "person_name": "Mary Virginia Sammons Reed",
+      "photo_id": 2084,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "f9781aca19f88ca52f59da37d2b884845e6018dc0bfa95720cafc7e38ebb5c1d"
+    },
+    {
+      "row_id": 206942,
+      "person_id": 4885,
+      "person_name": "William Anthony Janice Durham",
+      "photo_id": 2164,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "3311669391ba80580111a5bd023cdb149240407fbba14bc862a4366983658fe6"
+    },
+    {
+      "row_id": 205498,
+      "person_id": 6334,
+      "person_name": "Ellen Terry Holder",
+      "photo_id": 2342,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "4e8564af280e8c987b7c10f756cbf64ff5cb27f469ff636c5e84758e0f7a7195"
+    },
+    {
+      "row_id": 207399,
+      "person_id": 6341,
+      "person_name": "David Holder",
+      "photo_id": 2342,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "5dfecf816a1d72a31310e871ef8b41f3a05d21163dc80f81bcc6afc1b9abc641"
+    },
+    {
+      "row_id": 205907,
+      "person_id": 2791,
+      "person_name": "Thorpe Durham",
+      "photo_id": 2372,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "c2e74c89b11d07ca94e1d5d4118822c253448f72e473b9dc6f5c9f53cc3615de"
+    },
+    {
+      "row_id": 207230,
+      "person_id": 7850,
+      "person_name": "William Elwood Wilson",
+      "photo_id": 2508,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "packet_class": "Class B",
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "8bbcf682ed98a3930250496d61c63eabe9de973579bcec68b4898503ab919a33"
+    }
+  ],
+  "pointer_clears": [
+    {
+      "photo_id": 2164,
+      "expected_pre_primary_person_id": 5242,
+      "expected_pre_upc_primary_person_name": "Emma Snyder Durham",
+      "expected_pre_pc_primary_person_name": "Emma Snyder Durham",
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "d088432e6aa75715fc2d16ac393160d4fcefbccf62bf2f433cc37b2a7a9a13f2"
+    },
+    {
+      "photo_id": 629,
+      "expected_pre_primary_person_id": 3962,
+      "expected_pre_upc_primary_person_name": "Robert Bobby",
+      "expected_pre_pc_primary_person_name": "Robert Bobby",
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "2ad3dd15890861b49d89645cab3b7bb5978df4f805ecb4607d051af3a1aa61b2"
+    },
+    {
+      "photo_id": 2084,
+      "expected_pre_primary_person_id": 7351,
+      "expected_pre_upc_primary_person_name": "Mary E. Mosley Reed",
+      "expected_pre_pc_primary_person_name": "Mary E. Mosley Reed",
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "7d914f2b855f67d91280aab7cf999c70da9828ff8c99d1e4f14b30a1e1022827"
+    },
+    {
+      "photo_id": 2342,
+      "expected_pre_primary_person_id": 6334,
+      "expected_pre_upc_primary_person_name": "Ellen Terry Holder",
+      "expected_pre_pc_primary_person_name": "Ellen Terry Holder",
+      "post_primary_person_id": null,
+      "tables": [
+        "unified_photo_catalog",
+        "photo_catalog"
+      ],
+      "ruling_source": "Ruling Packet 2, ruled 2026-12-04",
+      "entry_digest": "75cadc54ddf764c8299e5e78c7f37ef4492e9c779f50d5b038a941e365ba7e4a"
+    }
+  ],
+  "affected_profiles": {
+    "765": {
+      "person_name": "Clarence Jackson",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1329,
+        1856
+      ],
+      "bio_fingerprint": "0a9d218078146f99e44b42e168d3e7df65d5d71db42d837ecb4358ad1a00d613",
+      "entry_digest": "6b0d156113cfb159c38cf3c244eb5be15d1b7e42902edf3316df31c9270994e7"
+    },
+    "1046": {
+      "person_name": "John H Mosley",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2061
+      ],
+      "bio_fingerprint": "8bb772813cd7196bb796775bbb59433f0aac3482c2fc49eb92f2ddcea2852c79",
+      "entry_digest": "958737d14d0cd744913ebf9ba43bbff159727399d19ae2a3dba198ab5409125b"
+    },
+    "2791": {
+      "person_name": "Thorpe Durham",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "e565b75a9313a68c06c36de2b7c8604bd80d01d836e6a7e11641ae7c34b4f3be",
+      "entry_digest": "c00791c8b5d59b324c4128b8cf8ff45f7943e1e435d1a787012f91f365625b74"
+    },
+    "2951": {
+      "person_name": "Alexander Ward",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "cb4ab41ad127d52902ba0c9edde2994d668b0a08f13dc5b6863b2359e9454446",
+      "entry_digest": "fe78d18424cbea8b70a23c73aa5e86f702ea3129a0d8d2e934478ea7eb207c06"
+    },
+    "3170": {
+      "person_name": "Anna Catherine Davis Wright",
+      "pre_link_count": 15,
+      "remaining_photo_ids_ordered": [
+        428,
+        616,
+        2176,
+        2521,
+        2522,
+        2523,
+        2565,
+        3499,
+        3505,
+        3509,
+        3511,
+        3514,
+        3606,
+        3628
+      ],
+      "bio_fingerprint": "d73bc53da33218c071ffc438f3e0ee86edea9ec5640f8e1519c973e27aa802a0",
+      "entry_digest": "620b3190f8b24c90253c27939faa39eb554d22fbf16a1fa2c2c165c521c37fa2"
+    },
+    "3962": {
+      "person_name": "Robert Bobby",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "00e89aa86de411b179a4383f2ffa065ed8e173e8cf4acbb7a36d409890df960a",
+      "entry_digest": "8815bd8a6d45c58929e7cd332457c9b175a0319cc42ecfdf0d876924117bac49"
+    },
+    "4217": {
+      "person_name": "Harriet Morgan Coker",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        480,
+        486,
+        1565
+      ],
+      "bio_fingerprint": "371b8a18b7bb6cc1d93e929ba62b3ced8d93821c75a671c12023047b3c747bfd",
+      "entry_digest": "540e7a743331579e17448097b0bad6855a199587732b45c1842cba1ea59c4cfa"
+    },
+    "4501": {
+      "person_name": "Anna Elizabeth Dean Mosley",
+      "pre_link_count": 21,
+      "remaining_photo_ids_ordered": [
+        529,
+        1663,
+        1665,
+        1669,
+        1671,
+        1672,
+        1673,
+        1674,
+        1675,
+        1677,
+        1678,
+        1686,
+        1688,
+        1700,
+        1713,
+        1716,
+        1734,
+        1751,
+        1765
+      ],
+      "bio_fingerprint": "09837b272be26013fbb6e8ba2493658b252a1bed81c33a926b2ab2410a2717f7",
+      "entry_digest": "4b029e95affba36bccdeff9c08ac6e2dfe967c275c1632f1e768c4c9ed63c840"
+    },
+    "4646": {
+      "person_name": "Libby Davis",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        649,
+        651,
+        660
+      ],
+      "bio_fingerprint": "d25a86a8ec16c62ac632c033c65558d9fe5d350dfccf2c0500874bcea2c5ecd2",
+      "entry_digest": "f6001fab165a6a66c2369e46db0c2bec309dcab72b80f28c16a41f279850aabc"
+    },
+    "4653": {
+      "person_name": "Pinkett Davis",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "12ff06281d303981f282e012a7635a21f1dc90d2742f2a05cfe5c8b2e07192d6",
+      "entry_digest": "4d1a16ea3aa13859947c7aa1a80386b53bc3ba4d0df528dd6d6353d97031984a"
+    },
+    "4885": {
+      "person_name": "William Anthony Janice Durham",
+      "pre_link_count": 6,
+      "remaining_photo_ids_ordered": [
+        776,
+        879,
+        925,
+        926,
+        928
+      ],
+      "bio_fingerprint": "006e0064d2d04865e010b2c47008e96df352b98d327120de59231b83cfc1c650",
+      "entry_digest": "538e0e99229620995976886592e352dcf583d61b64f4b56aa9539a11eed2664d"
+    },
+    "5242": {
+      "person_name": "Emma Snyder Durham",
+      "pre_link_count": 9,
+      "remaining_photo_ids_ordered": [
+        307,
+        773,
+        798,
+        800,
+        802,
+        879,
+        925,
+        928
+      ],
+      "bio_fingerprint": "729ff51cc38c07afa5bd6b6f021f8178aea54ac8a6d0d1bb5486674a841982a5",
+      "entry_digest": "b648d12a9c98603a3d709ae008cef770f4da9812676f3004e82134b2f7df6026"
+    },
+    "5887": {
+      "person_name": "Amos Hall",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        1094,
+        1096,
+        1102
+      ],
+      "bio_fingerprint": "bf0f42bd9913dd0606665dc0c47a30fb20670a45e7fd9ea2eeb52fad2ec95c27",
+      "entry_digest": "5a45c816d9731201658eeb587df967862ef5b7bd7c40dfadec1afc955942e440"
+    },
+    "6130": {
+      "person_name": "Gladys Harmon Jackson",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1341,
+        1856
+      ],
+      "bio_fingerprint": "4448ded536c0f829336790160619fae949b15230d59d82bb64c3b57e9777bda4",
+      "entry_digest": "7b456a230fc26e51273075dddd57eb6732a227eb8af33ec8d5b8525c86ea45b5"
+    },
+    "6267": {
+      "person_name": "Mattie Jackson Johnson",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        1430
+      ],
+      "bio_fingerprint": "ca771d593dc7605c99f7cbcf578e448bee85269a445b77ecfab624525aac5db4",
+      "entry_digest": "e62dc99ab8a2fde4414dcf84df4adf2322f49694196bf6c78dc35f1ac52908a9"
+    },
+    "6334": {
+      "person_name": "Ellen Terry Holder",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        1269,
+        1271
+      ],
+      "bio_fingerprint": "87c8de1431c1bdfb36ec649c3b72e43a232b9f2a2b219bde7fc79ade7af997b0",
+      "entry_digest": "62d7b3564766271f6f52bad5ea23ae6406f2d1520b6738b9448a6576a3f9f68e"
+    },
+    "6341": {
+      "person_name": "David Holder",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1268,
+        2090
+      ],
+      "bio_fingerprint": "25efc941a3166503e3dd91a5bad7e6241013877bac660630f2cc95e63d5fbfcc",
+      "entry_digest": "0f4d53aa587f89b2aa57bf31dd0922c8c3e4cdd4aa7f281a6cdb61bdc17cda03"
+    },
+    "7035": {
+      "person_name": "Emma Ridgeway",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2133
+      ],
+      "bio_fingerprint": "c1bcf3fc081d3bc4ace0c6da53a8505dbd7be62a99a60b7fa2500223667f5ffb",
+      "entry_digest": "c446d23cad13d2a03f76cb8a4eaa45c5b26f258e3c5409cc13b62b6110cf9306"
+    },
+    "7041": {
+      "person_name": "Cynthia Durham Ridgeway",
+      "pre_link_count": 4,
+      "remaining_photo_ids_ordered": [
+        2129,
+        2145
+      ],
+      "bio_fingerprint": "d3b37f8f04597081d2fef9e5787a58f6dfde683e872728afdd6d2f91b856d3ed",
+      "entry_digest": "6290b731b001fa66987e0c4b172239652ba48a7c25f5fc1c52b20c654c6d2d2b"
+    },
+    "7185": {
+      "person_name": "Allen Reed Jr",
+      "pre_link_count": 5,
+      "remaining_photo_ids_ordered": [
+        2042,
+        2044,
+        2061,
+        2074
+      ],
+      "bio_fingerprint": "1bf8986a5d9bf667ca6069533f6e4c8df5f5b8dcfd2af1b45295664839f8cacb",
+      "entry_digest": "d72736741afd2d31b984b9cb9752113a0566d59a8219a3a02dae8fd54da47733"
+    },
+    "7351": {
+      "person_name": "Mary E. Mosley Reed",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        1760,
+        2064,
+        2066,
+        2067,
+        2068,
+        2070,
+        2077
+      ],
+      "bio_fingerprint": "a133dbac6c61e7427e26132e19d16b5d342c7fb52fcd38894cb864c1cf604856",
+      "entry_digest": "c6ba4227a8343f4fa2fa946b1a8436908af77879fdc065042ff4abbd43000359"
+    },
+    "7372": {
+      "person_name": "Mary Virginia Sammons Reed",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        1760,
+        2064,
+        2066,
+        2067,
+        2068,
+        2070,
+        2077
+      ],
+      "bio_fingerprint": "b30526162504b4fbe39335eed6a1ff9f10a8c0ca837ab2ffd3219f62f394d693",
+      "entry_digest": "7fefc3884a7c78b13a56fc717582c487efd099412f7d129c885b3b2c6acdebec"
+    },
+    "7850": {
+      "person_name": "William Elwood Wilson",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "7f1044810c557fdcdfa5b0242adf401f9969f942e751f8aa24c2ea40cd4f58a1",
+      "entry_digest": "380d74b9280f1c00f18366e18666f7f0175661cf4469cc5deb843217b6d3080a"
+    },
+    "7880": {
+      "person_name": "Anna H. Ridgeway Wright",
+      "pre_link_count": 8,
+      "remaining_photo_ids_ordered": [
+        428,
+        616,
+        2176,
+        2521,
+        2522,
+        2523,
+        2565
+      ],
+      "bio_fingerprint": "7509e2a1d1f8b1e50fae92bea898b69ad334d1155138407a24ccff9308945478",
+      "entry_digest": "968f5a063a1af3d3c3ffefb1801e4d9bb193763432ca6148d71e7146db631c1b"
+    },
+    "7941": {
+      "person_name": "Emily C. Johnson Wright",
+      "pre_link_count": 2,
+      "remaining_photo_ids_ordered": [
+        2552
+      ],
+      "bio_fingerprint": "e123b9bf7c44c38e452e0bb10fafd655a914e1e4d7fdd9236eb68a13d1dc02af",
+      "entry_digest": "e7c8a00b44700090daa3b01c1b3457aaef5a078f56fece8d90ed88b8c88238d0"
+    },
+    "9967": {
+      "person_name": "Gladys Mae Jackson",
+      "pre_link_count": 3,
+      "remaining_photo_ids_ordered": [
+        1341,
+        1856
+      ],
+      "bio_fingerprint": "f64aee48f71196aaa675ee280d581243a85d3367b12f439a447f96fbe04ed07c",
+      "entry_digest": "16cdcfda65573a195cd5220665befa6b162b8b2300d6d642e134f5edfa93a5e3"
+    },
+    "10440": {
+      "person_name": "Eliza Jane Jack Ridgeway",
+      "pre_link_count": 1,
+      "remaining_photo_ids_ordered": [],
+      "bio_fingerprint": "be45b2a685765568b0dd55261cd453940d1320c0e7390478afcc71bd88514b68",
+      "entry_digest": "45f3d538493cf20b8e3bce807dc90bd0e26c83ffd49f56c22b6b09ac4002945b"
+    },
+    "10689": {
+      "person_name": "Anna Mosley",
+      "pre_link_count": 21,
+      "remaining_photo_ids_ordered": [
+        529,
+        1663,
+        1665,
+        1669,
+        1671,
+        1672,
+        1673,
+        1674,
+        1675,
+        1677,
+        1678,
+        1686,
+        1688,
+        1700,
+        1713,
+        1716,
+        1734,
+        1751,
+        1765
+      ],
+      "bio_fingerprint": "c8b364f16130c8e11f095c3858b1d8c9214f03232f570af777d4ff0db39b9638",
+      "entry_digest": "0c5034ebf4b764097173796af9ce618125f9bea23f8d71fbc125f54ba146f895"
+    },
+    "11238": {
+      "person_name": "Caroline Wright",
+      "pre_link_count": 7,
+      "remaining_photo_ids_ordered": [
+        1358,
+        2532,
+        2535,
+        2549,
+        2553,
+        2554
+      ],
+      "bio_fingerprint": "08df8fe89bcfe8f030139cc2803fff5edf5115cc22182f822e7ac90592e37e9b",
+      "entry_digest": "a143bfd1b7597662e6db9e369797842cc1326378d12ee1506e04b820cd6e0175"
+    }
+  },
+  "zero_photo_profiles_after_detach": [
+    2791,
+    2951,
+    3962,
+    4653,
+    7850,
+    10440
+  ]
+}
