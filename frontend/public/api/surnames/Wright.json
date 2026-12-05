@@ -944,7 +944,7 @@
       "approximate_year": "",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 9292,
+      "person_id": null,
       "person_name": "Sarah Wright"
     },
     {
@@ -1240,7 +1240,7 @@
       "birth_info": "15 February, 1842 (Northwest Fork Hundred, Sussex Co)",
       "death_info": "Dec 1807",
       "notes": " | Verified via FindAGrave: https://www.findagrave.com/memorial/288105626/ann-wright",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 6201,
@@ -1696,7 +1696,7 @@
       "birth_info": "15 February, 1842 (Northwest Fork Hundred, Sussex Co)",
       "death_info": "1685",
       "notes": "Ingested from preserved Probate.htm record | WikiTree: https://www.wikitree.com/wiki/Wright-82169 (Wright-82169) | Verified via FindAGrave: https://www.findagrave.com/memorial/288042289/elizabeth-wright",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 10483,
@@ -2416,7 +2416,7 @@
       "birth_info": "27 Apr 1786 Salem County, New Jersey",
       "death_info": "23 Oct 1786 Salem County, New Jersey",
       "notes": "",
-      "photo_count": 3
+      "photo_count": 2
     },
     {
       "person_id": 4030,

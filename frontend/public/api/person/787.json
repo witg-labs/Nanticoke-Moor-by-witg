@@ -183,24 +183,6 @@
   "photos": [
     {
       "person_id": 787,
-      "photo_id": 1356,
-      "category": "people",
-      "title_or_caption": "Jackson_Lydia_Ann_Wright.jpg",
-      "subject_names": "Lydia Ann Wright Jackson",
-      "married_surname": "Jackson",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Jackson_Lydia_Ann_Wright.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 787,
       "photo_id": 1357,
       "category": "people",
       "title_or_caption": "Jackson_Lydia_Ann_Wright_2.jpg",
