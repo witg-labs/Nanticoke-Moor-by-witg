@@ -3,7 +3,7 @@
   "person_id": 5001,
   "person_name": "Mae Durham",
   "title": "Otisduke Durham",
-  "document_type": "Portrait",
+  "document_type": "Portrait Photo",
   "approximate_year": "1914",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -12,10 +12,10 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Durham_Otisduke.jpg",
   "line_count": 14,
-  "word_count": 77,
+  "word_count": 78,
   "lines": [
     "DOCUMENT TITLE: Otisduke Durham",
-    "RECORD CLASSIFICATION: Portrait",
+    "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1914",
     "PRIMARY SUBJECT / PERSON: Mae Durham (Profile #5001)",
@@ -29,6 +29,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #887"
   ],
-  "full_text": "DOCUMENT TITLE: Otisduke Durham\nRECORD CLASSIFICATION: Portrait\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1914\nPRIMARY SUBJECT / PERSON: Mae Durham (Profile #5001)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_DurhamOtis'Duke'.jpg\nLineage / Surnames Documented: Durham\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #887",
+  "full_text": "DOCUMENT TITLE: Otisduke Durham\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1914\nPRIMARY SUBJECT / PERSON: Mae Durham (Profile #5001)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_DurhamOtis'Duke'.jpg\nLineage / Surnames Documented: Durham\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #887",
   "clean_html": null
 }

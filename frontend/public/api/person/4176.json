@@ -231,7 +231,7 @@
     {
       "person_id": 4176,
       "photo_id": 2699,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Coker_Daniel_1.jpg",
       "subject_names": "Daniel 1 Coker",
       "married_surname": "Coker",
@@ -239,9 +239,9 @@
       "local_image_path": "assets/archive_media/people/Coker_Daniel_1.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -249,7 +249,7 @@
     {
       "person_id": 4176,
       "photo_id": 2700,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Coker_Daniel_2.jpg",
       "subject_names": "Daniel 2 Coker",
       "married_surname": "Coker",
@@ -257,9 +257,9 @@
       "local_image_path": "assets/archive_media/people/Coker_Daniel_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -267,7 +267,7 @@
     {
       "person_id": 4176,
       "photo_id": 2701,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Coker_Daniel_War_Panel.jpg",
       "subject_names": "Daniel War Panel Coker",
       "married_surname": "Coker",
@@ -275,9 +275,9 @@
       "local_image_path": "assets/archive_media/people/Coker_Daniel_War_Panel.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "memorial_wall_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "memorial_wall_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

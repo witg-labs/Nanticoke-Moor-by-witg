@@ -173,9 +173,9 @@
       "local_image_path": "assets/archive_media/documents/Wright_Franklin_1880_Census.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "census_sheet",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"
@@ -191,9 +191,9 @@
       "local_image_path": "assets/archive_media/tombstones/Wright_Franklin_Tombstone.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

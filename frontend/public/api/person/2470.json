@@ -305,7 +305,7 @@
     {
       "person_id": 2470,
       "photo_id": 2651,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Apprentice_Indentures_Wright_Mary_1843_Page_1_Indenture.jpg",
       "subject_names": "Apprentice Indentures Wright Mary 1843 Page 1. Indenture",
       "married_surname": "",
@@ -313,9 +313,9 @@
       "local_image_path": "assets/archive_media/people/Apprentice_Indentures_Wright_Mary_1843_Page_1_Indenture.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "indenture",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "indenture",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -323,7 +323,7 @@
     {
       "person_id": 2470,
       "photo_id": 2652,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Apprentice_Indentures_Wright_Mary_1843_Page_2_Indenture.jpg",
       "subject_names": "Apprentice Indentures Wright Mary 1843 Page 2. Indenture",
       "married_surname": "",
@@ -331,9 +331,9 @@
       "local_image_path": "assets/archive_media/people/Apprentice_Indentures_Wright_Mary_1843_Page_2_Indenture.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "indenture",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "indenture",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

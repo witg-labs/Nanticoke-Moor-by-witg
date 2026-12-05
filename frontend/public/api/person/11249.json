@@ -179,9 +179,9 @@
       "local_image_path": "assets/archive_media/documents/1850_Boen_Clark_19697629.json",
       "source_url": "https://www.ancestry.com/discoveryui-content/view/19697629:8054",
       "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "no_image_index_stub",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

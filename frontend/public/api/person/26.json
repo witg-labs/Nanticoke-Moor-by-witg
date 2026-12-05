@@ -276,7 +276,7 @@
     {
       "person_id": 26,
       "photo_id": 3107,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Ridgeway_Cornelius_War_Panel.jpg",
       "subject_names": "Cornelius War Panel Ridgeway",
       "married_surname": "Ridgeway",
@@ -284,9 +284,9 @@
       "local_image_path": "assets/archive_media/people/Ridgeway_Cornelius_War_Panel.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "memorial_wall_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "memorial_wall_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -294,7 +294,7 @@
     {
       "person_id": 26,
       "photo_id": 3111,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Ridgeway_Cornelius.jpg",
       "subject_names": "Cornelius Ridgeway",
       "married_surname": "Ridgeway",
@@ -302,9 +302,9 @@
       "local_image_path": "assets/archive_media/people/Ridgeway_Cornelius.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -320,9 +320,9 @@
       "local_image_path": "assets/archive_media/tombstones/Ridgeway_Cornelius_Tombstone.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

@@ -420,7 +420,7 @@
     {
       "person_id": 2231,
       "photo_id": 844,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Durham_Joel_1864_Petition_P_76_New.jpg",
       "subject_names": "Joel 1864 Petition P 76 New Durham",
       "married_surname": "Durham",
@@ -428,9 +428,9 @@
       "local_image_path": "assets/archive_media/people/Durham_Joel_1864_Petition_P_76_New.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "orphans_court_record",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "orphans_court_record",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -438,7 +438,7 @@
     {
       "person_id": 2231,
       "photo_id": 845,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Durham_Joel_1864_Petition_P_77_New.jpg",
       "subject_names": "Joel 1864 Petition P 77 New Durham",
       "married_surname": "Durham",
@@ -446,9 +446,9 @@
       "local_image_path": "assets/archive_media/people/Durham_Joel_1864_Petition_P_77_New.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "orphans_court_record",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "orphans_court_record",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -464,9 +464,9 @@
       "local_image_path": "assets/archive_media/people/Durham_Joel_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

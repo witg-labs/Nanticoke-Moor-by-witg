@@ -157,7 +157,7 @@
       "dataset_source": "Ancestry.com Delaware Census Records",
       "document_type": "marriage_certificate",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "marriage_certificate",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

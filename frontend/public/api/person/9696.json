@@ -165,7 +165,7 @@
     {
       "person_id": 9696,
       "photo_id": 3684,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Dallas Robert Johnson, Sr. funeral program cover (Dec 14, 1921 - Jan 14, 2016), with his portrait",
       "subject_names": "Dallas Robert Johnson",
       "married_surname": "Johnson",
@@ -175,7 +175,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -183,7 +183,7 @@
     {
       "person_id": 9696,
       "photo_id": 3685,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Dallas Robert Johnson, Sr. funeral program obituary page",
       "subject_names": "Dallas Robert Johnson",
       "married_surname": "Johnson",
@@ -193,7 +193,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

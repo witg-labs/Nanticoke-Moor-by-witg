@@ -137,7 +137,7 @@
     {
       "person_id": 10024,
       "photo_id": 3682,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Freeman Jackson memorial card cover (Nov 25, 1966 - Jan 16, 2017), with his portrait",
       "subject_names": "Freeman Nelson Jackson",
       "married_surname": "Jackson",
@@ -145,9 +145,9 @@
       "local_image_path": "assets/archive_media/people/Jackson_Freeman_memorial_card.jpg",
       "source_url": "",
       "dataset_source": "images",
-      "document_type": "funeral_program",
+      "document_type": "memorial_card",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "memorial_card",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -155,7 +155,7 @@
     {
       "person_id": 10024,
       "photo_id": 3688,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Freeman Nelson Jackson funeral program cover (Nov 25, 1966 - Jan 16, 2017), with his portrait",
       "subject_names": "Freeman Nelson Jackson",
       "married_surname": "Jackson",
@@ -165,7 +165,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -173,7 +173,7 @@
     {
       "person_id": 10024,
       "photo_id": 3689,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Freeman Nelson Jackson funeral program obituary page",
       "subject_names": "Freeman Nelson Jackson",
       "married_surname": "Jackson",
@@ -183,7 +183,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

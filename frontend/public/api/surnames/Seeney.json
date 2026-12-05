@@ -3,9 +3,9 @@
   "individual_count": 34,
   "photo_count": 21,
   "category_counts": {
-    "documents": 2,
+    "documents": 5,
     "family_trees": 3,
-    "people": 16
+    "people": 13
   },
   "obituary_count": 5,
   "variants": "Seeney, Seany, Seney",
@@ -18,10 +18,23 @@
       "title_or_caption": "Seeney_Ida_Smith_Funeral_Notice_1965.jpg",
       "subject_names": "Ida Smith Funeral Notice Seeney (1965)",
       "approximate_year": "1911",
-      "document_type": "funeral_record",
+      "document_type": "funeral_notice_card",
       "transcription": "[Front]\nWe regret to inform you of the death of\nMrs Ida M. Seeney [handwritten]\nwhich occurred on June 9, 1965 at 7:50 A.M. [handwritten]\nViewing June 13, 1965 from 6\u20138 P.M. [handwritten]\nat Kaighn Ave. Bapt. Church Camden, N.J. [handwritten]\nFuneral Services will be held June 13, 1965 at 8 P.M. [handwritten]\nat Kaighn Ave. Bapt. Camden, N.J. [handwritten]\nInterment Sunset Park Delair, N.J. [handwritten]\nF. T. & Elsie E.\nWALKER FUNERAL HOME\n743-45 Chestnut St., Camden 3, N.J., WO 3-2581\nSouth Main St., Glassboro, N.J., TU 1-6908\nYours Sorrowfully,\nFamily [handwritten]\n\n[Back]\nPOST CARD\nPostmark: CAMDEN, N.J., JUN 10, AM, 1965; slogan cancel \"HIRE THE HANDICAPPED / IT'S GOOD B[USINESS]\"; 4\u00a2 Lincoln U.S. Postage stamp.\nAddressed to: Mrs Agnes Newlin & family, 1929 Wilder St, Phila Pa. [handwritten]",
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 3135,
+      "category": "documents",
+      "normalized_filename": "Seeney_James_H_1975.jpg",
+      "local_image_path": "assets/archive_media/people/Seeney_James_H_1975.jpg",
+      "title_or_caption": "Seeney_James_H_1975.jpg",
+      "subject_names": "James H Seeney (1975)",
+      "approximate_year": "1911",
+      "document_type": "newspaper_obituary",
+      "transcription": "Brother JAMES H. SEENEY, 62, Chairman of the Division of Education and Psychology and Head of the Department of Education at Lincoln University, passed suddenly on Sunday, December 14, 1975 at his home in Jefferson City, Missouri.\nDr. Seeney, was the son of James Clifford and Elizabeth Mosley Seeney. He graduated from Battle Creek High School, received the A.B. from Western Michigan University, where he was elected to Kappa Rho Sigma Honor Society for students of Mathematics and Sciences, the M.S. from the University of Michigan and the Ed.D. from the University of Missouri at Columbia.\nBrother Seeney has been a teacher at Lincoln University since 1940, when he joined the staff of the Laboratory High School as a Science and Mathmatics Instructor and Coach of the High School basketball team which won the Missouri Negro State Interscholastic Athletic Association Championship in 1943. He later served as Principal of the Laboratory High School and Secretary-Treasurer of the MNSIAA.\nAt the time of his death, Dr. Seeney was also Chairman of the Graduate Council, Director of Teacher Education, and a member of numerous commissions and committees.\nBrother Seeney was initiated into Epsilon Chapter at the University of Michigan, April 9, 1936. He was a member and former President of Beta Zeta Lambda Chapter in Jefferson City, Missouri. The University Memorial Services were held at the Baptist Student Center on Wednesday morning, December 17, 1975, and Fraternity Services, Wednesday evening at Buescher Memorial Home. Funeral Services were held at Grace Episcopal Church in Jefferson City. Interment was at Hawthorne Memorial Gardens, Jefferson City, Missouri.\nSurvivors include his wife, Ardis; a daughter, Mrs. Patricia Lawson of Rockville, Maryland; three sons, James Seeney, Jr. of Los Angeles; Charles Seeney (also an Alpha) of Pittsburgh, Pennsylvania; and Kenneth Seeney of Columbia; three brothers, Robert and Richard Seeney, Battle Creek, Michigan; Clifford Seeney, Cheswold, Delaware; four sisters, Ms. Bonnie Allison, Boston, Massachusetts; Mrs. Beverly Phipps, Cincinnati, Ohio; Mrs. Sally Artis, and Mrs. Barbara Sheppard, Battle Creek, Michigan; and three grandchildren.\nDr. Seeney was a member and a former vestryman of Grace Episcopal Church, the National Education Association, Phi Delta Kappa, and the American Association of College Teacher Education.",
+      "person_id": 7474,
+      "person_name": "James Seeney"
     },
     {
       "photo_id": 3137,
@@ -31,8 +44,34 @@
       "title_or_caption": "Seeney_James_Henry_Funeral_Notice_1945.jpg",
       "subject_names": "James Henry Funeral Notice Seeney (1945)",
       "approximate_year": "1911",
-      "document_type": "funeral_record",
+      "document_type": "funeral_notice_card",
       "transcription": "[Front]\nWe regret to inform you the death of\nJames Henry Seeney [handwritten]\nWhich occurred Wednesday December 5, 1945 [handwritten]\nFuneral Services will be held Sunday 1 P.M. [handwritten]\n7th Day Adventist Church, Cheswold, Del. [handwritten]\nRemains may be viewed on Saturday evening from 7\u201310 [handwritten]\nat 812 Kaighn Ave., Camden, N.J. [handwritten]\nInterment 7th Day Adventist Church, Cheswold, Del. [handwritten]\nTHOMAS FUNERAL HOME\n812 KAIGHN AVENUE\nPHONE 1453, CAMDEN, N. J.\nGEORGE MAYO, JR., LICENSED MANAGER\nNOTARY PUBLIC\nYours Sorrowfully,\nThe Family [handwritten]\n\n[Back]\nPost Card\nPostmark: PHILADELPHIA, PA., DEC 6, 7-PM, 1945; 1\u00a2 George Washington United States Postage stamp.\nAddressed to: Mr & Mrs. Aubrey Newlin, 1929 S. Wilder St, Philadelphia (46) Penna. [handwritten, with overwritten corrections]",
+      "person_id": 7474,
+      "person_name": "James Seeney"
+    },
+    {
+      "photo_id": 3132,
+      "category": "documents",
+      "normalized_filename": "Seeney_James_W_12.jpg",
+      "local_image_path": "assets/archive_media/people/Seeney_James_W_12.jpg",
+      "title_or_caption": "Seeney_James_W_12.jpg",
+      "subject_names": "James W 12 Seeney",
+      "approximate_year": "1864",
+      "document_type": "pension_file_paper",
+      "transcription": "[Header:] [illegible] Inv. Ctf. 1057285. Mollie Seeney. James W. Seeney. Co. E, 39, U.S.C. Vol. Infy. [Initials:] R. E. R. May 25, 1909. [Stamps:] MAY 27 1909.\n\nMrs. Mollie Seeney, Ridgely, Caroline Co., Md.\n\nMadam: \u2014 In response to the request of W. T. Temple, dated May [6?], 1909, recd. on the 12th inst., you are advised that your above entitled claim for accrued pension due to the heirs of soldier's death requires \u2014 (over)",
+      "person_id": 7474,
+      "person_name": "James Seeney"
+    },
+    {
+      "photo_id": 3133,
+      "category": "documents",
+      "normalized_filename": "Seeney_James_W_13.jpg",
+      "local_image_path": "assets/archive_media/people/Seeney_James_W_13.jpg",
+      "title_or_caption": "Seeney_James_W_13.jpg",
+      "subject_names": "James W 13 Seeney",
+      "approximate_year": "1864",
+      "document_type": "pension_file_paper",
+      "transcription": "2. [illegible heading]\n\nFurnish [illegible] prior marriage of [illegible] Gurney [?] and of the soldier, other than to Annie Davison, [illegible] wife. You will obtain [illegible] evidence record, if possible, showing the date of death or divorce of Annie Davison. V. R. [signature illegible]",
       "person_id": 7474,
       "person_name": "James Seeney"
     },
@@ -44,7 +83,7 @@
       "title_or_caption": "Seeney_Forest_Ancestry.jpg",
       "subject_names": "Forest Ancestry Seeney",
       "approximate_year": "1920",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -57,7 +96,7 @@
       "title_or_caption": "Seeney_James_Harold_Ancestry.jpg",
       "subject_names": "James Harold Ancestry Seeney",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 7474,
       "person_name": "James Seeney"
@@ -70,7 +109,7 @@
       "title_or_caption": "Seeney_Richard_Lancestry.jpg",
       "subject_names": "Richard Lancestry Seeney",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -83,7 +122,7 @@
       "title_or_caption": "Seeney_Chuck_Family.jpg",
       "subject_names": "Chuck Family Seeney",
       "approximate_year": "1999",
-      "document_type": "composite",
+      "document_type": "composite_image",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -109,7 +148,7 @@
       "title_or_caption": "Seeney_Frederick_H.jpg",
       "subject_names": "Frederick H Seeney",
       "approximate_year": "1962",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7356,
       "person_name": "Frederick Seeney Hester Dean Seeney"
@@ -161,23 +200,10 @@
       "title_or_caption": "Seeney_Hester_Dean.jpg",
       "subject_names": "Hester Dean Seeney",
       "approximate_year": "1920",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7401,
       "person_name": "Hester Dean Seeney"
-    },
-    {
-      "photo_id": 3135,
-      "category": "people",
-      "normalized_filename": "Seeney_James_H_1975.jpg",
-      "local_image_path": "assets/archive_media/people/Seeney_James_H_1975.jpg",
-      "title_or_caption": "Seeney_James_H_1975.jpg",
-      "subject_names": "James H Seeney (1975)",
-      "approximate_year": "1911",
-      "document_type": "newspaper_item",
-      "transcription": "Brother JAMES H. SEENEY, 62, Chairman of the Division of Education and Psychology and Head of the Department of Education at Lincoln University, passed suddenly on Sunday, December 14, 1975 at his home in Jefferson City, Missouri.\nDr. Seeney, was the son of James Clifford and Elizabeth Mosley Seeney. He graduated from Battle Creek High School, received the A.B. from Western Michigan University, where he was elected to Kappa Rho Sigma Honor Society for students of Mathematics and Sciences, the M.S. from the University of Michigan and the Ed.D. from the University of Missouri at Columbia.\nBrother Seeney has been a teacher at Lincoln University since 1940, when he joined the staff of the Laboratory High School as a Science and Mathmatics Instructor and Coach of the High School basketball team which won the Missouri Negro State Interscholastic Athletic Association Championship in 1943. He later served as Principal of the Laboratory High School and Secretary-Treasurer of the MNSIAA.\nAt the time of his death, Dr. Seeney was also Chairman of the Graduate Council, Director of Teacher Education, and a member of numerous commissions and committees.\nBrother Seeney was initiated into Epsilon Chapter at the University of Michigan, April 9, 1936. He was a member and former President of Beta Zeta Lambda Chapter in Jefferson City, Missouri. The University Memorial Services were held at the Baptist Student Center on Wednesday morning, December 17, 1975, and Fraternity Services, Wednesday evening at Buescher Memorial Home. Funeral Services were held at Grace Episcopal Church in Jefferson City. Interment was at Hawthorne Memorial Gardens, Jefferson City, Missouri.\nSurvivors include his wife, Ardis; a daughter, Mrs. Patricia Lawson of Rockville, Maryland; three sons, James Seeney, Jr. of Los Angeles; Charles Seeney (also an Alpha) of Pittsburgh, Pennsylvania; and Kenneth Seeney of Columbia; three brothers, Robert and Richard Seeney, Battle Creek, Michigan; Clifford Seeney, Cheswold, Delaware; four sisters, Ms. Bonnie Allison, Boston, Massachusetts; Mrs. Beverly Phipps, Cincinnati, Ohio; Mrs. Sally Artis, and Mrs. Barbara Sheppard, Battle Creek, Michigan; and three grandchildren.\nDr. Seeney was a member and a former vestryman of Grace Episcopal Church, the National Education Association, Phi Delta Kappa, and the American Association of College Teacher Education.",
-      "person_id": 7474,
-      "person_name": "James Seeney"
     },
     {
       "photo_id": 3136,
@@ -187,34 +213,8 @@
       "title_or_caption": "Seeney_James_H_Pic.jpg",
       "subject_names": "James H Pic Seeney",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 7474,
-      "person_name": "James Seeney"
-    },
-    {
-      "photo_id": 3132,
-      "category": "people",
-      "normalized_filename": "Seeney_James_W_12.jpg",
-      "local_image_path": "assets/archive_media/people/Seeney_James_W_12.jpg",
-      "title_or_caption": "Seeney_James_W_12.jpg",
-      "subject_names": "James W 12 Seeney",
-      "approximate_year": "1864",
-      "document_type": "historical_document",
-      "transcription": "[Header:] [illegible] Inv. Ctf. 1057285. Mollie Seeney. James W. Seeney. Co. E, 39, U.S.C. Vol. Infy. [Initials:] R. E. R. May 25, 1909. [Stamps:] MAY 27 1909.\n\nMrs. Mollie Seeney, Ridgely, Caroline Co., Md.\n\nMadam: \u2014 In response to the request of W. T. Temple, dated May [6?], 1909, recd. on the 12th inst., you are advised that your above entitled claim for accrued pension due to the heirs of soldier's death requires \u2014 (over)",
-      "person_id": 7474,
-      "person_name": "James Seeney"
-    },
-    {
-      "photo_id": 3133,
-      "category": "people",
-      "normalized_filename": "Seeney_James_W_13.jpg",
-      "local_image_path": "assets/archive_media/people/Seeney_James_W_13.jpg",
-      "title_or_caption": "Seeney_James_W_13.jpg",
-      "subject_names": "James W 13 Seeney",
-      "approximate_year": "1864",
-      "document_type": "historical_document",
-      "transcription": "2. [illegible heading]\n\nFurnish [illegible] prior marriage of [illegible] Gurney [?] and of the soldier, other than to Annie Davison, [illegible] wife. You will obtain [illegible] evidence record, if possible, showing the date of death or divorce of Annie Davison. V. R. [signature illegible]",
       "person_id": 7474,
       "person_name": "James Seeney"
     },
@@ -226,7 +226,7 @@
       "title_or_caption": "Seeney_Delores.jpg",
       "subject_names": "Delores Seeney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7467,
       "person_name": "Delores Seeney"
@@ -265,7 +265,7 @@
       "title_or_caption": "Seeney_Lola_Mae_Ridgway.jpg",
       "subject_names": "Lola Mae Ridgway Seeney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3724,
       "person_name": "Lola Ridgeway Seeney"

@@ -576,7 +576,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -594,7 +594,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -602,7 +602,7 @@
     {
       "person_id": 2372,
       "photo_id": 912,
-      "category": "documents",
+      "category": "family_trees",
       "title_or_caption": "Durham_Sarah_Vancestry_2.jpg",
       "subject_names": "Sarah Vancestry 2 Durham",
       "married_surname": "",
@@ -610,9 +610,9 @@
       "local_image_path": "assets/archive_media/documents/Durham_Sarah_Vancestry_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "document",
-      "subtype": "historical_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

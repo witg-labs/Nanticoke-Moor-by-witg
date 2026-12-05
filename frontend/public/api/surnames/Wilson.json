@@ -3,13 +3,52 @@
   "individual_count": 61,
   "photo_count": 54,
   "category_counts": {
-    "documents": 2,
+    "documents": 5,
     "family_trees": 7,
-    "people": 45
+    "people": 42
   },
   "obituary_count": 0,
   "variants": "Wilson",
   "photos": [
+    {
+      "photo_id": 2808,
+      "category": "documents",
+      "normalized_filename": "Davis_Wilson_Newspaper.jpg",
+      "local_image_path": "assets/archive_media/people/Davis_Wilson_Newspaper.jpg",
+      "title_or_caption": "Davis_Wilson_Newspaper.jpg",
+      "subject_names": "Wilson Newspaper Davis",
+      "approximate_year": "1954",
+      "document_type": "newspaper_article",
+      "transcription": "Wilson DAVIS\nWON CLASS A SINGLES, ALL-EVENTS IN CITY BOWLING TOURNEY!!\nAt upper right, a headline for an adjacent item: BILL BARNSHAW, BETTY HILL ROLLER-SKATED TO STATE SPEED HONORS.",
+      "person_id": 4975,
+      "person_name": "Wilson Seville Davis"
+    },
+    {
+      "photo_id": 10,
+      "category": "documents",
+      "normalized_filename": "Wilson_Howard_Cfamily_1930.jpg",
+      "local_image_path": "assets/archive_media/people/Wilson_Howard_Cfamily_1930.jpg",
+      "title_or_caption": "Wilson_Howard_Cfamily_1930.jpg",
+      "subject_names": "Howard Cfamily Wilson (1930)",
+      "approximate_year": "1930",
+      "document_type": "census_sheet",
+      "transcription": "Wilson, Howard L. \u2014 Head \u2014 R (rented), radio R \u2014 M, Neg, 47, married, age at first marriage 23 (row partially cut at the top edge of the crop).\n\u2014, Mabel \u2014 Wife \u2014 F, Neg, 32, married, age at first marriage 22.\n\u2014, Grace D. \u2014 Daughter \u2014 F, Neg, 20, single.\n\u2014, Howard L. Jr. \u2014 Son \u2014 M, Neg, 19, single.\n\u2014, Anna E. \u2014 Daughter \u2014 F, Neg, 7, single.\n\u2014, Lillian M. \u2014 Daughter \u2014 F, Neg, 2, single.\n\u2014, Clarence W. \u2014 Son \u2014 M, Neg, 6/12, single.\n\u2014, Bessie D. \u2014 Daughter \u2014 F, Neg, 3/12, single.",
+      "person_id": 4541,
+      "person_name": "Howard Clifton Wilson Jr"
+    },
+    {
+      "photo_id": 724,
+      "category": "documents",
+      "normalized_filename": "Dean_Robet_Burton_Post_Card.jpg",
+      "local_image_path": "assets/archive_media/people/Dean_Robet_Burton_Post_Card.jpg",
+      "title_or_caption": "Dean_Robet_Burton_Post_Card.jpg",
+      "subject_names": "Robet Burton Post Card Dean",
+      "approximate_year": "1900",
+      "document_type": "letter",
+      "transcription": "[Printed:] POST CARD. CORRESPONDENCE. NAME AND ADDRESS. PLACE POSTAGE STAMP HERE.\n[Handwritten:] This is our family. The larger boy is Calvin, and the other one is Robert Jr. The girl in white is Elsie, she is the oldest and the little [illegible, cut off at bottom edge] is Gladys the baby. The other one is Theresa, and me and Admira are standing behind. From R. B. Dean [signature partly cut off].\n[Printed at foot:] www.Mitsawokett.com",
+      "person_id": 4680,
+      "person_name": "Almira Wilson Dean"
+    },
     {
       "photo_id": 2645,
       "category": "documents",
@@ -18,7 +57,7 @@
       "title_or_caption": "X_Indian_Wilson_Harmon_Census_1930.jpg",
       "subject_names": "X. Indian Wilson Harmon Census (Historical Document)",
       "approximate_year": "1881",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Wildon D. Harmon, Head (rents, $5), M, In, 25, married (age at first marriage 22), b. Delaware.\nMyrtle E. Harmon, Wife-H, F, In, 19, married (age at first marriage 16), b. Delaware.\nBettie B. Harmon, Daughter, F, In, 11/12, single, b. Delaware.",
       "person_id": null,
       "person_name": null
@@ -31,7 +70,7 @@
       "title_or_caption": "Wilson_Elsie_Mdurham_SocialSecurity_Application.jpg",
       "subject_names": "Elsie Mdurham SocialSecurity Application Wilson",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Partial account number written in the boxed space at top \u2014 present, not reproduced]\n- Full name you will use in work or business: ELSIE M. WILSON\n- Full name given you at birth: ELSIE M. DURHAM\n- Place of birth: MEDIA (city), DEL. CO. (county), PA. (state)\n- Mother's full name at her birth: SALLIE GREEN\n- Father's full name: BEN. DURHAM\n- Your date of birth: 9-14-1909\n- Your present age: 60\n- Your sex: Female (X). Your color or race: Other (X)\n- Have you ever before applied for or had a Social Security, railroad, or tax account number: NO (X)\n- Mailing address: 617 Vernon St., Media, PA 19063\n- Today's date: Aug 10, 70\n- Signature: Mrs. Elsie Wilson",
       "person_id": 2636,
       "person_name": "Elsie M Durham Wilson"
@@ -44,7 +83,7 @@
       "title_or_caption": "Wilson_Anna_Jeanette_Ancestry.jpg",
       "subject_names": "Anna Jeanette Ancestry Wilson",
       "approximate_year": "1950",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -57,7 +96,7 @@
       "title_or_caption": "Wilson_Clarence_Ancestry.gif",
       "subject_names": "Clarence Ancestry Wilson",
       "approximate_year": "1945",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Clarence W. WILSON\n2nd: Howard Clifton WILSON Sr.; Mabel MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
       "person_id": 7905,
       "person_name": "Clarence Wilson"
@@ -70,7 +109,7 @@
       "title_or_caption": "Wilson_Lillian_Pierce_Ancestry.gif",
       "subject_names": "Lillian Pierce Ancestry Wilson",
       "approximate_year": "1945",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Lillian Marion PIERCE\n2nd: Mayhew G. PIERCE Sr.; Anna M. GREEN\n3rd: Robert PIERCE; Prudence (no surname shown); Isaac J. GREEN; Mildred Cordelia DRIGGUS\n4th: (parents of Robert PIERCE blank); (parents of Prudence blank); Isaac GREEN; Margaret Annie DURHAM; Robert Mitchell DRIGGUS; Caroline MILLER\n5th: Levi GREEN and Mary ARGO (parents of Isaac GREEN); Elisha DURHAM and Sarah CARNEY (parents of Margaret Annie DURHAM); Alfred DRIGGUS and Mary A. HARMON (parents of Robert Mitchell DRIGGUS); parents of Caroline MILLER blank.",
       "person_id": null,
       "person_name": null
@@ -83,7 +122,7 @@
       "title_or_caption": "Wilson_Hcjr_Ancestry.gif",
       "subject_names": "Hcjr Ancestry Wilson",
       "approximate_year": "1911",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Howard Clifton WILSON Jr.\n2nd: Howard Clifton WILSON Sr.; Bessie Alice MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
       "person_id": null,
       "person_name": null
@@ -96,7 +135,7 @@
       "title_or_caption": "Dean_Theresa_Ancestry.jpg",
       "subject_names": "Theresa Ancestry Dean",
       "approximate_year": "1900",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -109,7 +148,7 @@
       "title_or_caption": "Wilson_Lillian_Ancestry.gif",
       "subject_names": "Lillian Ancestry Wilson",
       "approximate_year": "1883",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Lillian Mae WILSON\n2nd: Howard Clifton WILSON Sr.; Mabel MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy Grinage (SP. - VAR.); James CARTER; Mary Greenage (SP. - VAR.); Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr. and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (parents of Catharine MORGAN); all other 5th-generation boxes blank.",
       "person_id": null,
       "person_name": null
@@ -122,7 +161,7 @@
       "title_or_caption": "Davis_Grace_Wilson_Ancestry.gif",
       "subject_names": "Grace Wilson Ancestry Davis",
       "approximate_year": "1842",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Grace Geneva WILSON\n2nd: Howard Clifton WILSON Sr.; Bessie Alice MOSLEY\n3rd: Solomon Gilbert WILSON; Mary Augusta CARTER; Charles Henry MOSLEY; Anna Elizabeth DEAN\n4th: Solomon WILSON; Nancy GRINAGE; James CARTER; Mary GREENAGE; Wingate MOSLEY; Nancy (no surname shown); Robert DEAN; Catharine MORGAN\n5th: William CARTY and Elizabeth WYATT (parents of James CARTER); John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Wingate MOSLEY); Jesse DEAN Jr and Hester CARNEY (parents of Robert DEAN); John MORGAN and Mary (no surname shown) (parents of Catharine MORGAN). Remaining 5th-generation boxes blank.",
       "person_id": null,
       "person_name": null
@@ -161,7 +200,7 @@
       "title_or_caption": "Wilson_Howard_Csr.jpg",
       "subject_names": "Howard Csr Wilson",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8025,
       "person_name": "Howard C. Wilson Sr"
@@ -174,7 +213,7 @@
       "title_or_caption": "Wilson_Lillian_Mae_1935.jpg",
       "subject_names": "Lillian Mae Wilson (1935)",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4540,
       "person_name": "Lillian Mae Wilson"
@@ -187,7 +226,7 @@
       "title_or_caption": "Wilson_Lillian_Mae_1945.jpg",
       "subject_names": "Lillian Mae Wilson (1945)",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4540,
       "person_name": "Lillian Mae Wilson"
@@ -200,7 +239,7 @@
       "title_or_caption": "Wilson_Mabel_Mosley.jpg",
       "subject_names": "Mabel Mosley Wilson",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4539,
       "person_name": "Mabel Mosley Wilson"
@@ -239,7 +278,7 @@
       "title_or_caption": "Davis_Wilson_35.jpg",
       "subject_names": "Wilson 35 Davis",
       "approximate_year": "1954",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4975,
       "person_name": "Wilson Seville Davis"
@@ -252,7 +291,7 @@
       "title_or_caption": "Davis_Wilson_50.jpg",
       "subject_names": "Wilson 50 Davis",
       "approximate_year": "1954",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4975,
       "person_name": "Wilson Seville Davis"
@@ -265,21 +304,8 @@
       "title_or_caption": "Davis_Wilson_Wumpire_2.jpg",
       "subject_names": "Wilson Wumpire 2 Davis",
       "approximate_year": "1954",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": 4975,
-      "person_name": "Wilson Seville Davis"
-    },
-    {
-      "photo_id": 2808,
-      "category": "people",
-      "normalized_filename": "Davis_Wilson_Newspaper.jpg",
-      "local_image_path": "assets/archive_media/people/Davis_Wilson_Newspaper.jpg",
-      "title_or_caption": "Davis_Wilson_Newspaper.jpg",
-      "subject_names": "Wilson Newspaper Davis",
-      "approximate_year": "1954",
-      "document_type": "newspaper_item",
-      "transcription": "Wilson DAVIS\nWON CLASS A SINGLES, ALL-EVENTS IN CITY BOWLING TOURNEY!!\nAt upper right, a headline for an adjacent item: BILL BARNSHAW, BETTY HILL ROLLER-SKATED TO STATE SPEED HONORS.",
       "person_id": 4975,
       "person_name": "Wilson Seville Davis"
     },
@@ -304,7 +330,7 @@
       "title_or_caption": "Wilson_Anna_Jteen.jpg",
       "subject_names": "Anna Jteen Wilson",
       "approximate_year": "1950",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5668,
       "person_name": "Anna Jeanette Mosley Wilson"
@@ -343,7 +369,7 @@
       "title_or_caption": "Wilson_Clarence.jpg",
       "subject_names": "Clarence Wilson",
       "approximate_year": "1945",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7905,
       "person_name": "Clarence Wilson"
@@ -356,7 +382,7 @@
       "title_or_caption": "Wilson_Clarence_1935.jpg",
       "subject_names": "Clarence Wilson (1935)",
       "approximate_year": "1945",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7905,
       "person_name": "Clarence Wilson"
@@ -369,7 +395,7 @@
       "title_or_caption": "Wilson_Clarence_Army.jpg",
       "subject_names": "Clarence Army Wilson",
       "approximate_year": "1945",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7905,
       "person_name": "Clarence Wilson"
@@ -382,23 +408,10 @@
       "title_or_caption": "Wilson_Lillian_Pierce.jpg",
       "subject_names": "Lillian Pierce Wilson",
       "approximate_year": "1945",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7904,
       "person_name": "Lillian Pierce Wilson"
-    },
-    {
-      "photo_id": 10,
-      "category": "people",
-      "normalized_filename": "Wilson_Howard_Cfamily_1930.jpg",
-      "local_image_path": "assets/archive_media/people/Wilson_Howard_Cfamily_1930.jpg",
-      "title_or_caption": "Wilson_Howard_Cfamily_1930.jpg",
-      "subject_names": "Howard Cfamily Wilson (1930)",
-      "approximate_year": "1930",
-      "document_type": "census_record",
-      "transcription": "Wilson, Howard L. \u2014 Head \u2014 R (rented), radio R \u2014 M, Neg, 47, married, age at first marriage 23 (row partially cut at the top edge of the crop).\n\u2014, Mabel \u2014 Wife \u2014 F, Neg, 32, married, age at first marriage 22.\n\u2014, Grace D. \u2014 Daughter \u2014 F, Neg, 20, single.\n\u2014, Howard L. Jr. \u2014 Son \u2014 M, Neg, 19, single.\n\u2014, Anna E. \u2014 Daughter \u2014 F, Neg, 7, single.\n\u2014, Lillian M. \u2014 Daughter \u2014 F, Neg, 2, single.\n\u2014, Clarence W. \u2014 Son \u2014 M, Neg, 6/12, single.\n\u2014, Bessie D. \u2014 Daughter \u2014 F, Neg, 3/12, single.",
-      "person_id": 4541,
-      "person_name": "Howard Clifton Wilson Jr"
     },
     {
       "photo_id": 2506,
@@ -447,7 +460,7 @@
       "title_or_caption": "Wilson_Howard_Cjr.jpg",
       "subject_names": "Howard Cjr Wilson",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8025,
       "person_name": "Howard C. Wilson Sr"
@@ -473,7 +486,7 @@
       "title_or_caption": "Dean_Robert_Bernard.jpg",
       "subject_names": "Robert Bernard Dean",
       "approximate_year": "1900",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4945,
       "person_name": "Robert Bernard Dean"
@@ -492,19 +505,6 @@
       "person_name": "Robert Burton"
     },
     {
-      "photo_id": 724,
-      "category": "people",
-      "normalized_filename": "Dean_Robet_Burton_Post_Card.jpg",
-      "local_image_path": "assets/archive_media/people/Dean_Robet_Burton_Post_Card.jpg",
-      "title_or_caption": "Dean_Robet_Burton_Post_Card.jpg",
-      "subject_names": "Robet Burton Post Card Dean",
-      "approximate_year": "1900",
-      "document_type": "historical_document",
-      "transcription": "[Printed:] POST CARD. CORRESPONDENCE. NAME AND ADDRESS. PLACE POSTAGE STAMP HERE.\n[Handwritten:] This is our family. The larger boy is Calvin, and the other one is Robert Jr. The girl in white is Elsie, she is the oldest and the little [illegible, cut off at bottom edge] is Gladys the baby. The other one is Theresa, and me and Admira are standing behind. From R. B. Dean [signature partly cut off].\n[Printed at foot:] www.Mitsawokett.com",
-      "person_id": 4680,
-      "person_name": "Almira Wilson Dean"
-    },
-    {
       "photo_id": 797,
       "category": "people",
       "normalized_filename": "Durham_Elsie_Dean.jpg",
@@ -512,7 +512,7 @@
       "title_or_caption": "Durham_Elsie_Dean.jpg",
       "subject_names": "Elsie Dean Durham",
       "approximate_year": "1900",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4943,
       "person_name": "Elsie Dean Durham"
@@ -525,7 +525,7 @@
       "title_or_caption": "Hilton_Gladys_Dean.jpg",
       "subject_names": "Gladys Dean Hilton",
       "approximate_year": "1900",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4946,
       "person_name": "Gladys Dean Thomas Hilton"
@@ -538,7 +538,7 @@
       "title_or_caption": "Wilson_Charles_Edward.jpg",
       "subject_names": "Charles Edward Wilson",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8053,
       "person_name": "Charles Edward Wilson"
@@ -551,7 +551,7 @@
       "title_or_caption": "Wilson_Charlie.jpg",
       "subject_names": "Charlie Wilson",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8053,
       "person_name": "Charles Edward Wilson"
@@ -564,7 +564,7 @@
       "title_or_caption": "Wilson_Grace_18.jpg",
       "subject_names": "Grace 18 Wilson",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -577,7 +577,7 @@
       "title_or_caption": "Wilson_Hcjr_30.jpg",
       "subject_names": "Hcjr 30 Wilson",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -603,7 +603,7 @@
       "title_or_caption": "Wilson_Howard_Csr_Field.jpg",
       "subject_names": "Howard Csr Field Wilson",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4541,
       "person_name": "Howard Clifton Wilson Jr"
@@ -642,7 +642,7 @@
       "title_or_caption": "Wilson_Della.jpg",
       "subject_names": "Della Wilson",
       "approximate_year": "1842",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -655,7 +655,7 @@
       "title_or_caption": "Wilson_Mary_Augusta_Carter_1.jpg",
       "subject_names": "Mary Augusta Carter 1 Wilson",
       "approximate_year": "1842",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8032,
       "person_name": "Mary Augusta Carter Wilson"
@@ -668,7 +668,7 @@
       "title_or_caption": "Wilson_Mary_Augusta_Carter_2.jpg",
       "subject_names": "Mary Augusta Carter 2 Wilson",
       "approximate_year": "1842",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8032,
       "person_name": "Mary Augusta Carter Wilson"
@@ -681,7 +681,7 @@
       "title_or_caption": "Wilson_William_Russell.jpg",
       "subject_names": "William Russell Wilson",
       "approximate_year": "1842",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5665,
       "person_name": "William Russell Wilson"
@@ -694,7 +694,7 @@
       "title_or_caption": "Wilson_Norman_E.jpg",
       "subject_names": "Norman E Wilson",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5669,
       "person_name": "Norman Fraim Wilson"

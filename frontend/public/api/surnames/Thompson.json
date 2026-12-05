@@ -3,41 +3,16 @@
   "individual_count": 125,
   "photo_count": 19,
   "category_counts": {
-    "family_trees": 2,
-    "people": 17
+    "documents": 10,
+    "family_trees": 3,
+    "people": 6
   },
   "obituary_count": 1,
   "variants": "Thompson",
   "photos": [
     {
-      "photo_id": 2362,
-      "category": "family_trees",
-      "normalized_filename": "Thompson_Asbury_Ancestry.gif",
-      "local_image_path": "assets/archive_media/family_trees/Thompson_Asbury_Ancestry.gif",
-      "title_or_caption": "Thompson_Asbury_Ancestry.gif",
-      "subject_names": "Asbury Thompson Lineage Pedigree",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": "1st: John Asbury THOMPSON\n2nd: John W. THOMPSON; Sarah Ann HARMON\n3rd: Clem THOMPSON; Mollie STREET; John H. HARMON; Lovinia SAMMONS\n4th: Emmanuel HARMON; Rachel A. JOHNSON (parents of John H. HARMON); parents of Clem THOMPSON, Mollie STREET, and Lovinia SAMMONS blank\n5th: all boxes blank.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2364,
-      "category": "family_trees",
-      "normalized_filename": "Thompson_Bart_Ancestry.gif",
-      "local_image_path": "assets/archive_media/family_trees/Thompson_Bart_Ancestry.gif",
-      "title_or_caption": "Thompson_Bart_Ancestry.gif",
-      "subject_names": "Bart Thompson Lineage Pedigree",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": "1st: Bartholomew THOMPSON\n2nd: John W. THOMPSON; Sarah Ann HARMON\n3rd: Clem THOMPSON; Mollie STREET; John H. HARMON; Lovinia SAMMONS\n4th: Emmanuel HARMON; Rachel A. JOHNSON (parents of John H. HARMON); parents of Clem THOMPSON, Mollie STREET, and Lovinia SAMMONS blank\n5th: all boxes blank.",
-      "person_id": 7878,
-      "person_name": "Bart Thompson"
-    },
-    {
       "photo_id": 3695,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_George_William_Jr_program.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_George_William_Jr_program.jpg",
       "title_or_caption": "Funeral program service page of George William Thompson, Jr. (1950-2022)",
@@ -50,7 +25,7 @@
     },
     {
       "photo_id": 3690,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Sylvester_funeral_program.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Sylvester_funeral_program.jpg",
       "title_or_caption": "Sylvester Elwood Thompson funeral program cover (Jun 13, 1945 - Sep 15, 2006), with his portrait",
@@ -63,7 +38,7 @@
     },
     {
       "photo_id": 3691,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Sylvester_funeral_program_obituary.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Sylvester_funeral_program_obituary.jpg",
       "title_or_caption": "Sylvester Elwood Thompson funeral program obituary page",
@@ -76,7 +51,7 @@
     },
     {
       "photo_id": 3692,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Samuel_Jr_funeral_program.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Samuel_Jr_funeral_program.jpg",
       "title_or_caption": "Samuel Thompson Jr. funeral program cover (Sep 27, 1930 - Apr 11, 2006), with his photograph",
@@ -89,7 +64,7 @@
     },
     {
       "photo_id": 3693,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Samuel_Jr_funeral_program_obituary.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Samuel_Jr_funeral_program_obituary.jpg",
       "title_or_caption": "Samuel Thompson Jr. funeral program obituary page",
@@ -102,7 +77,7 @@
     },
     {
       "photo_id": 3694,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Samuel_Jr_funeral_program_service.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Samuel_Jr_funeral_program_service.jpg",
       "title_or_caption": "Samuel Thompson Jr. funeral program order of service page",
@@ -115,7 +90,7 @@
     },
     {
       "photo_id": 3698,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Annabelle_funeral_program_back.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Annabelle_funeral_program_back.jpg",
       "title_or_caption": "Annabelle Thompson funeral program back page, 2001",
@@ -128,7 +103,7 @@
     },
     {
       "photo_id": 3699,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Annabelle_funeral_program_service.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Annabelle_funeral_program_service.jpg",
       "title_or_caption": "Annabelle Thompson funeral program service page, 2001",
@@ -141,7 +116,7 @@
     },
     {
       "photo_id": 3700,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Annabelle_funeral_program_obituary.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Annabelle_funeral_program_obituary.jpg",
       "title_or_caption": "Annabelle Thompson funeral program obituary page, 2001",
@@ -154,7 +129,7 @@
     },
     {
       "photo_id": 3701,
-      "category": "people",
+      "category": "documents",
       "normalized_filename": "Thompson_Annabelle_funeral_program.jpg",
       "local_image_path": "assets/archive_media/people/Thompson_Annabelle_funeral_program.jpg",
       "title_or_caption": "Annabelle Thompson funeral program cover, 2001",
@@ -166,6 +141,45 @@
       "person_name": "Annabell Thompson"
     },
     {
+      "photo_id": 2362,
+      "category": "family_trees",
+      "normalized_filename": "Thompson_Asbury_Ancestry.gif",
+      "local_image_path": "assets/archive_media/family_trees/Thompson_Asbury_Ancestry.gif",
+      "title_or_caption": "Thompson_Asbury_Ancestry.gif",
+      "subject_names": "Asbury Thompson Lineage Pedigree",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": "1st: John Asbury THOMPSON\n2nd: John W. THOMPSON; Sarah Ann HARMON\n3rd: Clem THOMPSON; Mollie STREET; John H. HARMON; Lovinia SAMMONS\n4th: Emmanuel HARMON; Rachel A. JOHNSON (parents of John H. HARMON); parents of Clem THOMPSON, Mollie STREET, and Lovinia SAMMONS blank\n5th: all boxes blank.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2364,
+      "category": "family_trees",
+      "normalized_filename": "Thompson_Bart_Ancestry.gif",
+      "local_image_path": "assets/archive_media/family_trees/Thompson_Bart_Ancestry.gif",
+      "title_or_caption": "Thompson_Bart_Ancestry.gif",
+      "subject_names": "Bart Thompson Lineage Pedigree",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": "1st: Bartholomew THOMPSON\n2nd: John W. THOMPSON; Sarah Ann HARMON\n3rd: Clem THOMPSON; Mollie STREET; John H. HARMON; Lovinia SAMMONS\n4th: Emmanuel HARMON; Rachel A. JOHNSON (parents of John H. HARMON); parents of Clem THOMPSON, Mollie STREET, and Lovinia SAMMONS blank\n5th: all boxes blank.",
+      "person_id": 7878,
+      "person_name": "Bart Thompson"
+    },
+    {
+      "photo_id": 2368,
+      "category": "family_trees",
+      "normalized_filename": "Thompson_John_Family.jpg",
+      "local_image_path": "assets/archive_media/people/Thompson_John_Family.jpg",
+      "title_or_caption": "Thompson_John_Family.jpg",
+      "subject_names": "Thompson John Family",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 8679,
+      "person_name": "John W Thompson"
+    },
+    {
       "photo_id": 3677,
       "category": "people",
       "normalized_filename": "Thompson_Howdy_1994.jpg",
@@ -173,7 +187,7 @@
       "title_or_caption": "Thompson_Howdy_1994.jpg",
       "subject_names": "Howdy Thompson",
       "approximate_year": "1994",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8184,
       "person_name": "Howdy Thompson"
@@ -199,7 +213,7 @@
       "title_or_caption": "Thompson_Asbury.jpg",
       "subject_names": "Asbury Thompson",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -212,7 +226,7 @@
       "title_or_caption": "Thompson_Asher.jpg",
       "subject_names": "Asher Thompson",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7812,
       "person_name": "Asher Thompson"
@@ -225,7 +239,7 @@
       "title_or_caption": "Thompson_Bartholomew.jpg",
       "subject_names": "Bartholomew Thompson",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 1683,
       "person_name": "Bartholomew Thompson"
@@ -242,19 +256,6 @@
       "transcription": null,
       "person_id": null,
       "person_name": "John S Thompson"
-    },
-    {
-      "photo_id": 2368,
-      "category": "people",
-      "normalized_filename": "Thompson_John_Family.jpg",
-      "local_image_path": "assets/archive_media/people/Thompson_John_Family.jpg",
-      "title_or_caption": "Thompson_John_Family.jpg",
-      "subject_names": "Thompson John Family",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 8679,
-      "person_name": "John W Thompson"
     }
   ],
   "individuals": [

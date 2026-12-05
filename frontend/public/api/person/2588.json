@@ -194,7 +194,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -212,7 +212,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -228,9 +228,9 @@
       "local_image_path": "assets/archive_media/documents/Durham_Walter_Harvey_Jr_SocialSecurity_Application.jpg",
       "source_url": null,
       "dataset_source": "images",
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "ss5_application",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

@@ -155,7 +155,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -163,7 +163,7 @@
     {
       "person_id": 4412,
       "photo_id": 825,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
       "subject_names": "Harry H & Geneva Cuff Bride Book Durham",
       "married_surname": "Durham",
@@ -173,7 +173,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "marriage_certificate",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "marriage_certificate",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

@@ -128,7 +128,7 @@
     {
       "person_id": 5662,
       "photo_id": 2297,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Steward_Sarah_Pierce.jpg",
       "subject_names": "Sarah Pierce Steward",
       "married_surname": "Steward",
@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/people/Steward_Sarah_Pierce.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "published_plate_page",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

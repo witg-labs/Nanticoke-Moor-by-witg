@@ -325,9 +325,9 @@
       "local_image_path": "assets/archive_media/people/Norwood_Luther.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -335,7 +335,7 @@
     {
       "person_id": 6826,
       "photo_id": 1970,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Luther Barnes Norwood & Norwood Family Portraits",
       "subject_names": "Luther Barnes Norwood & Norwood Family Portraits",
       "married_surname": "Norwood",
@@ -343,9 +343,9 @@
       "local_image_path": "assets/archive_media/people/Survey_242.jpg",
       "source_url": "",
       "dataset_source": "Nanticoke Indian River Community Photographic Survey",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "published_plate_page",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

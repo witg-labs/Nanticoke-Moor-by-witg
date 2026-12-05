@@ -128,7 +128,7 @@
     {
       "person_id": 2756,
       "photo_id": 860,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Durham_Luther_Family.jpg",
       "subject_names": "Luther Family Durham",
       "married_surname": "Durham",
@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/people/Durham_Luther_Family.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

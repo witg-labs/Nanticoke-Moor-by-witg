@@ -3,7 +3,7 @@
   "person_id": null,
   "person_name": null,
   "title": "Gouldtown Alice Felts",
-  "document_type": "Tombstone",
+  "document_type": "Tombstone Photo",
   "approximate_year": "2002",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -12,10 +12,10 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Gouldtown_Alice_Felts.jpg",
   "line_count": 13,
-  "word_count": 72,
+  "word_count": 73,
   "lines": [
     "DOCUMENT TITLE: Gouldtown Alice Felts",
-    "RECORD CLASSIFICATION: Tombstone",
+    "RECORD CLASSIFICATION: Tombstone Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 2002",
     "--------------------------------------------------------------------------------",
@@ -28,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #2876"
   ],
-  "full_text": "DOCUMENT TITLE: Gouldtown Alice Felts\nRECORD CLASSIFICATION: Tombstone\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 2002\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_Gouldtown-AliceFelts.jpg\nLineage / Surnames Documented: Delmarva tribal families\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2876",
+  "full_text": "DOCUMENT TITLE: Gouldtown Alice Felts\nRECORD CLASSIFICATION: Tombstone Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 2002\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_Gouldtown-AliceFelts.jpg\nLineage / Surnames Documented: Delmarva tribal families\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2876",
   "clean_html": null
 }

@@ -161,9 +161,9 @@
       "local_image_path": "assets/archive_media/documents/walter-bookram-letters-to-the-editor.jpg",
       "source_url": "https://nativeamericanroots.wordpress.com/2016/03/01/elias-bookram-a-nanticoke-indian-from-maryland-in-granville-county/",
       "dataset_source": "nativeamericanroots",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "newspaper_article",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"
@@ -179,9 +179,9 @@
       "local_image_path": "assets/archive_media/documents/walter-bookram-tanner.jpg",
       "source_url": "https://nativeamericanroots.wordpress.com/2016/03/01/elias-bookram-a-nanticoke-indian-from-maryland-in-granville-county/",
       "dataset_source": "nativeamericanroots",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "newspaper_article",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

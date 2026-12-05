@@ -273,7 +273,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -281,7 +281,7 @@
     {
       "person_id": 8702,
       "photo_id": 2368,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Thompson_John_Family.jpg",
       "subject_names": "Thompson John Family",
       "married_surname": "Thompson",
@@ -289,9 +289,9 @@
       "local_image_path": "assets/archive_media/people/Thompson_John_Family.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

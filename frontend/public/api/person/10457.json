@@ -220,9 +220,9 @@
       "local_image_path": "assets/archive_media/documents/norwood_eli_probate_card_1838.png",
       "source_url": null,
       "dataset_source": "Delaware Public Archives",
-      "document_type": "historical_document",
+      "document_type": "will_record_index_page",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "will_record_index_page",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

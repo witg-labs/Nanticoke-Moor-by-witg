@@ -300,7 +300,7 @@
     {
       "person_id": 4997,
       "photo_id": 694,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Davis_William_Henry.jpg",
       "subject_names": "William Henry Davis",
       "married_surname": "Davis",
@@ -308,9 +308,9 @@
       "local_image_path": "assets/archive_media/people/Davis_William_Henry.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

@@ -289,7 +289,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -297,7 +297,7 @@
     {
       "person_id": 2474,
       "photo_id": 2903,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Hughes_Perry_News_Article.jpg",
       "subject_names": "Perry News Article Hughes",
       "married_surname": "Hughes",
@@ -305,9 +305,9 @@
       "local_image_path": "assets/archive_media/people/Hughes_Perry_News_Article.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "newspaper_article",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -315,7 +315,7 @@
     {
       "person_id": 2474,
       "photo_id": 2905,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Hughes_Perry_News_Article_2.jpg",
       "subject_names": "Perry News Article 2 Hughes",
       "married_surname": "Hughes",
@@ -323,9 +323,9 @@
       "local_image_path": "assets/archive_media/people/Hughes_Perry_News_Article_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "newspaper_article",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

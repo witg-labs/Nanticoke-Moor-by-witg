@@ -173,7 +173,7 @@
     {
       "person_id": 8189,
       "photo_id": 3695,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Funeral program service page of George William Thompson, Jr. (1950-2022)",
       "subject_names": "George W. Thompson Jr",
       "married_surname": "Thompson",
@@ -183,7 +183,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
