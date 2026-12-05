@@ -1,9 +1,9 @@
 {
   "surname": "Gould",
   "individual_count": 37,
-  "photo_count": 39,
+  "photo_count": 37,
   "category_counts": {
-    "documents": 20,
+    "documents": 18,
     "family_trees": 3,
     "people": 12,
     "tombstones": 4
@@ -11,19 +11,6 @@
   "obituary_count": 48,
   "variants": "Gould, Gold",
   "photos": [
-    {
-      "photo_id": 2615,
-      "category": "documents",
-      "normalized_filename": "1_Gould_Bible_Births_BibleRecord.jpg",
-      "local_image_path": "assets/archive_media/documents/1_Gould_Bible_Births_BibleRecord.jpg",
-      "title_or_caption": "1_Gould_Bible_Births_BibleRecord.jpg",
-      "subject_names": "Bible Births Bible Record Gould (Historical Document)",
-      "approximate_year": "2011",
-      "document_type": "bible_record_page",
-      "transcription": "[Left column, crossed out:] Eva E Gould was Borned Aug 6th [date overwritten, illegible] / [word crossed out:] Carlton / J. Everett Carlton Gould was Born Jan 8th 1887 / S. Jane Ursaela Gould was Borne Apr 27th 1889 / Edward Benjamin Gould was Born Jan 8th 18[illegible] / June Gould was Borned Sept 28 1930 / [three lines washed/erased, illegible] / Bernard Gould Jr Borned May 8. 1951 / [illegible] Gould Borned June 3. 1933 Atlantic City Hospital\n[Right column:] George W Gould was Borne Aug 13 1833 / Nancy J Gould was Born Feb 20th [year cut off at page edge] / Eva E Gould was Born Aug [illegible]th 1879 / J Everett Carlton Gould was Born Jan 8th 188[illegible] / S Jane Ursula Gould was Borne Apr 27th [year cut off at page edge] / Edward Benjamin Gould was Borne Feb 8th [year illegible, blotted] / Benjamin Gould Born April 11th 1893 / Milford W Gould Born Aug 11th 1891 / Bernard Gould was Born Oct [illegible]th 19[illegible] / Clarissa Gould was born Aug 31 1914\nCONFLICT FLAG: Edward Benjamin Gould's birth is given as Jan 8th in the (cancelled) left column and Feb 8th in the right column; Eva E Gould's August 1879 day differs/is overwritten between columns.",
-      "person_id": null,
-      "person_name": null
-    },
     {
       "photo_id": 2616,
       "category": "documents",
@@ -34,19 +21,6 @@
       "approximate_year": "2011",
       "document_type": "bible_record_page",
       "transcription": "[Left column:] Martha C Gould wife of Clarence Gould died on [no date entered; entry trails off, following lines blank] / Benjamin F Gould son of Nathan & Phebe Gould Died Apr 27 1887 / Nathan Gould died Mar 9th 1891 / John Gould died June 28th 1888 / Sarah J Gould died Jan 13th 1889 / Phebe Gould wife of Nathan Gould Died Mar 22 1898 / Amanda [illegible] Gould daughter of Nathan & Phebe [Gould] Died Aug 16th 1916 / Clarissa Gould Died Jan 9 1905\n[Right column:] [illegible] wife [of] Carlton Gould [rest illegible] / Carrie B Gould Died March 14. 1914 Buried [illegible] / S Jane M Gould daughter of [illegible] Gould Died Sept 30 1917 Buried Oct 3 [1917] [vertical marginal note illegible] / Edward H [surname illegible] Died Sept 2 1917 Buried [illegible] 5 1917 / [faded entry:] [illegible] Gould Died [illegible] / Clarence Gould Died 5-19-1934 / Nancy J Gould Daughter of Phebe & Nathan Gould Died Dec 19 1942 / [name cut off at left edge] wife of George W Gould / George W. Gould Died Jan 10th 1925",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2617,
-      "category": "documents",
-      "normalized_filename": "1_Gould_Bible_Marriages_BibleRecord.jpg",
-      "local_image_path": "assets/archive_media/documents/1_Gould_Bible_Marriages_BibleRecord.jpg",
-      "title_or_caption": "1_Gould_Bible_Marriages_BibleRecord.jpg",
-      "subject_names": "Bible Marriages Bible Record Gould (Historical Document)",
-      "approximate_year": "2011",
-      "document_type": "bible_record_page",
-      "transcription": "[Left column:] Geo & Nancy Gould Married Dec 25. 1878 / Edward Short & Eva E Gould was married May 9 1907 / Carlton J Gould & [illegible]annie B Hickman was married Aug 23 1908\n[Right column:] Milford W Gould & Marion Goodman was married March 23-1913 / Benjamin F Gould & [illegible] M Lee was married April 27. 1916",
       "person_id": null,
       "person_name": null
     },

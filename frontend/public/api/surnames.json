@@ -44,11 +44,11 @@
   {
     "surname": "Carney",
     "individual_count": 111,
-    "photo_count": 154,
+    "photo_count": 152,
     "category_counts": {
       "documents": 11,
       "family_trees": 38,
-      "people": 102,
+      "people": 100,
       "tombstones": 3
     },
     "obituary_count": 15,
@@ -116,9 +116,9 @@
   {
     "surname": "Cork",
     "individual_count": 14,
-    "photo_count": 20,
+    "photo_count": 19,
     "category_counts": {
-      "documents": 14,
+      "documents": 13,
       "family_trees": 2,
       "people": 4
     },
@@ -173,9 +173,9 @@
   {
     "surname": "Davis",
     "individual_count": 153,
-    "photo_count": 365,
+    "photo_count": 361,
     "category_counts": {
-      "documents": 267,
+      "documents": 263,
       "family_trees": 17,
       "people": 81
     },
@@ -265,9 +265,9 @@
   {
     "surname": "Gould",
     "individual_count": 37,
-    "photo_count": 39,
+    "photo_count": 37,
     "category_counts": {
-      "documents": 20,
+      "documents": 18,
       "family_trees": 3,
       "people": 12,
       "tombstones": 4
@@ -432,11 +432,11 @@
   {
     "surname": "Loatman",
     "individual_count": 23,
-    "photo_count": 26,
+    "photo_count": 23,
     "category_counts": {
       "documents": 2,
       "family_trees": 4,
-      "people": 20
+      "people": 17
     },
     "obituary_count": 6,
     "associated_pages": 12,
@@ -542,11 +542,11 @@
   {
     "surname": "Pierce",
     "individual_count": 75,
-    "photo_count": 104,
+    "photo_count": 101,
     "category_counts": {
-      "documents": 35,
+      "documents": 34,
       "family_trees": 7,
-      "people": 36,
+      "people": 34,
       "tombstones": 26
     },
     "obituary_count": 22,

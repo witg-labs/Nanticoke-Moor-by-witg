@@ -393,24 +393,6 @@
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"
-    },
-    {
-      "person_id": 8575,
-      "photo_id": 3642,
-      "category": "documents",
-      "title_or_caption": "Delaware Delayed Birth Certificate Index - Charles Marshall Coursey (b. 6 Aug 1902)",
-      "subject_names": "Record Federal Census - Charles Marshall Coursey Household",
-      "married_surname": "Davis",
-      "approximate_year": "Record",
-      "local_image_path": "assets/archive_media/documents/Record_Charles_Marshall_Coursey_104134.json",
-      "source_url": "https://www.ancestry.com/discoveryui-content/view/104134:1672",
-      "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "no_image_index_stub",
-      "asset_type": "document",
-      "subtype": "no_image_index_stub",
-      "contains_face": 0,
-      "face_context": "none",
-      "routing_target": "documents"
     }
   ],
   "obituaries": [],

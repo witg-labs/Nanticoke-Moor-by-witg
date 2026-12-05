@@ -1,9 +1,9 @@
 {
   "surname": "Cork",
   "individual_count": 14,
-  "photo_count": 20,
+  "photo_count": 19,
   "category_counts": {
-    "documents": 14,
+    "documents": 13,
     "family_trees": 2,
     "people": 4
   },
@@ -165,19 +165,6 @@
       "transcription": "Widow \u2014 Crop of Corn on ground subject to \u2153 rent \u2014 18.00\nE. S. Garrison \u2014 1 Bull yearling \u2014 13.75\nJno Sanders \u2014 1 set plough Gears \u2014 .45\ndo do \u2014 1 Collar \u2014 .12\u00bd\ndo do \u2014 2\u00bd Bus Corn @ 83c \u2014 2.07\nDebby Hughes \u2014 2\u00bd do @ 83c \u2014 2.07\n[Totals:] $36.47; 82.09\u00be; 10.26\u00be; [$128.84]",
       "person_id": 186,
       "person_name": "Perry Cork"
-    },
-    {
-      "photo_id": 2995,
-      "category": "documents",
-      "normalized_filename": "Munce_Cork_1_MC_New_Jersey_MarriageCertificate_1862.jpg",
-      "local_image_path": "assets/archive_media/documents/Munce_Cork_1_MC_New_Jersey_MarriageCertificate_1862.jpg",
-      "title_or_caption": "Munce_Cork_1_MC_New_Jersey_MarriageCertificate_1862.jpg",
-      "subject_names": "Cork 1 MC New Jersey MarriageCertificate Munce (1862)",
-      "approximate_year": "1862",
-      "document_type": "marriage_register_page",
-      "transcription": "[Register of Marriages, p. 26] FULL NAME OF HUSBAND: James H. Munce / OCCUPATION: Farmer / RESIDENCE: Kent Co. / NATION: Amer. / AGE: 25 / BIRTH PLACE: Kent Co. / FULL NAME OF WIFE: Hester A. Cork / RESIDENCE: Kent Co. / BIRTHPLACE: Kent Co. / AGE: 22 / WHEN MARRIED: Oct 14, 1862 / PARENTS OF PARTIES: Robert & Jemina [Munce]; Perry & Hannah [Cork] / NATION: Amer. / RACE: white / BY WHOM MARRIED: Wm Bishop, Methodist Episcopal / WHERE CEREMONY: Smyrna / DATE OF CERT.: Oct 16, 1862 / DATE OF REGISTRATION: Mar 3, 1863",
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 2997,

@@ -1,11 +1,11 @@
 {
   "surname": "Carney",
   "individual_count": 111,
-  "photo_count": 154,
+  "photo_count": 152,
   "category_counts": {
     "documents": 11,
     "family_trees": 38,
-    "people": 102,
+    "people": 100,
     "tombstones": 3
   },
   "obituary_count": 15,
@@ -777,32 +777,6 @@
       "transcription": null,
       "person_id": 3788,
       "person_name": "Ethel Sammons Carney"
-    },
-    {
-      "photo_id": 295,
-      "category": "people",
-      "normalized_filename": "Carney_Seth_Abdul_Hakim_1.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Seth_Abdul_Hakim_1.jpg",
-      "title_or_caption": "Carney_Seth_Abdul_Hakim_1.jpg",
-      "subject_names": "Seth Abdul Hakim 1 Carney",
-      "approximate_year": "2007",
-      "document_type": "document_page",
-      "transcription": "Text: \"ISLAMIC HOUSE OF WISDOM / Login | Register / SITE SEARCH / 1995\" (seal text: \"ISLAMIC HOUSE OF WISDOM 1995\", with Arabic script).",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 296,
-      "category": "people",
-      "normalized_filename": "Carney_Seth_Abdul_Hakim_2.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Seth_Abdul_Hakim_2.jpg",
-      "title_or_caption": "Carney_Seth_Abdul_Hakim_2.jpg",
-      "subject_names": "Seth Abdul Hakim 2 Carney",
-      "approximate_year": "2007",
-      "document_type": "document_page",
-      "transcription": "Text: \"In the Name of God / Assalamu Alaykum, / A Memorial Service will be held in the honor of our late and beloved, Sheikh Abdul Hakim Carney, on Thursday July 19, 2007 at 8:00pm in the Islamic House of Wisdom. / We ask the Almighty God to bless his soul and welcome him to His Heaven. Amen / Islamic House of Wisdom / 22575 Ann Arbor Trail, Dearborn Heights, MI 48127 / Tel: (313) 359-1221 / www.ihwonline.com\" (the announcement is headed by the IHOW masthead: \"Islamic House of Wisdom \u2014 Dearborn Heights, Michigan\").",
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 297,
