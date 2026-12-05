@@ -1,0 +1,25 @@
+{
+  "files": {
+    "RETIRED_RECORDS.md": {
+      "bytes": 109048,
+      "md5": "8bfa48809561f507e565cbcf18541f1d"
+    },
+    "SPEC.md": {
+      "bytes": 13461,
+      "md5": "cb0683d24cabb1a50e9eabbb6e3909c8"
+    },
+    "apply_taxonomy_migration_2.py": {
+      "bytes": 32731,
+      "md5": "30af68013504e9123f360b407989b1bb"
+    },
+    "harness_taxonomy_migration_2.py": {
+      "bytes": 32080,
+      "md5": "f47f7603b209cd33d3cd713eb3724641"
+    },
+    "taxonomy_migration_2_spec.json": {
+      "bytes": 157722,
+      "md5": "4518b7ffaab5f6e6fe0a6501b15ee33f"
+    }
+  },
+  "package": "taxonomy-migration-2"
+}
