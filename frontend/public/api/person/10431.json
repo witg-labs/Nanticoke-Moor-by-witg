@@ -192,7 +192,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -200,7 +200,7 @@
     {
       "person_id": 10431,
       "photo_id": 2115,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_1.jpg",
       "subject_names": "Anna Elizabeth 1 Ridgeway",
       "married_surname": "Ridgeway",
@@ -208,9 +208,9 @@
       "local_image_path": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_1.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -218,7 +218,7 @@
     {
       "person_id": 10431,
       "photo_id": 2116,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_2.jpg",
       "subject_names": "Anna Elizabeth 2 Ridgeway",
       "married_surname": "Ridgeway",
@@ -226,9 +226,9 @@
       "local_image_path": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -236,7 +236,7 @@
     {
       "person_id": 10431,
       "photo_id": 2117,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_3.jpg",
       "subject_names": "Anna Elizabeth 3 Ridgeway",
       "married_surname": "Ridgeway",
@@ -244,9 +244,9 @@
       "local_image_path": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_3.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -254,7 +254,7 @@
     {
       "person_id": 10431,
       "photo_id": 2118,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_4.jpg",
       "subject_names": "Anna Elizabeth 4 Ridgeway",
       "married_surname": "Ridgeway",
@@ -264,7 +264,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "birth_certificate",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "birth_certificate",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -272,7 +272,7 @@
     {
       "person_id": 10431,
       "photo_id": 2119,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_5.jpg",
       "subject_names": "Anna Elizabeth 5 Ridgeway",
       "married_surname": "Ridgeway",
@@ -280,9 +280,9 @@
       "local_image_path": "assets/archive_media/people/Ridgeway_Anna_Elizabeth_5.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "census_sheet",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -290,7 +290,7 @@
     {
       "person_id": 10431,
       "photo_id": 2120,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Ridgeway_Anna_Elizabeth_6.jpg",
       "subject_names": "Anna Elizabeth 6 Ridgeway",
       "married_surname": "Ridgeway",
@@ -300,7 +300,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

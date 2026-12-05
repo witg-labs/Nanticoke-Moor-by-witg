@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/tombstones/Goldsborough_Charles_Tombstone.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"
@@ -156,7 +156,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "death_certificate",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "death_certificate",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

@@ -279,7 +279,7 @@
     {
       "person_id": 7438,
       "photo_id": 1974,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "John Albert Sterrett, Susan, Lillian, Paris Sterrett, Cecelia Coursey",
       "subject_names": "John Albert Sterrett, Susan, Lillian, Paris Sterrett, Cecelia Coursey",
       "married_surname": "Sterrett",
@@ -287,9 +287,9 @@
       "local_image_path": "assets/archive_media/people/Survey_244.jpg",
       "source_url": "",
       "dataset_source": "Nanticoke Indian River Community Photographic Survey",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "published_plate_page",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -305,9 +305,9 @@
       "local_image_path": "assets/archive_media/people/Sterrett_John_Albert.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

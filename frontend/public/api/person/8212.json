@@ -256,7 +256,7 @@
     {
       "person_id": 8212,
       "photo_id": 3698,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Annabelle Thompson funeral program back page, 2001",
       "subject_names": "Annabelle Joynes Thompson",
       "married_surname": "Thompson",
@@ -266,7 +266,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -274,7 +274,7 @@
     {
       "person_id": 8212,
       "photo_id": 3699,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Annabelle Thompson funeral program service page, 2001",
       "subject_names": "Annabelle Joynes Thompson",
       "married_surname": "Thompson",
@@ -284,7 +284,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -292,7 +292,7 @@
     {
       "person_id": 8212,
       "photo_id": 3700,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Annabelle Thompson funeral program obituary page, 2001",
       "subject_names": "Annabelle Joynes Thompson",
       "married_surname": "Thompson",
@@ -302,7 +302,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -310,7 +310,7 @@
     {
       "person_id": 8212,
       "photo_id": 3701,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Annabelle Thompson funeral program cover, 2001",
       "subject_names": "Annabelle Joynes Thompson",
       "married_surname": "Thompson",
@@ -320,7 +320,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

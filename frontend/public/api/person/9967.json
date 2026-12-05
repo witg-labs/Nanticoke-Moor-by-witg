@@ -227,24 +227,6 @@
   "photos": [
     {
       "person_id": 9967,
-      "photo_id": 1324,
-      "category": "people",
-      "title_or_caption": "Jackson_Blaine_And_Geri.jpg",
-      "subject_names": "Blaine & Geri Jackson",
-      "married_surname": "Jackson",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Jackson_Blaine_And_Geri.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "group_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 9967,
       "photo_id": 1341,
       "category": "people",
       "title_or_caption": "Jackson_Gladys_Harmon.jpg",
@@ -254,9 +236,9 @@
       "local_image_path": "assets/archive_media/people/Jackson_Gladys_Harmon.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -272,9 +254,9 @@
       "local_image_path": "assets/archive_media/people/Jackson_Layton.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -292,7 +274,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

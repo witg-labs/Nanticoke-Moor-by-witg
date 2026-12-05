@@ -173,7 +173,7 @@
     {
       "person_id": 8181,
       "photo_id": 3690,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Sylvester Elwood Thompson funeral program cover (Jun 13, 1945 - Sep 15, 2006), with his portrait",
       "subject_names": "Sylvester Thompson",
       "married_surname": "Thompson",
@@ -183,7 +183,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -191,7 +191,7 @@
     {
       "person_id": 8181,
       "photo_id": 3691,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Sylvester Elwood Thompson funeral program obituary page",
       "subject_names": "Sylvester Thompson",
       "married_surname": "Thompson",
@@ -201,7 +201,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

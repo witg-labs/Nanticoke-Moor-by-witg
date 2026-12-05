@@ -7,8 +7,34 @@ import { visiblePhotos, isHiddenTreePhoto } from '../utils/photoVisibility';
 
 const PAGE_CHUNK = 48;
 
-const PHOTOGRAPHIC_TYPES = ['portrait', 'group_photo', 'photograph_other', 'composite'];
-const DOCUMENT_TYPES = ['funeral_program', 'document_page', 'historical_document', 'newspaper_item', 'marriage_certificate', 'marriage_bond', 'marriage_license', 'marriage_record', 'death_certificate', 'death_record', 'birth_certificate', 'birth_record', 'birth_index', 'census_record', 'ssdi_record', 'will_index', 'last_will_testament', 'land_deed', 'Tax List', 'draft_registration_card', 'diploma', 'discharge_certificate', 'military_pension', 'bible_record', 'funeral_record', 'Scholarly Book Excerpt'];
+const PHOTOGRAPHIC_TYPES = [
+  'portrait_photo', 'group_photo', 'tombstone_photo', 'cemetery_sign_photo',
+  'church_building_photo', 'historical_marker_photo', 'object_photo',
+  'composite_image', 'photo_identification_key', 'scene_photograph',
+  'building_photograph', 'artwork_image', 'memorial_wall_photo',
+  'sign_photograph'
+];
+const DOCUMENT_TYPES = [
+  'death_certificate', 'death_certification_letter', 'birth_certificate',
+  'delayed_birth_certificate', 'birth_register_page', 'death_register_page',
+  'birth_index_page', 'marriage_certificate', 'marriage_license',
+  'marriage_bond', 'marriage_return', 'marriage_register_page',
+  'marriage_index_page', 'ss5_application', 'ssdi_index_record',
+  'census_sheet', 'state_census_sheet', 'census_research_abstract',
+  'cmsr_page', 'military_discharge_certificate', 'descriptive_book_page',
+  'pension_file_paper', 'draft_registration_card', 'last_will_testament',
+  'probate_administration_paper', 'will_record_index_page', 'land_deed',
+  'survey_plat', 'indenture', 'orphans_court_record', 'tax_list',
+  'bible_record_page', 'bible_title_page', 'bible_front_matter_page',
+  'bible_entry_transcript', 'baby_book_page', 'cemetery_record_book_page',
+  'funeral_program', 'memorial_card', 'funeral_notice_card',
+  'funeral_register_page', 'newspaper_obituary', 'newspaper_article',
+  'published_plate_page', 'journal_article_page', 'magazine_page',
+  'book_cover', 'published_book_page', 'compiled_genealogy', 'research_notes',
+  'letter', 'receipt', 'diploma', 'school_record_page', 'event_flyer',
+  'church_directory_page', 'press_release_caption_sheet', 'pedigree_chart',
+  'research_diagram', 'map_printed', 'map_screenshot', 'web_screenshot'
+];
 
 export default function PhotoGallery() {
   const [surnameCounts, setSurnameCounts] = useState([]);
@@ -362,7 +388,7 @@ export default function PhotoGallery() {
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
         {photos.slice(0, visibleCount).map(photo => {
           const isPhoto = PHOTOGRAPHIC_TYPES.includes(photo.document_type);
-          const isDoc = !isPhoto && (DOCUMENT_TYPES.includes(photo.document_type) || photo.category === 'documents');
+          const isDoc = !isPhoto && DOCUMENT_TYPES.includes(photo.document_type);
           const hasTranscription = !!(photo.transcription && String(photo.transcription).trim());
 
           return (

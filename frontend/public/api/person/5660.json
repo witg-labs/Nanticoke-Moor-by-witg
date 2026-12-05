@@ -165,7 +165,7 @@
     {
       "person_id": 5660,
       "photo_id": 2296,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Steward_Rebecca_Gould.jpg",
       "subject_names": "Rebecca Gould Steward",
       "married_surname": "Steward",
@@ -173,9 +173,9 @@
       "local_image_path": "assets/archive_media/people/Steward_Rebecca_Gould.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "published_plate_page",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -191,9 +191,9 @@
       "local_image_path": "assets/archive_media/people/Steward_Theo_Gould.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

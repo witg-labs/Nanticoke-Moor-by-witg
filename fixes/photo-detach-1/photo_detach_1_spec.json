@@ -1,0 +1,1127 @@
+{
+  "package": "photo-detach-1",
+  "ruling_date": "2026-12-04",
+  "baseline_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 3209,
+    "unified_photo_catalog": 2886,
+    "upc_transcription_nonempty": 891
+  },
+  "expected_post_counts": {
+    "persons": 3846,
+    "facts": 25906,
+    "citations": 35489,
+    "relationships": 3920,
+    "sources": 2720,
+    "person_photos": 3165,
+    "unified_photo_catalog": 2886,
+    "upc_transcription_nonempty": 891
+  },
+  "links_to_detach": [
+    {
+      "row_id": 207642,
+      "person_id": 2418,
+      "photo_id": 106,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206786,
+      "person_id": 4646,
+      "photo_id": 631,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207054,
+      "person_id": 3247,
+      "photo_id": 919,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207456,
+      "person_id": 4885,
+      "photo_id": 919,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205613,
+      "person_id": 787,
+      "photo_id": 1356,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207635,
+      "person_id": 3722,
+      "photo_id": 1413,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206679,
+      "person_id": 7062,
+      "photo_id": 2084,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206729,
+      "person_id": 2350,
+      "photo_id": 2261,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205415,
+      "person_id": 9292,
+      "photo_id": 2560,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207407,
+      "person_id": 4682,
+      "photo_id": 721,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205370,
+      "person_id": 2638,
+      "photo_id": 797,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206319,
+      "person_id": 10690,
+      "photo_id": 839,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205786,
+      "person_id": 11219,
+      "photo_id": 1754,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206308,
+      "person_id": 11223,
+      "photo_id": 2084,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206383,
+      "person_id": 6686,
+      "photo_id": 1834,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207270,
+      "person_id": 4960,
+      "photo_id": 629,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207543,
+      "person_id": 8632,
+      "photo_id": 629,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 204939,
+      "person_id": 10619,
+      "photo_id": 643,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205389,
+      "person_id": 6096,
+      "photo_id": 643,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207304,
+      "person_id": 8519,
+      "photo_id": 643,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207668,
+      "person_id": 4680,
+      "photo_id": 721,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205197,
+      "person_id": 5525,
+      "photo_id": 880,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207537,
+      "person_id": 5405,
+      "photo_id": 880,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206041,
+      "person_id": 5534,
+      "photo_id": 904,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206526,
+      "person_id": 6580,
+      "photo_id": 1099,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 207239,
+      "person_id": 5699,
+      "photo_id": 1099,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206381,
+      "person_id": 8913,
+      "photo_id": 1166,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206693,
+      "person_id": 8914,
+      "photo_id": 1166,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206900,
+      "person_id": 5887,
+      "photo_id": 1166,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205979,
+      "person_id": 5921,
+      "photo_id": 1211,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206614,
+      "person_id": 5839,
+      "photo_id": 1211,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206941,
+      "person_id": 9726,
+      "photo_id": 1211,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205921,
+      "person_id": 5921,
+      "photo_id": 1221,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206563,
+      "person_id": 5839,
+      "photo_id": 1221,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 206895,
+      "person_id": 9726,
+      "photo_id": 1221,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205886,
+      "person_id": 6117,
+      "photo_id": 1263,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205360,
+      "person_id": 4861,
+      "photo_id": 1292,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205383,
+      "person_id": 9967,
+      "photo_id": 1324,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205611,
+      "person_id": 6130,
+      "photo_id": 1324,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 208319,
+      "person_id": 6156,
+      "photo_id": 1329,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "packet 1 2026-12-04"
+    },
+    {
+      "row_id": 205841,
+      "person_id": 8609,
+      "photo_id": 688,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "ruled 2026-12-02"
+    },
+    {
+      "row_id": 207232,
+      "person_id": 8609,
+      "photo_id": 690,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "ruled 2026-12-02"
+    },
+    {
+      "row_id": 206775,
+      "person_id": 132,
+      "photo_id": 366,
+      "is_primary": 1,
+      "confidence_score": 1.0,
+      "ruling_source": "ruled 2026-12-03"
+    },
+    {
+      "row_id": 207434,
+      "person_id": 132,
+      "photo_id": 367,
+      "is_primary": 0,
+      "confidence_score": 1.0,
+      "ruling_source": "ruled 2026-12-03"
+    }
+  ],
+  "pointer_clears": [
+    {
+      "photo_id": 2560,
+      "expected_pre_primary_person_id": 9292,
+      "current_primary_person_name": "Sarah Wright",
+      "expected_post_primary_person_id": null
+    },
+    {
+      "photo_id": 1166,
+      "expected_pre_primary_person_id": 5887,
+      "current_primary_person_name": "Amos Hall",
+      "expected_post_primary_person_id": null
+    }
+  ],
+  "affected_profiles": {
+    "132": {
+      "person_id": 132,
+      "name": "Lethia Harriett Coker",
+      "bio_fingerprint": "e861eb0e06fe210459b94305778cace1370daa188a7325290bb407d11f4a0636",
+      "pre_photo_ids": [
+        366,
+        367
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "787": {
+      "person_id": 787,
+      "name": "Ann Wright",
+      "bio_fingerprint": "fbf37686b228f32b978a0e2009ec6fb38ef76115b4b68632c3c747f806680b9d",
+      "pre_photo_ids": [
+        1356,
+        1357,
+        1434,
+        2543
+      ],
+      "remaining_photo_ids_ordered": [
+        1357,
+        1434,
+        2543
+      ],
+      "post_photos_0": 1357,
+      "had_primary_detached": true
+    },
+    "2350": {
+      "person_id": 2350,
+      "name": "Hester Dean",
+      "bio_fingerprint": "afcaf3f544623731833f4bb3f872ad87fae84e515cc584c766617dfd54ed0aa8",
+      "pre_photo_ids": [
+        2261
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "2418": {
+      "person_id": 2418,
+      "name": "Elizabeth Wright",
+      "bio_fingerprint": "0e491d3b593067762b89b4ee07182d64b59b8330bc8a5c43afccc0ab70b8fe39",
+      "pre_photo_ids": [
+        106,
+        3275,
+        3276
+      ],
+      "remaining_photo_ids_ordered": [
+        3275,
+        3276
+      ],
+      "post_photos_0": 3275,
+      "had_primary_detached": true
+    },
+    "2638": {
+      "person_id": 2638,
+      "name": "Elsie M Durham",
+      "bio_fingerprint": "13b677e64ea61dcd6b5eef818b4a4a90e5985c3dc769bc235d2cbf22190e46e7",
+      "pre_photo_ids": [
+        797
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "3247": {
+      "person_id": 3247,
+      "name": "William McKinley Durham",
+      "bio_fingerprint": "7f6c557497c58cdba0b760d9252d789f5ee5c6f025488a9eaafdcd02e7d822f0",
+      "pre_photo_ids": [
+        776,
+        879,
+        919,
+        925,
+        926,
+        928,
+        2164
+      ],
+      "remaining_photo_ids_ordered": [
+        776,
+        879,
+        925,
+        926,
+        928,
+        2164
+      ],
+      "post_photos_0": 776,
+      "had_primary_detached": false
+    },
+    "3722": {
+      "person_id": 3722,
+      "name": "Franklin Johnson",
+      "bio_fingerprint": "b1689942019eca7847e2ff2efc33abe8e31982483868f086c225cf7fc9ee6b9a",
+      "pre_photo_ids": [
+        1413
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "4646": {
+      "person_id": 4646,
+      "name": "Libby Davis",
+      "bio_fingerprint": "d25a86a8ec16c62ac632c033c65558d9fe5d350dfccf2c0500874bcea2c5ecd2",
+      "pre_photo_ids": [
+        629,
+        631,
+        649,
+        651,
+        660
+      ],
+      "remaining_photo_ids_ordered": [
+        629,
+        649,
+        651,
+        660
+      ],
+      "post_photos_0": 629,
+      "had_primary_detached": false
+    },
+    "4680": {
+      "person_id": 4680,
+      "name": "Almira Wilson Dean",
+      "bio_fingerprint": "61dd8c7ba71d121ea384012a8a38cb38783ddf10e60ba4ca2d2547a4f45798bb",
+      "pre_photo_ids": [
+        672,
+        710,
+        721,
+        723,
+        724,
+        797,
+        1258
+      ],
+      "remaining_photo_ids_ordered": [
+        672,
+        710,
+        723,
+        724,
+        797,
+        1258
+      ],
+      "post_photos_0": 672,
+      "had_primary_detached": false
+    },
+    "4682": {
+      "person_id": 4682,
+      "name": "Robert Bernard Jack Dean",
+      "bio_fingerprint": "6c066b842c52b2a622ee1aac87cd81464fd88435c03686b26bba62cd9e61bff9",
+      "pre_photo_ids": [
+        720,
+        721,
+        3239,
+        3240
+      ],
+      "remaining_photo_ids_ordered": [
+        720,
+        3239,
+        3240
+      ],
+      "post_photos_0": 720,
+      "had_primary_detached": false
+    },
+    "4861": {
+      "person_id": 4861,
+      "name": "Hunter Davis",
+      "bio_fingerprint": "cdbecdc457398e1e96b0ab456eddf589a998f650f1b9ad7ffccc3bcb2e514c40",
+      "pre_photo_ids": [
+        1290,
+        1292
+      ],
+      "remaining_photo_ids_ordered": [
+        1290
+      ],
+      "post_photos_0": 1290,
+      "had_primary_detached": false
+    },
+    "4885": {
+      "person_id": 4885,
+      "name": "William Anthony Janice Durham",
+      "bio_fingerprint": "006e0064d2d04865e010b2c47008e96df352b98d327120de59231b83cfc1c650",
+      "pre_photo_ids": [
+        776,
+        879,
+        919,
+        925,
+        926,
+        928,
+        2164
+      ],
+      "remaining_photo_ids_ordered": [
+        776,
+        879,
+        925,
+        926,
+        928,
+        2164
+      ],
+      "post_photos_0": 776,
+      "had_primary_detached": false
+    },
+    "4960": {
+      "person_id": 4960,
+      "name": "Robert Nehemiah Davis Sr",
+      "bio_fingerprint": "a4dc2b2ff43349474c6d7a471ae8392a50b15cf8565a58f67852eff2fc168884",
+      "pre_photo_ids": [
+        629,
+        648,
+        649,
+        651,
+        653,
+        655,
+        658,
+        659,
+        660,
+        663,
+        699
+      ],
+      "remaining_photo_ids_ordered": [
+        648,
+        649,
+        651,
+        653,
+        655,
+        658,
+        659,
+        660,
+        663,
+        699
+      ],
+      "post_photos_0": 648,
+      "had_primary_detached": true
+    },
+    "5405": {
+      "person_id": 5405,
+      "name": "Gertrude Ridgeway Durham",
+      "bio_fingerprint": "c2a36eddc1349efc89d726bbfc5229c87cb0b941defb79cea67fd59e90f07d98",
+      "pre_photo_ids": [
+        831,
+        833,
+        835,
+        862,
+        880,
+        1075
+      ],
+      "remaining_photo_ids_ordered": [
+        831,
+        833,
+        835,
+        862,
+        1075
+      ],
+      "post_photos_0": 831,
+      "had_primary_detached": false
+    },
+    "5525": {
+      "person_id": 5525,
+      "name": "Gertrude Gertie Durham",
+      "bio_fingerprint": "37605a53254667c24453fdc93e8a41a8a8f4632483eb1a4e64b06d15e6f8a56f",
+      "pre_photo_ids": [
+        831,
+        833,
+        835,
+        862,
+        880,
+        1075
+      ],
+      "remaining_photo_ids_ordered": [
+        831,
+        833,
+        835,
+        862,
+        1075
+      ],
+      "post_photos_0": 831,
+      "had_primary_detached": false
+    },
+    "5534": {
+      "person_id": 5534,
+      "name": "Allen Durham",
+      "bio_fingerprint": "419fa6d9800b4de08cad055913a8724dd2a61915e79f6d71d3d4fe9a9148498c",
+      "pre_photo_ids": [
+        772,
+        794,
+        867,
+        900,
+        902,
+        904
+      ],
+      "remaining_photo_ids_ordered": [
+        772,
+        794,
+        900,
+        902,
+        867
+      ],
+      "post_photos_0": 772,
+      "had_primary_detached": false
+    },
+    "5699": {
+      "person_id": 5699,
+      "name": "Jean Mosley Hall",
+      "bio_fingerprint": "0e7ec483dacaa6d0f466a956bbcb68347cf4e40bf9afd74c1a2428553ee7fafa",
+      "pre_photo_ids": [
+        1099,
+        1100,
+        1101,
+        1103
+      ],
+      "remaining_photo_ids_ordered": [
+        1100,
+        1101,
+        1103
+      ],
+      "post_photos_0": 1100,
+      "had_primary_detached": true
+    },
+    "5839": {
+      "person_id": 5839,
+      "name": "Isaac Wilson Harmon",
+      "bio_fingerprint": "0cc22a1e4a5e5e3f33d1e4e0c718f8d03bdc10a69867226be4f4f7ff0868cea8",
+      "pre_photo_ids": [
+        1185,
+        1188,
+        1197,
+        1211,
+        1221
+      ],
+      "remaining_photo_ids_ordered": [
+        1185,
+        1188,
+        1197
+      ],
+      "post_photos_0": 1185,
+      "had_primary_detached": false
+    },
+    "5887": {
+      "person_id": 5887,
+      "name": "Amos Hall",
+      "bio_fingerprint": "bf0f42bd9913dd0606665dc0c47a30fb20670a45e7fd9ea2eeb52fad2ec95c27",
+      "pre_photo_ids": [
+        1094,
+        1096,
+        1102,
+        1166,
+        1390,
+        1639
+      ],
+      "remaining_photo_ids_ordered": [
+        1094,
+        1096,
+        1102,
+        1390,
+        1639
+      ],
+      "post_photos_0": 1094,
+      "had_primary_detached": false
+    },
+    "5921": {
+      "person_id": 5921,
+      "name": "Isaac Wilson Willie Harmon",
+      "bio_fingerprint": "d6b7d7eabf554c586b7a03d4d97608aa17682941d4845570da160bc6426a2f90",
+      "pre_photo_ids": [
+        1185,
+        1188,
+        1197,
+        1211,
+        1221
+      ],
+      "remaining_photo_ids_ordered": [
+        1185,
+        1188,
+        1197
+      ],
+      "post_photos_0": 1185,
+      "had_primary_detached": false
+    },
+    "6096": {
+      "person_id": 6096,
+      "name": "Edward Davis",
+      "bio_fingerprint": "c1d4613fff36ff2233c9a3def8e1a556964d8b6b4036b9453292bbb07f557934",
+      "pre_photo_ids": [
+        638,
+        642,
+        643,
+        676,
+        690
+      ],
+      "remaining_photo_ids_ordered": [
+        638,
+        642,
+        676,
+        690
+      ],
+      "post_photos_0": 638,
+      "had_primary_detached": false
+    },
+    "6117": {
+      "person_id": 6117,
+      "name": "Donald Hitchens",
+      "bio_fingerprint": "f219c069521accc8026dd5bf9f686be8f5330eb098d162116eade1ccc649bd89",
+      "pre_photo_ids": [
+        1260,
+        1261,
+        1262,
+        1263,
+        1960
+      ],
+      "remaining_photo_ids_ordered": [
+        1260,
+        1261,
+        1960,
+        1262
+      ],
+      "post_photos_0": 1260,
+      "had_primary_detached": false
+    },
+    "6130": {
+      "person_id": 6130,
+      "name": "Gladys Harmon Jackson",
+      "bio_fingerprint": "4448ded536c0f829336790160619fae949b15230d59d82bb64c3b57e9777bda4",
+      "pre_photo_ids": [
+        1324,
+        1341,
+        1352,
+        1856
+      ],
+      "remaining_photo_ids_ordered": [
+        1341,
+        1352,
+        1856
+      ],
+      "post_photos_0": 1341,
+      "had_primary_detached": true
+    },
+    "6156": {
+      "person_id": 6156,
+      "name": "Ellen Perkins Jackson",
+      "bio_fingerprint": "0cf08f8c2ff2d3e5fe62c9ff75264868088d494b413339686ccb0c0d1894cf3a",
+      "pre_photo_ids": [
+        1329,
+        1333,
+        1856
+      ],
+      "remaining_photo_ids_ordered": [
+        1333,
+        1856
+      ],
+      "post_photos_0": 1333,
+      "had_primary_detached": true
+    },
+    "6580": {
+      "person_id": 6580,
+      "name": "Clara Jean Hall",
+      "bio_fingerprint": "b3f55acad38ddfe8e66ac61d2c682da6e5cc4688336241998c272a3246a621fa",
+      "pre_photo_ids": [
+        1099,
+        1100,
+        1101,
+        1103
+      ],
+      "remaining_photo_ids_ordered": [
+        1100,
+        1101,
+        1103
+      ],
+      "post_photos_0": 1100,
+      "had_primary_detached": true
+    },
+    "6686": {
+      "person_id": 6686,
+      "name": "Lulu Durham Mosley",
+      "bio_fingerprint": "05325ba24d41d6285cf95bc17f7d8ce27c3add60c62a73ba39e95a600615d8a5",
+      "pre_photo_ids": [
+        1665,
+        1679,
+        1719,
+        1721,
+        1784,
+        1786,
+        1790,
+        1793,
+        1827,
+        1834
+      ],
+      "remaining_photo_ids_ordered": [
+        1665,
+        1679,
+        1719,
+        1721,
+        1784,
+        1786,
+        1790,
+        1793,
+        1827
+      ],
+      "post_photos_0": 1665,
+      "had_primary_detached": false
+    },
+    "7062": {
+      "person_id": 7062,
+      "name": "William Thomas Reed",
+      "bio_fingerprint": "16ac1f149a073abc02cab6bbcc2643893f5aae12da494835ce269fb5cc6644d9",
+      "pre_photo_ids": [
+        2083,
+        2084
+      ],
+      "remaining_photo_ids_ordered": [
+        2083
+      ],
+      "post_photos_0": 2083,
+      "had_primary_detached": false
+    },
+    "8519": {
+      "person_id": 8519,
+      "name": "JAMES Davis",
+      "bio_fingerprint": "615e0483456a0d3f745bc24f23867afd9b97781be7861adc1f7bba252f7ee1fc",
+      "pre_photo_ids": [
+        638,
+        640,
+        642,
+        643,
+        676,
+        690,
+        3406
+      ],
+      "remaining_photo_ids_ordered": [
+        638,
+        640,
+        642,
+        676,
+        690,
+        3406
+      ],
+      "post_photos_0": 638,
+      "had_primary_detached": false
+    },
+    "8609": {
+      "person_id": 8609,
+      "name": "William Wesley Davis Sr",
+      "bio_fingerprint": "3ed79a819b7f9ccfb41b89084788199087eddc4cf0b34a9a537f3f07f0c56cb0",
+      "pre_photo_ids": [
+        688,
+        690
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "8632": {
+      "person_id": 8632,
+      "name": "Robert Henry Davis",
+      "bio_fingerprint": "46a0de636de0a060061c499dd2d9c6dff0d1af29ac91803f64f735143423c99c",
+      "pre_photo_ids": [
+        629,
+        648,
+        649,
+        651,
+        653,
+        655,
+        658,
+        659,
+        660,
+        663,
+        699
+      ],
+      "remaining_photo_ids_ordered": [
+        648,
+        649,
+        651,
+        653,
+        655,
+        658,
+        659,
+        660,
+        663,
+        699
+      ],
+      "post_photos_0": 648,
+      "had_primary_detached": true
+    },
+    "8913": {
+      "person_id": 8913,
+      "name": "Amos Edward Harmon Sr",
+      "bio_fingerprint": "61fd191f59621c1b26afa55bdbb268fd3a5dc16264ea3f7fe629a01a089abc2a",
+      "pre_photo_ids": [
+        1166
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "8914": {
+      "person_id": 8914,
+      "name": "Amos E Harmon Jr",
+      "bio_fingerprint": "b178fc0583b4a0e0966f5095bd520f034ac1474a46e2b7918a646fe2f95d2881",
+      "pre_photo_ids": [
+        1166
+      ],
+      "remaining_photo_ids_ordered": [],
+      "post_photos_0": null,
+      "had_primary_detached": true
+    },
+    "9292": {
+      "person_id": 9292,
+      "name": "Sarah Wright",
+      "bio_fingerprint": "c7ba410f5e8671924a2ad7381b8648c4da76e46247bfcea85331a21460741c46",
+      "pre_photo_ids": [
+        2536,
+        2560,
+        3172
+      ],
+      "remaining_photo_ids_ordered": [
+        2536,
+        3172
+      ],
+      "post_photos_0": 2536,
+      "had_primary_detached": false
+    },
+    "9726": {
+      "person_id": 9726,
+      "name": "Isaac Willis Harmon",
+      "bio_fingerprint": "ede59b54e8e321b1e3293e5e7372d12e9a069dd7739e66762e0dbb3513cc76b1",
+      "pre_photo_ids": [
+        1185,
+        1188,
+        1197,
+        1211,
+        1221
+      ],
+      "remaining_photo_ids_ordered": [
+        1185,
+        1188,
+        1197
+      ],
+      "post_photos_0": 1185,
+      "had_primary_detached": false
+    },
+    "9967": {
+      "person_id": 9967,
+      "name": "Gladys Mae Jackson",
+      "bio_fingerprint": "f64aee48f71196aaa675ee280d581243a85d3367b12f439a447f96fbe04ed07c",
+      "pre_photo_ids": [
+        1324,
+        1341,
+        1352,
+        1856
+      ],
+      "remaining_photo_ids_ordered": [
+        1341,
+        1352,
+        1856
+      ],
+      "post_photos_0": 1341,
+      "had_primary_detached": true
+    },
+    "10619": {
+      "person_id": 10619,
+      "name": "James Edward Ned Davis",
+      "bio_fingerprint": "8c199b9ec6642c9ae854a26c35f671bd71645d59369fe0a54e423c4c0f21a77a",
+      "pre_photo_ids": [
+        638,
+        640,
+        642,
+        643,
+        676,
+        690
+      ],
+      "remaining_photo_ids_ordered": [
+        638,
+        640,
+        642,
+        676,
+        690
+      ],
+      "post_photos_0": 638,
+      "had_primary_detached": false
+    },
+    "10690": {
+      "person_id": 10690,
+      "name": "James Durham",
+      "bio_fingerprint": "4cdd56238fa996bd02a0077e5e234c09dc0d60aa122f4ac9de4ae6b64ba925b4",
+      "pre_photo_ids": [
+        382,
+        837,
+        839
+      ],
+      "remaining_photo_ids_ordered": [
+        382,
+        837
+      ],
+      "post_photos_0": 382,
+      "had_primary_detached": false
+    },
+    "11219": {
+      "person_id": 11219,
+      "name": "Mae Mosley",
+      "bio_fingerprint": "afa78958f58aeda29f7f88cb3f8bbf89faf9445e7c43ddbd305acca0a6b28269",
+      "pre_photo_ids": [
+        1754,
+        1765
+      ],
+      "remaining_photo_ids_ordered": [
+        1765
+      ],
+      "post_photos_0": 1765,
+      "had_primary_detached": true
+    },
+    "11223": {
+      "person_id": 11223,
+      "name": "William H. Reed",
+      "bio_fingerprint": "b342527a3682c584d3b4ec1107721d2c2a554c432931a374dd8aa493b7521935",
+      "pre_photo_ids": [
+        2083,
+        2084
+      ],
+      "remaining_photo_ids_ordered": [
+        2083
+      ],
+      "post_photos_0": 2083,
+      "had_primary_detached": false
+    }
+  },
+  "zero_photo_profiles_post_detach": [
+    132,
+    2350,
+    2638,
+    3722,
+    8609,
+    8913,
+    8914
+  ]
+}

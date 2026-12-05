@@ -210,9 +210,9 @@
       "local_image_path": "assets/archive_media/tombstones/Munson_james_Tombstone.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "monument",
-      "subtype": "cemetery_memorial",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "monuments"

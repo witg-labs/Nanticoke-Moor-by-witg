@@ -18,7 +18,7 @@
       "title_or_caption": "X_Indian_Norwood_Census_1930.jpg",
       "subject_names": "X. Indian Norwood Census (Historical Document)",
       "approximate_year": "1881",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Luther C. Norwood, Head (owns home), M, 51, married (age at first marriage 22), b. Delaware.\nLena V. Norwood, Wife-H, F, 46, married, b. Delaware.\nRichard L. Norwood, Son, M, 18, single, b. Delaware.\nSylvester P. Norwood, Son, M, 16, single, b. Delaware.",
       "person_id": null,
       "person_name": null
@@ -31,7 +31,7 @@
       "title_or_caption": "Norwood_Charles_Aancestry.jpg",
       "subject_names": "Charles Aancestry Norwood",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -44,7 +44,7 @@
       "title_or_caption": "Norwood_Chief_Tancestry.jpg",
       "subject_names": "Chief Tancestry Norwood",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -57,7 +57,7 @@
       "title_or_caption": "Norwood_Delilah_Nancestry.jpg",
       "subject_names": "Delilah Nancestry Norwood",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6823,
       "person_name": "Delilah Jackson Norwood"
@@ -70,7 +70,7 @@
       "title_or_caption": "Norwood_Fred_Ancestry.jpg",
       "subject_names": "Fred Ancestry Norwood",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -83,7 +83,7 @@
       "title_or_caption": "Norwood_Samuel_Bancestry.jpg",
       "subject_names": "Samuel Bancestry Norwood",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 10651,
       "person_name": "Samuel B Norwood"
@@ -96,7 +96,7 @@
       "title_or_caption": "Norwood_Sarah_Ancestry.jpg",
       "subject_names": "Sarah Ancestry Norwood",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 7984,
       "person_name": "Sarah Norwood"
@@ -109,7 +109,7 @@
       "title_or_caption": "Pierce_Norwood_Husb_Susan_Cmiller.jpg",
       "subject_names": "Husb Susan Cmiller Pierce Norwood",
       "approximate_year": "1949",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -122,7 +122,7 @@
       "title_or_caption": "Norwood_Arthur_Hill.jpg",
       "subject_names": "Arthur Hill Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6809,
       "person_name": "Arthur Hill Norwood"
@@ -148,7 +148,7 @@
       "title_or_caption": "Norwood_Clarence.jpg",
       "subject_names": "Clarence Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6900,
       "person_name": "Clarence Norwood"
@@ -161,7 +161,7 @@
       "title_or_caption": "Norwood_Delilah_Jackson.jpg",
       "subject_names": "Delilah Jackson Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6823,
       "person_name": "Delilah Jackson Norwood"
@@ -174,7 +174,7 @@
       "title_or_caption": "Norwood_Frederick.jpg",
       "subject_names": "Frederick Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6822,
       "person_name": "Mildred Hitchens Norwood"
@@ -187,7 +187,7 @@
       "title_or_caption": "Norwood_Luther.jpg",
       "subject_names": "Luther Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6826,
       "person_name": "Luther Barnes Norwood"
@@ -200,7 +200,7 @@
       "title_or_caption": "Norwood_Mildred_Hitchens.jpg",
       "subject_names": "Mildred Hitchens Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6822,
       "person_name": "Mildred Hitchens Norwood"
@@ -226,7 +226,7 @@
       "title_or_caption": "Norwood_Robert.jpg",
       "subject_names": "Robert Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6879,
       "person_name": "Robert Sylvester Norwood"
@@ -239,7 +239,7 @@
       "title_or_caption": "Norwood_Robert_Sylvester.jpg",
       "subject_names": "Robert Sylvester Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6879,
       "person_name": "Robert Sylvester Norwood"
@@ -252,7 +252,7 @@
       "title_or_caption": "Norwood_Sarah.jpg",
       "subject_names": "Sarah Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7984,
       "person_name": "Sarah Norwood"
@@ -265,7 +265,7 @@
       "title_or_caption": "Norwood_Thomas.jpg",
       "subject_names": "Thomas Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -278,7 +278,7 @@
       "title_or_caption": "Norwood_Vincent.jpg",
       "subject_names": "Vincent Norwood",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null

@@ -1,5 +1,5 @@
 {
-  "total": 13,
+  "total": 14,
   "cemeteries": [
     {
       "cemetery_id": 1,
@@ -330,6 +330,20 @@
       "affiliation": "Moor Community SDA",
       "historical_notes": "Burial site for Moor families who established the Forest Grove SDA Church in the late 19th century.",
       "place_id": 77,
+      "tombstone_count": 0,
+      "tombstones": []
+    },
+    {
+      "cemetery_id": 14,
+      "name": "Harmony United Methodist Cemetery",
+      "locality": "Millsboro / Indian River Hundred",
+      "county": "Sussex",
+      "state": "DE",
+      "latitude": 38.612,
+      "longitude": -75.215,
+      "affiliation": "United Methodist",
+      "historical_notes": "Historic cemetery of Harmony United Methodist Church in Indian River Hundred.",
+      "place_id": 89,
       "tombstone_count": 0,
       "tombstones": []
     },

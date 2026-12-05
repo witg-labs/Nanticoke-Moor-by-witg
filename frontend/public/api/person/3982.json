@@ -128,7 +128,7 @@
     {
       "person_id": 3982,
       "photo_id": 78,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Attix_Gloria_Carney.jpg",
       "subject_names": "Gloria Carney Attix",
       "married_surname": "Attix",
@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/people/Attix_Gloria_Carney.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -156,7 +156,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

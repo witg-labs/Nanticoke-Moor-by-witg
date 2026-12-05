@@ -3,13 +3,26 @@
   "individual_count": 77,
   "photo_count": 66,
   "category_counts": {
-    "documents": 4,
+    "documents": 5,
     "family_trees": 10,
-    "people": 52
+    "people": 51
   },
   "obituary_count": 9,
   "variants": "Dean",
   "photos": [
+    {
+      "photo_id": 724,
+      "category": "documents",
+      "normalized_filename": "Dean_Robet_Burton_Post_Card.jpg",
+      "local_image_path": "assets/archive_media/people/Dean_Robet_Burton_Post_Card.jpg",
+      "title_or_caption": "Dean_Robet_Burton_Post_Card.jpg",
+      "subject_names": "Robet Burton Post Card Dean",
+      "approximate_year": "1900",
+      "document_type": "letter",
+      "transcription": "[Printed:] POST CARD. CORRESPONDENCE. NAME AND ADDRESS. PLACE POSTAGE STAMP HERE.\n[Handwritten:] This is our family. The larger boy is Calvin, and the other one is Robert Jr. The girl in white is Elsie, she is the oldest and the little [illegible, cut off at bottom edge] is Gladys the baby. The other one is Theresa, and me and Admira are standing behind. From R. B. Dean [signature partly cut off].\n[Printed at foot:] www.Mitsawokett.com",
+      "person_id": 4680,
+      "person_name": "Almira Wilson Dean"
+    },
     {
       "photo_id": 2982,
       "category": "documents",
@@ -18,7 +31,7 @@
       "title_or_caption": "Miller_Dean_Cott_MC_MarriageCertificate_1873.jpg",
       "subject_names": "Dean Cott MC MarriageCertificate Miller (1873)",
       "approximate_year": "1873",
-      "document_type": "military_pension",
+      "document_type": "pension_file_paper",
       "transcription": "C.W.Div. W. Org. No 970059\nLevinia Miller; David Miller, Co.K.25,U.S.C.Inf.\n\nSTATE of DELAWARE, COUNTY of KENT SS;\n\nIn relation to the above stated claim of Levinia Miller widow of David Miller.\n\nOn this twenty fourth day of October in the year of our Lord one thousand nine hundred and eleven, personally appeared before me, a Notary Public for the County and State aforesaid, Anna D. Hough, age [blank] years, of Smyrna, Kent County, and State of Delaware, who being duly affirmed according to law, doth depose and say,\n\nThat she was present and saw Louisa (or better known as Levinia) Dean married to David Miller, by her father, Rev. John Hough, on the 12th day of March A.D. 1873, and that she, so far as she knows, is the only person now living that was present and saw them married.\n\nThat her Post-office address is Smyrna, Kent County, Delaware.\n\nAnna D. Hough [signature]\n\nAffirmed and subscribed to before me this 24th day of October A.D. 1911, and I hereby certify that the contents of the above affidavit were fully made known and explained to the affiant before affirming, and that her age is omitted because she refused to give her age, and that I have no interest, direct or indirect, in the prosecution of this claim.\n\nSamuel B. Cooper [signature], Notary Public.",
       "person_id": null,
       "person_name": null
@@ -44,7 +57,7 @@
       "title_or_caption": "Cott_Lydia_A_Dean_Obit_Obituary.jpg",
       "subject_names": "Lydia A. Dean Cott (Historical Document)",
       "approximate_year": "1839",
-      "document_type": "historical_document",
+      "document_type": "newspaper_obituary",
       "transcription": "OBITUARY\nLydia A. Dean, daughter of Hester Carney and Jesse Dean, was born in Deleware, February 7, 1844, and died at her farm home in North Shade, February 4, 1929, aged 84 years, 11 months, 27 days.\nIn 1859 she was united in marriage to John W. Cott, who preceded her to the land beyond August 22, 1920.\nTo this union six children were born, two dying in infancy, one daughter, Ellamarie, who passed away in 1887, and Artie in 1922.\nMr. and Mrs. Cott were among the earliest pioneers in this vicinity, coming to Michigan in 1864, and locating on the site of the present farm home.\nMr. Cott crippled as to be entirely incapacitated for work soon after settling here; so Mrs. Cott was given the task of rearing her children, clearing the land to make a home, and care for her sick husband. These she did willingly, faithfully and well.\nMrs. Cott was one of a family of nine children, eight of whom preceded her in death.\nShe leaves to mourn her loss one son, John H., one daughter, Jennie, and one granddaughter, Mrs. Florence Baker, besides a circle of neighbors and friends.\nFuneral was held from the farm home last Thursday afternoon at 1:30 o'clock, Rev. C. W. Satterlee, officiating.",
       "person_id": 2347,
       "person_name": "Lydia A. Cott"
@@ -57,7 +70,7 @@
       "title_or_caption": "Mosley_Wilbert_Dean_SocialSecurity_Application.jpg",
       "subject_names": "Wilbert Dean SocialSecurity Application Mosley",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Social Security number typed at top of form \u2014 present, not reproduced]\n- Name: Wilbert Dean Mosley\n- Address: 823 N. Fremont Ave., Baltimore (post office), Maryland\n- Present employer: [illegible \u2014 faint typed entries in the employer fields]\n- Age at last birthday: 28\n- Date of birth: July 30, 1908\n- Place of birth: Cheswold, Del.\n- Father's full name: Garfield Gordon Mosley\n- Mother's full maiden name: Lula Durham\n- Sex: Male (X). Color: Negro (X)\n- Date signed: Nov. 28, 1936\n- Signature: [illegible \u2014 faint]",
       "person_id": 2624,
       "person_name": "Wilbert Dean Mosley"
@@ -70,7 +83,7 @@
       "title_or_caption": "Seeney_Forest_Ancestry.jpg",
       "subject_names": "Forest Ancestry Seeney",
       "approximate_year": "1920",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -83,7 +96,7 @@
       "title_or_caption": "Hilton_Gladys_Dean_Ancestry.jpg",
       "subject_names": "Gladys Dean Hilton Lineage Pedigree",
       "approximate_year": "1914",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 4946,
       "person_name": "Gladys Dean Thomas Hilton"
@@ -96,7 +109,7 @@
       "title_or_caption": "Dean_Theresa_Ancestry.jpg",
       "subject_names": "Theresa Ancestry Dean",
       "approximate_year": "1900",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -109,7 +122,7 @@
       "title_or_caption": "Dean_William_Ancestry.jpg",
       "subject_names": "William Ancestry Dean",
       "approximate_year": "1843",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -122,7 +135,7 @@
       "title_or_caption": "Jesse_Dean_Ancestry_2.jpg",
       "subject_names": "Dean Jesse Lineage Pedigree",
       "approximate_year": "1842",
-      "document_type": "family_tree",
+      "document_type": "research_diagram",
       "transcription": "Heading: \"The chart reflects the following:\"\n\"1. Jesse Dean, died 1842 is the son of Selah Oakey (Butcher?) and a Dean mother, out of wedlock.\"\n\"2. Thomas S. Butcher is the out-of-wedlock son of Selah Oakey (Butcher?) and a Butcher mother.\"\n\"3. Children of Selah Oakey (Butcher?) and another Dean mother: Rebecca Dean m Daniel Durham, Phebe Dean m Thomas Benson, Mary Dean m Robert Miller and John Dean unmarried.\"\nNote: \"Sex of Selah Oakey undetermined \u2014 see discussion below.\"\nDiagram labels: \"Dean mother \u2014 out of wedlock \u2014 Selah Oakey (Butcher?)\"; below Jesse Dean: \"Jesse Dean died in 1842 after buying land from Thomas Carney in 1840\"; \"Selah Oakey (Butcher?) \u2014 out of wedlock \u2014 Butcher Mother, marital status unknown but probably out of wedlock\" \u2192 \"Thomas S. Butcher\"; \"Postulated Dean Mother, probably out of wedlock\" \u2192 \"Rebecca Dean Durham (wife of Daniel); Phebe Dean Benson (wife of Thomas); Mary Dean Miller (wife of Robert); John Dean, unmarried.\"",
       "person_id": null,
       "person_name": null
@@ -135,7 +148,7 @@
       "title_or_caption": "Sammons_Edith_Ancestry.jpg",
       "subject_names": "Edith Ancestry Sammons",
       "approximate_year": "1841",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -148,7 +161,7 @@
       "title_or_caption": "Dean_Anna_Elizabeth_Ancestry.jpg",
       "subject_names": "Anna Elizabeth Ancestry Dean",
       "approximate_year": "1830",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 4780,
       "person_name": "Anna Elizabeth Annie Dean"
@@ -161,7 +174,7 @@
       "title_or_caption": "Dean_James_Ancestry.jpg",
       "subject_names": "James Ancestry Dean",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -174,7 +187,7 @@
       "title_or_caption": "Dean_William_Albert_Ancestry.jpg",
       "subject_names": "William Albert Ancestry Dean",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -187,7 +200,7 @@
       "title_or_caption": "Durham_James_Hartley_Ancestry.jpg",
       "subject_names": "James Hartley Ancestry Durham",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -200,7 +213,7 @@
       "title_or_caption": "Dean_Theresa.jpg",
       "subject_names": "Theresa Dean",
       "approximate_year": "1925",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -226,7 +239,7 @@
       "title_or_caption": "Faulkner_Long_Tall_Lean_Larry_Dean.jpg",
       "subject_names": "Long Tall Lean Larry Dean Faulkner",
       "approximate_year": "1925",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5578,
       "person_name": "Faulkner Dean"
@@ -239,7 +252,7 @@
       "title_or_caption": "Faulkner_Theresa_Dean_2.jpg",
       "subject_names": "Theresa Dean Faulkner",
       "approximate_year": "1925",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5578,
       "person_name": "Faulkner Dean"
@@ -265,7 +278,7 @@
       "title_or_caption": "Luckett_Sophia_Seeney.jpg",
       "subject_names": "Sophia Seeney Luckett",
       "approximate_year": "1920",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7403,
       "person_name": "Sophia Seeney Luckett"
@@ -278,7 +291,7 @@
       "title_or_caption": "Seeney_Hester_Dean.jpg",
       "subject_names": "Hester Dean Seeney",
       "approximate_year": "1920",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7401,
       "person_name": "Hester Dean Seeney"
@@ -330,7 +343,7 @@
       "title_or_caption": "Dean_Robert_Bernard.jpg",
       "subject_names": "Robert Bernard Dean",
       "approximate_year": "1900",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4945,
       "person_name": "Robert Bernard Dean"
@@ -349,19 +362,6 @@
       "person_name": "Robert Burton"
     },
     {
-      "photo_id": 724,
-      "category": "people",
-      "normalized_filename": "Dean_Robet_Burton_Post_Card.jpg",
-      "local_image_path": "assets/archive_media/people/Dean_Robet_Burton_Post_Card.jpg",
-      "title_or_caption": "Dean_Robet_Burton_Post_Card.jpg",
-      "subject_names": "Robet Burton Post Card Dean",
-      "approximate_year": "1900",
-      "document_type": "historical_document",
-      "transcription": "[Printed:] POST CARD. CORRESPONDENCE. NAME AND ADDRESS. PLACE POSTAGE STAMP HERE.\n[Handwritten:] This is our family. The larger boy is Calvin, and the other one is Robert Jr. The girl in white is Elsie, she is the oldest and the little [illegible, cut off at bottom edge] is Gladys the baby. The other one is Theresa, and me and Admira are standing behind. From R. B. Dean [signature partly cut off].\n[Printed at foot:] www.Mitsawokett.com",
-      "person_id": 4680,
-      "person_name": "Almira Wilson Dean"
-    },
-    {
       "photo_id": 797,
       "category": "people",
       "normalized_filename": "Durham_Elsie_Dean.jpg",
@@ -369,7 +369,7 @@
       "title_or_caption": "Durham_Elsie_Dean.jpg",
       "subject_names": "Elsie Dean Durham",
       "approximate_year": "1900",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4943,
       "person_name": "Elsie Dean Durham"
@@ -382,7 +382,7 @@
       "title_or_caption": "Hilton_Gladys_Dean.jpg",
       "subject_names": "Gladys Dean Hilton",
       "approximate_year": "1900",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4946,
       "person_name": "Gladys Dean Thomas Hilton"
@@ -395,7 +395,7 @@
       "title_or_caption": "Mosley_Anna_Jeanette.jpg",
       "subject_names": "Anna Jeanette Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6754,
       "person_name": "Anna Jeanette Mosley"
@@ -434,7 +434,7 @@
       "title_or_caption": "Mosley_Annie_1963.jpg",
       "subject_names": "Annie Mosley (1963)",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -499,7 +499,7 @@
       "title_or_caption": "Mosley_Annie_Dean_3.jpg",
       "subject_names": "Annie Dean 3 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -512,7 +512,7 @@
       "title_or_caption": "Mosley_Annie_Dean_5.jpg",
       "subject_names": "Annie Dean 5 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -538,7 +538,7 @@
       "title_or_caption": "Mosley_Bessie_1.jpg",
       "subject_names": "Bessie 1 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6729,
       "person_name": "Bessie Alice Mosley"
@@ -551,7 +551,7 @@
       "title_or_caption": "Mosley_Beulah_3.jpg",
       "subject_names": "Beulah 3 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6746,
       "person_name": "Beulah Mosley"
@@ -590,7 +590,7 @@
       "title_or_caption": "Mosley_Felix.jpg",
       "subject_names": "Felix Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6733,
       "person_name": "Felix Mosley"
@@ -603,7 +603,7 @@
       "title_or_caption": "Mosley_Felix_3.jpg",
       "subject_names": "Felix 3 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6733,
       "person_name": "Felix Mosley"
@@ -616,7 +616,7 @@
       "title_or_caption": "Mosley_Katie.jpg",
       "subject_names": "Katie Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4501,
       "person_name": "Anna Elizabeth Dean Mosley"
@@ -655,7 +655,7 @@
       "title_or_caption": "Mosley_Ree.jpg",
       "subject_names": "Ree Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6946,
       "person_name": "Ree Mosley"
@@ -668,7 +668,7 @@
       "title_or_caption": "Coker_Mary_Ann_Dean_4.jpg",
       "subject_names": "Mary Ann Dean 4 Coker",
       "approximate_year": "1852",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4143,
       "person_name": "Mary Ann Dean Coker"
@@ -681,7 +681,7 @@
       "title_or_caption": "Dean_Angelina_Munce.jpg",
       "subject_names": "Angelina Munce Dean",
       "approximate_year": "1843",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4611,
       "person_name": "Munce Dean"
@@ -694,7 +694,7 @@
       "title_or_caption": "Dean_Almira_Wilson.jpg",
       "subject_names": "Almira Wilson Dean",
       "approximate_year": "1842",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4680,
       "person_name": "Almira Wilson Dean"
@@ -707,7 +707,7 @@
       "title_or_caption": "Sammons_Mary_Eliz_Munce.jpg",
       "subject_names": "Mary Eliz Munce Sammons",
       "approximate_year": "1841",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -720,7 +720,7 @@
       "title_or_caption": "Dean_Robert.jpg",
       "subject_names": "Robert Dean",
       "approximate_year": "1830",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4682,
       "person_name": "Robert Bernard Jack Dean"
@@ -746,7 +746,7 @@
       "title_or_caption": "Mosley_Annie_Dean_2.jpg",
       "subject_names": "Annie Dean 2 Mosley",
       "approximate_year": "1830",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -759,7 +759,7 @@
       "title_or_caption": "Dean_Bill.jpg",
       "subject_names": "Bill Dean",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4765,
       "person_name": "William F. Dean"
@@ -772,7 +772,7 @@
       "title_or_caption": "Dean_Dorcas_Ann_Pierce.jpg",
       "subject_names": "Dorcas Ann Pierce Dean",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4149,
       "person_name": "Ann Dean"
@@ -785,7 +785,7 @@
       "title_or_caption": "Dean_Eliza_Driggus.jpg",
       "subject_names": "Eliza Driggus Dean",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -798,7 +798,7 @@
       "title_or_caption": "Dean_Helen_Reed.jpg",
       "subject_names": "Helen Reed Dean",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -837,7 +837,7 @@
       "title_or_caption": "Dean_Ma.jpg",
       "subject_names": "Ma Dean",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -850,7 +850,7 @@
       "title_or_caption": "Robert_Dean.jpg",
       "subject_names": "Robert Dean",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4945,
       "person_name": "Robert Bernard Dean"
@@ -892,7 +892,7 @@
       "birth_info": null,
       "death_info": "19 December, 1940 (Wilmington on 19 December, 1940)",
       "notes": "Ingested from DeanRobert&Family.htm | FindAGrave: no match",
-      "photo_count": 7
+      "photo_count": 6
     },
     {
       "person_id": 4149,
@@ -1252,7 +1252,7 @@
       "birth_info": null,
       "death_info": "1811",
       "notes": "Ingested from preserved Probate.htm record | FindAGrave: no match",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 7401,
@@ -1636,7 +1636,7 @@
       "birth_info": "May 1865",
       "death_info": "27 May 1865 (aged less than 1 month)",
       "notes": "Ingested from DeanRobert&Family.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/66366438/robert-dean | Linked to dean-r2.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/66366438/robert-dean | Linked to dean-r.htm | Verified via FindAGrave Memorial: https://www.findagrave.com/memorial/66366438/robert-dean",
-      "photo_count": 4
+      "photo_count": 3
     },
     {
       "person_id": 4610,

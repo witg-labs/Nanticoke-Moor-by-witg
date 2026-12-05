@@ -162,9 +162,9 @@
       "local_image_path": "assets/archive_media/documents/norwood-puckham-tribal-saga.png",
       "source_url": "https://nativeamericanroots.wordpress.com/2016/03/01/elias-bookram-a-nanticoke-indian-from-maryland-in-granville-county/",
       "dataset_source": "nativeamericanroots",
-      "document_type": "Scholarly Book Excerpt",
+      "document_type": "no_image_index_stub",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "no_image_index_stub",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

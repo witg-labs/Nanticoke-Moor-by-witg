@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/people/Hanzer_James_E.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -154,9 +154,9 @@
       "local_image_path": "assets/archive_media/people/Hanzer_James_Wborn_1899_Husbof_Laura_Pettyjohn.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -174,7 +174,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "funeral_program",
       "asset_type": "document",
-      "subtype": "obituary",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

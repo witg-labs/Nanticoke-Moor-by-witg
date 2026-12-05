@@ -280,9 +280,9 @@
       "local_image_path": "assets/archive_media/documents/43290879-Pennsylvania-093206-0004.jpg",
       "source_url": "https://www.ancestry.com/discoveryui-content/view/242143666:62308",
       "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "census_sheet",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

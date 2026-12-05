@@ -18,7 +18,7 @@
       "title_or_caption": "Green_Oliver_Raymond_SocialSecurity_Application.jpg",
       "subject_names": "Oliver Raymond SocialSecurity Application Green",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Social Security number in the boxed space at top \u2014 present, not reproduced]\n- Name: OLIVER RAYMOND GREEN\n- Worker's present home address: Cedarville, R.D. #1, N.J.\n- Age at last birthday: 18\n- Date of birth: [month illegible], 24, [year illegible]\n- Place of birth: Chester (city), Del. Co. (county), Pa. (state)\n- Marital status: Single (checked)\n- Present employer: Camp [illegible]\n- Father's full name: [illegible]\n- Mother's full name before marriage: Mildred Cordelia Driggus [surname as written]\n- Date signed: 12-29-41\n- Signature: Oliver [illegible] Green",
       "person_id": 2596,
       "person_name": "Oliver Raymond Green"
@@ -31,7 +31,7 @@
       "title_or_caption": "Green_James_Robert_SocialSecurity_Application.jpg",
       "subject_names": "James Robert SocialSecurity Application Green",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Social Security number written at top of form \u2014 present, not reproduced]\n- Name: James Robert Green\n- Address: 23 Markham St, Moylan P.O. (post office), Penna\n- Present employer: W.P.A. Project #13074, Yeadon, Delaware County, Penna (business address line overwritten and partly [illegible]; a Philadelphia street address underlies it)\n- Age at last birthday: 42\n- Date of birth: June 27, 1895\n- Place of birth: Moylan, Penna\n- Father's full name: Issac Green [spelled \"Issac\" on the form]\n- Mother's full maiden name: Annie Durham\n- Sex: Male (checked). Color: OTHER (checked), specified: \"Indian\"\n- U.S. Employment Service registration card number: 4498-25659\n- Previously filled out a card like this: No\n- Date signed: June 1st, 1937\n- Signature: James Robert Green",
       "person_id": 2594,
       "person_name": "James Robert Green"
@@ -44,7 +44,7 @@
       "title_or_caption": "Green_Rosa_Ancestry.jpg",
       "subject_names": "Rosa Ancestry Green",
       "approximate_year": "1885",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -57,7 +57,7 @@
       "title_or_caption": "Green_Alexanderchild_Ancestry.jpg",
       "subject_names": "Alexander (child) Ancestry Green",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -70,7 +70,7 @@
       "title_or_caption": "Green_Oliverchild_Ancestry.jpg",
       "subject_names": "Oliver (child) Ancestry Green",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -96,7 +96,7 @@
       "title_or_caption": "Green_Margaret_Annie_Durham.jpg",
       "subject_names": "Margaret Annie Durham Green",
       "approximate_year": "1885",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5482,
       "person_name": "Annie Durham Green"
@@ -109,7 +109,7 @@
       "title_or_caption": "Stewart_Elsie_Green_Carney.jpg",
       "subject_names": "Elsie Green Carney Stewart",
       "approximate_year": "1885",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5488,
       "person_name": "Elsie Green Carney Stewart"

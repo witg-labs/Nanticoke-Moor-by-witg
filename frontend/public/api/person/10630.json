@@ -234,9 +234,9 @@
       "local_image_path": "assets/archive_media/people/Hall_Howard.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -252,9 +252,9 @@
       "local_image_path": "assets/archive_media/documents/1930_Howard_Mosley_121476947.json",
       "source_url": "https://www.ancestry.com/discoveryui-content/view/121476947:6224",
       "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "no_image_index_stub",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

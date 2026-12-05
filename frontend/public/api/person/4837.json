@@ -156,7 +156,7 @@
     {
       "person_id": 4837,
       "photo_id": 2980,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
       "subject_names": "Martha Half Indian Bridgeton News Miller (1913)",
       "married_surname": "Miller",
@@ -164,9 +164,9 @@
       "local_image_path": "assets/archive_media/people/Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "newspaper_article",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

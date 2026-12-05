@@ -779,7 +779,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -797,7 +797,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -815,7 +815,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -831,9 +831,9 @@
       "local_image_path": "assets/archive_media/people/Benjamin_Durham.jpg",
       "source_url": null,
       "dataset_source": "images",
-      "document_type": "photograph_other",
+      "document_type": "composite_image",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "composite_image",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

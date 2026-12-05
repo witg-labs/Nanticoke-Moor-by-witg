@@ -3,14 +3,105 @@
   "individual_count": 54,
   "photo_count": 63,
   "category_counts": {
-    "documents": 13,
-    "family_trees": 6,
-    "people": 43,
-    "tombstones": 1
+    "documents": 23,
+    "family_trees": 7,
+    "people": 28,
+    "tombstones": 5
   },
   "obituary_count": 5,
   "variants": "Miller",
   "photos": [
+    {
+      "photo_id": 2981,
+      "category": "documents",
+      "normalized_filename": "Miller_Vet.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Vet.jpg",
+      "title_or_caption": "Miller_Vet.jpg",
+      "subject_names": "Vet Miller",
+      "approximate_year": "2009",
+      "document_type": "descriptive_book_page",
+      "transcription": "DESCRIPTIVE BOOK OF THE [blank] REGIMENT, U.S. Columns: No. | NAMES | AGE | HEIGHT (Feet / Inches) | COMPLEXION | EYES | HAIR | WHERE BORN (Town or County / State) | OCCUPATION | ENLISTMENT (When / Where / By Whom / Term) | MUSTER (When / Where / By Whom) | REMARKS.\n\nEntries (name, age): 1 Millard Melancthon, 20; 2 Melvin Charles C., 18; 3 Miner Orland[o?], 22; 4 Martin Wm. S., 18; 5 Marlatt George W., 18; 6 Morgan Joseph M., 30; 7 McLane Samuel, 23; 8 Meyer Anton, 28; 9 Mosher Horace J., 19; 10 Medler James, 22; 11 Mills Charles H., 16; 12 McCuster James, 44; 13 Miner L. H., 22; 14 McMannis James, 26; 15 More William, 40; 16 Miner Irwin S., 26; 17 Malley Henry, 22; 18 Marsh Richard, 18; 19 Millson John, 22; 20 Mesock Charles A., 17; 21 Mosher J. A., 29; 22 Mason Geo. A., 21; 23 Moses Henry W., 18; 24 Monroe Andrew J., 29; 25 Mellin Atkinson, 42; 26 McClarny John, 24; 27 Mulliken Henry, 44; 28 McLachlin John, 33; 29 Munni Geo. S., 21; 30 Mason William, 23; 31 Mattison Sabin B., 18; 32 Murley John A., 23; 33 Minz Lawrence, 44; 34 McLachlin Dennis, 22; 35 Mend William W., 18; 36 Murray John, 41; 37 McCarthy William H., 19; 38 Mazepel James, 26; 39 McGallery John, 45; 40 Morriss John, 23; 41 McSherry Samuel, 31; 42 Miller Thomas J., 26; 43 Mannud Patrick, 31; 44 Morton James, 21; 45 Murdock Horris, 19; 46 McNatine Michael, 23; 47 Mead Morris, 36; 48 Marsh Harvey D., 38; 49 Mudge Joseph, 17; 50 Mathew Anthony, 21; 51 Miller Delaney [given name overwritten, reading uncertain]; 52 McNair John, 34; 53 Moses William B., 23; 54 McCord Thomas, 28; 55 Myers William R., 25; 56 McCarthy Matthew, 17; 57 Markell Charles W., 22. (Some name readings are from faded cursive and are approximate.)\n\nEntry No. 51 (highlighted): Miller, Delaney [?]; age 21; height 5 feet 8 inches; complexion Light; eyes Blue; hair Brown; born Oxford Co., Canada; occupation Farmer. [Enlistment/muster/remarks columns for this row could not be aligned across the page fold with certainty \u2014 not transcribed rather than guessed.]\n\nEntry No. 52: McNair, John; age 34; 5 feet 6 inches; complexion Dark; eyes Black; hair Dark; born N. Kent, Delaware; occupation Farmer.\n\nRemarks column (for other rows) records deaths (e.g., \"Died Feby 5/65 at Huntsville, Ala.\"; \"Died Sept 28th 1864 Adrian Mich., Typhoid Fever\"; \"Died March 15\" 1865 Nashville Tenn.\"; \"Died May 1st '65, Nashville, Pneumonia\"), desertions at Adrian and Pontiac, Mich., and discharges at Detroit, San Antonio, and New Orleans.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2986,
+      "category": "documents",
+      "normalized_filename": "Miller_Sarah_Ann_Deathcert_2.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Sarah_Ann_Deathcert_2.jpg",
+      "title_or_caption": "Miller_Sarah_Ann_Deathcert_2.jpg",
+      "subject_names": "Sarah Ann Deathcert 2 Miller",
+      "approximate_year": "2009",
+      "document_type": "death_certificate",
+      "transcription": "State of Michigan, Department of State, Division of Vital Statistics. Certificate of Death. Registered No. 3.\n1. Place of death: County: Lenawee. Township: Medina.\n2. Full name: Sarah Ann Miller. (a) Residence: Medina Twp. Length of residence in place where death occurred: 2 yrs.\n3. Sex: Female. 4. Color or race: White. 5. Widow. 5a. Wife of Delany Miller [as written].\n6. Date of birth: Apr. 24, 1830. 7. Age: 87 years, 9 months, 17 days.\n8. Occupation of deceased: (a) Housewife.\n9. Birthplace: Wilmington, Delaware [as written].\n10. Name of father: Joseph [illegible]. 11. Birthplace of father: Philadelphia, Penn.\n12. Maiden name of mother: Rebecca Cisco. 13. Birthplace of mother: Philadelphia, Penn.\n14. Informant: [illegible], Hudson, Mich.\n15. Filed Feb. 28, 1918. Registrar: T. D. Hellyer [signature as read].\n16. Date of death: Feb. 10, 1918.\n17. I hereby certify that I attended deceased from Jan. 10, 1918, to Feb. 10, 1918, that I last saw her alive on Feb. 1, 1918. The cause of death was as follows: Chronic Valvular Heart Disease (duration 3 yrs.). Was there an autopsy? No. What test confirmed diagnosis? None. Signed: [illegible], M.D., Prattville.\n19. Place of burial or removal: P[illegible]ford, Mich. Date of burial: Feb. 13, 1918.\n20. Undertaker: Dan C. [illegible], Hudson.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2987,
+      "category": "documents",
+      "normalized_filename": "Miller_Vet_Small.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Vet_Small.jpg",
+      "title_or_caption": "Miller_Vet_Small.jpg",
+      "subject_names": "Vet Small Miller",
+      "approximate_year": "2009",
+      "document_type": "descriptive_book_page",
+      "transcription": "Visible fragments: \"50 Mathew Anthony \u2026 21 \u2026 5 \u2026 8 \u2026 Light \u2026 Blue \u2026\"; \"51 Miller Delaney [arrow pointing to the name]\"; \"52 McNair John \u2026 23 \u2026 5 \u2026 10 \u2026 Light \u2026 Bl[ue]\u2026\". Facing-page fragments: \"\u2026Blue \u2026 Brown \u2026 Oxford Co. \u2026 Canada \u2026\"; \"\u2026Black \u2026 Dark \u2026 N. Kent \u2026 Delaware \u2026\"; enlistments \"\u2026 Sept 11th Adrian, W. C. Edgar, 3 Years, Sept 14th Adrian\u2026\"; \"\u2026 Sept 12th Sturgis [?], M. J. Vreeland, 3 Years, Sept 14th Adrian\u2026\"; \"\u2026 Sept 16th Adrian, W. C. Edgar, 3 Years, Sept 17th Adrian\u2026\"; remarks \"\u2026 Deserted Sept 12th 1864, Adrian, Mich.\"; \"\u2026 Discharged Aug 5. '65, N. Orleans, La., Disability\"; \"\u2026 Deserted Sept 24th '64\". Note: the strip is spliced from separate bands, so row-for-row alignment between the name band and the description/enlistment bands is not reliable in this excerpt; see photo_id 2981 for the full page.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2437,
+      "category": "documents",
+      "normalized_filename": "William_Miller_Awards_Stand_Caption.jpg",
+      "local_image_path": "assets/archive_media/people/William_Miller_Awards_Stand_Caption.jpg",
+      "title_or_caption": "William_Miller_Awards_Stand_Caption.jpg",
+      "subject_names": "Awards Stand Caption William Miller",
+      "approximate_year": "1952",
+      "document_type": "press_release_caption_sheet",
+      "transcription": "CAMP PUBLIC INFORMATION OFFICE, MARINE BARRACKS, CAMP LEJEUNE, N.C. FOR RELEASE ON RECEIPT.\nCAMP LEJEUNE, N.C. \u2014 Cpl. Bill Miller (White Horse Pike, Lawnside, N.J.) Olympic javelin ace from Camp Pendleton, took first place in the Marine high jump at the All-Marine Track and Field Meet with a jump of 6 feet, four inches. Second and third places were taken by Pfc. Mose E. Hunter (220 S. Hancock st, Odessa, Texas), Pendleton, and Pfc. Charles Cutler (Sunal, Calif.), NAS, Jacksonville, Fla., respectively. Miller, who also set a new record in the javelin throw for the Marines with a mark of 232 feet, two and three-quarter inches, was voted the outstanding Marine athlete in the All-Marine Track and Field Meet held here concurrently with the All-Navy Meet June 11, 12, and 13. (OFFICIAL USMC PHOTO)",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2439,
+      "category": "documents",
+      "normalized_filename": "William_Miller_Olympic_Book_1952.jpg",
+      "local_image_path": "assets/archive_media/people/William_Miller_Olympic_Book_1952.jpg",
+      "title_or_caption": "William_Miller_Olympic_Book_1952.jpg",
+      "subject_names": "Olympic Book William Miller",
+      "approximate_year": "1952",
+      "document_type": "published_book_page",
+      "transcription": "JAVELIN\nThe most astonishing of all the American field victories was that of Cyrus C. Young, Modesto, Cal., in the javelin throw. This event, expected to be a probability for the Finnish hosts, was not only won by an American, but another American, William P. Miller of Phoenix, Arizona, and now in the U.S. Marine Corps, was second. It was the first time an American ever won this event. Young's throw also broke the Olympic record with his 242 feet 0 3/4 inch heave, and thus erased the lustrous name of Matti Jarvinen of Finland from the record book. Jarvinen had set his mark of 238 feet 6 3/4 inches in the 1932 Games in Los Angeles.\nA Finnish representative salvaged a third place anyway as T. Toivo Hyytiainen achieved a distance of 235 feet 10 1/4 inches. Franklin Held, a graduate student at Stanford University, who resides in Lakeside, Cal., placed ninth with 217 feet 4 1/2 inches.\nWORLD RECORD: Y. Nikkanen, Finland, 1938 \u2014 258 ft. 2 3/8 in.\nOLYMPIC RECORD: Cyrus Young, US, 1952 \u2014 242 ft. 9 3/4 in. [as printed; the prose above and the Final list below both give Young's mark as 242 ft. 0 3/4 in.]\nAMERICAN RECORD: Steve Seymour, US, 1947 \u2014 248 ft. 10 in.\nFinal: 1. C. Young, US \u2014 242 ft. 0 3/4 in. 2. W. Miller, US \u2014 237 ft. 8 3/4 in. 3. T. Hyytiainen, Fin. \u2014 235 ft. 10 1/4 in. 4. V. Zibulenko, USSR \u2014 235 ft. 3 3/4 in. 5. B. Dangubic, Yugoslavia \u2014 231 ft. 5 1/2 in. 6. V. Kuznecov, USSR \u2014 230 ft. 10 1/2 in. 7. R. Ericzon, Swed. \u2014 226 ft. 6 1/4 in. 8. S. Nikkinen, Fin. \u2014 225 ft. 8 3/4 in. 9. F. Held, US \u2014 224 ft. 5 3/4 in. 10. P. Berglund, Sweden \u2014 221 ft. 4 1/4 in. 11. O. Bengtsson, Sweden \u2014 214 ft. 10 3/4 in. 12. H. Koschel, Germ. \u2014 211 ft. 9 in.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2440,
+      "category": "documents",
+      "normalized_filename": "William_Miller_And_Article_08021952.jpg",
+      "local_image_path": "assets/archive_media/people/William_Miller_And_Article_08021952.jpg",
+      "title_or_caption": "William_Miller_And_Article_08021952.jpg",
+      "subject_names": "William Miller & Article 08021952",
+      "approximate_year": "1952",
+      "document_type": "newspaper_article",
+      "transcription": "Olympic Record-Breaker Makes Father Proud\nOlympic stardust was sprinkled on the Naval Air Material Center as Bill Miller, son of Walt Miller, Shop Planner of X-70 Shop, broke the previous Olympic record in the javelin throw in finishing second to Cy Young of the United States \u2014 the U.S.A., which had never previously won the javelin throw in the Olympic Games, took both first and second place, the best javelin result in its history. Bill threw 237 ft. 8.83 ins., but Young's toss of better than 241 ft. relegated him to second place. His father experienced mixed emotions of elation and disappointment; pound for pound, at 5'10\u00bd\" and 168 lbs. against Young's 6'5\" and 220 lbs., Bill far outranks any other javelin thrower and is one of the smallest top-notch javelin throwers in history. Bill graduated from Haddon Heights High School in New Jersey, where in addition to the javelin he ran the hurdles and quarter-mile and high jumped. At Arizona State College he concentrated on the javelin, reaching a peak of 239 ft., 10 ins.; in 1952 he won the national AAU crown and the inter-service championship. Bill is now in the Marine Corps and has applied for Officers Candidate School at Quantico, Va. Only 21 years old, he has his sights set on the 1956 Olympics; competition may come from his younger brother, a high schooler who bids fair to match his record \u2014 Walt Miller hopes to hear in 1956: \"Final Results of Javelin Throw \u2014 1st place \u2014 Miller, U.S.A.; 2nd place \u2014 Miller, U.S.A.\"",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2442,
+      "category": "documents",
+      "normalized_filename": "William_Miller_Postpones_Title_Dreams.jpg",
+      "local_image_path": "assets/archive_media/people/William_Miller_Postpones_Title_Dreams.jpg",
+      "title_or_caption": "William_Miller_Postpones_Title_Dreams.jpg",
+      "subject_names": "Postpones Title Dreams William Miller",
+      "approximate_year": "1952",
+      "document_type": "newspaper_article",
+      "transcription": "MISSED OLYMPIC CROWN\nMiller Postpones Title Dream to '56\nby Bob Ortman\nBill Miller shrugged off his disappointing defeat in the Olympic javelin at Helsinki last month and postponed his dream four years; he is pointing now for the 1956 Games at Melbourne, Australia. \"My big ambition still is to win the Olympics,\" he said when he checked back in at Marine Recruit Depot after a protracted tour of Europe. \"I should be near my peak then (in 1956).\" The 22-year-old former Arizona (Tempe) State star was rated the United States' best in this year's Games after he sacked National A.A.U. and Olympic trial titles on successive weekends. However, he fired and fell short as Cy Young surprised him and the world by hurling the spear a record 242 feet 0.79 inches at Helsinki; Miller was second at 237-8.82. \"It took the best throw of his (Young's) career to win,\" he explained. \"It was his birthday and he was pretty well hopped up. He hit a mental peak that day. We've been good friends for 5 years and I was awfully happy that he won.\" The stocky Marine (5-9 and 160) thinks there is a very good chance the United States will have a long reign in the javelin if Young and (Bud) Held continue to throw: \"Neither has reached his peak... Both should have 5 good years ahead of them.\" He warned, however, that the Finns, who long held a stranglehold on the event, are coming up again, with several young athletes who displayed very good style. Miller hopes to stay only long enough for a haircut and a change of clothes, then take off again; he has been invited to accompany a team of Yankee trackmen for a month's tour of Japan starting Sept. 15, if the Marines give their o.k. After the Helsinki Games, Miller competed as a jack of all events at meets in Finland, London and Vienna, tossing the javelin, high jumping, and running the hurdles (occasionally also broad jumping, the 400 meters and the 400-meter relay), finishing first or second almost every time out. He was beaten twice in the javelin, by the Finnish champ and by Held in the British Games; he got off the best throw of his career in Vienna, 242 feet 7\u215c inches. Miller, who has two more years to serve in the Marines, was one of the nation's best high jumpers until he started concentrating on the javelin; at Tempe he had a top mark of 6 feet 7\u215e inches and ran the high hurdles in 14.6. The article closes: \"The lad just naturally is good.\"",
+      "person_id": null,
+      "person_name": null
+    },
     {
       "photo_id": 2989,
       "category": "documents",
@@ -23,6 +114,32 @@
       "transcription": "Standard Death Certificate, Delaware. Registered No. 39.\n1. Place of death: County: Kent. Hundred: West Dover. City: Dover.\n2. Full name: Luvenia Miller [as written].\n3. Sex: Female. 4. Color or race: [illegible]. 5. Widow.\n6. Date of birth: July 8, 1834. 7. Age: 83 yrs., 10 mos., 6 ds.\n8. Occupation: (a) House work.\n9. Birthplace: Del.\n10. Name of father: Dont now [as written]. 11. Birthplace of father: Dont now.\n12. Maiden name of mother: Annie Hoot. 13. Birthplace of mother: Del.\n14. Informant: James Miller, [illegible], Del.\n15. Filed June 19, 1918. Registrar: [illegible].\n16. Date of death: May 13, 1918.\n17. I hereby certify that I attended deceased from May 8, 1918, to May 13, 1918, that I last saw her alive on May 8, 1918, and that death occurred on the date stated above, at 5:30 P.M. The cause of death was as follows: Cerebral Apoplexy (duration 7 ds.). Signed: [illegible], M.D., May 14, 1918, Dover, Del.\n19. Place of burial or removal: Manship Cem. Date of burial: May 16, 1918.\n20. Undertaker: Calvin Clark, Dover, Del.",
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 2985,
+      "category": "documents",
+      "normalized_filename": "Miller_Mrs_Deberic_Death_Notice.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Mrs_Deberic_Death_Notice.jpg",
+      "title_or_caption": "Miller_Mrs_Deberic_Death_Notice.jpg",
+      "subject_names": "Mrs Deberic Death Notice Miller",
+      "approximate_year": "1914",
+      "document_type": "newspaper_obituary",
+      "transcription": "The remains of Mrs. Deberic Miller, aged about 85 years and a resident of Pittsford for many years, will be brought to Hudson tomorrow from Lenawee county, where she died at the home of a daughter. Services will be held tomorrow at 11 o'clock, at the Wesleyan Methodist church in Pittsford and burial will be in the Pittsford cemetery. Mrs. Miller's husband died about ten years ago and the past few years she has been with a daughter east of Hudson.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2980,
+      "category": "documents",
+      "normalized_filename": "Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
+      "title_or_caption": "Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
+      "subject_names": "Martha Half Indian Bridgeton News Miller (1913)",
+      "approximate_year": "1913",
+      "document_type": "newspaper_article",
+      "transcription": "His mother, Martha Miller, was of half Indian descent, her father being a full Indian, civilized.\nCANTON, June 18 \u2014 Last Saturday night William C. Johnson delivered an address at Shimp & Harris' store on the subject \"Greater Love Hath no Man than [he] that Layeth his Life Down for a Friend.\" Mr. Johnson is a member of the Union Evangelist Missionary Association, Springfield, Mass. He is a brother of Mrs. Enoch Durham, with whom he will reside while here. He was born in Lewistown, Sussex county, Del., and is now in his 58th year. His father was William A. Johnson, a Frenchman and a sailor by occupation. His mother was Martha Miller (sentence above). He was married March 11, 1875; his wife died January 30, 1876; her name was Lucinda Denn and she was of English descent. He has remained single ever since, traveling mostly as a missionary \u2014 with the Indians in Canada, and Indians and whites in Massachusetts seven years, and in Dakotah seven years, to all peoples. He has traveled much in this country and in foreign lands: he was 17 years old when he spent time in Camden and Camden county; Dresden, Canada, 3 years; Monroe county, Ohio, 1 year; Indianapolis, 1 year; Philadelphia, Pa., 3 years; Baltimore, Md., 1 year; Petersburg, Va., 6 months; Orange, N.Y., 1 year; New York City, 1 year; Boston, Mass., 1 year; Yorkshire, Eng., 6 months; Germany, 2 weeks; Rome, Italy, 3 weeks; Liverpool, 1 week; Chicago, Ill., 6 months; the State of Illinois, 1 year; South Carolina, 3 days (visiting); Alabama, 2 weeks; Florida, near Galveston (where \"snake charmers\" with music go ahead of the orange pickers to protect them from snakes), 6 months; Queen City, N. Carolina, 3 weeks; Fargo, Dakotah, 8 months; Newport, R.I., 1 year; Hartford, Conn., 7 months; Lewisburg, Maine, 7 months; from there to Delaware, thence to Jersey. In seven years of his travels it has cost him $500; in a number of the places he has done much manual labor in addition to his missionary work. Mr. Johnson is a quiet, inoffensive gentleman, liked by all who know him, and seems to be a genuine, practical Christian, going about doing good.",
+      "person_id": 4837,
+      "person_name": "Martha Miller"
     },
     {
       "photo_id": 2988,
@@ -45,7 +162,7 @@
       "title_or_caption": "Miller_Dean_Cott_MC_MarriageCertificate_1873.jpg",
       "subject_names": "Dean Cott MC MarriageCertificate Miller (1873)",
       "approximate_year": "1873",
-      "document_type": "military_pension",
+      "document_type": "pension_file_paper",
       "transcription": "C.W.Div. W. Org. No 970059\nLevinia Miller; David Miller, Co.K.25,U.S.C.Inf.\n\nSTATE of DELAWARE, COUNTY of KENT SS;\n\nIn relation to the above stated claim of Levinia Miller widow of David Miller.\n\nOn this twenty fourth day of October in the year of our Lord one thousand nine hundred and eleven, personally appeared before me, a Notary Public for the County and State aforesaid, Anna D. Hough, age [blank] years, of Smyrna, Kent County, and State of Delaware, who being duly affirmed according to law, doth depose and say,\n\nThat she was present and saw Louisa (or better known as Levinia) Dean married to David Miller, by her father, Rev. John Hough, on the 12th day of March A.D. 1873, and that she, so far as she knows, is the only person now living that was present and saw them married.\n\nThat her Post-office address is Smyrna, Kent County, Delaware.\n\nAnna D. Hough [signature]\n\nAffirmed and subscribed to before me this 24th day of October A.D. 1911, and I hereby certify that the contents of the above affidavit were fully made known and explained to the affiant before affirming, and that her age is omitted because she refused to give her age, and that I have no interest, direct or indirect, in the prosecution of this claim.\n\nSamuel B. Cooper [signature], Notary Public.",
       "person_id": null,
       "person_name": null
@@ -64,6 +181,19 @@
       "person_name": null
     },
     {
+      "photo_id": 2933,
+      "category": "documents",
+      "normalized_filename": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
+      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
+      "title_or_caption": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
+      "subject_names": "Miller Death Aff 1906 Michigan Kearney Carney",
+      "approximate_year": "1864",
+      "document_type": "pension_file_paper",
+      "transcription": "No. 77.\nGENERAL AFFIDAVIT\n\nState of Michigan, County of Wayne, ss.\n\nIn the matter of the claim for pension of the minor child of Miller Kearney, Co. A, 30th Mich. Inf. Vols., No. 859,567.\n\nPersonally came before me, a Notary Public in and for the County and State aforesaid, Miss Rose Kearney, 69 Grand River Ave., Detroit, Mich., person of lawful age, who, being sworn, declares in relation to the aforesaid claim, as follows:\n\nThat I make this affidavit to state that my father, Miller Kearney, the soldier named above, died Friday morning, at four o'clock A. M. November 9, 1906. It was before daylight that he died, but it was daylight when the undertaker came to the house, and if the undertaker who made the burial permit, or if any other person gave the date of death as November 8, 1906, the error in giving the date as 8 instead of 9, was due either to his clerical error, or may have been due to the fact that he may have supposed that he died in the night prior to twelve o'clock and hence gave the 8th. I was with my father Friday morning when he died, and hence am certain that the date of his death, Friday November 9, 1906 is correct.\n\n(Signed) Rose Kearney.\n\nSworn to and subscribed before me, this 2d day of January 1909 at Detroit in the County of Wayne, State of Michigan, and I hereby certify that the contents of the foregoing affidavit were fully made known and explained to the affiant before swearing thereto, including the words [none] erased and the words \"credible\" added, that the affiant is not to me well known but I believe respectable and credible; and I fully certify that I have no interest, direct or indirect, in the prosecution of this claim.\n\n401 Whitney Bldg., Detroit, Mich. My commission expires Oct. 20, 1911. [L. S.]\n[Signed] Henry A. [illegible \u2014 signature], Notary Public\n\n[Stamp:] BOMMHARDT & CO., Pension Claim Attorneys, Detroit, Michigan \u2014 JAN 2 1909",
+      "person_id": null,
+      "person_name": null
+    },
+    {
       "photo_id": 2624,
       "category": "documents",
       "normalized_filename": "1850_Kent_Co_DE_Census_Enoch_And_Phebe_Miller_Census.jpg",
@@ -71,7 +201,7 @@
       "title_or_caption": "1850_Kent_Co_DE_Census_Enoch_And_Phebe_Miller_Census.jpg",
       "subject_names": "Kent Co DE Census Enoch & Phebe Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Enoch Miller, 29, M, color M, Farmer, b. Del.\nPhebe Miller, 26, F, color M, b. Del.\nDelorix Miller, 7, M, color M, b. Del.\nThomas Miller, 5, M, color M, b. Del.\nElizabeth Miller, 1, F, color M, b. Del.",
       "person_id": null,
       "person_name": null
@@ -84,7 +214,7 @@
       "title_or_caption": "1850_Kent_Co_DE_Census_John_And_Ann_Miller_Census.jpg",
       "subject_names": "Kent Co DE Census John & Ann Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "John Miller, 47, M, color M, Farmer, b. Del. (marked in the \"cannot read or write\" column).\nAnn Miller, 46, F, color M, b. Md.\nDebrix Miller, 19, M, color M, Laborer, b. Del.\nMartha Miller, 17, F, color M, b. Del.\nAlfred Miller, 15, M, color M, b. Del.\nMary Miller, 13, F, color M, b. Del.\nGeorge Miller, 10, M, color M, b. Del.\nMargaret Miller, 7, F, color M, b. Del.\nJosiah Miller, 4, M, color M, b. Del.\nEnoch Farmer [surname as written], 9, M, color M, b. Del. (a child of a different surname enumerated in the same household).",
       "person_id": null,
       "person_name": null
@@ -97,7 +227,7 @@
       "title_or_caption": "1860_Kent_Co_DE_Census_Enoch_And_Phoeby_Miller_Census.jpg",
       "subject_names": "Kent Co DE Census Enoch & Phoeby Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Enoch Miller, 43, M, color M, Farmer (personal estate $350; marked in the cannot-read-or-write column), b. Del.\nPhoeby Miller, 36, F, color M (also marked in the cannot-read-or-write column), b. Del.\nDelbrick Miller [name as written], 17, M, color M, b. Del.\nThomas Miller, 13, M, color M, b. Del.\nElizabeth Miller, 11, F, color M, b. Del.\nEnoch Miller, 9, M, color M, b. Del.\nMorris Miller, 7, M, color M, b. Del.\nAugustus Miller, 5, M, color M, b. Del.\nEliza Miller, 8/12, F, color M, b. Del.",
       "person_id": null,
       "person_name": null
@@ -110,7 +240,7 @@
       "title_or_caption": "1860_Wayne_Co_MI_Census_Deverix_And_Sarah_Miller_Census.jpg",
       "subject_names": "Wayne Co MI Census Deverix & Sarah Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Deverix Miller, 30, M, color M, Farmer (personal estate $425), b. \"Deleware\" [as written].\nSarah Miller, 30, F, color M, House Keeper, b. Delaware (ditto).\nJohn Miller, 5, M, color M, b. Delaware (ditto).\nMaria Miller, 11/12, F, color M, b. Mich.\nJohn Keys, 14, M, color M, b. Delaware (a boy of a different surname enumerated in the same household).",
       "person_id": null,
       "person_name": null
@@ -123,7 +253,7 @@
       "title_or_caption": "1870_Clinton_Co_MI_Census_Debrix_And_Kate_Miller_Census.jpg",
       "subject_names": "Clinton Co MI Census Debrix & Kate Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Debrix Miller, 27, M, W, Farmer, b. New Jersey.\nKate Miller, 28, F, W, Keeping House, b. Michigan.\nHeiman Miller [name as written], 1, M, W, b. Michigan.",
       "person_id": null,
       "person_name": null
@@ -136,7 +266,7 @@
       "title_or_caption": "1870_Wayne_Co_MI_Census_Debarix_And_Sarah_Miller_Census.jpg",
       "subject_names": "Wayne Co MI Census Debarix & Sarah Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Debarix Miller, 39, M, Mu, Farmer (real estate $1,600, personal estate $450), b. Delaware.\nSarah A Miller, 39, F, Mu, Keeping House, b. Delaware (ditto).\nJohn Miller, 14, M, Mu, at School, b. Delaware (ditto).\nMaria Miller, 11, F, Mu, at School, b. Michigan.\nMorris Miller, 8, M, Mu, at School, b. Michigan (ditto).\nWalter Miller, 2, M, Mu, b. Michigan (ditto).",
       "person_id": null,
       "person_name": null
@@ -149,7 +279,7 @@
       "title_or_caption": "1880_Hillsdale_Co_MI_Census_Debarix_And_Sarah_Miller_Census.jpg",
       "subject_names": "Hillsdale Co MI Census Debarix & Sarah Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Debarix Miller, I, M, 49, married, Farmer (marked in one of the cannot-read/cannot-write columns), b. Delaware / Delaware / Delaware.\nSarah A Miller, I, F, 50, Wife, married, Keeping House (marked cannot read and cannot write), b. Delaware / Delaware / Delaware.\nJohn H Miller, I, M, 24, Son, single, Farm Laborer (4 months unemployed), b. Delaware / Delaware / Delaware.\nMariah A Miller, I, F, 20, Daughter, single, Domestic Servant, b. Michigan / Delaware / Delaware.\nMorris Miller, I, M, 18, Son, single, Farm Laborer, attended school, b. Michigan / Delaware / Delaware.\nCharles W Miller, I, M, 13, Son, single, Farm Laborer, attended school, b. Michigan / Delaware / Delaware.\nRebecca Miller, I, F, 9, Daughter, single, attended school, b. Michigan / Delaware / Delaware.\nMary E Miller, I, F, 5, Daughter, single, attended school, b. Michigan / Delaware / Delaware.",
       "person_id": null,
       "person_name": null
@@ -162,7 +292,7 @@
       "title_or_caption": "1880_Ionia_Co_MI_Census_David_Deberix_And_Mina_Miller_Census.jpg",
       "subject_names": "Ionia Co MI Census David Deberix & Mina Miller Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "David Miller, W, M, 39, married.\nMina J Miller, W, F, 20, Wife, married.\nHomer D Miller, W, M, 11, Son, single.\nAmy B Miller, W, F, 7, Daughter, single.\nMinnie Miller, W, F, 2, Daughter, single.",
       "person_id": null,
       "person_name": null
@@ -175,7 +305,7 @@
       "title_or_caption": "1910_Spokane_Co_WA_Census_Debrix_Miller_And_Son_Homer_Next_Door_Census.jpg",
       "subject_names": "Spokane Co WA Census Debrix Miller & Son Homer Next Door Census",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "census_sheet",
       "transcription": "Debrix Miller, Head (dwelling 297, family 303), M, W, 67, married, occupation none, b. New Jersey; father b. Delaware; mother b. Pennsylvania.\nHomer D. Miller, Head (dwelling 298, family 304), M, W, 40, married, Carpenter (house), b. Michigan; father b. New Jersey; mother b. Michigan.\nThomas L. Miller, Son (of Homer D.), M, W, 16, single, Painter (house), b. Michigan; father b. Michigan; mother b. Michigan.",
       "person_id": null,
       "person_name": null
@@ -188,7 +318,20 @@
       "title_or_caption": "Miller_Jon_Lloyd_Ancestry.jpg",
       "subject_names": "Jon Lloyd Ancestry Miller",
       "approximate_year": "1949",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2676,
+      "category": "family_trees",
+      "normalized_filename": "Carney_Miller_Family.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_Miller_Family.jpg",
+      "title_or_caption": "Carney_Miller_Family.jpg",
+      "subject_names": "Miller Family Carney",
+      "approximate_year": "1864",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -201,7 +344,7 @@
       "title_or_caption": "Miller_Debrix_Ancestry.jpg",
       "subject_names": "Debrix Ancestry Miller",
       "approximate_year": "1850",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 175,
       "person_name": "Debrix Miller"
@@ -214,7 +357,7 @@
       "title_or_caption": "Drain_Sallie_Ann_Ancestry.jpg",
       "subject_names": "Sallie Ann Ancestry Drain",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -227,7 +370,7 @@
       "title_or_caption": "Miller_Edward_Sancestry.jpg",
       "subject_names": "Edward Sancestry Miller",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -240,7 +383,7 @@
       "title_or_caption": "Miller_Eliz_Parrish_Ancestry.jpg",
       "subject_names": "Eliz Parrish Ancestry Miller",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -253,75 +396,10 @@
       "title_or_caption": "Morris_Walter_Roland_Ancestry.jpg",
       "subject_names": "Walter Roland Ancestry Morris",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6377,
       "person_name": "Walter Roland Morris"
-    },
-    {
-      "photo_id": 2981,
-      "category": "people",
-      "normalized_filename": "Miller_Vet.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Vet.jpg",
-      "title_or_caption": "Miller_Vet.jpg",
-      "subject_names": "Vet Miller",
-      "approximate_year": "2009",
-      "document_type": "historical_document",
-      "transcription": "DESCRIPTIVE BOOK OF THE [blank] REGIMENT, U.S. Columns: No. | NAMES | AGE | HEIGHT (Feet / Inches) | COMPLEXION | EYES | HAIR | WHERE BORN (Town or County / State) | OCCUPATION | ENLISTMENT (When / Where / By Whom / Term) | MUSTER (When / Where / By Whom) | REMARKS.\n\nEntries (name, age): 1 Millard Melancthon, 20; 2 Melvin Charles C., 18; 3 Miner Orland[o?], 22; 4 Martin Wm. S., 18; 5 Marlatt George W., 18; 6 Morgan Joseph M., 30; 7 McLane Samuel, 23; 8 Meyer Anton, 28; 9 Mosher Horace J., 19; 10 Medler James, 22; 11 Mills Charles H., 16; 12 McCuster James, 44; 13 Miner L. H., 22; 14 McMannis James, 26; 15 More William, 40; 16 Miner Irwin S., 26; 17 Malley Henry, 22; 18 Marsh Richard, 18; 19 Millson John, 22; 20 Mesock Charles A., 17; 21 Mosher J. A., 29; 22 Mason Geo. A., 21; 23 Moses Henry W., 18; 24 Monroe Andrew J., 29; 25 Mellin Atkinson, 42; 26 McClarny John, 24; 27 Mulliken Henry, 44; 28 McLachlin John, 33; 29 Munni Geo. S., 21; 30 Mason William, 23; 31 Mattison Sabin B., 18; 32 Murley John A., 23; 33 Minz Lawrence, 44; 34 McLachlin Dennis, 22; 35 Mend William W., 18; 36 Murray John, 41; 37 McCarthy William H., 19; 38 Mazepel James, 26; 39 McGallery John, 45; 40 Morriss John, 23; 41 McSherry Samuel, 31; 42 Miller Thomas J., 26; 43 Mannud Patrick, 31; 44 Morton James, 21; 45 Murdock Horris, 19; 46 McNatine Michael, 23; 47 Mead Morris, 36; 48 Marsh Harvey D., 38; 49 Mudge Joseph, 17; 50 Mathew Anthony, 21; 51 Miller Delaney [given name overwritten, reading uncertain]; 52 McNair John, 34; 53 Moses William B., 23; 54 McCord Thomas, 28; 55 Myers William R., 25; 56 McCarthy Matthew, 17; 57 Markell Charles W., 22. (Some name readings are from faded cursive and are approximate.)\n\nEntry No. 51 (highlighted): Miller, Delaney [?]; age 21; height 5 feet 8 inches; complexion Light; eyes Blue; hair Brown; born Oxford Co., Canada; occupation Farmer. [Enlistment/muster/remarks columns for this row could not be aligned across the page fold with certainty \u2014 not transcribed rather than guessed.]\n\nEntry No. 52: McNair, John; age 34; 5 feet 6 inches; complexion Dark; eyes Black; hair Dark; born N. Kent, Delaware; occupation Farmer.\n\nRemarks column (for other rows) records deaths (e.g., \"Died Feby 5/65 at Huntsville, Ala.\"; \"Died Sept 28th 1864 Adrian Mich., Typhoid Fever\"; \"Died March 15\" 1865 Nashville Tenn.\"; \"Died May 1st '65, Nashville, Pneumonia\"), desertions at Adrian and Pontiac, Mich., and discharges at Detroit, San Antonio, and New Orleans.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2983,
-      "category": "people",
-      "normalized_filename": "Miller_Debrix_Stone_1.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Debrix_Stone_1.jpg",
-      "title_or_caption": "Miller_Debrix_Stone_1.jpg",
-      "subject_names": "Debrix Stone 1 Miller",
-      "approximate_year": "2009",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": 175,
-      "person_name": "Debrix Miller"
-    },
-    {
-      "photo_id": 2984,
-      "category": "people",
-      "normalized_filename": "Miller_Debrix_Stone_2.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Debrix_Stone_2.jpg",
-      "title_or_caption": "Miller_Debrix_Stone_2.jpg",
-      "subject_names": "Debrix Stone 2 Miller",
-      "approximate_year": "2009",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": 175,
-      "person_name": "Debrix Miller"
-    },
-    {
-      "photo_id": 2986,
-      "category": "people",
-      "normalized_filename": "Miller_Sarah_Ann_Deathcert_2.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Sarah_Ann_Deathcert_2.jpg",
-      "title_or_caption": "Miller_Sarah_Ann_Deathcert_2.jpg",
-      "subject_names": "Sarah Ann Deathcert 2 Miller",
-      "approximate_year": "2009",
-      "document_type": "death_certificate",
-      "transcription": "State of Michigan, Department of State, Division of Vital Statistics. Certificate of Death. Registered No. 3.\n1. Place of death: County: Lenawee. Township: Medina.\n2. Full name: Sarah Ann Miller. (a) Residence: Medina Twp. Length of residence in place where death occurred: 2 yrs.\n3. Sex: Female. 4. Color or race: White. 5. Widow. 5a. Wife of Delany Miller [as written].\n6. Date of birth: Apr. 24, 1830. 7. Age: 87 years, 9 months, 17 days.\n8. Occupation of deceased: (a) Housewife.\n9. Birthplace: Wilmington, Delaware [as written].\n10. Name of father: Joseph [illegible]. 11. Birthplace of father: Philadelphia, Penn.\n12. Maiden name of mother: Rebecca Cisco. 13. Birthplace of mother: Philadelphia, Penn.\n14. Informant: [illegible], Hudson, Mich.\n15. Filed Feb. 28, 1918. Registrar: T. D. Hellyer [signature as read].\n16. Date of death: Feb. 10, 1918.\n17. I hereby certify that I attended deceased from Jan. 10, 1918, to Feb. 10, 1918, that I last saw her alive on Feb. 1, 1918. The cause of death was as follows: Chronic Valvular Heart Disease (duration 3 yrs.). Was there an autopsy? No. What test confirmed diagnosis? None. Signed: [illegible], M.D., Prattville.\n19. Place of burial or removal: P[illegible]ford, Mich. Date of burial: Feb. 13, 1918.\n20. Undertaker: Dan C. [illegible], Hudson.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2987,
-      "category": "people",
-      "normalized_filename": "Miller_Vet_Small.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Vet_Small.jpg",
-      "title_or_caption": "Miller_Vet_Small.jpg",
-      "subject_names": "Vet Small Miller",
-      "approximate_year": "2009",
-      "document_type": "historical_document",
-      "transcription": "Visible fragments: \"50 Mathew Anthony \u2026 21 \u2026 5 \u2026 8 \u2026 Light \u2026 Blue \u2026\"; \"51 Miller Delaney [arrow pointing to the name]\"; \"52 McNair John \u2026 23 \u2026 5 \u2026 10 \u2026 Light \u2026 Bl[ue]\u2026\". Facing-page fragments: \"\u2026Blue \u2026 Brown \u2026 Oxford Co. \u2026 Canada \u2026\"; \"\u2026Black \u2026 Dark \u2026 N. Kent \u2026 Delaware \u2026\"; enlistments \"\u2026 Sept 11th Adrian, W. C. Edgar, 3 Years, Sept 14th Adrian\u2026\"; \"\u2026 Sept 12th Sturgis [?], M. J. Vreeland, 3 Years, Sept 14th Adrian\u2026\"; \"\u2026 Sept 16th Adrian, W. C. Edgar, 3 Years, Sept 17th Adrian\u2026\"; remarks \"\u2026 Deserted Sept 12th 1864, Adrian, Mich.\"; \"\u2026 Discharged Aug 5. '65, N. Orleans, La., Disability\"; \"\u2026 Deserted Sept 24th '64\". Note: the strip is spliced from separate bands, so row-for-row alignment between the name band and the description/enlistment bands is not reliable in this excerpt; see photo_id 2981 for the full page.",
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 2435,
@@ -350,19 +428,6 @@
       "person_name": null
     },
     {
-      "photo_id": 2437,
-      "category": "people",
-      "normalized_filename": "William_Miller_Awards_Stand_Caption.jpg",
-      "local_image_path": "assets/archive_media/people/William_Miller_Awards_Stand_Caption.jpg",
-      "title_or_caption": "William_Miller_Awards_Stand_Caption.jpg",
-      "subject_names": "Awards Stand Caption William Miller",
-      "approximate_year": "1952",
-      "document_type": "historical_document",
-      "transcription": "CAMP PUBLIC INFORMATION OFFICE, MARINE BARRACKS, CAMP LEJEUNE, N.C. FOR RELEASE ON RECEIPT.\nCAMP LEJEUNE, N.C. \u2014 Cpl. Bill Miller (White Horse Pike, Lawnside, N.J.) Olympic javelin ace from Camp Pendleton, took first place in the Marine high jump at the All-Marine Track and Field Meet with a jump of 6 feet, four inches. Second and third places were taken by Pfc. Mose E. Hunter (220 S. Hancock st, Odessa, Texas), Pendleton, and Pfc. Charles Cutler (Sunal, Calif.), NAS, Jacksonville, Fla., respectively. Miller, who also set a new record in the javelin throw for the Marines with a mark of 232 feet, two and three-quarter inches, was voted the outstanding Marine athlete in the All-Marine Track and Field Meet held here concurrently with the All-Navy Meet June 11, 12, and 13. (OFFICIAL USMC PHOTO)",
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 2438,
       "category": "people",
       "normalized_filename": "William_Miller_Olympic_Card.jpg",
@@ -370,34 +435,8 @@
       "title_or_caption": "William_Miller_Olympic_Card.jpg",
       "subject_names": "Olympic Card William Miller",
       "approximate_year": "1952",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2439,
-      "category": "people",
-      "normalized_filename": "William_Miller_Olympic_Book_1952.jpg",
-      "local_image_path": "assets/archive_media/people/William_Miller_Olympic_Book_1952.jpg",
-      "title_or_caption": "William_Miller_Olympic_Book_1952.jpg",
-      "subject_names": "Olympic Book William Miller",
-      "approximate_year": "1952",
-      "document_type": "historical_document",
-      "transcription": "JAVELIN\nThe most astonishing of all the American field victories was that of Cyrus C. Young, Modesto, Cal., in the javelin throw. This event, expected to be a probability for the Finnish hosts, was not only won by an American, but another American, William P. Miller of Phoenix, Arizona, and now in the U.S. Marine Corps, was second. It was the first time an American ever won this event. Young's throw also broke the Olympic record with his 242 feet 0 3/4 inch heave, and thus erased the lustrous name of Matti Jarvinen of Finland from the record book. Jarvinen had set his mark of 238 feet 6 3/4 inches in the 1932 Games in Los Angeles.\nA Finnish representative salvaged a third place anyway as T. Toivo Hyytiainen achieved a distance of 235 feet 10 1/4 inches. Franklin Held, a graduate student at Stanford University, who resides in Lakeside, Cal., placed ninth with 217 feet 4 1/2 inches.\nWORLD RECORD: Y. Nikkanen, Finland, 1938 \u2014 258 ft. 2 3/8 in.\nOLYMPIC RECORD: Cyrus Young, US, 1952 \u2014 242 ft. 9 3/4 in. [as printed; the prose above and the Final list below both give Young's mark as 242 ft. 0 3/4 in.]\nAMERICAN RECORD: Steve Seymour, US, 1947 \u2014 248 ft. 10 in.\nFinal: 1. C. Young, US \u2014 242 ft. 0 3/4 in. 2. W. Miller, US \u2014 237 ft. 8 3/4 in. 3. T. Hyytiainen, Fin. \u2014 235 ft. 10 1/4 in. 4. V. Zibulenko, USSR \u2014 235 ft. 3 3/4 in. 5. B. Dangubic, Yugoslavia \u2014 231 ft. 5 1/2 in. 6. V. Kuznecov, USSR \u2014 230 ft. 10 1/2 in. 7. R. Ericzon, Swed. \u2014 226 ft. 6 1/4 in. 8. S. Nikkinen, Fin. \u2014 225 ft. 8 3/4 in. 9. F. Held, US \u2014 224 ft. 5 3/4 in. 10. P. Berglund, Sweden \u2014 221 ft. 4 1/4 in. 11. O. Bengtsson, Sweden \u2014 214 ft. 10 3/4 in. 12. H. Koschel, Germ. \u2014 211 ft. 9 in.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2440,
-      "category": "people",
-      "normalized_filename": "William_Miller_And_Article_08021952.jpg",
-      "local_image_path": "assets/archive_media/people/William_Miller_And_Article_08021952.jpg",
-      "title_or_caption": "William_Miller_And_Article_08021952.jpg",
-      "subject_names": "William Miller & Article 08021952",
-      "approximate_year": "1952",
-      "document_type": "newspaper_item",
-      "transcription": "Olympic Record-Breaker Makes Father Proud\nOlympic stardust was sprinkled on the Naval Air Material Center as Bill Miller, son of Walt Miller, Shop Planner of X-70 Shop, broke the previous Olympic record in the javelin throw in finishing second to Cy Young of the United States \u2014 the U.S.A., which had never previously won the javelin throw in the Olympic Games, took both first and second place, the best javelin result in its history. Bill threw 237 ft. 8.83 ins., but Young's toss of better than 241 ft. relegated him to second place. His father experienced mixed emotions of elation and disappointment; pound for pound, at 5'10\u00bd\" and 168 lbs. against Young's 6'5\" and 220 lbs., Bill far outranks any other javelin thrower and is one of the smallest top-notch javelin throwers in history. Bill graduated from Haddon Heights High School in New Jersey, where in addition to the javelin he ran the hurdles and quarter-mile and high jumped. At Arizona State College he concentrated on the javelin, reaching a peak of 239 ft., 10 ins.; in 1952 he won the national AAU crown and the inter-service championship. Bill is now in the Marine Corps and has applied for Officers Candidate School at Quantico, Va. Only 21 years old, he has his sights set on the 1956 Olympics; competition may come from his younger brother, a high schooler who bids fair to match his record \u2014 Walt Miller hopes to hear in 1956: \"Final Results of Javelin Throw \u2014 1st place \u2014 Miller, U.S.A.; 2nd place \u2014 Miller, U.S.A.\"",
       "person_id": null,
       "person_name": null
     },
@@ -415,19 +454,6 @@
       "person_name": null
     },
     {
-      "photo_id": 2442,
-      "category": "people",
-      "normalized_filename": "William_Miller_Postpones_Title_Dreams.jpg",
-      "local_image_path": "assets/archive_media/people/William_Miller_Postpones_Title_Dreams.jpg",
-      "title_or_caption": "William_Miller_Postpones_Title_Dreams.jpg",
-      "subject_names": "Postpones Title Dreams William Miller",
-      "approximate_year": "1952",
-      "document_type": "newspaper_item",
-      "transcription": "MISSED OLYMPIC CROWN\nMiller Postpones Title Dream to '56\nby Bob Ortman\nBill Miller shrugged off his disappointing defeat in the Olympic javelin at Helsinki last month and postponed his dream four years; he is pointing now for the 1956 Games at Melbourne, Australia. \"My big ambition still is to win the Olympics,\" he said when he checked back in at Marine Recruit Depot after a protracted tour of Europe. \"I should be near my peak then (in 1956).\" The 22-year-old former Arizona (Tempe) State star was rated the United States' best in this year's Games after he sacked National A.A.U. and Olympic trial titles on successive weekends. However, he fired and fell short as Cy Young surprised him and the world by hurling the spear a record 242 feet 0.79 inches at Helsinki; Miller was second at 237-8.82. \"It took the best throw of his (Young's) career to win,\" he explained. \"It was his birthday and he was pretty well hopped up. He hit a mental peak that day. We've been good friends for 5 years and I was awfully happy that he won.\" The stocky Marine (5-9 and 160) thinks there is a very good chance the United States will have a long reign in the javelin if Young and (Bud) Held continue to throw: \"Neither has reached his peak... Both should have 5 good years ahead of them.\" He warned, however, that the Finns, who long held a stranglehold on the event, are coming up again, with several young athletes who displayed very good style. Miller hopes to stay only long enough for a haircut and a change of clothes, then take off again; he has been invited to accompany a team of Yankee trackmen for a month's tour of Japan starting Sept. 15, if the Marines give their o.k. After the Helsinki Games, Miller competed as a jack of all events at meets in Finland, London and Vienna, tossing the javelin, high jumping, and running the hurdles (occasionally also broad jumping, the 400 meters and the 400-meter relay), finishing first or second almost every time out. He was beaten twice in the javelin, by the Finnish champ and by Held in the British Games; he got off the best throw of his career in Vienna, 242 feet 7\u215c inches. Miller, who has two more years to serve in the Marines, was one of the nation's best high jumpers until he started concentrating on the javelin; at Tempe he had a top mark of 6 feet 7\u215e inches and ran the high hurdles in 14.6. The article closes: \"The lad just naturally is good.\"",
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 2443,
       "category": "people",
       "normalized_filename": "William_Miller_Shot_Put.jpg",
@@ -435,7 +461,7 @@
       "title_or_caption": "William_Miller_Shot_Put.jpg",
       "subject_names": "Shot Put William Miller",
       "approximate_year": "1952",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -448,7 +474,7 @@
       "title_or_caption": "William_Miller_With_Javelin_A.jpg",
       "subject_names": "With Javelin A. William Miller",
       "approximate_year": "1952",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -461,7 +487,7 @@
       "title_or_caption": "William_Miller_With_Javelin_B.jpg",
       "subject_names": "With Javelin B. William Miller",
       "approximate_year": "1952",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -487,7 +513,7 @@
       "title_or_caption": "William_Miller_With_Javelin.jpg",
       "subject_names": "With Javelin William Miller",
       "approximate_year": "1952",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -513,7 +539,7 @@
       "title_or_caption": "Concealor_Prudence_Sammons.jpg",
       "subject_names": "Concealor Prudence Sammons",
       "approximate_year": "1949",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5783,
       "person_name": "PRUDENCE Sammons"
@@ -539,7 +565,7 @@
       "title_or_caption": "Loatman_Samuel_Asr.jpg",
       "subject_names": "Samuel Asr Loatman",
       "approximate_year": "1949",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2072,
       "person_name": "Samuel Loatman"
@@ -591,46 +617,7 @@
       "title_or_caption": "Pierce_Norwood_Husb_Susan_Cmiller.jpg",
       "subject_names": "Husb Susan Cmiller Pierce Norwood",
       "approximate_year": "1949",
-      "document_type": "portrait",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2985,
-      "category": "people",
-      "normalized_filename": "Miller_Mrs_Deberic_Death_Notice.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Mrs_Deberic_Death_Notice.jpg",
-      "title_or_caption": "Miller_Mrs_Deberic_Death_Notice.jpg",
-      "subject_names": "Mrs Deberic Death Notice Miller",
-      "approximate_year": "1914",
-      "document_type": "newspaper_item",
-      "transcription": "The remains of Mrs. Deberic Miller, aged about 85 years and a resident of Pittsford for many years, will be brought to Hudson tomorrow from Lenawee county, where she died at the home of a daughter. Services will be held tomorrow at 11 o'clock, at the Wesleyan Methodist church in Pittsford and burial will be in the Pittsford cemetery. Mrs. Miller's husband died about ten years ago and the past few years she has been with a daughter east of Hudson.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2980,
-      "category": "people",
-      "normalized_filename": "Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
-      "title_or_caption": "Miller_Martha_Half_Indian_Bridgeton_News_1913.jpg",
-      "subject_names": "Martha Half Indian Bridgeton News Miller (1913)",
-      "approximate_year": "1913",
-      "document_type": "newspaper_item",
-      "transcription": "His mother, Martha Miller, was of half Indian descent, her father being a full Indian, civilized.\nCANTON, June 18 \u2014 Last Saturday night William C. Johnson delivered an address at Shimp & Harris' store on the subject \"Greater Love Hath no Man than [he] that Layeth his Life Down for a Friend.\" Mr. Johnson is a member of the Union Evangelist Missionary Association, Springfield, Mass. He is a brother of Mrs. Enoch Durham, with whom he will reside while here. He was born in Lewistown, Sussex county, Del., and is now in his 58th year. His father was William A. Johnson, a Frenchman and a sailor by occupation. His mother was Martha Miller (sentence above). He was married March 11, 1875; his wife died January 30, 1876; her name was Lucinda Denn and she was of English descent. He has remained single ever since, traveling mostly as a missionary \u2014 with the Indians in Canada, and Indians and whites in Massachusetts seven years, and in Dakotah seven years, to all peoples. He has traveled much in this country and in foreign lands: he was 17 years old when he spent time in Camden and Camden county; Dresden, Canada, 3 years; Monroe county, Ohio, 1 year; Indianapolis, 1 year; Philadelphia, Pa., 3 years; Baltimore, Md., 1 year; Petersburg, Va., 6 months; Orange, N.Y., 1 year; New York City, 1 year; Boston, Mass., 1 year; Yorkshire, Eng., 6 months; Germany, 2 weeks; Rome, Italy, 3 weeks; Liverpool, 1 week; Chicago, Ill., 6 months; the State of Illinois, 1 year; South Carolina, 3 days (visiting); Alabama, 2 weeks; Florida, near Galveston (where \"snake charmers\" with music go ahead of the orange pickers to protect them from snakes), 6 months; Queen City, N. Carolina, 3 weeks; Fargo, Dakotah, 8 months; Newport, R.I., 1 year; Hartford, Conn., 7 months; Lewisburg, Maine, 7 months; from there to Delaware, thence to Jersey. In seven years of his travels it has cost him $500; in a number of the places he has done much manual labor in addition to his missionary work. Mr. Johnson is a quiet, inoffensive gentleman, liked by all who know him, and seems to be a genuine, practical Christian, going about doing good.",
-      "person_id": 4837,
-      "person_name": "Martha Miller"
-    },
-    {
-      "photo_id": 2676,
-      "category": "people",
-      "normalized_filename": "Carney_Miller_Family.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Miller_Family.jpg",
-      "title_or_caption": "Carney_Miller_Family.jpg",
-      "subject_names": "Miller Family Carney",
-      "approximate_year": "1864",
-      "document_type": "family_tree",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -643,33 +630,7 @@
       "title_or_caption": "Carney_Miller.jpg",
       "subject_names": "Miller Carney",
       "approximate_year": "1864",
-      "document_type": "portrait",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2933,
-      "category": "people",
-      "normalized_filename": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
-      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
-      "title_or_caption": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
-      "subject_names": "Miller Death Aff 1906 Michigan Kearney Carney",
-      "approximate_year": "1864",
-      "document_type": "historical_document",
-      "transcription": "No. 77.\nGENERAL AFFIDAVIT\n\nState of Michigan, County of Wayne, ss.\n\nIn the matter of the claim for pension of the minor child of Miller Kearney, Co. A, 30th Mich. Inf. Vols., No. 859,567.\n\nPersonally came before me, a Notary Public in and for the County and State aforesaid, Miss Rose Kearney, 69 Grand River Ave., Detroit, Mich., person of lawful age, who, being sworn, declares in relation to the aforesaid claim, as follows:\n\nThat I make this affidavit to state that my father, Miller Kearney, the soldier named above, died Friday morning, at four o'clock A. M. November 9, 1906. It was before daylight that he died, but it was daylight when the undertaker came to the house, and if the undertaker who made the burial permit, or if any other person gave the date of death as November 8, 1906, the error in giving the date as 8 instead of 9, was due either to his clerical error, or may have been due to the fact that he may have supposed that he died in the night prior to twelve o'clock and hence gave the 8th. I was with my father Friday morning when he died, and hence am certain that the date of his death, Friday November 9, 1906 is correct.\n\n(Signed) Rose Kearney.\n\nSworn to and subscribed before me, this 2d day of January 1909 at Detroit in the County of Wayne, State of Michigan, and I hereby certify that the contents of the foregoing affidavit were fully made known and explained to the affiant before swearing thereto, including the words [none] erased and the words \"credible\" added, that the affiant is not to me well known but I believe respectable and credible; and I fully certify that I have no interest, direct or indirect, in the prosecution of this claim.\n\n401 Whitney Bldg., Detroit, Mich. My commission expires Oct. 20, 1911. [L. S.]\n[Signed] Henry A. [illegible \u2014 signature], Notary Public\n\n[Stamp:] BOMMHARDT & CO., Pension Claim Attorneys, Detroit, Michigan \u2014 JAN 2 1909",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2934,
-      "category": "people",
-      "normalized_filename": "Kearney_Carney_Miller.jpg",
-      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller.jpg",
-      "title_or_caption": "Kearney_Carney_Miller.jpg",
-      "subject_names": "Miller Kearney Carney",
-      "approximate_year": "1864",
-      "document_type": "tombstone",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -682,7 +643,7 @@
       "title_or_caption": "Concealler_Prudence_Sammons.jpg",
       "subject_names": "Concealler Prudence Sammons",
       "approximate_year": "1854",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7166,
       "person_name": "Concealler Sammons"
@@ -695,7 +656,7 @@
       "title_or_caption": "Handsor_Sarah_Sammons_4.jpg",
       "subject_names": "Sarah Sammons Handsor",
       "approximate_year": "1854",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5768,
       "person_name": "Sarah Sammons Handsor"
@@ -708,7 +669,7 @@
       "title_or_caption": "Richardson_Mary_Sammons.jpg",
       "subject_names": "Mary Sammons Richardson",
       "approximate_year": "1854",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5781,
       "person_name": "Richardson Sammons"
@@ -721,7 +682,7 @@
       "title_or_caption": "Richardson_Mary_Sammons_2.jpg",
       "subject_names": "Mary Sammons Richardson",
       "approximate_year": "1854",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5781,
       "person_name": "Richardson Sammons"
@@ -740,19 +701,6 @@
       "person_name": "Phoebe A. Carney Miller"
     },
     {
-      "photo_id": 1531,
-      "category": "people",
-      "normalized_filename": "Miller_Debricks.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Debricks.jpg",
-      "title_or_caption": "Miller_Debricks.jpg",
-      "subject_names": "Debricks Miller",
-      "approximate_year": "1850",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 1910,
       "category": "people",
       "normalized_filename": "Parrish_Elizabeth_Miller_2.jpg",
@@ -760,7 +708,7 @@
       "title_or_caption": "Parrish_Elizabeth_Miller_2.jpg",
       "subject_names": "Elizabeth Miller Parrish",
       "approximate_year": "1850",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6459,
       "person_name": "Elizabeth Miller Parrish"
@@ -773,7 +721,7 @@
       "title_or_caption": "Drain_Mary_Miller.jpg",
       "subject_names": "Mary Miller Drain",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4790,
       "person_name": "Drain Miller"
@@ -799,7 +747,7 @@
       "title_or_caption": "Miller_Rosie.jpg",
       "subject_names": "Rosie Miller",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6376,
       "person_name": "Rosie Miller"
@@ -812,10 +760,49 @@
       "title_or_caption": "Miller_Will.jpg",
       "subject_names": "Will Miller",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8858,
       "person_name": "WILLIAM ALONZO Miller SR"
+    },
+    {
+      "photo_id": 2983,
+      "category": "tombstones",
+      "normalized_filename": "Miller_Debrix_Stone_1.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Debrix_Stone_1.jpg",
+      "title_or_caption": "Miller_Debrix_Stone_1.jpg",
+      "subject_names": "Debrix Stone 1 Miller",
+      "approximate_year": "2009",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": 175,
+      "person_name": "Debrix Miller"
+    },
+    {
+      "photo_id": 2984,
+      "category": "tombstones",
+      "normalized_filename": "Miller_Debrix_Stone_2.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Debrix_Stone_2.jpg",
+      "title_or_caption": "Miller_Debrix_Stone_2.jpg",
+      "subject_names": "Debrix Stone 2 Miller",
+      "approximate_year": "2009",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": 175,
+      "person_name": "Debrix Miller"
+    },
+    {
+      "photo_id": 2934,
+      "category": "tombstones",
+      "normalized_filename": "Kearney_Carney_Miller.jpg",
+      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller.jpg",
+      "title_or_caption": "Kearney_Carney_Miller.jpg",
+      "subject_names": "Miller Kearney Carney",
+      "approximate_year": "1864",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
     },
     {
       "photo_id": 3175,
@@ -825,8 +812,21 @@
       "title_or_caption": "ZADOCK_MUNTZ_STONE_BY_JANET_MILLER.jpg",
       "subject_names": "ZADOCK MUNTZ STONE BY JANET MILLER",
       "approximate_year": "1864",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "ZADOCK MUNTZ\nDied\nJune 2, 1905\nAged [illegible] Years",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 1531,
+      "category": "tombstones",
+      "normalized_filename": "Miller_Debricks.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Debricks.jpg",
+      "title_or_caption": "Miller_Debricks.jpg",
+      "subject_names": "Debricks Miller",
+      "approximate_year": "1850",
+      "document_type": "tombstone_photo",
+      "transcription": null,
       "person_id": null,
       "person_name": null
     }

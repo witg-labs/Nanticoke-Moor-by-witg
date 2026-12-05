@@ -213,7 +213,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "funeral_program",
       "asset_type": "document",
-      "subtype": "obituary",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "documents"
@@ -231,7 +231,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "funeral_program",
       "asset_type": "document",
-      "subtype": "obituary",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "documents"
@@ -249,7 +249,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "funeral_program",
       "asset_type": "document",
-      "subtype": "obituary",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "documents"

@@ -208,9 +208,9 @@
       "local_image_path": "assets/archive_media/people/Harmon_Noah.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "scene_photograph",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "scene_photograph",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -218,7 +218,7 @@
     {
       "person_id": 10744,
       "photo_id": 1943,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Noah S. Harmon (Putting up Hay at Indian River)",
       "subject_names": "Noah S. Harmon (Putting up Hay at Indian River)",
       "married_surname": "Harmon",
@@ -226,9 +226,9 @@
       "local_image_path": "assets/archive_media/people/Survey_228.jpg",
       "source_url": "",
       "dataset_source": "Nanticoke Indian River Community Photographic Survey",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "published_plate_page",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

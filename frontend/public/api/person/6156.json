@@ -192,24 +192,6 @@
   "photos": [
     {
       "person_id": 6156,
-      "photo_id": 1329,
-      "category": "people",
-      "title_or_caption": "Jackson_Clarence.jpg",
-      "subject_names": "Clarence Jackson",
-      "married_surname": "Jackson",
-      "approximate_year": "1878",
-      "local_image_path": "assets/archive_media/people/Jackson_Clarence.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6156,
       "photo_id": 1333,
       "category": "people",
       "title_or_caption": "Jackson_Ellen_Perkins.jpg",
@@ -219,9 +201,9 @@
       "local_image_path": "assets/archive_media/people/Jackson_Ellen_Perkins.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -239,7 +221,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

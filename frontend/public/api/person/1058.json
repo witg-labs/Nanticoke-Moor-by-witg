@@ -212,7 +212,7 @@
     {
       "person_id": 1058,
       "photo_id": 1146,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Harmon_Emanuel.jpg",
       "subject_names": "Emanuel Harmon",
       "married_surname": "Harmon",
@@ -220,9 +220,9 @@
       "local_image_path": "assets/archive_media/people/Harmon_Emanuel.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "orphans_court_record",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "orphans_court_record",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

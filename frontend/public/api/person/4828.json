@@ -145,9 +145,9 @@
       "local_image_path": "assets/archive_media/people/Kalb_Charles_Joseph_Usmarines_Son_Of_Dora_Carter.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -165,7 +165,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -183,7 +183,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -201,7 +201,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -209,7 +209,7 @@
     {
       "person_id": 4828,
       "photo_id": 2930,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Kalb_Charles_W_WWI_Registration.jpg",
       "subject_names": "Charles W. Wwi Registration Kalb",
       "married_surname": "",
@@ -219,7 +219,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "draft_registration_card",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "draft_registration_card",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

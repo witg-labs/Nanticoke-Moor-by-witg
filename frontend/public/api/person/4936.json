@@ -147,7 +147,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -165,7 +165,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -173,7 +173,7 @@
     {
       "person_id": 4936,
       "photo_id": 724,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Dean_Robet_Burton_Post_Card.jpg",
       "subject_names": "Robet Burton Post Card Dean",
       "married_surname": "Dean",
@@ -181,9 +181,9 @@
       "local_image_path": "assets/archive_media/people/Dean_Robet_Burton_Post_Card.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "letter",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "letter",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

@@ -251,7 +251,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -267,9 +267,9 @@
       "local_image_path": "assets/archive_media/people/Handsor_Sarah_Sammons_3.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -285,9 +285,9 @@
       "local_image_path": "assets/archive_media/people/Handsor_Sarah_Sammons_4.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -295,7 +295,7 @@
     {
       "person_id": 5791,
       "photo_id": 2183,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Sammons_Ben_And_Sarah_Miller.jpg",
       "subject_names": "Ben & Sarah Miller Sammons",
       "married_surname": "Sammons",
@@ -303,9 +303,9 @@
       "local_image_path": "assets/archive_media/people/Sammons_Ben_And_Sarah_Miller.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

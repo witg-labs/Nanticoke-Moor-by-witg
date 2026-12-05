@@ -1,9 +1,9 @@
 {
   "identifier": "1166",
-  "person_id": 5887,
+  "person_id": null,
   "person_name": "Amos Hall",
   "title": "Edna Hall Harmon",
-  "document_type": "Portrait",
+  "document_type": "Portrait Photo",
   "approximate_year": "Historical Record",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -11,14 +11,13 @@
   "citation": "\"Edna Hall Harmon.\" Historical Document Record (Historical Record). Preserved in the Nanticoke & Moor Historical Archive (Written in the Genome Collection).",
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Harmon_Edna_Hall.jpg",
-  "line_count": 14,
-  "word_count": 79,
+  "line_count": 13,
+  "word_count": 72,
   "lines": [
     "DOCUMENT TITLE: Edna Hall Harmon",
-    "RECORD CLASSIFICATION: Portrait",
+    "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: Historical Record",
-    "PRIMARY SUBJECT / PERSON: Amos Hall (Profile #5887)",
     "--------------------------------------------------------------------------------",
     "TRANSCRIPTION RECORD & SUMMARY:",
     "This primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.",
@@ -29,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #1166"
   ],
-  "full_text": "DOCUMENT TITLE: Edna Hall Harmon\nRECORD CLASSIFICATION: Portrait\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: Historical Record\nPRIMARY SUBJECT / PERSON: Amos Hall (Profile #5887)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_HarmonEdnaHall.jpg\nLineage / Surnames Documented: Harmon\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1166",
+  "full_text": "DOCUMENT TITLE: Edna Hall Harmon\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: Historical Record\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_HarmonEdnaHall.jpg\nLineage / Surnames Documented: Harmon\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1166",
   "clean_html": null
 }

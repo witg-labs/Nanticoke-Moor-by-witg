@@ -138,7 +138,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -154,9 +154,9 @@
       "local_image_path": "assets/archive_media/people/Murray_William.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -164,7 +164,7 @@
     {
       "person_id": 1885,
       "photo_id": 3025,
-      "category": "documents",
+      "category": "tombstones",
       "title_or_caption": "Murray_william_Probate_Will.jpg",
       "subject_names": "William Murray (Historical Document)",
       "married_surname": "",
@@ -172,9 +172,9 @@
       "local_image_path": "assets/archive_media/documents/Murray_william_Probate_Will.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

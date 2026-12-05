@@ -3,9 +3,9 @@
   "individual_count": 62,
   "photo_count": 34,
   "category_counts": {
-    "documents": 4,
+    "documents": 1,
     "family_trees": 7,
-    "people": 23
+    "people": 26
   },
   "obituary_count": 40,
   "variants": "Street",
@@ -18,47 +18,8 @@
       "title_or_caption": "Street_Anna_Jane_Harmon_Obituary_1991.jpg",
       "subject_names": "Anna Jane Harmon Obituary Street (1991)",
       "approximate_year": "1991",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_obituary",
       "transcription": "RIVERDALE \u2014 Anna Jane Street of Riverdale died from complications of Alzheimer's Disease Saturday, March 9, 1991, in her home. She was 89.\nMrs. Street was a homemaker.\nShe was a member of Indian Mission United Methodist Church and the Nanticoke Indian Association, both in Millsboro.\nShe is survived by her husband, Willis L. Street, and several nieces and nephews.\nServices will be 1 p.m. Wednesday in Indian Mission United Methodist Church, Del. 5 in Millsboro. Friends may call from 7 to 9 p.m. Tuesday at Watson Funeral Home, 211 Washington St., Millsboro. The Rev. Douglas Lindsay Hudgins will officiate.\nBurial will be in Indian Mission Cemetery, Millsboro.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 3150,
-      "category": "documents",
-      "normalized_filename": "Street_Willis_And_Anna_Jane_Probate_Will.jpg",
-      "local_image_path": "assets/archive_media/documents/Street_Willis_And_Anna_Jane_Probate_Will.jpg",
-      "title_or_caption": "Street_Willis_And_Anna_Jane_Probate_Will.jpg",
-      "subject_names": "Willis & Anna Jane Probate Will Street",
-      "approximate_year": "1916",
-      "document_type": "group_photo",
-      "transcription": "[No document text. Only text present:] www.Mitsawokett.com",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 3152,
-      "category": "documents",
-      "normalized_filename": "Street_Willis_Probate_Will.jpg",
-      "local_image_path": "assets/archive_media/documents/Street_Willis_Probate_Will.jpg",
-      "title_or_caption": "Street_Willis_Probate_Will.jpg",
-      "subject_names": "Willis Probate Will Street",
-      "approximate_year": "1916",
-      "document_type": "portrait",
-      "transcription": "",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 3153,
-      "category": "documents",
-      "normalized_filename": "Street_Will_Probate_Will.jpg",
-      "local_image_path": "assets/archive_media/documents/Street_Will_Probate_Will.jpg",
-      "title_or_caption": "Street_Will_Probate_Will.jpg",
-      "subject_names": "Will Probate Will Street",
-      "approximate_year": "1822",
-      "document_type": "portrait",
-      "transcription": "[No text appears on this image; it is a portrait photograph only.]",
       "person_id": null,
       "person_name": null
     },
@@ -70,7 +31,7 @@
       "title_or_caption": "Street_Willis_And_Anna_Ancestry_Probate_Will.jpg",
       "subject_names": "Willis & Anna Ancestry Probate Will Street",
       "approximate_year": "1916",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: \"no children\"\n2nd: Willis L. STREET; Anna Jane HARMON\n3rd: Harry T. STREET; Mary Elizabeth THOMPSON; Isaac Wilson HARMON; Lavina Ann HARMON\n4th: Wingate T. STREET; Sarah Elizabeth HARMON; Jeremiah THOMPSON; Mary A. HOH (SP VAR); Isaac W. HARMON; Sarah Jane SOCKUME; Theodore P. HARMON; Ellen N. MILLER\n5th: Theophilus STREET and Patience JOHNSON (parents of Wingate T. STREET); William Coard HARMON and Sarah A. Hansor (SP VAR) (parents of Sarah Elizabeth HARMON); Wallace THOMPSON and Elizabeth H. (parents of Jeremiah THOMPSON); John C. HOH (SP VAR) and Mary A. JOHNSON (parents of Mary A. HOH); Ephraim HARMON and Eunice CARMEAN (parents of Isaac W. HARMON); Levin SOCKUME and Eunice W. RIDGEWAY (parents of Sarah Jane SOCKUME); John R. HARMON and Ellen Hanzer (SP VAR) (parents of Theodore P. HARMON); parents of Ellen N. MILLER blank.",
       "person_id": null,
       "person_name": null
@@ -83,7 +44,7 @@
       "title_or_caption": "Streett_William_Eancestry.jpg",
       "subject_names": "William Eancestry Streett",
       "approximate_year": "1822",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 7494,
       "person_name": "William Edward Streett"
@@ -96,7 +57,7 @@
       "title_or_caption": "Harmon_John_Wancestry.jpg",
       "subject_names": "John Wancestry Harmon",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -109,7 +70,7 @@
       "title_or_caption": "Street_Gertrude_Ancestry.gif",
       "subject_names": "Gertrude Ancestry Street",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Gertrude Haywood STREET\n2nd: Harry T. STREET; Mary Elizabeth THOMPSON\n3rd: Wingate T. STREET; Sarah Elizabeth HARMON; Jeremiah THOMPSON; Mary A. HANZER\n4th: Theophilus STREET; Patience JOHNSON; William Coard HARMON; Sarah A. Hansor (SP VAR); Wallace THOMPSON; Elizabeth H. (surname cut off in box); John C. HANZER; Mary A. JOHNSON\n5th: Wingate STREET and Nancy Catherine CLARK (parents of Theophilus STREET); Burton JOHNSON (the tanner) and blank (parents of Patience JOHNSON); Emmanuel HARMON and Rachel A. JOHNSON (parents of William Coard HARMON); parents of Sarah A. Hansor blank; parents of Wallace THOMPSON blank; parents of Elizabeth H. blank; Jacob Hansor (SP VAR) and Nancy (parents of John C. HANZER); Burton JOHNSON and Sally (parents of Mary A. JOHNSON).",
       "person_id": 11232,
       "person_name": "Gertrude Street"
@@ -122,7 +83,7 @@
       "title_or_caption": "Street_Levi_Ancestry.jpg",
       "subject_names": "Levi Ancestry Street",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 7518,
       "person_name": "Levi Street"
@@ -135,7 +96,7 @@
       "title_or_caption": "Street_Mildred_Ancestry.gif",
       "subject_names": "Mildred Ancestry Street",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Mildred Townson STREET\n2nd: Robert Pernell STREET; Mathilda A. JACKSON\n3rd: David P. STREET; Matilda A. JOHNSON; Robert B. JACKSON; Lydia Ann WRIGHT\n4th: Wingate STREET; Nancy Catherine CLARK; Purnal or Return JOHNSON; Ann BAILEY; William Wesley JACKSON; Elizabeth PALMER; Phillip WRIGHT; Hannah or Anna JOHNSON\n5th: Warren WRIGHT and Maria SOCKUM (parents of Phillip WRIGHT); Robert JOHNSON and Mary (parents of Hannah or Anna JOHNSON); all other 5th-generation boxes blank.",
       "person_id": 424,
       "person_name": "Mildred Street"
@@ -148,8 +109,34 @@
       "title_or_caption": "Street_Pocahontas_Hattie_Ancestry.jpg",
       "subject_names": "Pocahontas Hattie Ancestry Street",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 3150,
+      "category": "people",
+      "normalized_filename": "Street_Willis_And_Anna_Jane_Probate_Will.jpg",
+      "local_image_path": "assets/archive_media/documents/Street_Willis_And_Anna_Jane_Probate_Will.jpg",
+      "title_or_caption": "Street_Willis_And_Anna_Jane_Probate_Will.jpg",
+      "subject_names": "Willis & Anna Jane Probate Will Street",
+      "approximate_year": "1916",
+      "document_type": "group_photo",
+      "transcription": "[No document text. Only text present:] www.Mitsawokett.com",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 3152,
+      "category": "people",
+      "normalized_filename": "Street_Willis_Probate_Will.jpg",
+      "local_image_path": "assets/archive_media/documents/Street_Willis_Probate_Will.jpg",
+      "title_or_caption": "Street_Willis_Probate_Will.jpg",
+      "subject_names": "Willis Probate Will Street",
+      "approximate_year": "1916",
+      "document_type": "portrait_photo",
+      "transcription": "",
       "person_id": null,
       "person_name": null
     },
@@ -174,7 +161,7 @@
       "title_or_caption": "Street_David_P.jpg",
       "subject_names": "David P Street",
       "approximate_year": "1822",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7487,
       "person_name": "David P. Street"
@@ -187,10 +174,23 @@
       "title_or_caption": "Street_David_R.jpg",
       "subject_names": "David R Street",
       "approximate_year": "1822",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7491,
       "person_name": "David R. Street"
+    },
+    {
+      "photo_id": 3153,
+      "category": "people",
+      "normalized_filename": "Street_Will_Probate_Will.jpg",
+      "local_image_path": "assets/archive_media/documents/Street_Will_Probate_Will.jpg",
+      "title_or_caption": "Street_Will_Probate_Will.jpg",
+      "subject_names": "Will Probate Will Street",
+      "approximate_year": "1822",
+      "document_type": "portrait_photo",
+      "transcription": "[No text appears on this image; it is a portrait photograph only.]",
+      "person_id": null,
+      "person_name": null
     },
     {
       "photo_id": 1153,
@@ -200,7 +200,7 @@
       "title_or_caption": "Harmon_Arzelia_Street.jpg",
       "subject_names": "Arzelia Street Harmon",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11196,
       "person_name": "Arzelia Harmon"
@@ -213,7 +213,7 @@
       "title_or_caption": "Harmon_Isabelle_Street.jpg",
       "subject_names": "Isabelle Street Harmon",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -252,7 +252,7 @@
       "title_or_caption": "Sammons_Virginia_Street.jpg",
       "subject_names": "Virginia Street Sammons",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -265,7 +265,7 @@
       "title_or_caption": "Street_Amelia.jpg",
       "subject_names": "Amelia Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -278,7 +278,7 @@
       "title_or_caption": "Street_Burton.jpg",
       "subject_names": "Burton Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6081,
       "person_name": "Burton Street"
@@ -291,7 +291,7 @@
       "title_or_caption": "Street_Butch.jpg",
       "subject_names": "Butch Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7464,
       "person_name": "Butch Street"
@@ -343,7 +343,7 @@
       "title_or_caption": "Street_Janie_Harmon.jpg",
       "subject_names": "Janie Harmon Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -369,7 +369,7 @@
       "title_or_caption": "Street_Levi.jpg",
       "subject_names": "Levi Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7518,
       "person_name": "Levi Street"
@@ -382,7 +382,7 @@
       "title_or_caption": "Street_Lucy.jpg",
       "subject_names": "Lucy Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7523,
       "person_name": "Lucy Street"
@@ -421,7 +421,7 @@
       "title_or_caption": "Street_Mildred.jpg",
       "subject_names": "Mildred Street",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 424,
       "person_name": "Mildred Street"

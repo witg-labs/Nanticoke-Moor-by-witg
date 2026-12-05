@@ -3,8 +3,8 @@
   "individual_count": 31,
   "photo_count": 23,
   "category_counts": {
-    "documents": 16,
-    "people": 7
+    "documents": 15,
+    "people": 8
   },
   "obituary_count": 0,
   "variants": "Bookram, Puckham",
@@ -17,7 +17,7 @@
       "title_or_caption": "Cartographic Survey: Nanticoke River Drainage Basin & Delmarva Tributaries",
       "subject_names": "Nanticoke Homeland",
       "approximate_year": "c. 2000",
-      "document_type": "Cartographic Map",
+      "document_type": "no_image_index_stub",
       "transcription": "MAP TITLE: Nanticoke River Drainage Basin & Eastern Shore Tributaries\nCOVERAGE: Delmarva Peninsula (Delaware, Maryland Eastern Shore, Virginia Chesapeake Bay)\n--------------------------------------------------------------------------------\nWATERWAYS AND DRAINAGE SYSTEM (VERBATIM LABELS):\n- Chesapeake Bay (West)\n- Delaware Bay & Atlantic Ocean (East)\n- Nanticoke River (Main highlighted drainage basin in yellow)\n- Marshyhope Creek (Northern Nanticoke tributary)\n- Broad Creek & Gravelly Fork (Delaware headwaters of the Nanticoke)\n- Choptank River, Chester River, Sassafras River, Elk River\n- Wicomico River, Pocomoke River, Potomac River\n--------------------------------------------------------------------------------\nREGIONAL SETTLEMENTS & ARCHIVAL CENTERS:\nWilmington, Elkton, Dover, Easton, Cambridge, Salisbury, Ocean City, Baltimore, Washington, D.C.",
       "person_id": null,
       "person_name": null
@@ -30,23 +30,10 @@
       "title_or_caption": "Historical Map of Native Towns: Nanticoke, Choptank, and Indian River (17th\u201318th Century)",
       "subject_names": "Chicacoan & Broad Creek",
       "approximate_year": "c. 1750",
-      "document_type": "historical_document",
+      "document_type": "no_image_index_stub",
       "transcription": "MAP SUBJECT: 18th-Century Native American Settlements & Waterways of the Lower Delmarva Peninsula\n--------------------------------------------------------------------------------\nDOCUMENTED NATIVE TOWNS AND SITES (VERBATIM LABELS):\n- Chicacoan Town (Nanticokes) -- Located on Chicacoan Creek near Vienna on the Nanticoke River\n- Broad Creek Town (Nanticokes) -- Located on Broad Creek near Little Creek and Tussocky Branch\n- Locust Neck Town (Choptanks) -- Located between Indian Creek and Secretary Sewall's Creek on the Choptank River\n- Askeckeky (Indian River Indians) -- Located on Indian Branch near Indian River\n--------------------------------------------------------------------------------\nDOCUMENTED WATERWAYS & GEOGRAPHIC FEATURES:\n- Nanticoke River, Deep Creek, Assakatum Branch, Barren Creek\n- Broad Creek, Little Creek, Tussocky Branch, Wimbesoccom Creek\n- Pocomoke River, Pocomoke Swamp\n- Wicomico River, Transquaking Creek, Chickamacomico Creek\n- Vienna settlement site",
       "person_id": null,
       "person_name": null
-    },
-    {
-      "photo_id": 3666,
-      "category": "documents",
-      "normalized_filename": "bookram-cover-image-001.jpg",
-      "local_image_path": "assets/archive_media/documents/bookram-cover-image-001.jpg",
-      "title_or_caption": "Elias Bookram Archival Monograph: Multi-Generational Portrait & Cartographic Montage",
-      "subject_names": "Elias Bookram Lineage Study",
-      "approximate_year": "2016",
-      "document_type": "composite",
-      "transcription": "[Map labels visible on the image:] Nanticoke River; Chicacoan Creek; Chicacoan Town (Nanticokes); Vienna; Barren Creek; Tussocky Branch; Little Creek; Broad Creek; Broad Creek Town (Nanticokes); Wimbesoccon Creek; [lower edge, partly cut off:] [Wicomico?] River; [upper left, partly cut off:] [illegible] Branch.",
-      "person_id": 11965,
-      "person_name": "Elias Bookram"
     },
     {
       "photo_id": 3662,
@@ -56,7 +43,7 @@
       "title_or_caption": "Museum of the American Indian: Nanticoke Types (Plate II, Frank G. Speck, 1915)",
       "subject_names": "Nanticoke Community of Delaware",
       "approximate_year": "1915",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "transcription": "The plate's actual printed text, verbatim: \"CONTR. MUS. AMER. INDIAN / VOL. II, NO. 4, PL. II / NANTICOKE TYPES / (THE UPPER PORTRAITS ARE FULL-FACE AND PROFILE OF THE SAME BOY)\".",
       "person_id": null,
       "person_name": null
@@ -69,7 +56,7 @@
       "title_or_caption": "Museum of the American Indian: Nanticoke Types (Plate VIII, Frank G. Speck, 1915)",
       "subject_names": "Nanticoke Community of Delaware",
       "approximate_year": "1915",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "transcription": "The plate's actual printed text, verbatim: \"CONTR. MUS. AMER. INDIAN / VOL. II, NO. 4, PL. VIII / NANTICOKE TYPES / (THE UPPER TWO ARE PORTRAITS OF THE SAME WOMAN)\".",
       "person_id": null,
       "person_name": null
@@ -82,7 +69,7 @@
       "title_or_caption": "The Weekly Era: Tannery of W. A. Bookram at Franklinton, NC (23 December 1875)",
       "subject_names": "Walter Bookram",
       "approximate_year": "1875",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "transcription": "PUBLICATION: The Weekly Era, Raleigh, North Carolina\nDATE & ISSUE: 23 December 1875, Page 4\nBUSINESS PROPRIETOR: Walter A. Bookram, Master Tanner\nLOCATION: Franklinton, Franklin County, North Carolina\n--------------------------------------------------------------------------------\nVERBATIM TEXT:\nTANNERY.--The tannery of our friend W. A. Bookram, at Franklinton, has the reputation of turning out as good harness, bridle, sole and upper leather as can be found anywhere. This leather took the premium at the State Fair. It always affords us pleasure to notice home enterprise, and we bespeak for Mr. Bookram a liberal patronage.",
       "person_id": 11980,
       "person_name": "Walter Bookram"
@@ -95,7 +82,7 @@
       "title_or_caption": "The Weekly Era: Letter from a Colored Man by Walter A. Bookram (1 November 1872)",
       "subject_names": "Walter Bookram",
       "approximate_year": "1872",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "transcription": "ARTICLE HEADLINE: Letter from a Colored Man.\nPUBLICATION: The Weekly Era (Raleigh, North Carolina)\nDATE & PLACE: Franklinton, Nov. 1, 1872\nAUTHOR: Walter A. Bookram\n--------------------------------------------------------------------------------\nVERBATIM FULL TEXT OF LETTER:\nTo the Editor of the Era:--\nI beg leave for a small space in your paper to say a few words to the colored people as to the manner in which they have been treated, in regard to holding office. I will ask one question, what man can be elected on the Republican ticket in North Carolina, without the vote of the colored men? And if this be so, ought not the colored people be entitled to hold some of the offices that will pay them? I think it is rather hard that whereever any office is to be filled, that it is given to the white man, when it is known that he cannot be elected without the votes of the colored people. When our sheriffs election comes on he will tell us, 'well my good fellows do all you can for me, and I will make some of you my Deputies' but after he is elected he makes white men his deputies although it is the lowest office in the State. As for me I will say I am done fattening frogs for snakes. I say that the colored people are entitled to some of the offices where they can get pay for their labor. I have done as much for the Republican Party as any man in my part of the country, but for the time to come, I shall not say what I shall do. I want you to think over what i have said, and if you will look at it right, you will agree with me.\nWhenever any vacancy occurs for congress, some white man will be nominated and he will say 'well John, or Bill, or Henry, as the case may be,' I am out for Congress, do all you can for me, and if I am elected, I will not forget you, there is some appointments to be filled and I will see that some of you get them, but when the election is over what does he do? Why he gives it to a white man, and gives as a reason that the bond was too heavy for a colored man to give.\nI for one intend to drop such men as I would hot bricks. You will hear some men say that it is too soon for colored men to hold office, I say it is never too soon to do good, nor too late to begin.\nIf something more is not done for the colored men, you will find that when the white men wish to be elected, they will be elected to stay at home. Look out for next Summer, I say what I have because I don't want the Republican Party to go down, but if you don't treat the colored people with more respect, you may look for that time to come. I have spent my time and done all that I could to have the party kept up, but I find that the leaders don't do anything for the colored people, who lose time and money for them. I hope the matter will be looked into and something more done for those who bear the heat and burden of the day.\nWALTER A. BOOKRAM.\nFranklinton, Nov. 1, 1872.",
       "person_id": 11980,
       "person_name": "Walter Bookram"
@@ -108,7 +95,7 @@
       "title_or_caption": "1850 Federal Population Census: Elias Bookram Proving Maryland Birthplace",
       "subject_names": "Elias Bookram & Family",
       "approximate_year": "1850",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "transcription": "SEVENTH CENSUS OF THE UNITED STATES (1850):\nState: North Carolina | County: Granville | District: Dutchville District\nAssistant Marshal: P. H. Ball\n--------------------------------------------------------------------------------\nHOUSEHOLD 94 / FAMILY 94 (VERBATIM ENUMERATION):\nLine 8:  Elias Bookram | Age 60 | Male | Mulatto | Farmer | Real Estate $240 | Born: Maryland [CIRCLED IN RED]\nLine 9:  Chashe Bookram | Age 40 | Female | Mulatto | Born: N.C.\nLine 10: Gilly Bookram | Age 19 | Female | Mulatto | Born: N.C.\nLine 11: Betsy Bookram | Age 16 | Female | Mulatto | Born: N.C.\nLine 12: Nancy Bookram | Age 13 | Female | Mulatto | Born: N.C.\nLine 13: Reena Bookram | Age 10 | Female | Mulatto | Born: N.C.\nLine 14: Soloman Bookram | Age 14 | Male | Mulatto | Born: N.C.\nLine 15: Frances Bookram | Age 9 | Female | Mulatto | Born: N.C.\nLine 16: Mary Bookram | Age 7 | Female | Mulatto | Born: N.C.\n--------------------------------------------------------------------------------\nHOUSEHOLD 95 / FAMILY 95 (ADJACENT MARRIED DAUGHTER):\nLine 17: Jesse Hedgepeth | Age 26 | Male | Mulatto | Farmer | Born: N.C.\nLine 18: Emeline Hedgepeth | Age 24 | Female | Mulatto | Born: N.C. [Daughter of Elias Bookram]\n--------------------------------------------------------------------------------\nHISTORICAL INVARIANT & PROOF ARGUMENT:\nThis return conclusively establishes that Elias Bookram (head of family) was born c. 1790 in Maryland, proving the physical migration of the Nanticoke Puckham lineage from Somerset County, Eastern Shore of Maryland into Granville County, North Carolina.",
       "person_id": 11965,
       "person_name": "Elias Bookram"
@@ -121,7 +108,7 @@
       "title_or_caption": "1840 Federal Population Census: Elias Bookram Household (Granville County)",
       "subject_names": "Elias Bookram",
       "approximate_year": "1840",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "transcription": "CENSUS ENUMERATION: Granville County, North Carolina (1840)\n--------------------------------------------------------------------------------\nNEIGHBORHOOD ENUMERATION (VERBATIM):\nLine 1: Hoyer, Jesse\nLine 2: Oakley, Vincey\nLine 3: Walker, Richard\nLine 4: Bookram, Elias [Circled in Red]\nLine 5: Early, Thomas\nLine 6: Umstead, William\n--------------------------------------------------------------------------------\nFREE COLORED TALLY (ELIAS BOOKRAM HOUSEHOLD):\nFree Colored Males Under 10: 2 (Solomon, Alfred)\nFree Colored Males 10 to 23: 1\nFree Colored Males 36 to 54: 1 (Elias Bookram, age ~50)\nFree Colored Females Under 10: 3 (Nancy, Reena, Betsy)\nFree Colored Females 10 to 23: 2 (Gilly, Emaline)\nFree Colored Females 36 to 54: 1 (Chashe Scott Bookram)\nTotal Free Colored Persons in Household: 10\nPersons Employed in Agriculture: 3",
       "person_id": 11965,
       "person_name": "Elias Bookram"
@@ -134,7 +121,7 @@
       "title_or_caption": "1830 Federal Population Census: Elisha Buckram Household (South Regiment)",
       "subject_names": "Elisha Buckram (Elias Bookram)",
       "approximate_year": "1830",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "transcription": "CENSUS MARGIN & DISTRICT:\nDistrict: South Regiment, Granville County, North Carolina\n--------------------------------------------------------------------------------\nHEADS OF FAMILIES ENUMERATED (VERBATIM):\nLine 1: Jones, Moses\nLine 2: Buckram, Elisha [Clerical recording for Elias Buckram, Circled in Red]\nLine 3: Chavous, Fanny\nLine 4: Chavous, Martha\nLine 5: Jones, Rebecca\nLine 6: Bibby, Mary\nLine 7: Jones, Ellis\nLine 8: Robins, Presley\nLine 9: Harris, Hardy\nLine 10: Durham, Henry\nLine 11: Overton, Elisha\nLine 12: Glasgow, John\n--------------------------------------------------------------------------------\nFREE COLORED PERSONS SUMMARY (BUCKRAM HOUSEHOLD):\nFree Colored Males Under 10: 2\nFree Colored Males 10 to 23: 1\nFree Colored Males 36 to 54: 1 (Elias Buckram, age ~40)\nFree Colored Females Under 10: 2\nFree Colored Females 10 to 23: 1\nFree Colored Females 24 to 35: 1 (Chashe Scott Bookram)\nTotal Free Colored Persons: 8",
       "person_id": 11965,
       "person_name": "Elias Bookram"
@@ -160,7 +147,7 @@
       "title_or_caption": "1820 Federal Population Census: Elias Puckins Household (Capt. Hatch's District)",
       "subject_names": "Elias Puckins (Bookram)",
       "approximate_year": "1820",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "transcription": "CENSUS RETURN: North Carolina, Granville County, Capt. Hatch's District (1820)\n--------------------------------------------------------------------------------\nNEIGHBORHOOD ENUMERATION SCHEDULE (VERBATIM):\nLine 1: Omerry, Jesse\nLine 2: Phillips, John\nLine 3: Phillips, William\nLine 4: Puckins, Elias [Circled in Red by Archival Researcher]\nLine 5: Perry, Solomon\nLine 6: Suit, John\nLine 7: Sprag, James\n--------------------------------------------------------------------------------\nFREE COLORED POPULATION TALLY (ELIAS PUCKINS HOUSEHOLD):\nFree Colored Males Under 14: 2\nFree Colored Males 14 to 25: 1\nFree Colored Males 45 and over: 1 (Elias Puckins)\nFree Colored Females Under 14: 2\nFree Colored Females 14 to 25: 1\nFree Colored Females 26 to 44: 1 (Chashe Scott Bookram)\nTotal Free Colored Persons in Household: 8\nTotal Persons Engaged in Agriculture: 2",
       "person_id": 11965,
       "person_name": "Elias Bookram"
@@ -199,7 +186,7 @@
       "title_or_caption": "1814 Granville County Tax List: Dutch District (Elias Puckham, Line 5)",
       "subject_names": "Elias Puckham",
       "approximate_year": "1814",
-      "document_type": "Tax List",
+      "document_type": "no_image_index_stub",
       "transcription": "RECORD HEADER & COLUMNS:\nPersons Names | Land | W.P. [White Polls] | B.P. [Black/Colored Polls] | Stores | T.A. | T.C. | B. Tables\nARCHIVAL ANNOTATION: 1814 Granville County Tax List, Line 5: Elias Puckham. Located by K. Lucas. Native American Roots\n--------------------------------------------------------------------------------\nTABULAR ENUMERATION ENTRIES (VERBATIM):\nLine 1: Sam Moore ------------- 50 Acres | 1 White Poll | 0 Black Polls\nLine 2: Gideon Freeman --------- 261 Acres | 1 White Poll | 2 Black Polls\nLine 3: Gideon Freeman for [Jr] - 50 Acres | 0 White Polls | 1 Black Poll\nLine 4: Wm Washington ---------- 107 Acres | 1 White Poll | 0 Black Polls\nLine 5: Elias Puckham ---------- 70 Acres | 0 White Polls | 1 Black Poll\nLine 6: Jonathan Locke --------- 447 1/2 Acres | 0 White Polls | 0 Black Polls\nLine 7: Wm Allison for Peggy Davis - 100 3/4 Acres | 0 White Polls | 0 Black Polls\nLine 8: James Hedgepeth -------- 50 Acres | 1 White Poll | 2 Black Polls\n--------------------------------------------------------------------------------\nGENEALOGICAL SIGNIFICANCE:\nElias Bookram is officially assessed in 1814 under his ancestral Nanticoke surname 'Puckham' for 70 acres of land and 1 free colored poll, directly adjacent to allied Moore, Freeman, Davis, and Hedgepeth families.",
       "person_id": 11965,
       "person_name": "Elias Bookram"
@@ -212,7 +199,7 @@
       "title_or_caption": "We Are Still Here: George Puckham in the 1742 Winnasoccum Peace Treaty",
       "subject_names": "puckham tribal saga norwood",
       "approximate_year": "1742",
-      "document_type": "Scholarly Book Excerpt",
+      "document_type": "no_image_index_stub",
       "transcription": "SOURCE: Rev. Dr. John R. Norwood, 'We Are Still Here: The Tribal Saga of New Jersey's Nanticoke and Lenape Indians'\nHISTORICAL EVENT: 1742 Delmarva Indian Uprising Panic and Peace Treaty\nLOCATION: Winnasoccum Swamp, Delmarva Peninsula\n--------------------------------------------------------------------------------\nVERBATIM TEXT:\n1742 -Incident in which a gathering of Delmarva's tribes at Winnasoccum swamp causes panic among the Colonists. The resulting peace treaty lists member George Puckham, John and Dixon Coursey among the \"chiefs\" signing the treaty.76\n--------------------------------------------------------------------------------\nRESEARCH CONTEXT:\nGeorge Puckham (son of progenitor John Puckham and Jone Johnson) is documented in colonial Maryland executive records as a recognized headman / chief of the Nanticoke Tribe participating in the treaty of 1742 following the Winnasoccum assembly.",
       "person_id": 1698,
       "person_name": "George Puckham"
@@ -225,7 +212,7 @@
       "title_or_caption": "Archival Portrait of Carrie Hedgepeth (1894\u20131960)",
       "subject_names": "Carrie Hedgepeth",
       "approximate_year": "c. 1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11996,
       "person_name": "Carrie Hedgepeth"
@@ -238,7 +225,7 @@
       "title_or_caption": "Vintage Portrait of Eula Harris (1885\u20131945)",
       "subject_names": "Eula Harris",
       "approximate_year": "c. 1935",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 12004,
       "person_name": "Eula Harris"
@@ -251,7 +238,7 @@
       "title_or_caption": "Archival Photographic Portrait of William Turner Hedgepeth (1863\u20131946)",
       "subject_names": "William Turner Hedgepeth",
       "approximate_year": "c. 1930",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11997,
       "person_name": "William Turner Hedgepeth"
@@ -264,7 +251,7 @@
       "title_or_caption": "Studio Portrait of Alice Bookram (1864\u20131935) in Arts & Crafts Mount",
       "subject_names": "Alice Bookram",
       "approximate_year": "c. 1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 12005,
       "person_name": "Alice Bookram"
@@ -277,7 +264,7 @@
       "title_or_caption": "Cabinet Portrait of Ira Evans (1879\u20131968)",
       "subject_names": "Ira Evans",
       "approximate_year": "c. 1905",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 12001,
       "person_name": "Ira Evans"
@@ -290,7 +277,7 @@
       "title_or_caption": "Crayon Portrait of Dennis Stanley Hedgepeth (b. 1852)",
       "subject_names": "Dennis Stanley Hedgepeth",
       "approximate_year": "c. 1885",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11994,
       "person_name": "Dennis Stanley Hedgepeth"
@@ -303,10 +290,23 @@
       "title_or_caption": "Archival Portrait of Alfred Bookram (b. 1833) with Inscription",
       "subject_names": "Alfred Bookram",
       "approximate_year": "c. 1875",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11986,
       "person_name": "Alfred Bookram"
+    },
+    {
+      "photo_id": 3666,
+      "category": "people",
+      "normalized_filename": "bookram-cover-image-001.jpg",
+      "local_image_path": "assets/archive_media/documents/bookram-cover-image-001.jpg",
+      "title_or_caption": "Elias Bookram Archival Monograph: Multi-Generational Portrait & Cartographic Montage",
+      "subject_names": "Elias Bookram Lineage Study",
+      "approximate_year": "2016",
+      "document_type": "composite_image",
+      "transcription": "[Map labels visible on the image:] Nanticoke River; Chicacoan Creek; Chicacoan Town (Nanticokes); Vienna; Barren Creek; Tussocky Branch; Little Creek; Broad Creek; Broad Creek Town (Nanticokes); Wimbesoccon Creek; [lower edge, partly cut off:] [Wicomico?] River; [upper left, partly cut off:] [illegible] Branch.",
+      "person_id": 11965,
+      "person_name": "Elias Bookram"
     }
   ],
   "individuals": [

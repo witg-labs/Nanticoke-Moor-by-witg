@@ -212,7 +212,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -228,9 +228,9 @@
       "local_image_path": "assets/archive_media/documents/Sammons_Perry_W_Jr_Obit_1982_Obituary.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_obituary",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "newspaper_obituary",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

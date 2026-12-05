@@ -164,7 +164,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -172,7 +172,7 @@
     {
       "person_id": 3516,
       "photo_id": 1021,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Gould_Jesse_And_Mariechildren_An.jpg",
       "subject_names": "Gould Jesse & Mariechildren An",
       "married_surname": "Gould",
@@ -180,9 +180,9 @@
       "local_image_path": "assets/archive_media/people/Gould_Jesse_And_Mariechildren_An.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -198,9 +198,9 @@
       "local_image_path": "assets/archive_media/people/Gould_Marie_Cdurham.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

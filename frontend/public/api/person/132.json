@@ -293,44 +293,7 @@
       "rel_name": "Burt Schroeder"
     }
   ],
-  "photos": [
-    {
-      "person_id": 132,
-      "photo_id": 366,
-      "category": "people",
-      "title_or_caption": "Carter_Lethia_Harriett_Coker_4.jpg",
-      "subject_names": "Lethia Harriett Coker 4 Carter",
-      "married_surname": "Carter",
-      "approximate_year": "1912",
-      "local_image_path": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 132,
-      "photo_id": 367,
-      "category": "people",
-      "title_or_caption": "Carter_Lethia_Harriett_Coker_5.jpg",
-      "subject_names": "Lethia Harriett Coker 5 Carter",
-      "married_surname": "Carter",
-      "approximate_year": "1912",
-      "local_image_path": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_5.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "group_photo",
-      "asset_type": "photograph",
-      "subtype": "historical_portrait",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    }
-  ],
+  "photos": [],
   "obituaries": [],
   "audit_flags": [
     {

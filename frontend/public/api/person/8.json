@@ -314,7 +314,7 @@
     {
       "person_id": 8,
       "photo_id": 1379,
-      "category": "tombstones",
+      "category": "people",
       "title_or_caption": "John_Wesley_Cem_515.jpg",
       "subject_names": "John Wesley Cemetery 515",
       "married_surname": "John",
@@ -322,9 +322,9 @@
       "local_image_path": "assets/archive_media/tombstones/John_Wesley_Cem_515.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "church_building_photo",
       "asset_type": "monument",
-      "subtype": "cemetery_memorial",
+      "subtype": "church_building_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "monuments"
@@ -332,7 +332,7 @@
     {
       "person_id": 8,
       "photo_id": 1380,
-      "category": "tombstones",
+      "category": "people",
       "title_or_caption": "John_Wesley_Cem_516.jpg",
       "subject_names": "John Wesley Cemetery 516",
       "married_surname": "John",
@@ -340,9 +340,9 @@
       "local_image_path": "assets/archive_media/tombstones/John_Wesley_Cem_516.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "church_building_photo",
       "asset_type": "monument",
-      "subtype": "cemetery_memorial",
+      "subtype": "church_building_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "monuments"

@@ -182,9 +182,9 @@
       "local_image_path": "assets/archive_media/documents/Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "baby_book_page",
       "asset_type": "document",
-      "subtype": "historical_portrait",
+      "subtype": "baby_book_page",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

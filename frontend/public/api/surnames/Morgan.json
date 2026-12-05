@@ -71,7 +71,7 @@
       "title_or_caption": "Morgan_Hazel_Ella_Sammons_SocialSecurity_Application.jpg",
       "subject_names": "Hazel Ella Sammons SocialSecurity Application Morgan",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Social Security number stamped at top of form \u2014 present, not reproduced]\n- Name: Hazel Ella Sammons Morgan (maiden name Sammons and husband's last name Morgan, per the form's instruction to married women; she signs \"Hazel Morgan\")\n- Address: [street blank], Dover (post office), Del.\n- Present employer: \"UNEMPLOYED\" [stamped across the employer field]\n- Age at last birthday: 23\n- Date of birth: 7-4-16 (July 4, 1916)\n- Place of birth: Dover, Del.\n- Father's full name: [illegible] Sammons\n- Mother's full maiden name: [illegible] Durham\n- Sex: Female (checked). Color: OTHER (checked), specified: \"Moor\"\n- Have you filled out a card like this before: No\n- Date signed: 2-6-41\n- Signature: Hazel Morgan",
       "person_id": null,
       "person_name": null
@@ -84,7 +84,7 @@
       "title_or_caption": "Morgan_Raymond_And_Mary_Vancestry.jpg",
       "subject_names": "Raymond & Mary Vancestry Morgan",
       "approximate_year": "2002",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -97,7 +97,7 @@
       "title_or_caption": "Conley_Alice_May_Morgan_Ancestry.jpg",
       "subject_names": "Alice May Morgan Conley Lineage Pedigree",
       "approximate_year": "2000",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 4399,
       "person_name": "Alice May Morgan Conley"
@@ -110,7 +110,7 @@
       "title_or_caption": "Durham_Floyds_Child_Ancestry.jpg",
       "subject_names": "Floyds Child Ancestry Durham",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -123,7 +123,7 @@
       "title_or_caption": "Morgan_Frances_Ancestry.jpg",
       "subject_names": "Frances Ancestry Morgan",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -136,7 +136,7 @@
       "title_or_caption": "Morris_Archie_And_Cora_Ancestry.jpg",
       "subject_names": "Archie & Cora Ancestry Morris",
       "approximate_year": "1959",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -149,7 +149,7 @@
       "title_or_caption": "Morgan_Harry_Njr_Ancestry.jpg",
       "subject_names": "Harry Njr Ancestry Morgan",
       "approximate_year": "1912",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -162,7 +162,7 @@
       "title_or_caption": "Morgan_Thelma_Ancestry.jpg",
       "subject_names": "Thelma Ancestry Morgan",
       "approximate_year": "1883",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -175,7 +175,7 @@
       "title_or_caption": "Morgan_Nelson_Ancestry.jpg",
       "subject_names": "Nelson Ancestry Morgan",
       "approximate_year": "1882",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -188,7 +188,7 @@
       "title_or_caption": "Morgan_Frances_Henrietta_Ancestry.jpg",
       "subject_names": "Frances Henrietta Ancestry Morgan",
       "approximate_year": "1862",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -201,7 +201,7 @@
       "title_or_caption": "Morgan_Harvey_Ancestry.jpg",
       "subject_names": "Harvey Ancestry Morgan",
       "approximate_year": "1859",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -214,7 +214,7 @@
       "title_or_caption": "Jackson_Frances_And_Araminta_Ancestry.jpg",
       "subject_names": "Frances & Araminta Ancestry Jackson",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -227,7 +227,7 @@
       "title_or_caption": "Morgan_Creed_And_Dot_Ancestry.jpg",
       "subject_names": "Creed & Dot Ancestry Morgan",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -240,7 +240,7 @@
       "title_or_caption": "Morgan_Harriet_Ancestry.jpg",
       "subject_names": "Harriet Ancestry Morgan",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6515,
       "person_name": "Harriet Morgan"
@@ -253,7 +253,7 @@
       "title_or_caption": "Morgan_Mary_Eancestry.jpg",
       "subject_names": "Mary Eancestry Morgan",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -266,7 +266,7 @@
       "title_or_caption": "Paxton_Frances_Morgan_Ancestry.gif",
       "subject_names": "Paxton Frances Morgan Lineage Pedigree",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Frances I. MORGAN\n2nd: Homer Anthony MORGAN; Emma Caroline MORRIS\n3rd: Napoleon Bonaparte MORGAN; Henrietta F. DURHAM; Oscar Burton MORRIS; Sarah Edith OWENS\n4th: James H. MORGAN Sr.; Henrietta CARTER; Benjamin DURHAM; Sarah Ann HOH (SP VAR); Robert B. MORRIS; Julia CLARK; Caleb or Charles OWENS; Letisha RIDGEWAY\n5th: MORGAN (surname only) and blank (parents of James H. MORGAN Sr.); William CARTY and Elizabeth WYATT (parents of Henrietta CARTER); Handsor DURHAM and Margaret Concealler OC (SP - VAR) (parents of Benjamin DURHAM); Cornelius Hansley OH (SP VAR) and Marie Ann Hansley (SP VAR) (parents of Sarah Ann HOH); MORRIS (surname only) and blank (parents of Robert B. MORRIS); Thomas or Whittington CLARK and Elizabeth MORRIS (parents of Julia CLARK); parents of Caleb or Charles OWENS blank; Tilghman RIDGEWAY and Sina MOSLEY (parents of Letisha RIDGEWAY).",
       "person_id": null,
       "person_name": null
@@ -279,7 +279,7 @@
       "title_or_caption": "Ridgeway_Morris_Cancestry.jpg",
       "subject_names": "Morris Cancestry Ridgeway",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -331,7 +331,7 @@
       "title_or_caption": "Durham_Mrs_Floyd.jpg",
       "subject_names": "Mrs Floyd Durham",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -357,7 +357,7 @@
       "title_or_caption": "Morgan_Paige.jpg",
       "subject_names": "Paige Morgan",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4569,
       "person_name": "Paige Morgan"
@@ -396,7 +396,7 @@
       "title_or_caption": "Hovington_Morgan_BB.jpg",
       "subject_names": "Bb Hovington Morgan",
       "approximate_year": "1927",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3357,
       "person_name": "Morgan Brittany Bernice Hovington"
@@ -409,7 +409,7 @@
       "title_or_caption": "Morgan_Frances_Durham.jpg",
       "subject_names": "Frances Durham Morgan",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -461,7 +461,7 @@
       "title_or_caption": "Morgan_Harry_Jr_Buddy.jpg",
       "subject_names": "Harry Jr Buddy Morgan",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6509,
       "person_name": "Harry Napoleon Morgan"
@@ -474,7 +474,7 @@
       "title_or_caption": "Morgan_Harry_N.jpg",
       "subject_names": "Harry N Morgan",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6509,
       "person_name": "Harry Napoleon Morgan"
@@ -487,7 +487,7 @@
       "title_or_caption": "Morgan_Ken.jpg",
       "subject_names": "Ken Morgan",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -513,7 +513,7 @@
       "title_or_caption": "Morgan_Lavenia_Mosley.jpg",
       "subject_names": "Lavenia Mosley Morgan",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6697,
       "person_name": "Morgan Mosley"
@@ -526,7 +526,7 @@
       "title_or_caption": "Morgan_Lavenia_Mosley_2.jpg",
       "subject_names": "Lavenia Mosley 2 Morgan",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6697,
       "person_name": "Morgan Mosley"
@@ -539,7 +539,7 @@
       "title_or_caption": "Morgan_Vini_5.jpg",
       "subject_names": "Vini 5 Morgan",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -552,7 +552,7 @@
       "title_or_caption": "Morgan_Mr_Will.jpg",
       "subject_names": "Mr Will Morgan",
       "approximate_year": "1882",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -604,7 +604,7 @@
       "title_or_caption": "Morgan_Napoleon_Bpole.jpg",
       "subject_names": "Napoleon Bpole Morgan",
       "approximate_year": "1862",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3679,
       "person_name": "Napoleon Bonaparte Morgan"
@@ -630,7 +630,7 @@
       "title_or_caption": "Carney_Catharine_Morgan_Dean.jpg",
       "subject_names": "Catharine Morgan Dean Carney",
       "approximate_year": "1830",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4676,
       "person_name": "Catharine Morgan Dean"
@@ -643,7 +643,7 @@
       "title_or_caption": "Coker_Harriet_Morgan_2.jpg",
       "subject_names": "Harriet Morgan 2 Coker",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4217,
       "person_name": "Harriet Morgan Coker"
@@ -656,7 +656,7 @@
       "title_or_caption": "Jackson_Araminta_Morgan.jpg",
       "subject_names": "Araminta Morgan Jackson",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 581,
       "person_name": "Araminta Morgan Jackson"
@@ -695,7 +695,7 @@
       "title_or_caption": "Morgan_Creed_1.jpg",
       "subject_names": "Creed 1 Morgan",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 519,
       "person_name": "Creed Morgan"
@@ -708,7 +708,7 @@
       "title_or_caption": "Morgan_Creed_2.jpg",
       "subject_names": "Creed 2 Morgan",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 519,
       "person_name": "Creed Morgan"
@@ -734,7 +734,7 @@
       "title_or_caption": "Morgan_John_H_3.jpg",
       "subject_names": "John H 3 Morgan",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 149,
       "person_name": "John H. Morgan"
@@ -747,7 +747,7 @@
       "title_or_caption": "Morgan_Mary.jpg",
       "subject_names": "Mary Morgan",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2401,
       "person_name": "Mary Morgan"
@@ -760,7 +760,7 @@
       "title_or_caption": "Morgan_Mary_Elva_C.jpg",
       "subject_names": "Mary Elva C Morgan",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 504,
       "person_name": "Mary Elva Morgan"
@@ -799,7 +799,7 @@
       "title_or_caption": "Catherine_Morgan.jpg",
       "subject_names": "Catherine Morgan",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 140,
       "person_name": "Catherine Morgan"
@@ -825,7 +825,7 @@
       "title_or_caption": "James_K_Morgan.jpg",
       "subject_names": "K. Morgan James",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 475,
       "person_name": "James K. Morgan"
@@ -864,7 +864,7 @@
       "title_or_caption": "Morgan_John_Tombstone.jpg",
       "subject_names": "John Tombstone Morgan",
       "approximate_year": "2002",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "JOHN H. MORGAN\nFEB. 17, 1840\nJAN. 20, 1925\nCIVIL WAR VETERAN\nHIS WIFE\nMARY A. MORGAN\nSEPT. 9, 1845\nSEPT. 20, 1923\nGONE BUT NOT FORGOTTEN",
       "person_id": 149,
       "person_name": "John H. Morgan"

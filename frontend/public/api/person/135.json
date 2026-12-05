@@ -193,7 +193,7 @@
     {
       "person_id": 135,
       "photo_id": 480,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Coker_Donald_And_Harriet_Morgan.jpg",
       "subject_names": "Donald & Harriet Morgan Coker",
       "married_surname": "Coker",
@@ -201,9 +201,9 @@
       "local_image_path": "assets/archive_media/people/Coker_Donald_And_Harriet_Morgan.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "newspaper_article",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -211,7 +211,7 @@
     {
       "person_id": 135,
       "photo_id": 482,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Coker_Donald_Gancstry.jpg",
       "subject_names": "Donald Gancstry Coker",
       "married_surname": "Coker",
@@ -219,9 +219,9 @@
       "local_image_path": "assets/archive_media/people/Coker_Donald_Gancstry.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

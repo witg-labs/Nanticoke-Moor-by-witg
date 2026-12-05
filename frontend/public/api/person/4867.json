@@ -241,7 +241,7 @@
     {
       "person_id": 4867,
       "photo_id": 679,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Davis_Whjr_Retirement.jpg",
       "subject_names": "Whjr Retirement Davis",
       "married_surname": "Davis",
@@ -249,9 +249,9 @@
       "local_image_path": "assets/archive_media/people/Davis_Whjr_Retirement.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_article",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "newspaper_article",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -269,7 +269,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -285,9 +285,9 @@
       "local_image_path": "assets/archive_media/people/Davis_William_H_And_Horse.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -295,7 +295,7 @@
     {
       "person_id": 4867,
       "photo_id": 2806,
-      "category": "documents",
+      "category": "people",
       "title_or_caption": "Davis_Whjr_Funeral_13.jpg",
       "subject_names": "Whjr Funeral 13 Davis",
       "married_surname": "Davis",
@@ -305,7 +305,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "documents"
@@ -323,7 +323,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "funeral_program",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "documents"

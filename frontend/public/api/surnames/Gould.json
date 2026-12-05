@@ -3,10 +3,10 @@
   "individual_count": 37,
   "photo_count": 39,
   "category_counts": {
-    "documents": 17,
-    "family_trees": 2,
-    "people": 18,
-    "tombstones": 2
+    "documents": 20,
+    "family_trees": 3,
+    "people": 12,
+    "tombstones": 4
   },
   "obituary_count": 48,
   "variants": "Gould, Gold",
@@ -19,7 +19,7 @@
       "title_or_caption": "1_Gould_Bible_Births_BibleRecord.jpg",
       "subject_names": "Bible Births Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "[Left column, crossed out:] Eva E Gould was Borned Aug 6th [date overwritten, illegible] / [word crossed out:] Carlton / J. Everett Carlton Gould was Born Jan 8th 1887 / S. Jane Ursaela Gould was Borne Apr 27th 1889 / Edward Benjamin Gould was Born Jan 8th 18[illegible] / June Gould was Borned Sept 28 1930 / [three lines washed/erased, illegible] / Bernard Gould Jr Borned May 8. 1951 / [illegible] Gould Borned June 3. 1933 Atlantic City Hospital\n[Right column:] George W Gould was Borne Aug 13 1833 / Nancy J Gould was Born Feb 20th [year cut off at page edge] / Eva E Gould was Born Aug [illegible]th 1879 / J Everett Carlton Gould was Born Jan 8th 188[illegible] / S Jane Ursula Gould was Borne Apr 27th [year cut off at page edge] / Edward Benjamin Gould was Borne Feb 8th [year illegible, blotted] / Benjamin Gould Born April 11th 1893 / Milford W Gould Born Aug 11th 1891 / Bernard Gould was Born Oct [illegible]th 19[illegible] / Clarissa Gould was born Aug 31 1914\nCONFLICT FLAG: Edward Benjamin Gould's birth is given as Jan 8th in the (cancelled) left column and Feb 8th in the right column; Eva E Gould's August 1879 day differs/is overwritten between columns.",
       "person_id": null,
       "person_name": null
@@ -32,7 +32,7 @@
       "title_or_caption": "1_Gould_Bible_Deaths_BibleRecord.jpg",
       "subject_names": "Bible Deaths Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "[Left column:] Martha C Gould wife of Clarence Gould died on [no date entered; entry trails off, following lines blank] / Benjamin F Gould son of Nathan & Phebe Gould Died Apr 27 1887 / Nathan Gould died Mar 9th 1891 / John Gould died June 28th 1888 / Sarah J Gould died Jan 13th 1889 / Phebe Gould wife of Nathan Gould Died Mar 22 1898 / Amanda [illegible] Gould daughter of Nathan & Phebe [Gould] Died Aug 16th 1916 / Clarissa Gould Died Jan 9 1905\n[Right column:] [illegible] wife [of] Carlton Gould [rest illegible] / Carrie B Gould Died March 14. 1914 Buried [illegible] / S Jane M Gould daughter of [illegible] Gould Died Sept 30 1917 Buried Oct 3 [1917] [vertical marginal note illegible] / Edward H [surname illegible] Died Sept 2 1917 Buried [illegible] 5 1917 / [faded entry:] [illegible] Gould Died [illegible] / Clarence Gould Died 5-19-1934 / Nancy J Gould Daughter of Phebe & Nathan Gould Died Dec 19 1942 / [name cut off at left edge] wife of George W Gould / George W. Gould Died Jan 10th 1925",
       "person_id": null,
       "person_name": null
@@ -45,21 +45,8 @@
       "title_or_caption": "1_Gould_Bible_Marriages_BibleRecord.jpg",
       "subject_names": "Bible Marriages Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "[Left column:] Geo & Nancy Gould Married Dec 25. 1878 / Edward Short & Eva E Gould was married May 9 1907 / Carlton J Gould & [illegible]annie B Hickman was married Aug 23 1908\n[Right column:] Milford W Gould & Marion Goodman was married March 23-1913 / Benjamin F Gould & [illegible] M Lee was married April 27. 1916",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2860,
-      "category": "documents",
-      "normalized_filename": "Gould_Bible_0_BibleRecord.jpg",
-      "local_image_path": "assets/archive_media/documents/Gould_Bible_0_BibleRecord.jpg",
-      "title_or_caption": "Gould_Bible_0_BibleRecord.jpg",
-      "subject_names": "Bible 0. Bible Record Gould (Historical Document)",
-      "approximate_year": "2011",
-      "document_type": "photograph_other",
-      "transcription": "...Saul's father... arise, go seek... Shalisha... through the...",
       "person_id": null,
       "person_name": null
     },
@@ -71,7 +58,7 @@
       "title_or_caption": "Gould_Bible_1_BibleRecord.jpg",
       "subject_names": "Bible 1. Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "historical_document",
+      "document_type": "bible_title_page",
       "transcription": "GLORY TO GOD IN THE HIGHEST\nAND ON EARTH PEACE\nGOOD WILL TOWARD MEN\n\nILLUSTRATED FAMILY BIBLE\n\n[left banner:] EVEN SO MUST THE SON OF MAN BE LIFTED UP\n[right banner:] THAT WHOSOEVER BELIEVETH ON HIM SHOULD NOT PERISH\n\n[tablet:] EXODUS XX \u2014 I II III IV V VI VII VIII IX X\n\n[scroll:] SEARCH THE SCRIPTURES \u2014 WATCH AND PRAY\n\n[open book:] HOLY BIBLE \u2014 \"I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die\"",
       "person_id": null,
       "person_name": null
@@ -84,7 +71,7 @@
       "title_or_caption": "Gould_Bible_2_BibleRecord.jpg",
       "subject_names": "Bible 2. Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_front_matter_page",
       "transcription": "WHAT GOD HATH JOINED TOGETHER LET NOT MAN PUT ASUNDER\nThis Certifies THAT THE RITE OF HOLY MATRIMONY WAS CELEBRATED BETWEEN ...",
       "person_id": null,
       "person_name": null
@@ -97,7 +84,7 @@
       "title_or_caption": "Gould_Bible_8_BibleRecord.jpg",
       "subject_names": "Bible 8. Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "[Left column:] Martha C Gould wife of Clarence Gould died on [no date entered] [top of column partly torn in this photo] / Benjamin F Gould [son] of Nathan & Phebe Gould Died Apr 29 1887 [B/W scan 2616 read Apr 27 \u2014 VARIANCE] / Nathan Gould [died] Mar 9th 1891 [year's last digit uncertain in this photo, could read 1897; 2616 read 1891 \u2014 VARIANCE left open] / John Gould died June 28th 1889 [2616 read 1888 \u2014 VARIANCE] / Sarah J Gould died Nov 13th 1893 [2616 read \"Jan 13th 1889\" \u2014 VARIANCE; this color reading is the clearer of the two] / Phebe Gould wife of Nathan Gould Died Mar 22 1898 / Amanda [illegible] Gould daughter [of Nathan & Phebe Gould] Died Aug 16 1911 [2616 read 1916 \u2014 VARIANCE] / Clarissa Gould Died Jan 9 1905\n[Right column:] [illegible] wife [of] Carlton Gould / Nannie B Gould Died March 14 1914 Buried [illegible] [2616's B/W scan read the name as \"Carrie B Gould\"; this color photograph reads \"Nannie\", which also matches the bride \"Nannie B Hickman\" in the Marriages entry at photo 2617 \u2014 VARIANCE flagged, color reading favored] / S Jane M Gould daughter of Geo & [illegible] Gould Died Sept 30 1917 Buried Oct 3 [1917] / Edward H [surname illegible, pencil] Died Sept 2 1917 Buried [illegible] 5 1917 / [pencil, very faded:] Joseph Gould Died 8-4-1928 [partly illegible] / Clarence Gould Died 5-19-1934 / Nancy J Gould daughter of Phebe & Nathan Gould Died Dec 19 1942 [bottom entries very faded in this photo] / [illegible] wife of George W Gould / George W. Gould Died Jan 10th 1925",
       "person_id": null,
       "person_name": null
@@ -110,7 +97,7 @@
       "title_or_caption": "Gould_Bible_Births_1_Grey_BibleRecord.jpg",
       "subject_names": "Bible Births 1. Grey Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "[Left column, crossed out:] Eva E Gould was Borned Aug 6th [year overwritten, illegible] / [word crossed out:] Carlton / J. Everett Carlton Gould was Born Jan 8th 1887 / S. Jane Ursaela Gould was Borne Apr 27th 1889 / Edward Benjamin Gould was Born Jan 8th 18[illegible] / June Gould was Borned Sept 28 1930 / [three lines washed/erased, illegible] / Bernard Gould Jr Borned May 8. 1951 / Tear Gould Borned June 3. 1933 Atlantic City Hospital [first name read \"Tear\" in this color photo; illegible in the B/W scan \u2014 flagged]\n[Right column:] George W Gould was Borne Aug 13 1833 / Nancy J Gould was Born Feb 20th [year torn away at page edge] / Eva E Gould was Born Aug 6th 1879 [day read as 6th here; overwritten/unclear in the B/W scan] / J Everett Carlton Gould was Born Jan 8th 188[illegible] / S Jane Ursula Gould was Borne Apr 27th [year torn away] / Edward Benjamin Gould was Borne Feb 8th [year blotted, illegible] / Benjamin Gould Born April 11th 1893 / Milford W Gould Born Aug 11th 1891 / Bernard Gould was Born Oct [illegible]th 19[illegible] / Clarissa Gould was born Aug 31 1904 [B/W scan 2615 read the year 1914 \u2014 VARIANCE]",
       "person_id": null,
       "person_name": null
@@ -123,8 +110,21 @@
       "title_or_caption": "Gould_Bible_Marriages_1_Grey_BibleRecord.jpg",
       "subject_names": "Bible Marriages 1. Grey Bible Record Gould (Historical Document)",
       "approximate_year": "2011",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "[Left column:] Geo & Nancy Gould Married Dec 25. 1878 / Edward Short & Eva E Gould was married May 9 1907 / Carlton J Gould & Nannie B Hickman was married Aug 23 1908 [the bride's name is clear in this color photograph: \"Nannie\", resolving the overwritten first letter in the B/W scan]\n[Right column:] Milford W Gould & Marion Goodman was married March 23-1913 / Benjamin F Gould & [illegible] M Lee was married April 27. 1916 [bride's first name too faint in both images]",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 1031,
+      "category": "documents",
+      "normalized_filename": "Gould_Harold_Baseball.jpg",
+      "local_image_path": "assets/archive_media/people/Gould_Harold_Baseball.jpg",
+      "title_or_caption": "Gould_Harold_Baseball.jpg",
+      "subject_names": "Harold Baseball Gould",
+      "approximate_year": "2010",
+      "document_type": "book_cover",
+      "transcription": "Cover text: \"He Came From Gouldtown\u2026 / To Become a Philadelphia Star / of the Negro Baseball Leagues / The story of Negro League Baseball player Harold Gould and his conversations on baseball and life with Dr. Bob Allen\". A signature on the shirt in the cover photo is illegible.",
       "person_id": null,
       "person_name": null
     },
@@ -149,7 +149,7 @@
       "title_or_caption": "Gould_William_And_Hannah_1866_New_Jersey_MarriageCertificate.jpg",
       "subject_names": "Gould William & Hannah 1866 New Jersey MarriageCertificate",
       "approximate_year": "2002",
-      "document_type": "marriage_certificate",
+      "document_type": "pension_file_paper",
       "transcription": "I, Julia F. Maull, a Notary Public in and for the State Of New Jersey, hereby certify, under my hand and seal, this eighth day of May, 1911, that the following is a true copy of the marriage certificate of William Gould and Hannah C. Gould, the original copy having been delivered to me and appears to be a paper of the date thereof: / This certifies that / William Gould, of Gouldtown, N. J. and Hannah C. Gould, of Salem, N. J. were united in marriage by me, according to the ordinance of God and the Laws of New Jersey at Gouldtown, on the 7th day of May, in the year of our Lord, One thousand eight hundred and sixty-six (1866) / signed Rev. J. H. Pearce / Witness / Christianna Pierce / Ephraim Pearce. / [signed] Julia F. Maull, Notary Public / [stamps:] MAIL RECEIVED MAY 1911; PENSION OFFICE U.S. MAY 11 1911",
       "person_id": null,
       "person_name": null
@@ -162,7 +162,7 @@
       "title_or_caption": "Steward_Theophilus_Gould_Bible_02_BibleRecord.jpg",
       "subject_names": "Theophilus Gould Bible 02 Bible Record Steward (Historical Document)",
       "approximate_year": "1997",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "James Steward, first son of Theophilus G. and Elizabeth Steward, was born at the head of Walnut Street, Macon, Ga., on the 28th day of July in the year of our Lord one thousand eight hundred and sixty-eight, and was christened by Bp. J. M. Brown, April 4, 1869.\nCharles Steward, second son of Theophilus G. and Elizabeth Steward, was born in the same place on the 16th day of March in the year of our Lord Eighteen hundred and seventy.\nFrank Rudolph Steward was born in Wilmington, Del., Mch. 3d, 1872.\nStephen Hunter Steward was born in Milford, Del., Sept. 22d, 1874.\nBenjamin Gadsden Steward was born in Brooklyn, N.Y., Feby. 4th, 1877.\nTheophilus Bolden Steward was born in Philadelphia, Pa., Aug. 7th, 1879.\nGustavus Adolphus Steward, seventh son of Theophilus G. and Elizabeth Steward, was born in Wilmington, Delaware, November 22d, 1881.\nWalter Hall Steward was born in Philadelphia, Pa., February 8th, 1885. (Eighth Son)",
       "person_id": null,
       "person_name": null
@@ -175,7 +175,7 @@
       "title_or_caption": "Steward_Theophilus_Gould_Bible_03_BibleRecord.jpg",
       "subject_names": "Theophilus Gould Bible 03 Bible Record Steward (Historical Document)",
       "approximate_year": "1997",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "Theophilus Gould Steward and Elizabeth Gadsden were joined in the bonds of Matrimony at the house of her mother near the corner of Spring and Coming Streets, Charleston, South Carolina, on the first day of January in the year of our Lord one thousand eight hundred and sixty-six. Rev. Richard H. Cain, afterwards Bishop, officiated.\nTheophilus Gould Steward and Susan Smith McKinney were joined in the bonds of Matrimony in Brooklyn, N.Y., November 26th, 1896, by Rev. Theodore Gould.",
       "person_id": null,
       "person_name": null
@@ -188,7 +188,7 @@
       "title_or_caption": "Steward_Theophilus_Gould_Bible_04_BibleRecord.jpg",
       "subject_names": "Theophilus Gould Bible 04 Bible Record Steward (Historical Document)",
       "approximate_year": "1997",
-      "document_type": "bible_record",
+      "document_type": "bible_record_page",
       "transcription": "Stephen Hunter Steward died in Brooklyn, N.Y., February 26th, 1876, and was buried in Gouldtown graveyard.\nJames Steward died in Gouldtown, N.J., June 6th, 1893, and was buried in Gouldtown graveyard.\nElizabeth Gadsden Steward, wife of Theophilus G. Steward, died in Fort Missoula, Montana, November 3d, 1893, and was buried in Gouldtown graveyard.\nWalter Hall Steward died in Fort Niobrara, Nebraska, January 13th, 1904, and was buried in Gouldtown Graveyard.",
       "person_id": null,
       "person_name": null
@@ -201,7 +201,7 @@
       "title_or_caption": "Gould_Prudence_F_Obituary.jpg",
       "subject_names": "Prudence F. Gould (Historical Document)",
       "approximate_year": "1952",
-      "document_type": "funeral_program",
+      "document_type": "newspaper_obituary",
       "transcription": "GOULD\u2014In Gouldtown, N. J., April 23, 1914, Prudence F. Gould.\nRelatives and friends are invited to attend the funeral from her late residence, on Saturday afternoon at 2 o'clock. Services at the Gouldtown Church. Interment in adjoining cemetery.",
       "person_id": null,
       "person_name": null
@@ -214,10 +214,23 @@
       "title_or_caption": "Gould_Arabella_G_Obituary.jpg",
       "subject_names": "Arabella G. Gould (Historical Document)",
       "approximate_year": "1952",
-      "document_type": "funeral_program",
+      "document_type": "newspaper_obituary",
       "transcription": "ENTERED INTO REST\nGOULD\u2014At rest, Nov. 10, 1936, Arabella G., wife of Stephen Gould, aged 67 years.\nRelatives and friends are invited to attend the funeral services from her husband's residence on the Buckshutem road, Bridgeton, Saturday morning, Nov. 14, at 10 o'clock. Interment in Gouldtown Cemetery. Friends may call Friday evening from 7 until 9 o'clock.",
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 3075,
+      "category": "documents",
+      "normalized_filename": "Pierce_Dorothy_Gould_1926.jpg",
+      "local_image_path": "assets/archive_media/people/Pierce_Dorothy_Gould_1926.jpg",
+      "title_or_caption": "Pierce_Dorothy_Gould_1926.jpg",
+      "subject_names": "Dorothy Gould Pierce (1926)",
+      "approximate_year": "1922",
+      "document_type": "newspaper_obituary",
+      "transcription": "PIERCE\u2014In Bridgeton, N. J., Jan. 20, 1926, Dorothy, wife of Jonathan E. Pierce, aged 67 years.\nRelatives and friends without further notice are respectfully invited to attend the funeral from her husband's residence, 43 Coral Ave., on Saturday afternoon, Jan. 23, at 1.30 o'clock. Services at Fordsville Church at 2 o'clock. Interment at Gouldtown Cemetery. Friends may call Friday evening from 7 until 9 o'clock.",
+      "person_id": 7054,
+      "person_name": "Dorothy Beatrice Ridgeway Pierce"
     },
     {
       "photo_id": 2869,
@@ -233,6 +246,32 @@
       "person_name": "Lorenzo Gould"
     },
     {
+      "photo_id": 1028,
+      "category": "documents",
+      "normalized_filename": "Gould_WB.jpg",
+      "local_image_path": "assets/archive_media/people/Gould_WB.jpg",
+      "title_or_caption": "Gould_WB.jpg",
+      "subject_names": "Wb Gould",
+      "approximate_year": "1880",
+      "document_type": "book_cover",
+      "transcription": "Cover text: \"DIARY OF A CONTRABAND / The Civil War Passage of a Black Sailor / WILLIAM B. GOULD IV\".",
+      "person_id": 2884,
+      "person_name": "Cornelia Williams Read Gould"
+    },
+    {
+      "photo_id": 2870,
+      "category": "documents",
+      "normalized_filename": "Gould_Lorenzo_Affiants.jpg",
+      "local_image_path": "assets/archive_media/people/Gould_Lorenzo_Affiants.jpg",
+      "title_or_caption": "Gould_Lorenzo_Affiants.jpg",
+      "subject_names": "Lorenzo Affiants Gould",
+      "approximate_year": "1865",
+      "document_type": "compiled_genealogy",
+      "transcription": "Among the affiants / witnesses for Lorenzo and/or Margaret:\n\nName \u2014 Residence \u2014 Age \u2014 Notes\n\nMordecai C. Pierce \u2014 of Philadelphia, PA (as of 20 May 1892)\nMark Pierce \u2014 of Fairfield Township, Cumberland Co, NJ \u2014 age 62 (as of 30 Jul 1892) \u2014 also served in Company K, 22nd Regiment\nWilliam Gould \u2014 of Fairfield Township, Cumberland Co, NJ \u2014 age 57 (as of 28 Dec 1892) \u2014 also served in Company K, 22nd Regiment\nDaniel P. Pierce \u2014 of Fordsville, Cumberland Co, NJ (as of 14 Aug 1897) \u2014 age 45 (as of 23 Sep 1899)\nAnnie R. Pierce\nRoland Pierce \u2014 (witnessed Annie R. Pierce's affidavit of 23 Sep 1899)\nJoel F. Pierce \u2014 (Justice of the Peace, as of 25 Sep 1899)\nBelford Pierce \u2014 of Bridgeton, Cumberland Co, NJ \u2014 age 38 (as of 25 Sep 1899)\nWilliam Steward \u2014 age 60 (as of 05 Dec 1905) \u2014 brother of Lorenzo's wife, Margaret\nAlice G. Moseley [sic] \u2014 residing on farm next door (as of 13 Sep 1920) \u2014 daughter of Lorenzo & Margaret\nS. Clifton Moseley [sic] \u2014 age 60 (as of 28 Feb 1921) \u2014 s-i-law of Lorenzo & Margaret, husband of dau Alice\nStephen S. Steward \u2014 age 71 (as of 28 Feb 1921) \u2014 brother of Margaret",
+      "person_id": 1874,
+      "person_name": "Lorenzo Gould"
+    },
+    {
       "photo_id": 2457,
       "category": "family_trees",
       "normalized_filename": "Williams_Dorothy_Ancestry.jpg",
@@ -240,10 +279,23 @@
       "title_or_caption": "Williams_Dorothy_Ancestry.jpg",
       "subject_names": "Dorothy Williams Lineage Pedigree",
       "approximate_year": "1940",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 1021,
+      "category": "family_trees",
+      "normalized_filename": "Gould_Jesse_And_Mariechildren_An.jpg",
+      "local_image_path": "assets/archive_media/people/Gould_Jesse_And_Mariechildren_An.jpg",
+      "title_or_caption": "Gould_Jesse_And_Mariechildren_An.jpg",
+      "subject_names": "Gould Jesse & Mariechildren An",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 5560,
+      "person_name": "Marie Durham Gould"
     },
     {
       "photo_id": 1025,
@@ -253,21 +305,21 @@
       "title_or_caption": "Gould_Sherwood_And_Sophiechildrens_Ancestry.jpg",
       "subject_names": "Sherwood & Sophie's children Gould Lineage Pedigree",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
     },
     {
-      "photo_id": 1031,
+      "photo_id": 2860,
       "category": "people",
-      "normalized_filename": "Gould_Harold_Baseball.jpg",
-      "local_image_path": "assets/archive_media/people/Gould_Harold_Baseball.jpg",
-      "title_or_caption": "Gould_Harold_Baseball.jpg",
-      "subject_names": "Harold Baseball Gould",
-      "approximate_year": "2010",
-      "document_type": "document_page",
-      "transcription": "Cover text: \"He Came From Gouldtown\u2026 / To Become a Philadelphia Star / of the Negro Baseball Leagues / The story of Negro League Baseball player Harold Gould and his conversations on baseball and life with Dr. Bob Allen\". A signature on the shirt in the cover photo is illegible.",
+      "normalized_filename": "Gould_Bible_0_BibleRecord.jpg",
+      "local_image_path": "assets/archive_media/documents/Gould_Bible_0_BibleRecord.jpg",
+      "title_or_caption": "Gould_Bible_0_BibleRecord.jpg",
+      "subject_names": "Bible 0. Bible Record Gould (Historical Document)",
+      "approximate_year": "2011",
+      "document_type": "object_photo",
+      "transcription": "...Saul's father... arise, go seek... Shalisha... through the...",
       "person_id": null,
       "person_name": null
     },
@@ -279,7 +331,7 @@
       "title_or_caption": "Theophilus_Gould_Steward.jpg",
       "subject_names": "Theophilus Gould Steward",
       "approximate_year": "1997",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -298,19 +350,6 @@
       "person_name": "Russell Wilson"
     },
     {
-      "photo_id": 3075,
-      "category": "people",
-      "normalized_filename": "Pierce_Dorothy_Gould_1926.jpg",
-      "local_image_path": "assets/archive_media/people/Pierce_Dorothy_Gould_1926.jpg",
-      "title_or_caption": "Pierce_Dorothy_Gould_1926.jpg",
-      "subject_names": "Dorothy Gould Pierce (1926)",
-      "approximate_year": "1922",
-      "document_type": "newspaper_item",
-      "transcription": "PIERCE\u2014In Bridgeton, N. J., Jan. 20, 1926, Dorothy, wife of Jonathan E. Pierce, aged 67 years.\nRelatives and friends without further notice are respectfully invited to attend the funeral from her husband's residence, 43 Coral Ave., on Saturday afternoon, Jan. 23, at 1.30 o'clock. Services at Fordsville Church at 2 o'clock. Interment at Gouldtown Cemetery. Friends may call Friday evening from 7 until 9 o'clock.",
-      "person_id": 7054,
-      "person_name": "Dorothy Beatrice Ridgeway Pierce"
-    },
-    {
       "photo_id": 1016,
       "category": "people",
       "normalized_filename": "Gould_Vets.jpg",
@@ -320,19 +359,6 @@
       "approximate_year": "1880",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 2884,
-      "person_name": "Cornelia Williams Read Gould"
-    },
-    {
-      "photo_id": 1028,
-      "category": "people",
-      "normalized_filename": "Gould_WB.jpg",
-      "local_image_path": "assets/archive_media/people/Gould_WB.jpg",
-      "title_or_caption": "Gould_WB.jpg",
-      "subject_names": "Wb Gould",
-      "approximate_year": "1880",
-      "document_type": "document_page",
-      "transcription": "Cover text: \"DIARY OF A CONTRABAND / The Civil War Passage of a Black Sailor / WILLIAM B. GOULD IV\".",
       "person_id": 2884,
       "person_name": "Cornelia Williams Read Gould"
     },
@@ -350,45 +376,6 @@
       "person_name": "Cornelia Williams Read Gould"
     },
     {
-      "photo_id": 2867,
-      "category": "people",
-      "normalized_filename": "Gould_lorenzo.jpg",
-      "local_image_path": "assets/archive_media/people/Gould_lorenzo.jpg",
-      "title_or_caption": "Gould_lorenzo.jpg",
-      "subject_names": "Lorenzo Gould",
-      "approximate_year": "1865",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": 1874,
-      "person_name": "Lorenzo Gould"
-    },
-    {
-      "photo_id": 2868,
-      "category": "people",
-      "normalized_filename": "Gould_margaret.jpg",
-      "local_image_path": "assets/archive_media/people/Gould_margaret.jpg",
-      "title_or_caption": "Gould_margaret.jpg",
-      "subject_names": "margaret Gould",
-      "approximate_year": "1865",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2870,
-      "category": "people",
-      "normalized_filename": "Gould_Lorenzo_Affiants.jpg",
-      "local_image_path": "assets/archive_media/people/Gould_Lorenzo_Affiants.jpg",
-      "title_or_caption": "Gould_Lorenzo_Affiants.jpg",
-      "subject_names": "Lorenzo Affiants Gould",
-      "approximate_year": "1865",
-      "document_type": "historical_document",
-      "transcription": "Among the affiants / witnesses for Lorenzo and/or Margaret:\n\nName \u2014 Residence \u2014 Age \u2014 Notes\n\nMordecai C. Pierce \u2014 of Philadelphia, PA (as of 20 May 1892)\nMark Pierce \u2014 of Fairfield Township, Cumberland Co, NJ \u2014 age 62 (as of 30 Jul 1892) \u2014 also served in Company K, 22nd Regiment\nWilliam Gould \u2014 of Fairfield Township, Cumberland Co, NJ \u2014 age 57 (as of 28 Dec 1892) \u2014 also served in Company K, 22nd Regiment\nDaniel P. Pierce \u2014 of Fordsville, Cumberland Co, NJ (as of 14 Aug 1897) \u2014 age 45 (as of 23 Sep 1899)\nAnnie R. Pierce\nRoland Pierce \u2014 (witnessed Annie R. Pierce's affidavit of 23 Sep 1899)\nJoel F. Pierce \u2014 (Justice of the Peace, as of 25 Sep 1899)\nBelford Pierce \u2014 of Bridgeton, Cumberland Co, NJ \u2014 age 38 (as of 25 Sep 1899)\nWilliam Steward \u2014 age 60 (as of 05 Dec 1905) \u2014 brother of Lorenzo's wife, Margaret\nAlice G. Moseley [sic] \u2014 residing on farm next door (as of 13 Sep 1920) \u2014 daughter of Lorenzo & Margaret\nS. Clifton Moseley [sic] \u2014 age 60 (as of 28 Feb 1921) \u2014 s-i-law of Lorenzo & Margaret, husband of dau Alice\nStephen S. Steward \u2014 age 71 (as of 28 Feb 1921) \u2014 brother of Margaret",
-      "person_id": 1874,
-      "person_name": "Lorenzo Gould"
-    },
-    {
       "photo_id": 1018,
       "category": "people",
       "normalized_filename": "Gould_Abijah.jpg",
@@ -396,7 +383,7 @@
       "title_or_caption": "Gould_Abijah.jpg",
       "subject_names": "Abijah Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 10947,
       "person_name": "Gould IV Abijah"
@@ -409,7 +396,7 @@
       "title_or_caption": "Gould_Anthony.jpg",
       "subject_names": "Anthony Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -422,23 +409,10 @@
       "title_or_caption": "Gould_Cynthia.jpg",
       "subject_names": "Cynthia Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
-    },
-    {
-      "photo_id": 1021,
-      "category": "people",
-      "normalized_filename": "Gould_Jesse_And_Mariechildren_An.jpg",
-      "local_image_path": "assets/archive_media/people/Gould_Jesse_And_Mariechildren_An.jpg",
-      "title_or_caption": "Gould_Jesse_And_Mariechildren_An.jpg",
-      "subject_names": "Gould Jesse & Mariechildren An",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 5560,
-      "person_name": "Marie Durham Gould"
     },
     {
       "photo_id": 1023,
@@ -448,7 +422,7 @@
       "title_or_caption": "Gould_Marie_Cdurham.jpg",
       "subject_names": "Marie Cdurham Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5560,
       "person_name": "Marie Durham Gould"
@@ -461,7 +435,7 @@
       "title_or_caption": "Gould_Rev_T.jpg",
       "subject_names": "Rev T. Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -474,7 +448,7 @@
       "title_or_caption": "Gould_Sophie_Mosley_1.jpg",
       "subject_names": "Sophie Mosley Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5633,
       "person_name": "Gould Mosley"
@@ -487,7 +461,7 @@
       "title_or_caption": "White_Ellen_Gould_Harmon.jpg",
       "subject_names": "Ellen Gould Harmon White",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7821,
       "person_name": "Ellen Gould Harmon"
@@ -500,7 +474,7 @@
       "title_or_caption": "Gould_Hannah_C_Tombstone.jpg",
       "subject_names": "Gould Hannah C Tombstone",
       "approximate_year": "2002",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "HANN[illegible] C. GOULD.\n[illegible] 1841.\nJAN. 20. 1912.",
       "person_id": null,
       "person_name": null
@@ -513,8 +487,34 @@
       "title_or_caption": "Gould_William_H_Tombstone.jpg",
       "subject_names": "Gould William H Tombstone",
       "approximate_year": "2002",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "[illegible] GOULD\n[illegible]\n[illegible]",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2867,
+      "category": "tombstones",
+      "normalized_filename": "Gould_lorenzo.jpg",
+      "local_image_path": "assets/archive_media/people/Gould_lorenzo.jpg",
+      "title_or_caption": "Gould_lorenzo.jpg",
+      "subject_names": "Lorenzo Gould",
+      "approximate_year": "1865",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": 1874,
+      "person_name": "Lorenzo Gould"
+    },
+    {
+      "photo_id": 2868,
+      "category": "tombstones",
+      "normalized_filename": "Gould_margaret.jpg",
+      "local_image_path": "assets/archive_media/people/Gould_margaret.jpg",
+      "title_or_caption": "Gould_margaret.jpg",
+      "subject_names": "margaret Gould",
+      "approximate_year": "1865",
+      "document_type": "tombstone_photo",
+      "transcription": null,
       "person_id": null,
       "person_name": null
     }
