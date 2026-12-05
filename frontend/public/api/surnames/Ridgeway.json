@@ -749,7 +749,7 @@
       "approximate_year": "1875",
       "document_type": "group_photo",
       "transcription": null,
-      "person_id": 5242,
+      "person_id": null,
       "person_name": "Emma Snyder Durham"
     },
     {
@@ -1149,7 +1149,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from WrightAnnaHRidgeway.htm | FindAGrave: no match",
-      "photo_count": 8
+      "photo_count": 7
     },
     {
       "person_id": 7324,
@@ -1293,7 +1293,7 @@
       "birth_info": "unknown",
       "death_info": "11 Dec 1898",
       "notes": "Ingested from RidgewayLewis.htm | Verified via FindAGrave: https://www.findagrave.com/memorial/11784967/cynthia-ridgeway",
-      "photo_count": 4
+      "photo_count": 2
     },
     {
       "person_id": 7336,
@@ -1389,7 +1389,7 @@
       "birth_info": "Nov 1858 Sussex, Delaware, United States",
       "death_info": "1900 Record, Apurimac, Peru",
       "notes": "",
-      "photo_count": 1
+      "photo_count": 0
     },
     {
       "person_id": 10447,
@@ -1449,7 +1449,7 @@
       "birth_info": null,
       "death_info": null,
       "notes": "Ingested from RidgewayEmma.htm | FindAGrave: no match",
-      "photo_count": 2
+      "photo_count": 1
     },
     {
       "person_id": 7274,

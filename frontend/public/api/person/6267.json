@@ -117,24 +117,6 @@
   "photos": [
     {
       "person_id": 6267,
-      "photo_id": 1397,
-      "category": "people",
-      "title_or_caption": "Johnson_Eldridge.jpg",
-      "subject_names": "Eldridge Johnson",
-      "married_surname": "Johnson",
-      "approximate_year": "",
-      "local_image_path": "assets/archive_media/people/Johnson_Eldridge.jpg",
-      "source_url": "",
-      "dataset_source": "mitsawokett",
-      "document_type": "portrait_photo",
-      "asset_type": "photograph",
-      "subtype": "portrait_photo",
-      "contains_face": 1,
-      "face_context": "primary_subject",
-      "routing_target": "photos"
-    },
-    {
-      "person_id": 6267,
       "photo_id": 1430,
       "category": "people",
       "title_or_caption": "Johnson_Mattie_Jackson.jpg",
