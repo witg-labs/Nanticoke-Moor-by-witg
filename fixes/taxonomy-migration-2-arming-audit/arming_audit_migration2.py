@@ -184,6 +184,18 @@ def fetch_record_bundle(cur: sqlite3.Cursor, photo_id: int) -> dict[str, Any]:
         )
         other_cluster = [dict(r) for r in cur.fetchall()]
 
+    cur.execute(
+        """
+        SELECT photo_id, sha256_hash, local_image_path, normalized_filename
+        FROM unified_photo_catalog
+        WHERE photo_id != ?
+          AND (sha256_hash = ? OR local_image_path = ? OR normalized_filename = ?)
+        ORDER BY photo_id ASC
+        """,
+        (photo_id, upc.get("sha256_hash"), upc.get("local_image_path"), upc.get("normalized_filename")),
+    )
+    other_sha_path = [dict(r) for r in cur.fetchall()]
+
     finfo = disk_file_info(upc.get("local_image_path"))
     aux = get_aux_refs(cur, photo_id)
     upc_tx_state, upc_tx_len = tx_state(upc.get("transcription"))
@@ -196,6 +208,7 @@ def fetch_record_bundle(cur: sqlite3.Cursor, photo_id: int) -> dict[str, Any]:
         "person_photos": pp_rows,
         "other_canonical_refs": other_canon,
         "other_cluster_refs": other_cluster,
+        "other_sha_path_refs": other_sha_path,
         "disk": finfo,
         "aux": aux,
         "upc_tx_state": upc_tx_state,
@@ -256,9 +269,11 @@ def main() -> int:
         upc = b["upc"]
         pc = b["pc"] or {}
         aux_summary = ", ".join(f"{k}:{len(v)}" for k, v in b["aux"].items() if v) or "none"
-        other_refs_list = [f"canon:{r['photo_id']}" for r in b["other_canonical_refs"]] + [
-            f"cluster:{r['photo_id']}" for r in b["other_cluster_refs"]
-        ]
+        other_refs_list = (
+            [f"canon:{r['photo_id']}" for r in b["other_canonical_refs"]]
+            + [f"cluster:{r['photo_id']}" for r in b["other_cluster_refs"]]
+            + [f"sha_or_path:{r['photo_id']}" for r in b["other_sha_path_refs"]]
+        )
         other_refs_str = ";".join(other_refs_list) if other_refs_list else "none"
 
         base_row = {
@@ -475,7 +490,7 @@ def main() -> int:
         out.append(f"  * disk: exists={b['disk']['exists']}, is_image={b['disk']['is_image']}, bytes={b['disk']['bytes']}, sha256={b['disk']['sha256']}, path={b['disk']['full_path']}")
         out.append(f"  * transcription: upc={b['upc_tx_state']}, pc_transcript={b['pc_tx_state']}")
         out.append(f"  * primary_person_id: upc={b['upc']['primary_person_id']} ({b['upc']['primary_person_name']}), pc={b['pc']['primary_person_id'] if b['pc'] else None} ({b['pc']['primary_person_name'] if b['pc'] else None})")
-        out.append(f"  * other_catalog_refs: canonical={b['other_canonical_refs']}, cluster={b['other_cluster_refs']}")
+        out.append(f"  * other_catalog_refs: canonical={b['other_canonical_refs']}, cluster={b['other_cluster_refs']}, sha_or_path={b['other_sha_path_refs']}")
         out.append(f"  * aux_table_refs: {json.dumps(b['aux'], ensure_ascii=False)}")
         out.append(f"  * person_photos ({len(b['person_photos'])} rows): {json.dumps(b['person_photos'], ensure_ascii=False)}")
         out.append(f"  * unified_photo_catalog full: {json.dumps(b['upc'], ensure_ascii=False)}")
