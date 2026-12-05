@@ -1,0 +1,891 @@
+COMBINED AUDIT (READ-ONLY): PHOTO-DETACH POST-STATE + HARMONY CEMETERY ATLAS + TREE-HIDE FOLLOW-UP
+Database: /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db
+
+------------------------------------------------------------------------
+SECTION A: PHOTO DETACH POST-STATE VERIFICATION (PR #108 / photo-detach-1)
+------------------------------------------------------------------------
+[A1] Ruled pairs check:
+  - CONFIRMED ABSENT: (8609 William Wesley Davis Sr, photo 688) — 0 person_photos rows, 0 upc.primary_person_id pointers [ruled 2026-12-02; executed in photo-detach-1 (PR #108)]
+  - CONFIRMED ABSENT: (8609 William Wesley Davis Sr, photo 690) — 0 person_photos rows, 0 upc.primary_person_id pointers [ruled 2026-12-02; executed in photo-detach-1 (PR #108)]
+  - CONFIRMED ABSENT: (132 Lethia Harriett Coker, photo 366) — 0 person_photos rows, 0 upc.primary_person_id pointers [ruled 2026-12-03; executed in photo-detach-1 (PR #108)]
+  - CONFIRMED ABSENT: (132 Lethia Harriett Coker, photo 367) — 0 person_photos rows, 0 upc.primary_person_id pointers [ruled 2026-12-03; executed in photo-detach-1 (PR #108)]
+
+[A2] Full unified_photo_catalog rows for photos 688, 690, 366, 367:
+  * photo_id=688 | document_type=group_photo | subtype=group_portrait | category=people | pc.title_or_caption='Davis_William_And_Orda_Wedding.jpg' | exporter_title_or_caption='Davis_William_And_Orda_Wedding.jpg' | subject_names='William & Orda Wedding Davis' | primary_person_id=8152 | local_image_path='assets/archive_media/people/Davis_William_And_Orda_Wedding.jpg' | normalized_filename='Davis_William_And_Orda_Wedding.jpg'
+    full_upc_json={"photo_id": 688, "category": "people", "normalized_filename": "Davis_William_And_Orda_Wedding.jpg", "original_filename": "mitsawokett_DavisWilliam&OrdaWedding.jpg", "local_image_path": "assets/archive_media/people/Davis_William_And_Orda_Wedding.jpg", "sha256_hash": "0dc2834df0090d3191ebf71be5758287defe7f7d7d89d39194aac40f4bf20fa0", "file_size_bytes": 46737, "mime_type": "image/jpeg", "subject_names": "William & Orda Wedding Davis", "surname": "Davis", "given_names": "William & Orda Wedding", "approximate_year": "1927", "document_type": "group_photo", "dataset_source": "mitsawokett", "source_url": "", "duplicate_cluster_id": "cluster_0dc2834df009", "is_primary_copy": 1, "created_at": "2026-09-02 22:11:52", "canonical_photo_id": 688, "dedup_type": "canonical", "asset_type": "photograph", "subtype": "group_portrait", "confidence_score": 1.0, "contains_face": 1, "face_context": "primary_subject", "routing_target": "photos", "transcription": null, "dates_mentioned": "[\"1927\"]", "flag_for_human_review": 0, "primary_person_id": 8152, "primary_person_name": "William Davis Jr"}
+  * photo_id=690 | document_type=portrait | subtype=group_portrait | category=people | pc.title_or_caption='Davis_William_H_And_Horse.jpg' | exporter_title_or_caption='Davis_William_H_And_Horse.jpg' | subject_names='William H & Horse Davis' | primary_person_id=8519 | local_image_path='assets/archive_media/people/Davis_William_H_And_Horse.jpg' | normalized_filename='Davis_William_H_And_Horse.jpg'
+    full_upc_json={"photo_id": 690, "category": "people", "normalized_filename": "Davis_William_H_And_Horse.jpg", "original_filename": "mitsawokett_DavisWilliamH&horse.jpg", "local_image_path": "assets/archive_media/people/Davis_William_H_And_Horse.jpg", "sha256_hash": "5a58aa87ae4a14b79ddb1c64c3465701e591ce0f2e545dd297fdba0757c254d4", "file_size_bytes": 38350, "mime_type": "image/jpeg", "subject_names": "William H & Horse Davis", "surname": "Davis", "given_names": "William H & Horse", "approximate_year": "1909", "document_type": "portrait", "dataset_source": "mitsawokett", "source_url": "", "duplicate_cluster_id": "cluster_5a58aa87ae4a", "is_primary_copy": 1, "created_at": "2026-09-02 22:11:52", "canonical_photo_id": 690, "dedup_type": "canonical", "asset_type": "photograph", "subtype": "group_portrait", "confidence_score": 1.0, "contains_face": 1, "face_context": "primary_subject", "routing_target": "photos", "transcription": null, "dates_mentioned": "[\"1909\"]", "flag_for_human_review": 0, "primary_person_id": 8519, "primary_person_name": "JAMES Davis"}
+  * photo_id=366 | document_type=portrait | subtype=historical_portrait | category=people | pc.title_or_caption='Carter_Lethia_Harriett_Coker_4.jpg' | exporter_title_or_caption='Carter_Lethia_Harriett_Coker_4.jpg' | subject_names='Lethia Harriett Coker 4 Carter' | primary_person_id=3999 | local_image_path='assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg' | normalized_filename='Carter_Lethia_Harriett_Coker_4.jpg'
+    full_upc_json={"photo_id": 366, "category": "people", "normalized_filename": "Carter_Lethia_Harriett_Coker_4.jpg", "original_filename": "mitsawokett_CarterLethiaHarriettCoker4.jpg", "local_image_path": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg", "sha256_hash": "3e7a020ba83ad24919b39e1efb2cd97095280e4db15840449ffd7850042e31d7", "file_size_bytes": 9236, "mime_type": "image/jpeg", "subject_names": "Lethia Harriett Coker 4 Carter", "surname": "Carter", "given_names": "Lethia Harriett Coker 4", "approximate_year": "1912", "document_type": "portrait", "dataset_source": "mitsawokett", "source_url": "", "duplicate_cluster_id": null, "is_primary_copy": 1, "created_at": "2026-09-02 22:11:52", "canonical_photo_id": 366, "dedup_type": "canonical", "asset_type": "photograph", "subtype": "historical_portrait", "confidence_score": 1.0, "contains_face": 1, "face_context": "primary_subject", "routing_target": "photos", "transcription": null, "dates_mentioned": "[\"1912\"]", "flag_for_human_review": 0, "primary_person_id": 3999, "primary_person_name": "Lethia Harriet Coker Carter"}
+  * photo_id=367 | document_type=group_photo | subtype=historical_portrait | category=people | pc.title_or_caption='Carter_Lethia_Harriett_Coker_5.jpg' | exporter_title_or_caption='Carter_Lethia_Harriett_Coker_5.jpg' | subject_names='Lethia Harriett Coker 5 Carter' | primary_person_id=3999 | local_image_path='assets/archive_media/people/Carter_Lethia_Harriett_Coker_5.jpg' | normalized_filename='Carter_Lethia_Harriett_Coker_5.jpg'
+    full_upc_json={"photo_id": 367, "category": "people", "normalized_filename": "Carter_Lethia_Harriett_Coker_5.jpg", "original_filename": "mitsawokett_CarterLethiaHarriettCoker5.jpg", "local_image_path": "assets/archive_media/people/Carter_Lethia_Harriett_Coker_5.jpg", "sha256_hash": "497e0c8a5eda113bdec4adf7ea4d1a56b4ef1f92cc27aa543e3c8f9c2c4b3735", "file_size_bytes": 20466, "mime_type": "image/jpeg", "subject_names": "Lethia Harriett Coker 5 Carter", "surname": "Carter", "given_names": "Lethia Harriett Coker 5", "approximate_year": "1912", "document_type": "group_photo", "dataset_source": "mitsawokett", "source_url": "", "duplicate_cluster_id": null, "is_primary_copy": 1, "created_at": "2026-09-02 22:11:52", "canonical_photo_id": 367, "dedup_type": "canonical", "asset_type": "photograph", "subtype": "historical_portrait", "confidence_score": 1.0, "contains_face": 1, "face_context": "primary_subject", "routing_target": "photos", "transcription": null, "dates_mentioned": "[\"1912\"]", "flag_for_human_review": 0, "primary_person_id": 3999, "primary_person_name": "Lethia Harriet Coker Carter"}
+
+[A3] Surviving person_photos attachments for photos 688, 690, 366, 367:
+  * photo_id=688 (5 attachments):
+      row_id=207566 | person_id=4867 (William Henry Davis Jr) | is_primary=0 | confidence_score=1.0 | prior-notes:yes
+      row_id=205777 | person_id=4954 (Orda Arbana Durham Davis) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=204852 | person_id=8152 (William Davis Jr) | is_primary=1 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=205386 | person_id=8533 (WILLIAM Davis) | is_primary=1 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=204879 | person_id=10618 (William H Davis) | is_primary=1 | confidence_score=1.0 | prior-notes:yes
+  * photo_id=690 (7 attachments):
+      row_id=204987 | person_id=4867 (William Henry Davis Jr) | is_primary=0 | confidence_score=1.0 | prior-notes:yes
+      row_id=206988 | person_id=6096 (Edward Davis) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=205233 | person_id=8152 (William Davis Jr) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=204974 | person_id=8519 (JAMES Davis) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=205755 | person_id=8533 (WILLIAM Davis) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=206203 | person_id=10618 (William H Davis) | is_primary=0 | confidence_score=1.0 | prior-notes:yes
+      row_id=206521 | person_id=10619 (James Edward Ned Davis) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+  * photo_id=366 (3 attachments):
+      row_id=205092 | person_id=3999 (Lethia Harriet Coker Carter) | is_primary=1 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=204853 | person_id=4000 (Harriett Coker Carter) | is_primary=1 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=206968 | person_id=4218 (Harriett Morgan Coker) | is_primary=1 | confidence_score=1.0 | prior-notes:UNMENTIONED
+  * photo_id=367 (3 attachments):
+      row_id=205748 | person_id=3999 (Lethia Harriet Coker Carter) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=207507 | person_id=4000 (Harriett Coker Carter) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+      row_id=207669 | person_id=4218 (Harriett Morgan Coker) | is_primary=0 | confidence_score=1.0 | prior-notes:UNMENTIONED
+
+[A4] Remaining photos on 8609 & 132 + exporter photos[0] header:
+  * person_id=8609 (William Wesley Davis Sr): person_photos_count=0, upc.primary_person_id_count=0, header_photo=None
+  * person_id=132 (Lethia Harriett Coker): person_photos_count=0, upc.primary_person_id_count=0, header_photo=None
+
+[A5] Is photo 688 is_primary=1 on any profile now?
+  - YES: row_id=204852 | person_id=8152 (William Davis Jr) | is_primary=1 | confidence_score=1.0
+  - YES: row_id=205386 | person_id=8533 (WILLIAM Davis) | is_primary=1 | confidence_score=1.0
+  - YES: row_id=204879 | person_id=10618 (William H Davis) | is_primary=1 | confidence_score=1.0
+  - Note: unified_photo_catalog.primary_person_id for photo 688 = 8152 (William Davis Jr)
+
+[A6] Post-state person fingerprints:
+  * person_id=8609: sha256=c270c1684fc76fd3943910180b999eb40727b15a9cb9350d3db9e85a225b021c (facts=7, citations=10, bytes=3086)
+  * person_id=132: sha256=02e993f25c8f5349b0cb232a3efed614b2f71f5a976ae0b06b06c10cac742e8d (facts=12, citations=16, bytes=6112)
+
+[register_detach.csv rows]:
+  {"photo_id": 688, "person_id": 8609, "row_id": "", "is_primary": "", "confidence_score": "", "in_ruling": "yes", "notes": "POST-STATE CONFIRMED ABSENT (ruled 2026-12-02; executed in photo-detach-1 (PR #108))"}
+  {"photo_id": 690, "person_id": 8609, "row_id": "", "is_primary": "", "confidence_score": "", "in_ruling": "yes", "notes": "POST-STATE CONFIRMED ABSENT (ruled 2026-12-02; executed in photo-detach-1 (PR #108))"}
+  {"photo_id": 366, "person_id": 132, "row_id": "", "is_primary": "", "confidence_score": "", "in_ruling": "yes", "notes": "POST-STATE CONFIRMED ABSENT (ruled 2026-12-03; executed in photo-detach-1 (PR #108))"}
+  {"photo_id": 367, "person_id": 132, "row_id": "", "is_primary": "", "confidence_score": "", "in_ruling": "yes", "notes": "POST-STATE CONFIRMED ABSENT (ruled 2026-12-03; executed in photo-detach-1 (PR #108))"}
+  {"photo_id": 688, "person_id": 4867, "row_id": 207566, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment expected by prior notes (William Henry Davis Jr)"}
+  {"photo_id": 688, "person_id": 4954, "row_id": 205777, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Orda Arbana Durham Davis)"}
+  {"photo_id": 688, "person_id": 8152, "row_id": 204852, "is_primary": 1, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (William Davis Jr)"}
+  {"photo_id": 688, "person_id": 8533, "row_id": 205386, "is_primary": 1, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (WILLIAM Davis)"}
+  {"photo_id": 688, "person_id": 10618, "row_id": 204879, "is_primary": 1, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment expected by prior notes (William H Davis)"}
+  {"photo_id": 690, "person_id": 4867, "row_id": 204987, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment expected by prior notes (William Henry Davis Jr)"}
+  {"photo_id": 690, "person_id": 6096, "row_id": 206988, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Edward Davis)"}
+  {"photo_id": 690, "person_id": 8152, "row_id": 205233, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (William Davis Jr)"}
+  {"photo_id": 690, "person_id": 8519, "row_id": 204974, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (JAMES Davis)"}
+  {"photo_id": 690, "person_id": 8533, "row_id": 205755, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (WILLIAM Davis)"}
+  {"photo_id": 690, "person_id": 10618, "row_id": 206203, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment expected by prior notes (William H Davis)"}
+  {"photo_id": 690, "person_id": 10619, "row_id": 206521, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (James Edward Ned Davis)"}
+  {"photo_id": 366, "person_id": 3999, "row_id": 205092, "is_primary": 1, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Lethia Harriet Coker Carter)"}
+  {"photo_id": 366, "person_id": 4000, "row_id": 204853, "is_primary": 1, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Harriett Coker Carter)"}
+  {"photo_id": 366, "person_id": 4218, "row_id": 206968, "is_primary": 1, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Harriett Morgan Coker)"}
+  {"photo_id": 367, "person_id": 3999, "row_id": 205748, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Lethia Harriet Coker Carter)"}
+  {"photo_id": 367, "person_id": 4000, "row_id": 207507, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Harriett Coker Carter)"}
+  {"photo_id": 367, "person_id": 4218, "row_id": 207669, "is_primary": 0, "confidence_score": 1.0, "in_ruling": "no", "notes": "surviving attachment NOT mentioned in prior notes (Harriett Morgan Coker)"}
+
+------------------------------------------------------------------------
+SECTION B: HARMONY CEMETERY ATLAS GAP
+------------------------------------------------------------------------
+[B1] cemeteries schema & constraints:
+  DDL: CREATE TABLE cemeteries ( cemetery_id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT NOT NULL, locality TEXT, county TEXT, state TEXT, latitude REAL, longitude REAL, affiliation TEXT, historical_notes TEXT, place_id INTEGER REFERENCES places(place_id), UNIQUE(name, state) )
+  Columns (PRAGMA table_info(cemeteries)):
+    cid=0 name=cemetery_id type=INTEGER notnull=0 default=None pk=1
+    cid=1 name=name type=TEXT notnull=1 default=None pk=0
+    cid=2 name=locality type=TEXT notnull=0 default=None pk=0
+    cid=3 name=county type=TEXT notnull=0 default=None pk=0
+    cid=4 name=state type=TEXT notnull=0 default=None pk=0
+    cid=5 name=latitude type=REAL notnull=0 default=None pk=0
+    cid=6 name=longitude type=REAL notnull=0 default=None pk=0
+    cid=7 name=affiliation type=TEXT notnull=0 default=None pk=0
+    cid=8 name=historical_notes type=TEXT notnull=0 default=None pk=0
+    cid=9 name=place_id type=INTEGER notnull=0 default=None pk=0
+  Indexes (PRAGMA index_list(cemeteries)):
+    {'seq': 0, 'name': 'idx_cemeteries_place_id', 'unique': 0, 'origin': 'c', 'partial': 0}
+    {'seq': 1, 'name': 'sqlite_autoindex_cemeteries_1', 'unique': 1, 'origin': 'u', 'partial': 0}
+  tombstone_cemetery_links DDL: CREATE TABLE tombstone_cemetery_links ( photo_id INTEGER PRIMARY KEY, cemetery_id INTEGER NOT NULL REFERENCES cemeteries(cemetery_id), FOREIGN KEY(photo_id) REFERENCES unified_photo_catalog(photo_id) )
+
+[B2] All 13 existing cemeteries rows:
+  * {"cemetery_id": 1, "name": "Fork Branch Cemetery", "locality": "Dover", "county": "Kent", "state": "DE", "latitude": 39.1912, "longitude": -75.5681, "affiliation": "Nanticoke & Moor Community", "historical_notes": "Primary historical burial ground for the Cheswold Moor community dating back to the 18th century.", "place_id": 75, "tombstone_count": 95}
+  * {"cemetery_id": 2, "name": "Immanuel Union United Methodist Cemetery", "locality": "Cheswold", "county": "Kent", "state": "DE", "latitude": 39.2173, "longitude": -75.5864, "affiliation": "Moor Community Church", "historical_notes": "Central church and burial ground for the Cheswold community, founded in 1880.", "place_id": 76, "tombstone_count": 0}
+  * {"cemetery_id": 3, "name": "Forest Grove Seventh-day Adventist Cemetery", "locality": "Dinahs Corner / Dover", "county": "Kent", "state": "DE", "latitude": 39.1834, "longitude": -75.6125, "affiliation": "Moor Community SDA", "historical_notes": "Burial site for Moor families who established the Forest Grove SDA Church in the late 19th century.", "place_id": 77, "tombstone_count": 0}
+  * {"cemetery_id": 4, "name": "Millsboro Seventh-day Adventist Cemetery", "locality": "Millsboro", "county": "Sussex", "state": "DE", "latitude": 38.5898, "longitude": -75.2924, "affiliation": "Nanticoke Community SDA", "historical_notes": "Major burial site for Nanticoke Indian families in Sussex County (Harmon, Street, Clark, Davis).", "place_id": 78, "tombstone_count": 1}
+  * {"cemetery_id": 5, "name": "Israel United Methodist Cemetery", "locality": "Millsboro / Indian River Hundred", "county": "Sussex", "state": "DE", "latitude": 38.6189, "longitude": -75.2285, "affiliation": "Nanticoke Indian Community", "historical_notes": "Established by Nanticoke families in the Indian River area; historic church and cemetery.", "place_id": 79, "tombstone_count": 5}
+  * {"cemetery_id": 6, "name": "John Wesley United Methodist Cemetery", "locality": "Milford / River Road", "county": "Sussex", "state": "DE", "latitude": 38.8954, "longitude": -75.3852, "affiliation": "African American & Moor", "historical_notes": "Historic African American and Moor congregation cemetery.", "place_id": 80, "tombstone_count": 2}
+  * {"cemetery_id": 7, "name": "Bethel AME Cemetery", "locality": "Smyrna / Centreville", "county": "Kent", "state": "DE", "latitude": 39.2998, "longitude": -75.6044, "affiliation": "African Methodist Episcopal", "historical_notes": "Historic AME burial ground serving Kent County families.", "place_id": 81, "tombstone_count": 2}
+  * {"cemetery_id": 8, "name": "Lawnside Cemetery", "locality": "Woodstown", "county": "Salem", "state": "NJ", "latitude": 39.6515, "longitude": -75.3282, "affiliation": "Historic Black Community", "historical_notes": "Primary burial ground for South Jersey Native/Black tri-racial families in Salem County.", "place_id": 82, "tombstone_count": 2}
+  * {"cemetery_id": 9, "name": "Gouldtown Memorial Park & Cemetery", "locality": "Gouldtown / Fairfield", "county": "Cumberland", "state": "NJ", "latitude": 39.4218, "longitude": -75.1874, "affiliation": "Gouldtown Tri-Racial Settlement", "historical_notes": "Dating from the early 1700s, legendary settlement founded by Benjamin Gould and Elizabeth Adams.", "place_id": 83, "tombstone_count": 1}
+  * {"cemetery_id": 10, "name": "Union Memorial Cemetery", "locality": "Federalsburg", "county": "Caroline", "state": "MD", "latitude": 38.6948, "longitude": -75.7724, "affiliation": "Eastern Shore Community", "historical_notes": "Burial site for Delmarva peninsula families straddling Delaware and Maryland borders.", "place_id": 84, "tombstone_count": 0}
+  * {"cemetery_id": 11, "name": "Christ's Church Cemetery", "locality": "Dover", "county": "Kent", "state": "DE", "latitude": 39.1582, "longitude": -75.5244, "affiliation": "Episcopal / Historic", "historical_notes": "Historic cemetery in Dover containing early community burials.", "place_id": 85, "tombstone_count": 1}
+  * {"cemetery_id": 12, "name": "Evergreen Cemetery", "locality": "Camden", "county": "Kent", "state": "DE", "latitude": 39.1176, "longitude": -75.5413, "affiliation": "Public / Historic", "historical_notes": "Historic cemetery serving Kent County families.", "place_id": 86, "tombstone_count": 1}
+  * {"cemetery_id": 13, "name": "Cuff Family Cemetery", "locality": "Salem County", "county": "Salem", "state": "NJ", "latitude": 39.5667, "longitude": -75.4667, "affiliation": "Cuff Family Private Cemetery", "historical_notes": "Private burial plot for the Cuff family of Salem County, NJ.", "place_id": 87, "tombstone_count": 1}
+
+[B3] places row 89 & any %Harmony% places:
+  * place_id=89: {"place_id": 89, "name": "Harmony United Methodist Cemetery", "standardized_name": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "place_type": "cemetery", "parent_place_id": 30, "county": "Sussex", "state": "DE", "country": "USA", "latitude": 38.612, "longitude": -75.215, "historical_notes": "Historic cemetery of Harmony United Methodist Church in Indian River Hundred."}
+  * All places matching '%harmony%' (count=1):
+      place_id=89 name='Harmony United Methodist Cemetery' place_type='cemetery'
+
+[B4] Facts with place_id=89 (count=13):
+  * fact_id=11674 | person_id=17 (Martha A. Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=11829 | person_id=977 (Nathaniel Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=11830 | person_id=980 (Joshua H Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=11864 | person_id=1686 (Jane Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12332 | person_id=7821 (Ellen Gould Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12384 | person_id=8930 (David W. Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12401 | person_id=9407 (David Roland Harmon Sr) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12440 | person_id=10252 (Daniel Harman) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12441 | person_id=10253 (David Harman) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12442 | person_id=10258 (David Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12460 | person_id=10533 (Ellen Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12461 | person_id=10535 (Daniel Harmon) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+  * fact_id=12498 | person_id=11240 (George H. Webb) | type=Burial | date='28 Aug 1913' | place='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware' | value='buried 28 Aug 1913 in Harmony cemetery'
+
+[B5] Photos tied to place 89 through burial with burial/tombstone content (count=0):
+  * 0 matching burial/tombstone photos attached to the 13 place-89 burial persons.
+  * Non-burial photos attached to place-89 burial persons (checked & excluded, count=4):
+      photo_id=1167 | person_id=1686 (Jane Harmon) | doc=portrait | sub=historical_portrait | cat=people | subj='Eliza Jane Harmon'
+      photo_id=1221 | person_id=1686 (Jane Harmon) | doc=portrait | sub=historical_portrait | cat=people | subj='Sarah Jane Sockum Harmon'
+      photo_id=2418 | person_id=7821 (Ellen Gould Harmon) | doc=portrait | sub=historical_portrait | cat=people | subj='Ellen Gould Harmon White'
+      photo_id=2418 | person_id=10533 (Ellen Harmon) | doc=portrait | sub=historical_portrait | cat=people | subj='Ellen Gould Harmon White'
+  * Catalog-wide tombstone/cemetery/burial photos mentioning 'harmony': 0
+
+[B6] Live /api/cemeteries.json & exporter cross-check:
+  * Live https://familyarchive.writteninthegenome.blog/api/cemeteries.json: total=13, top_keys=['total', 'cemeteries']
+  * Per-cemetery keys: ['cemetery_id', 'name', 'locality', 'county', 'state', 'latitude', 'longitude', 'affiliation', 'historical_notes', 'place_id', 'tombstone_count', 'tombstones']
+  * Per-tombstone item keys: ['photo_id', 'local_image_path', 'subject_names', 'title_or_caption']
+  * Full example cemetery entry carrying photos (live):
+      {
+        "cemetery_id": 1,
+        "name": "Fork Branch Cemetery",
+        "locality": "Dover",
+        "county": "Kent",
+        "state": "DE",
+        "latitude": 39.1912,
+        "longitude": -75.5681,
+        "affiliation": "Nanticoke & Moor Community",
+        "historical_notes": "Primary historical burial ground for the Cheswold Moor community dating back to the 18th century.",
+        "place_id": 75,
+        "tombstone_count": 95,
+        "tombstones": [
+          {
+            "photo_id": 2622,
+            "local_image_path": "assets/archive_media/tombstones/11_Sep_CC_Cem_122_2005.jpg",
+            "subject_names": "11 Sep CC Cemetery 122 2005",
+            "title_or_caption": "11_Sep_CC_Cem_122_2005.jpg"
+          },
+          {
+            "photo_id": 2648,
+            "local_image_path": "assets/archive_media/tombstones/24_Jul_445_2005.jpg",
+            "subject_names": "24 Jul 445 2005",
+            "title_or_caption": "24_Jul_445_2005.jpg"
+          },
+          {
+            "photo_id": 2649,
+            "local_image_path": "assets/archive_media/tombstones/24_Jul_580_2005.jpg",
+            "subject_names": "24 Jul 580 2005",
+            "title_or_caption": "24_Jul_580_2005.jpg"
+          },
+          {
+            "photo_id": 2677,
+            "local_image_path": "assets/archive_media/tombstones/Carney_William_Tombstone.jpg",
+            "subject_names": "William Tombstone Carney",
+            "title_or_caption": "Carney_William_Tombstone.jpg"
+          },
+          {
+            "photo_id": 2702,
+            "local_image_path": "assets/archive_media/tombstones/Coker_Sarah_Tombstone.jpg",
+            "subject_names": "Sarah Tombstone Coker",
+            "title_or_caption": "Coker_Sarah_Tombstone.jpg"
+          },
+          {
+            "photo_id": 2706,
+            "local_image_path": "assets/archive_media/tombstones/Congregational_Cemetery_Map.jpg",
+            "subject_names": "Congregational Cemetery Map",
+            "title_or_caption": "Congregational_Cemetery_Map.jpg"
+          },
+          {
+            "photo_id": 2748,
+            "local_image_path": "assets/archive_media/tombstones/Cuff_Cemetery_Sign.jpg",
+            "subject_names": "Cemetery Sign Cuff",
+            "title_or_caption": "Cuff_Cemetery_Sign.jpg"
+          },
+          {
+            "photo_id": 2753,
+            "local_image_path": "assets/archive_media/people/DSC_00002.jpg",
+            "subject_names": "Dsc",
+            "title_or_caption": "DSC_00002.jpg"
+          },
+          {
+            "photo_id": 2754,
+            "local_image_path": "assets/archive_media/people/DSC_00146.jpg",
+            "subject_names": "Dsc",
+            "title_or_caption": "DSC_00146.jpg"
+          },
+          {
+            "photo_id": 2756,
+            "local_image_path": "assets/archive_media/people/DSCN_0800.jpg",
+            "subject_names": "Dscn",
+            "title_or_caption": "DSCN_0800.jpg"
+          },
+          {
+            "photo_id": 2757,
+            "local_image_path": "assets/archive_media/people/DSCN_0801.jpg",
+            "subject_names": "Dscn",
+            "title_or_caption": "DSCN_0801.jpg"
+          },
+          {
+            "photo_id": 2758,
+            "local_image_path": "assets/archive_media/people/DSCN_0802.jpg",
+            "subject_names": "Dscn",
+            "title_or_caption": "DSCN_0802.jpg"
+          }
+        ]
+      }
+  * Exporter code (`pipeline/export/export_static_build_for_vercel.py` lines 798-818):
+      798:     print("Step 8b: Exporting /api/cemeteries.json & /api/search_index.json...")
+      799:     c.execute("""
+      800:         SELECT c.*, COUNT(tcl.photo_id) as tombstone_count
+      801:         FROM cemeteries c
+      802:         LEFT JOIN tombstone_cemetery_links tcl ON c.cemetery_id = tcl.cemetery_id
+      803:         GROUP BY c.cemetery_id
+      804:         ORDER BY tombstone_count DESC, c.name ASC
+      805:     """)
+      806:     cem_list = [dict(r) for r in c.fetchall()]
+      807:     for cem in cem_list:
+      808:         c.execute("""
+      809:             SELECT p.photo_id, p.local_image_path, p.subject_names, p.normalized_filename as title_or_caption
+      810:             FROM tombstone_cemetery_links tcl
+      811:             JOIN unified_photo_catalog p ON tcl.photo_id = p.photo_id
+      812:             WHERE tcl.cemetery_id = ?
+      813:             LIMIT 12
+      814:         """, (cem['cemetery_id'],))
+      815:         cem['tombstones'] = [dict(r) for r in c.fetchall()]
+      816: 
+      817:     with open(os.path.join(API_DIR, 'cemeteries.json'), 'w') as f:
+      818:         json.dump({"total": len(cem_list), "cemeteries": cem_list}, f, indent=2)
+      819: 
+
+[register_harmony.csv rows]:
+  {"row_kind": "cemetery", "cemetery_id": 1, "name": "Fork Branch Cemetery", "locality": "Dover", "county": "Kent", "state": "DE", "latitude": 39.1912, "longitude": -75.5681, "affiliation": "Nanticoke & Moor Community", "historical_notes": "Primary historical burial ground for the Cheswold Moor community dating back to the 18th century.", "place_id": 75, "tombstone_count": 95, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 2, "name": "Immanuel Union United Methodist Cemetery", "locality": "Cheswold", "county": "Kent", "state": "DE", "latitude": 39.2173, "longitude": -75.5864, "affiliation": "Moor Community Church", "historical_notes": "Central church and burial ground for the Cheswold community, founded in 1880.", "place_id": 76, "tombstone_count": 0, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 3, "name": "Forest Grove Seventh-day Adventist Cemetery", "locality": "Dinahs Corner / Dover", "county": "Kent", "state": "DE", "latitude": 39.1834, "longitude": -75.6125, "affiliation": "Moor Community SDA", "historical_notes": "Burial site for Moor families who established the Forest Grove SDA Church in the late 19th century.", "place_id": 77, "tombstone_count": 0, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 4, "name": "Millsboro Seventh-day Adventist Cemetery", "locality": "Millsboro", "county": "Sussex", "state": "DE", "latitude": 38.5898, "longitude": -75.2924, "affiliation": "Nanticoke Community SDA", "historical_notes": "Major burial site for Nanticoke Indian families in Sussex County (Harmon, Street, Clark, Davis).", "place_id": 78, "tombstone_count": 1, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 5, "name": "Israel United Methodist Cemetery", "locality": "Millsboro / Indian River Hundred", "county": "Sussex", "state": "DE", "latitude": 38.6189, "longitude": -75.2285, "affiliation": "Nanticoke Indian Community", "historical_notes": "Established by Nanticoke families in the Indian River area; historic church and cemetery.", "place_id": 79, "tombstone_count": 5, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 6, "name": "John Wesley United Methodist Cemetery", "locality": "Milford / River Road", "county": "Sussex", "state": "DE", "latitude": 38.8954, "longitude": -75.3852, "affiliation": "African American & Moor", "historical_notes": "Historic African American and Moor congregation cemetery.", "place_id": 80, "tombstone_count": 2, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 7, "name": "Bethel AME Cemetery", "locality": "Smyrna / Centreville", "county": "Kent", "state": "DE", "latitude": 39.2998, "longitude": -75.6044, "affiliation": "African Methodist Episcopal", "historical_notes": "Historic AME burial ground serving Kent County families.", "place_id": 81, "tombstone_count": 2, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 8, "name": "Lawnside Cemetery", "locality": "Woodstown", "county": "Salem", "state": "NJ", "latitude": 39.6515, "longitude": -75.3282, "affiliation": "Historic Black Community", "historical_notes": "Primary burial ground for South Jersey Native/Black tri-racial families in Salem County.", "place_id": 82, "tombstone_count": 2, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 9, "name": "Gouldtown Memorial Park & Cemetery", "locality": "Gouldtown / Fairfield", "county": "Cumberland", "state": "NJ", "latitude": 39.4218, "longitude": -75.1874, "affiliation": "Gouldtown Tri-Racial Settlement", "historical_notes": "Dating from the early 1700s, legendary settlement founded by Benjamin Gould and Elizabeth Adams.", "place_id": 83, "tombstone_count": 1, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 10, "name": "Union Memorial Cemetery", "locality": "Federalsburg", "county": "Caroline", "state": "MD", "latitude": 38.6948, "longitude": -75.7724, "affiliation": "Eastern Shore Community", "historical_notes": "Burial site for Delmarva peninsula families straddling Delaware and Maryland borders.", "place_id": 84, "tombstone_count": 0, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 11, "name": "Christ's Church Cemetery", "locality": "Dover", "county": "Kent", "state": "DE", "latitude": 39.1582, "longitude": -75.5244, "affiliation": "Episcopal / Historic", "historical_notes": "Historic cemetery in Dover containing early community burials.", "place_id": 85, "tombstone_count": 1, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 12, "name": "Evergreen Cemetery", "locality": "Camden", "county": "Kent", "state": "DE", "latitude": 39.1176, "longitude": -75.5413, "affiliation": "Public / Historic", "historical_notes": "Historic cemetery serving Kent County families.", "place_id": 86, "tombstone_count": 1, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "cemetery", "cemetery_id": 13, "name": "Cuff Family Cemetery", "locality": "Salem County", "county": "Salem", "state": "NJ", "latitude": 39.5667, "longitude": -75.4667, "affiliation": "Cuff Family Private Cemetery", "historical_notes": "Private burial plot for the Cuff family of Salem County, NJ.", "place_id": 87, "tombstone_count": 1, "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "place", "cemetery_id": "", "name": "Harmony United Methodist Cemetery", "locality": "", "county": "Sussex", "state": "DE", "latitude": 38.612, "longitude": -75.215, "affiliation": "", "historical_notes": "Historic cemetery of Harmony United Methodist Church in Indian River Hundred.", "place_id": 89, "tombstone_count": "", "standardized_name": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "place_type": "cemetery", "parent_place_id": 30, "country": "USA", "fact_id": "", "person_id": "", "person_name": "", "fact_type": "", "date_string": "", "place_string": "", "value_string": "", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 11674, "person_id": 17, "person_name": "Martha A. Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 11829, "person_id": 977, "person_name": "Nathaniel Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 11830, "person_id": 980, "person_name": "Joshua H Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 11864, "person_id": 1686, "person_name": "Jane Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12332, "person_id": 7821, "person_name": "Ellen Gould Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12384, "person_id": 8930, "person_name": "David W. Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12401, "person_id": 9407, "person_name": "David Roland Harmon Sr", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12440, "person_id": 10252, "person_name": "Daniel Harman", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12441, "person_id": 10253, "person_name": "David Harman", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12442, "person_id": 10258, "person_name": "David Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12460, "person_id": 10533, "person_name": "Ellen Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12461, "person_id": 10535, "person_name": "Daniel Harmon", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+  {"row_kind": "fact", "cemetery_id": "", "name": "", "locality": "", "county": "", "state": "", "latitude": "", "longitude": "", "affiliation": "", "historical_notes": "", "place_id": 89, "tombstone_count": "", "standardized_name": "", "place_type": "", "parent_place_id": "", "country": "", "fact_id": 12498, "person_id": 11240, "person_name": "George H. Webb", "fact_type": "Burial", "date_string": "28 Aug 1913", "place_string": "Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware", "value_string": "buried 28 Aug 1913 in Harmony cemetery", "photo_id": "", "document_type": "", "subtype": "", "category": "", "subject_names": ""}
+
+------------------------------------------------------------------------
+SECTION C: TREE-HIDE FOLLOW-UP (PR #90)
+------------------------------------------------------------------------
+[C1] PR #90 hide mechanism in repo:
+  * Helper `frontend/src/utils/photoVisibility.js`:
+      1: // Pedigree/family-tree chart images (subtype 'pedigree_chart') are kept in
+      2: // the data and stay reachable by direct record access, but they are never
+      3: // surfaced in public photo views: galleries, surname portals, profile photo
+      4: // sections, photo counts, and search results. (Ruling 2026-12-03.)
+      5: export function isHiddenTreePhoto(photo) {
+      6:   return !!photo && photo.subtype === 'pedigree_chart';
+      7: }
+      8: 
+      9: export function visiblePhotos(photos) {
+      10:   return (photos || []).filter(p => !isHiddenTreePhoto(p));
+      11: }
+  * Consumer components importing photoVisibility.js:
+      - frontend/src/components/PhotoGallery.jsx (lines 6, 79, 107, 112, 129, 147)
+      - frontend/src/components/SurnamePortalView.jsx (lines 10, 43, 84)
+      - frontend/src/components/PersonProfileView.jsx (lines 21, 82)
+      - frontend/src/components/PersonProfileDrawer.jsx (lines 7, 44, 200, 202, 206)
+      - frontend/src/components/CommandPalette.jsx (lines 4, 42, 46)
+
+[C2] Live unified_photo_catalog records with document_type='family_tree' (total=416):
+  * Outside document_type='family_tree' with subtype='pedigree_chart': 0
+  * photo_id=78 | subtype=historical_portrait | category=people | title_or_subject='Attix_Gloria_Carney.jpg' | primary_person_id=3982 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=94 | subtype=historical_portrait | category=people | title_or_subject='Bass_Kathryn_Smith.jpg' | primary_person_id=2971 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=98 | subtype=pedigree_chart | category=family_trees | title_or_subject='Beckett_John_Herman_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=101 | subtype=pedigree_chart | category=family_trees | title_or_subject='Bedell_Elsie_Greenage_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=112 | subtype=historical_portrait | category=people | title_or_subject='Bernadina_Yvonne_Raymond.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=117 | subtype=historical_portrait | category=people | title_or_subject='Bessellieu_Constance_Mosley.jpg' | primary_person_id=3347 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=131 | subtype=group_portrait | category=people | title_or_subject='Blakey_Katus_And_Thelma.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=133 | subtype=historical_portrait | category=people | title_or_subject='Blakey_Thelma_Mosley.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=149 | subtype=pedigree_chart | category=family_trees | title_or_subject='Bordley_Maybelle_Durham_Ancestry.jpg' | primary_person_id=2751 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=150 | subtype=pedigree_chart | category=family_trees | title_or_subject='Boswell_Arnold_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=155 | subtype=historical_portrait | category=people | title_or_subject='Brandon_Homayouni.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=158 | subtype=historical_portrait | category=people | title_or_subject='Bumbray_Ralph.jpg' | primary_person_id=5967 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=162 | subtype=pedigree_chart | category=family_trees | title_or_subject='Burton_Ella_Mosley_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=163 | subtype=pedigree_chart | category=family_trees | title_or_subject='Burton_Fondela_Ancestry.jpg' | primary_person_id=3459 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=165 | subtype=pedigree_chart | category=family_trees | title_or_subject='Burton_Harry_Cjr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=171 | subtype=pedigree_chart | category=family_trees | title_or_subject='Bush_Edward_Bancestry.jpg' | primary_person_id=11450 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=180 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carey_Charles_Howard_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=182 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carey_Della_Ridgway_Ancestry.jpg' | primary_person_id=3536 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=195 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Agnes_Ancestry.jpg' | primary_person_id=346 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=204 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Diane_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=214 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Etta_Bancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=221 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Goldie_Ancestry.jpg' | primary_person_id=345 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=229 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Isaiah_Zed_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=251 | subtype=historical_portrait | category=people | title_or_subject='Carney_Larry_S.jpg' | primary_person_id=3580 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=252 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Larry_Sancestry.jpg' | primary_person_id=3580 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=253 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Lawrence_Ancestry.jpg' | primary_person_id=3604 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=256 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Leroy_And_Millie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=260 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Leroy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=261 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Lincoln_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=270 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Nolan_And_Patricia_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=275 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Norman_Frazier_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=280 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Rebecca_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=282 | subtype=historical_portrait | category=people | title_or_subject='Carney_Robert_Jancestery.jpg' | primary_person_id=3905 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=285 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Robert_James_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=302 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Ted_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=303 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Thelma_Ancestry.jpg' | primary_person_id=319 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=305 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Wanda_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=310 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_William_Aancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=318 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_Agnes_Letitia_Ancestry.jpg' | primary_person_id=6812 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=333 | subtype=group_portrait | category=people | title_or_subject='Carter_Geo_Wash_Family.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=334 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_George_Calvin_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=361 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_John_Clayton_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=363 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_John_Cyrus_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=365 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_Lethia_Coker_Ancestry.jpg' | primary_person_id=3999 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=373 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_Rita_Ancestry.jpg' | primary_person_id=4559 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=379 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carter_Suzette_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=392 | subtype=pedigree_chart | category=family_trees | title_or_subject='Chambers_Hazel_Ancestry.jpg' | primary_person_id=5082 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=419 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ciscero_Mary_Hughes_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=422 | subtype=pedigree_chart | category=family_trees | title_or_subject='Clark_Bernetta_Ancestry.jpg' | primary_person_id=4019 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=424 | subtype=pedigree_chart | category=family_trees | title_or_subject='Clark_Edna_Wright_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=433 | subtype=pedigree_chart | category=family_trees | title_or_subject='Clark_Norman_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=453 | subtype=pedigree_chart | category=family_trees | title_or_subject='Clark_William_Russell_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=469 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Adam_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=472 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Arlena_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=475 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Carlton_Jr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=482 | subtype=historical_portrait | category=people | title_or_subject='Coker_Donald_Gancstry.jpg' | primary_person_id=135 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=484 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Franklin_Eugene_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=485 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Glendora_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=499 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Myloni_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=500 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Nathan_Ancestry.jpg' | primary_person_id=4178 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=503 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Nellie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=504 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Randy_Dale_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=512 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coker_Rosella_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=524 | subtype=pedigree_chart | category=family_trees | title_or_subject='Conley_Alice_May_Morgan_Ancestry.jpg' | primary_person_id=4399 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=531 | subtype=pedigree_chart | category=family_trees | title_or_subject='Cooper_Charles_Edward_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=550 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coursey_Marshall_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=551 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coward_Edward_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=555 | subtype=pedigree_chart | category=family_trees | title_or_subject='Coward_William_Hancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=572 | subtype=pedigree_chart | category=family_trees | title_or_subject='Cuff_Theodore_Gancestry.jpg' | primary_person_id=2737 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=575 | subtype=historical_portrait | category=people | title_or_subject='Cuff_Margaret_Aka_Kuff.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=579 | subtype=pedigree_chart | category=family_trees | title_or_subject='Custis_Parker_Ancestry.jpg' | primary_person_id=4603 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=602 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Anna_Catherine_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=603 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Betty_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=608 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Clarence_Ancestry.jpg' | primary_person_id=10813 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=610 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Doris_Colleen_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=615 | subtype=historical_document | category=family_trees | title_or_subject='Davis_Grace_Wilson_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=618 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Harrys_Child_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=626 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Hersel_Ancestry.jpg' | primary_person_id=8158 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=634 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Lillian_Ancestry.jpg' | primary_person_id=8789 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=641 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Olivia_Ancestry.jpg' | primary_person_id=8524 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=647 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Reginald_Ancestry.jpg' | primary_person_id=9146 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=662 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Robert_Nchildren_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=666 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Rock_Anthony_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=687 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_Walter_Alonzo_Ancestry.jpg' | primary_person_id=8576 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=692 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_William_Hancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=693 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_William_Hen_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=694 | subtype=historical_portrait | category=people | title_or_subject='Davis_William_Henry.jpg' | primary_person_id=4997 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=696 | subtype=pedigree_chart | category=family_trees | title_or_subject='Davis_William_Henry_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=709 | subtype=pedigree_chart | category=family_trees | title_or_subject='Day_Helen_Johnson_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=712 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dean_Anna_Elizabeth_Ancestry.jpg' | primary_person_id=4780 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=719 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dean_James_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=726 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dean_Theresa_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=729 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dean_William_Albert_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=730 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dean_William_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=731 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dee_Ellis_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=735 | subtype=pedigree_chart | category=family_trees | title_or_subject='Dixon_Joan_Ancestry.jpg' | primary_person_id=4802 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=738 | subtype=pedigree_chart | category=family_trees | title_or_subject='Downs_Dorothy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=741 | subtype=pedigree_chart | category=family_trees | title_or_subject='Drain_Donelda_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=745 | subtype=pedigree_chart | category=family_trees | title_or_subject='Drain_Robert_And_Eunice_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=747 | subtype=pedigree_chart | category=family_trees | title_or_subject='Drain_Sallie_Ann_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=748 | subtype=pedigree_chart | category=family_trees | title_or_subject='Drain_Wilton_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=750 | subtype=pedigree_chart | category=family_trees | title_or_subject='Duker_Troy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=762 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Archie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=768 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Benjamin_Rancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=771 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Brian_Ancestry.jpg' | primary_person_id=5015 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=778 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Carolyn_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=790 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Donald_Marvin_Ancestry.jpg' | primary_person_id=4906 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=791 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Dorothy_Eancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=792 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Dorothy_Wancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=795 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Elisha_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=801 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Emma_Eliza_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=805 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Ernest_Winfield_Ancestry.jpg' | primary_person_id=1033 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=811 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Floyds_Child_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=817 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Gertrude_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=820 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Harlan_Ancestry.jpg' | primary_person_id=5008 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=824 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Harold_Francis_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=830 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Iona_Ancestry.jpg' | primary_person_id=4902 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=836 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Isaiah_Ancestry.jpg' | primary_person_id=326 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=841 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_James_Hartley_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=842 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Janet_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=843 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Joan_Ancestry.jpg' | primary_person_id=4928 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=848 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Kmarella_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=853 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Lawrence_And_Pearlschildren_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=860 | subtype=group_portrait | category=people | title_or_subject='Durham_Luther_Family.jpg' | primary_person_id=2756 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=863 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Margaret_Ancestry.jpg' | primary_person_id=1336 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=864 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Marian_Ramona_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=866 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Marshall_Ellis_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=867 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Marvel_Jr_2_Ancestry.jpg' | primary_person_id=5534 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=868 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Mary_Carter_Ancestry.jpg' | primary_person_id=5007 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=876 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Minnie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=885 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Orda_Arbana_Ancestry.jpg' | primary_person_id=5214 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=892 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Preston_And_Mildredschild_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=897 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Raymond_Eancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=898 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Raymond_Hancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=906 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Robert_Elisha_Ancestry.jpg' | primary_person_id=5027 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=908 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Samuel_And_Sarah_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=910 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Samuel_Hjr_Ancestry.jpg' | primary_person_id=1003 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=911 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Sarah_Vancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=912 | subtype=historical_portrait | category=documents | title_or_subject='Durham_Sarah_Vancestry_2.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=913 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Shallie_Marie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=916 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Sonja_Ancestry.jpg' | primary_person_id=4884 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=923 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Walter_Elias_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=954 | subtype=group_portrait | category=people | title_or_subject='Enoch_Mdurham_Family_2.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=955 | subtype=group_portrait | category=people | title_or_subject='Enoch_Durham_Family.jpg' | primary_person_id=2742 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=973 | subtype=pedigree_chart | category=family_trees | title_or_subject='Farmer_Grace_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=976 | subtype=pedigree_chart | category=family_trees | title_or_subject='Farmer_Marian_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=985 | subtype=pedigree_chart | category=family_trees | title_or_subject='Faulkner_Alma_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1010 | subtype=pedigree_chart | category=family_trees | title_or_subject='Gilbert_Esther_Muntz_Ancestry.jpg' | primary_person_id=6642 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1021 | subtype=group_portrait | category=people | title_or_subject='Gould_Jesse_And_Mariechildren_An.jpg' | primary_person_id=5560 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1025 | subtype=pedigree_chart | category=family_trees | title_or_subject='Gould_Sherwood_And_Sophiechildrens_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1041 | subtype=pedigree_chart | category=family_trees | title_or_subject='Green_Alexanderchild_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1045 | subtype=pedigree_chart | category=family_trees | title_or_subject='Green_Oliverchild_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1046 | subtype=pedigree_chart | category=family_trees | title_or_subject='Green_Rosa_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1049 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_Elsie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1052 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_Frieda_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1056 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_Harold_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1057 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_Hattie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1062 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_Naomi_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1066 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_Paulchild_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1068 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_William_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1069 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greewich_Mary_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1073 | subtype=pedigree_chart | category=family_trees | title_or_subject='Gregg_Lorraine_Johnson_Ancestry.jpg' | primary_person_id=3230 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1077 | subtype=pedigree_chart | category=family_trees | title_or_subject='Gross_Lois_Ancestry.jpg' | primary_person_id=5184 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1080 | subtype=pedigree_chart | category=family_trees | title_or_subject='Gross_Robert_Jr_Ancestry.jpg' | primary_person_id=5862 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1104 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hall_Radia_Ancestry.jpg' | primary_person_id=5891 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1116 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hansley_Dorothy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1128 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hanzer_James_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1131 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hanzer_Marshall_Eancestry.jpg' | primary_person_id=10704 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1149 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Anna_Nancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1158 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Constance_Ancestry.jpg' | primary_person_id=8790 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1164 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Elincoln_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1172 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Fedora_Ancestry.jpg' | primary_person_id=6073 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1175 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Ferdinand_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1178 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Gloria_Ancestry.jpg' | primary_person_id=793 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1180 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Gussie_Lancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1184 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Herbert_Ancestry.jpg' | primary_person_id=9921 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1186 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Isaac_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1187 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Isaac_Mancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1190 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Janie_Bessie_Ancestry.jpg' | primary_person_id=11192 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1191 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_John_Wancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1192 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_John_Wesley_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1194 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Laura_Eancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1196 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Leston_Ancestry.jpg' | primary_person_id=771 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1201 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Macklin_Ancestry.jpg' | primary_person_id=4634 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1205 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Nancy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1209 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Philena_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1210 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Ralph_Bancestry.jpg' | primary_person_id=5979 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1212 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Reese_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1214 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Rosa_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1216 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Rufus_Percy_Ancestry.jpg' | primary_person_id=6255 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1220 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Sacajawea_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1222 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Sarah_Pancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1226 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Wsylvester_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1233 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Warren_And_Linda_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1239 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Warren_Bjr_Ancestry.jpg' | primary_person_id=793 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1240 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Warren_Bsr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1243 | subtype=pedigree_chart | category=family_trees | title_or_subject='Harmon_Wilbur_Ancestry.jpg' | primary_person_id=9920 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1252 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hart_Linda_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1259 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hilton_Gladys_Dean_Ancestry.jpg' | primary_person_id=4946 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1262 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hitchens_Donald_Jr_Ancestry.jpg' | primary_person_id=6117 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1265 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hitchens_Madeline_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1266 | subtype=historical_document | category=family_trees | title_or_subject='Hitchens_Reginald_Ancestry.gif' | primary_person_id=7833 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1282 | subtype=pedigree_chart | category=family_trees | title_or_subject='Houston_Carol_Cuff_Ancestry.jpg' | primary_person_id=4468 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1284 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hughes_Charlotte_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1285 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hughes_Fred_Willard_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1286 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hughes_Karen_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1326 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Caroline_Coker_Ancestry.jpg' | primary_person_id=419 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1328 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Charlotte_Ingram_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1331 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Clifford_Tancestry.jpg' | primary_person_id=6115 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1332 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Delilah_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1334 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Frances_And_Araminta_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1340 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Geraldine_Ancestry.jpg' | primary_person_id=9968 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1343 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Hazel_Tancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1348 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Jenny_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1349 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Jenny_Pancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1351 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Layman_Ancestry.jpg' | primary_person_id=6163 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1353 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Layton_Ancestry.jpg' | primary_person_id=6133 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1354 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Levin_Ancestry.jpg' | primary_person_id=118 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1359 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Mary_Eliz_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1361 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Mildred_Ancestry.jpg' | primary_person_id=6173 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1366 | subtype=pedigree_chart | category=family_trees | title_or_subject='Jackson_Preston_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1376 | subtype=historical_document | category=family_trees | title_or_subject='Jesse_Dean_Ancestry_2.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1381 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Arthur_Bancestry.jpg' | primary_person_id=746 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1383 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Barbara_Ancestry.jpg' | primary_person_id=8504 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1384 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Carrie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1385 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Clarence_And_Fannie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1389 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Clifford_Ancestry.jpg' | primary_person_id=6264 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1396 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Eldrege_Rancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1411 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_James_And_Lucy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1421 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Lillie_Mae_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1437 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Return_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1450 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnson_Willis_Rancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1455 | subtype=pedigree_chart | category=family_trees | title_or_subject='Johnston_James_Wancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1467 | subtype=pedigree_chart | category=family_trees | title_or_subject='Kimmey_Rebecca_Ancestry.jpg' | primary_person_id=2348 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1482 | subtype=pedigree_chart | category=family_trees | title_or_subject='Loatman_Edith_Durham_Ancestry.jpg' | primary_person_id=2753 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1486 | subtype=pedigree_chart | category=family_trees | title_or_subject='Loatman_Leon_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1489 | subtype=pedigree_chart | category=family_trees | title_or_subject='Loatman_Orietta_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1492 | subtype=pedigree_chart | category=family_trees | title_or_subject='Loatman_Oscar_And_Helen_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1502 | subtype=pedigree_chart | category=family_trees | title_or_subject='Lockman_William_And_Sadie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1510 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mary_Agnes_Clark_Drain_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1511 | subtype=pedigree_chart | category=family_trees | title_or_subject='Massari_Diane_Reed_Ancestry.jpg' | primary_person_id=6378 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1518 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mc_Henry_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1523 | subtype=pedigree_chart | category=family_trees | title_or_subject='Meyers_Dorothy_Ancestry.jpg' | primary_person_id=6373 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1532 | subtype=pedigree_chart | category=family_trees | title_or_subject='Miller_Debrix_Ancestry.jpg' | primary_person_id=175 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1533 | subtype=pedigree_chart | category=family_trees | title_or_subject='Miller_Edward_Sancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1534 | subtype=pedigree_chart | category=family_trees | title_or_subject='Miller_Eliz_Parrish_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1537 | subtype=pedigree_chart | category=family_trees | title_or_subject='Miller_Jon_Lloyd_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1545 | subtype=pedigree_chart | category=family_trees | title_or_subject='Monts_Cheryl_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1558 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Creed_And_Dot_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1562 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Frances_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1564 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Frances_Henrietta_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1567 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Harriet_Ancestry.jpg' | primary_person_id=6515 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1576 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Harry_Njr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1577 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Harvey_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1587 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Mary_Eancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1595 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Nelson_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1597 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Raymond_And_Mary_Vancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1601 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morgan_Thelma_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1605 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Archie_And_Cora_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1609 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Arzelia_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1612 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Charles_And_Isabella_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1615 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_David_And_Eliza_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1621 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Earl_Gancestry.jpg' | primary_person_id=6427 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1624 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Janice_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1626 | subtype=historical_document | category=family_trees | title_or_subject='Morris_Janice_Ancestry_var2.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1627 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Jean_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1634 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Mary_Agnes_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1637 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Noah_Oancestry.jpg' | primary_person_id=8344 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1640 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Radia_Hall_Ancestry.jpg' | primary_person_id=6439 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1644 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Sylvia_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1645 | subtype=pedigree_chart | category=family_trees | title_or_subject='Morris_Walter_Roland_Ancestry.jpg' | primary_person_id=6377 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1651 | subtype=historical_portrait | category=people | title_or_subject='Mosley_William_Du_Pont.jpg' | primary_person_id=10391 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1655 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Albert_And_Harriett_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1659 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Albert_Pancestry.jpg' | primary_person_id=1076 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1661 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Andrew_Ancestry.jpg' | primary_person_id=6615 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1664 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Anna_Mae_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1681 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Benjamin_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1690 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Calvin_Lancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1692 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Carlton_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1693 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Charles_And_Adeline_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1697 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Charles_Milton_And_Mae_Sammons_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1702 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Clara_Jean_Ancestry.jpg' | primary_person_id=359 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1707 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Edith_Pearl_Ancestry.jpg' | primary_person_id=6741 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1708 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Elisha_And_Emma_Durham_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1710 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Elmer_Jr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1712 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Ephraim_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1717 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Floyd_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1723 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Hazel_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1724 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_James_And_Sherren_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1730 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_James_Edward_And_Dorothy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1732 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_James_Paris_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1733 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Karen_Hughes_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1737 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Kermit_Ancestry.jpg' | primary_person_id=6607 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1763 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Maurice_Ancestry.jpg' | primary_person_id=8589 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1768 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Myrtle_Ancestry.jpg' | primary_person_id=8223 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1771 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Norah_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1801 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Roland_And_Marie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1808 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Sharon_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1826 | subtype=pedigree_chart | category=family_trees | title_or_subject='Mosley_Wilbert_Dancestry.jpg' | primary_person_id=2624 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1835 | subtype=historical_document | category=family_trees | title_or_subject='Mosley_Willard_Ancestry_2.jpg' | primary_person_id=6794 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1846 | subtype=pedigree_chart | category=family_trees | title_or_subject='Munson_Charles_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1855 | subtype=pedigree_chart | category=family_trees | title_or_subject='Muntz_Esther_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1864 | subtype=pedigree_chart | category=family_trees | title_or_subject='Murray_Gail_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1877 | subtype=pedigree_chart | category=family_trees | title_or_subject='Newlin_Aubrey_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1884 | subtype=pedigree_chart | category=family_trees | title_or_subject='Norwood_Charles_Aancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1885 | subtype=pedigree_chart | category=family_trees | title_or_subject='Norwood_Chief_Tancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1888 | subtype=pedigree_chart | category=family_trees | title_or_subject='Norwood_Delilah_Nancestry.jpg' | primary_person_id=6823 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1889 | subtype=pedigree_chart | category=family_trees | title_or_subject='Norwood_Fred_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1897 | subtype=pedigree_chart | category=family_trees | title_or_subject='Norwood_Samuel_Bancestry.jpg' | primary_person_id=10651 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1899 | subtype=pedigree_chart | category=family_trees | title_or_subject='Norwood_Sarah_Ancestry.jpg' | primary_person_id=7984 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1903 | subtype=pedigree_chart | category=family_trees | title_or_subject='Olin_Eleanor_Carney_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1911 | subtype=pedigree_chart | category=family_trees | title_or_subject='Parrish_Marion_Lpritchett_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1919 | subtype=historical_document | category=family_trees | title_or_subject='Paxton_Frances_Morgan_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1984 | subtype=pedigree_chart | category=family_trees | title_or_subject='Pickrem_Frank_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1989 | subtype=pedigree_chart | category=family_trees | title_or_subject='Pierce_Alfred_Hsr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=1997 | subtype=pedigree_chart | category=family_trees | title_or_subject='Pierce_Enos_Wancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2006 | subtype=pedigree_chart | category=family_trees | title_or_subject='Pierce_Nathaniel_Msr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2032 | subtype=pedigree_chart | category=family_trees | title_or_subject='Pritchett_Lizzie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2045 | subtype=pedigree_chart | category=family_trees | title_or_subject='Reed_Allen_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2046 | subtype=historical_document | category=family_trees | title_or_subject='Reed_Amy_Ancestry_2.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2049 | subtype=pedigree_chart | category=family_trees | title_or_subject='Reed_Charles_Jr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2057 | subtype=pedigree_chart | category=family_trees | title_or_subject='Reed_Elizabeth_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2063 | subtype=pedigree_chart | category=family_trees | title_or_subject='Reed_Leola_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2082 | subtype=pedigree_chart | category=family_trees | title_or_subject='Reed_Walter_Allen_Jr_Ancestry.jpg' | primary_person_id=7012 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2099 | subtype=pedigree_chart | category=family_trees | title_or_subject='Richardson_William_Jr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2100 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ricketts_Stacie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2121 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Ben_And_Bird_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2132 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Dorothy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2134 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Gertrude_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2138 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Jennifer_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2141 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Jeremiah_Jack_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2146 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Lewis_Nancestry.jpg' | primary_person_id=7044 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2148 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Morris_Cancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2160 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Sarah_Eancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2163 | subtype=group_portrait | category=people | title_or_subject='Ridgeway_Teen_Family.jpg' | primary_person_id=6621 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2168 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Winfield_Jr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2172 | subtype=pedigree_chart | category=family_trees | title_or_subject='Robinson_Isabella_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2181 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Alfred_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2182 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Alfred_Pancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2183 | subtype=group_portrait | category=people | title_or_subject='Sammons_Ben_And_Sarah_Miller.jpg' | primary_person_id=2246 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2187 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Blonnie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2188 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Blonnie_Vera_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2190 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Carmella_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2191 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Caroline_Carney_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2195 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Charles_Eancestry.jpg' | primary_person_id=744 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2199 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Corinne_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2202 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Edith_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2218 | subtype=historical_document | category=family_trees | title_or_subject='Sammons_Luther_Ancestry.gif' | primary_person_id=10127 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2222 | subtype=historical_document | category=family_trees | title_or_subject='Sammons_Mary_Munce_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2227 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Matty_Wade_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2240 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Oscar_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2247 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Stanley_Ancestry.jpg' | primary_person_id=7310 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2250 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sammons_Ulysses_And_Delores_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2258 | subtype=pedigree_chart | category=family_trees | title_or_subject='Seeney_Forest_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2264 | subtype=pedigree_chart | category=family_trees | title_or_subject='Seeney_James_Harold_Ancestry.jpg' | primary_person_id=7474 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2268 | subtype=pedigree_chart | category=family_trees | title_or_subject='Seeney_Richard_Lancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2275 | subtype=pedigree_chart | category=family_trees | title_or_subject='Simons_George_Henry_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2276 | subtype=pedigree_chart | category=family_trees | title_or_subject='Smith_Beulah_Ancestry.jpg' | primary_person_id=2973 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2289 | subtype=group_portrait | category=people | title_or_subject='Sterrett_John_Albert_Family.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2292 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sterrett_Paris_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2294 | subtype=pedigree_chart | category=family_trees | title_or_subject='Sterrett_Susan_Ancestry.jpg' | primary_person_id=7450 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2308 | subtype=historical_document | category=family_trees | title_or_subject='Street_Gertrude_Ancestry.gif' | primary_person_id=11232 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2315 | subtype=pedigree_chart | category=family_trees | title_or_subject='Street_Levi_Ancestry.jpg' | primary_person_id=7518 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2322 | subtype=historical_document | category=family_trees | title_or_subject='Street_Mildred_Ancestry.gif' | primary_person_id=424 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2323 | subtype=pedigree_chart | category=family_trees | title_or_subject='Street_Pocahontas_Hattie_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2330 | subtype=pedigree_chart | category=family_trees | title_or_subject='Streett_William_Eancestry.jpg' | primary_person_id=7494 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2353 | subtype=historical_portrait | category=people | title_or_subject='Theberge.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2356 | subtype=pedigree_chart | category=family_trees | title_or_subject='Thomas_Ralph_Ancestry.jpg' | primary_person_id=2814 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2362 | subtype=historical_document | category=family_trees | title_or_subject='Thompson_Asbury_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2364 | subtype=historical_document | category=family_trees | title_or_subject='Thompson_Bart_Ancestry.gif' | primary_person_id=7878 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2368 | subtype=group_portrait | category=people | title_or_subject='Thompson_John_Family.jpg' | primary_person_id=8679 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2369 | subtype=pedigree_chart | category=family_trees | title_or_subject='Thorp_Orietta_Durham_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2392 | subtype=historical_document | category=family_trees | title_or_subject='Webster_Ida_Carter_Ancestry.gif' | primary_person_id=8111 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2457 | subtype=pedigree_chart | category=family_trees | title_or_subject='Williams_Dorothy_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2463 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wilson_Anna_Jeanette_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2472 | subtype=historical_document | category=family_trees | title_or_subject='Wilson_Clarence_Ancestry.gif' | primary_person_id=7905 | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2479 | subtype=historical_document | category=family_trees | title_or_subject='Wilson_Hcjr_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2491 | subtype=historical_document | category=family_trees | title_or_subject='Wilson_Lillian_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2495 | subtype=historical_document | category=family_trees | title_or_subject='Wilson_Lillian_Pierce_Ancestry.gif' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2519 | subtype=pedigree_chart | category=family_trees | title_or_subject='Winston_Delores_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2524 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Anna_Ridgeway_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2525 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Arthur_Elwood_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2528 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Cornelia_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2531 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Eliz_Patience_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2539 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Harry_Jr_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2550 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Oscar_And_Emily_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2555 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Reba_Ancestry.jpg' | primary_person_id=7979 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2570 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Walter_Tancestry.jpg' | primary_person_id=2471 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2571 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_Warren_Talbert_Ancestry.jpg' | primary_person_id=495 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2574 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_William_And_Edna_Hall_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2576 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wright_William_And_Kathleen_Jackson_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2660 | subtype=pedigree_chart | category=family_trees | title_or_subject='Blanchfield_Joan_Johnson_Lineage_2_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2661 | subtype=pedigree_chart | category=family_trees | title_or_subject='Blount_Prisby_Descent_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2663 | subtype=pedigree_chart | category=family_trees | title_or_subject='Blount_Handsor_Lineage_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2673 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Carney_Wanda_Lineage_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2674 | subtype=pedigree_chart | category=family_trees | title_or_subject='Carney_Ernest_Clarence_Ancestry.jpg' | primary_person_id=969 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2676 | subtype=group_portrait | category=people | title_or_subject='Carney_Miller_Family.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2713 | subtype=group_portrait | category=people | title_or_subject='Cork_Perry_Family.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2818 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Walter_Lineage_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2820 | subtype=pedigree_chart | category=family_trees | title_or_subject='Durham_Enoch_D_Lineage_LineageChart.jpg' | primary_person_id=2742 | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2877 | subtype=pedigree_chart | category=family_trees | title_or_subject='Greenage_James_And_Harriett_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2880 | subtype=pedigree_chart | category=family_trees | title_or_subject='Hansor_Lineage_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2943 | subtype=pedigree_chart | category=family_trees | title_or_subject='Lynn_M_Carter_Lineage_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=2990 | subtype=historical_portrait | category=people | title_or_subject='Mollie_Steward.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3005 | subtype=group_portrait | category=people | title_or_subject='Munce_James_Family_1.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3006 | subtype=group_portrait | category=people | title_or_subject='Munce_James_Family_2.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3009 | subtype=pedigree_chart | category=family_trees | title_or_subject='Munce_James_Pancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3051 | subtype=historical_portrait | category=documents | title_or_subject='Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3052 | subtype=historical_portrait | category=documents | title_or_subject='Pierce_genealogy_sheet_02_courtesy_kimberly_mosley_moore.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3066 | subtype=group_portrait | category=people | title_or_subject='Pierce_Anthony_And_Louie_Family.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3100 | subtype=pedigree_chart | category=family_trees | title_or_subject='Reed_Haancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3103 | subtype=historical_portrait | category=people | title_or_subject='Reed_John_Afamily.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3115 | subtype=pedigree_chart | category=family_trees | title_or_subject='Ridgeway_Walter_Pancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3142 | subtype=pedigree_chart | category=family_trees | title_or_subject='Steward_Ancestry.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3148 | subtype=historical_document | category=family_trees | title_or_subject='Street_Willis_And_Anna_Ancestry_Probate_Will.jpg' | primary_person_id=None | visibility=VISIBLE | source=DB upc.subtype + live /api/photos.json (agree)
+  * photo_id=3223 | subtype=pedigree_chart | category=family_trees | title_or_subject='Wingate_Mosley_Descent_LineageChart.jpg' | primary_person_id=None | visibility=HIDDEN | source=DB upc.subtype + live /api/photos.json (agree)
+
+[C3] Sweep 22 match vs remaining live family_tree rows:
+  * Embedded sweep IDs matched in live document_type='family_tree': 22 / 22
+  * Embedded sweep IDs live subtype distribution: {"historical_document": 19, "historical_portrait": 3} (vs BATCH4i:394 note: 18 historical_document, 4 historical_portrait -> DRIFT on 1 record: 3148 or 912/3051/3052 count split is 19 historical_document + 3 historical_portrait)
+  * Embedded sweep IDs missing from live family_tree: []
+  * Live family_tree IDs NOT in embedded sweep 22: 394 (363 already hidden subtype='pedigree_chart', 31 non-pedigree_chart category='people' portraits/groups):
+      non-sweep visible: photo_id=78 | subtype=historical_portrait | category=people | title='Attix_Gloria_Carney.jpg'
+      non-sweep visible: photo_id=94 | subtype=historical_portrait | category=people | title='Bass_Kathryn_Smith.jpg'
+      non-sweep visible: photo_id=112 | subtype=historical_portrait | category=people | title='Bernadina_Yvonne_Raymond.jpg'
+      non-sweep visible: photo_id=117 | subtype=historical_portrait | category=people | title='Bessellieu_Constance_Mosley.jpg'
+      non-sweep visible: photo_id=131 | subtype=group_portrait | category=people | title='Blakey_Katus_And_Thelma.jpg'
+      non-sweep visible: photo_id=133 | subtype=historical_portrait | category=people | title='Blakey_Thelma_Mosley.jpg'
+      non-sweep visible: photo_id=155 | subtype=historical_portrait | category=people | title='Brandon_Homayouni.jpg'
+      non-sweep visible: photo_id=158 | subtype=historical_portrait | category=people | title='Bumbray_Ralph.jpg'
+      non-sweep visible: photo_id=251 | subtype=historical_portrait | category=people | title='Carney_Larry_S.jpg'
+      non-sweep visible: photo_id=282 | subtype=historical_portrait | category=people | title='Carney_Robert_Jancestery.jpg'
+      non-sweep visible: photo_id=333 | subtype=group_portrait | category=people | title='Carter_Geo_Wash_Family.jpg'
+      non-sweep visible: photo_id=482 | subtype=historical_portrait | category=people | title='Coker_Donald_Gancstry.jpg'
+      non-sweep visible: photo_id=575 | subtype=historical_portrait | category=people | title='Cuff_Margaret_Aka_Kuff.jpg'
+      non-sweep visible: photo_id=694 | subtype=historical_portrait | category=people | title='Davis_William_Henry.jpg'
+      non-sweep visible: photo_id=860 | subtype=group_portrait | category=people | title='Durham_Luther_Family.jpg'
+      non-sweep visible: photo_id=954 | subtype=group_portrait | category=people | title='Enoch_Mdurham_Family_2.jpg'
+      non-sweep visible: photo_id=955 | subtype=group_portrait | category=people | title='Enoch_Durham_Family.jpg'
+      non-sweep visible: photo_id=1021 | subtype=group_portrait | category=people | title='Gould_Jesse_And_Mariechildren_An.jpg'
+      non-sweep visible: photo_id=1651 | subtype=historical_portrait | category=people | title='Mosley_William_Du_Pont.jpg'
+      non-sweep visible: photo_id=2163 | subtype=group_portrait | category=people | title='Ridgeway_Teen_Family.jpg'
+      non-sweep visible: photo_id=2183 | subtype=group_portrait | category=people | title='Sammons_Ben_And_Sarah_Miller.jpg'
+      non-sweep visible: photo_id=2289 | subtype=group_portrait | category=people | title='Sterrett_John_Albert_Family.jpg'
+      non-sweep visible: photo_id=2353 | subtype=historical_portrait | category=people | title='Theberge.jpg'
+      non-sweep visible: photo_id=2368 | subtype=group_portrait | category=people | title='Thompson_John_Family.jpg'
+      non-sweep visible: photo_id=2676 | subtype=group_portrait | category=people | title='Carney_Miller_Family.jpg'
+      non-sweep visible: photo_id=2713 | subtype=group_portrait | category=people | title='Cork_Perry_Family.jpg'
+      non-sweep visible: photo_id=2990 | subtype=historical_portrait | category=people | title='Mollie_Steward.jpg'
+      non-sweep visible: photo_id=3005 | subtype=group_portrait | category=people | title='Munce_James_Family_1.jpg'
+      non-sweep visible: photo_id=3006 | subtype=group_portrait | category=people | title='Munce_James_Family_2.jpg'
+      non-sweep visible: photo_id=3066 | subtype=group_portrait | category=people | title='Pierce_Anthony_And_Louie_Family.jpg'
+      non-sweep visible: photo_id=3103 | subtype=historical_portrait | category=people | title='Reed_John_Afamily.jpg'
+
+[C4] Photo 3148 full record, current visibility, and attachments:
+  * upc row: {"photo_id": 3148, "category": "family_trees", "normalized_filename": "Street_Willis_And_Anna_Ancestry_Probate_Will.jpg", "original_filename": "mitsawokett_StreetWillis&AnnaAncestry.jpg", "local_image_path": "assets/archive_media/family_trees/Street_Willis_And_Anna_Ancestry_Probate_Will.jpg", "sha256_hash": "2423dc41ede8c65f12422bede83c2a2ac134bb0f93129b895eaf272d59e17636", "file_size_bytes": 68064, "mime_type": "image/jpeg", "subject_names": "Willis & Anna Ancestry Probate Will Street", "surname": "Street", "given_names": "Willis & Anna Ancestry Probate Will", "approximate_year": "1916", "document_type": "family_tree", "dataset_source": "mitsawokett", "source_url": "", "duplicate_cluster_id": "cluster_2423dc41ede8", "is_primary_copy": 1, "created_at": "2026-09-02 22:11:52", "canonical_photo_id": 3148, "dedup_type": "canonical", "asset_type": "document", "subtype": "historical_document", "confidence_score": 1.0, "contains_face": 0, "face_context": "none", "routing_target": "documents", "transcription": "1st: \"no children\"\n2nd: Willis L. STREET; Anna Jane HARMON\n3rd: Harry T. STREET; Mary Elizabeth THOMPSON; Isaac Wilson HARMON; Lavina Ann HARMON\n4th: Wingate T. STREET; Sarah Elizabeth HARMON; Jeremiah THOMPSON; Mary A. HOH (SP VAR); Isaac W. HARMON; Sarah Jane SOCKUME; Theodore P. HARMON; Ellen N. MILLER\n5th: Theophilus STREET and Patience JOHNSON (parents of Wingate T. STREET); William Coard HARMON and Sarah A. Hansor (SP VAR) (parents of Sarah Elizabeth HARMON); Wallace THOMPSON and Elizabeth H. (parents of Jeremiah THOMPSON); John C. HOH (SP VAR) and Mary A. JOHNSON (parents of Mary A. HOH); Ephraim HARMON and Eunice CARMEAN (parents of Isaac W. HARMON); Levin SOCKUME and Eunice W. RIDGEWAY (parents of Sarah Jane SOCKUME); John R. HARMON and Ellen Hanzer (SP VAR) (parents of Theodore P. HARMON); parents of Ellen N. MILLER blank.", "dates_mentioned": "[\"1916\"]", "flag_for_human_review": 0, "primary_person_id": null, "primary_person_name": null}
+  * Visibility today: VISIBLE (DB upc.subtype + live /api/photos.json (agree))
+  * person_photos attachments (count=0): []
+  * upc.primary_person_id: None (None)
+
+[C5] Exact follow-up hide set (size=22): [615, 912, 1266, 1376, 1626, 1835, 1919, 2046, 2218, 2222, 2308, 2322, 2362, 2364, 2392, 2472, 2479, 2491, 2495, 3051, 3052, 3148]
+[register_treehide.csv rows]:
+  {"photo_id": 615, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:8", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 912, "live_subtype": "historical_portrait", "live_category": "documents", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:19", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 1266, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:30", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 1376, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Computer-drawn research relationship diagram (Jesse Dean / Selah Oakey)", "sweep_source": "BATCH4i_trees_maps_cards.md:41", "in_hide_set": "yes", "reason": "Sweep read as computer-drawn relationship diagram; not a genuine document"}
+  {"photo_id": 1626, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:53", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 1835, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:64", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 1919, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:75", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2046, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:86", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2218, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:97", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2222, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:108", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2308, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:119", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2322, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:130", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2362, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:141", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2364, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:152", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2392, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:163", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2472, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:174", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2479, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:185", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2491, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:196", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 2495, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart screenshot (Mitsawokett.com computer-generated, 5 generations, names only)", "sweep_source": "BATCH4i_trees_maps_cards.md:207", "in_hide_set": "yes", "reason": "Sweep read as Mitsawokett 5-gen pedigree chart screenshot; not a genuine document"}
+  {"photo_id": 3051, "live_subtype": "historical_portrait", "live_category": "documents", "sweep_read": "Handwritten baby-book family-tree page (Ralph Umphrey Carter Jr, father's Carter side)", "sweep_source": "BATCH4i_trees_maps_cards.md:218", "in_hide_set": "yes", "reason": "Sweep read as baby-book family-tree page; not a genuine legal/vital document"}
+  {"photo_id": 3052, "live_subtype": "historical_portrait", "live_category": "documents", "sweep_read": "Handwritten baby-book family-tree page (Ralph Umphrey Carter Jr, mother's Pierce side)", "sweep_source": "BATCH4i_trees_maps_cards.md:232", "in_hide_set": "yes", "reason": "Sweep read as baby-book family-tree page; not a genuine legal/vital document"}
+  {"photo_id": 3148, "live_subtype": "historical_document", "live_category": "family_trees", "sweep_read": "Pedigree chart of Willis L. Street & Anna Jane Harmon, root box 'no children', NO will content despite Probate_Will filename", "sweep_source": "BATCH4i_trees_maps_cards.md:245 (finding line 400)", "in_hide_set": "yes", "reason": "Mislabeled Probate_Will exception from PR #90; sweep confirmed pure 5-gen pedigree chart"}
+
+========================================================================
+COMBINED AUDIT DIGEST (READ-ONLY)
+Branch: chore/combined-audit-detach-harmony-treehide
+========================================================================
+
+1. BASELINE COUNTS (GATE PASSED 9/9)
+   - persons: 3846 (expected 3846)
+   - facts: 25906 (expected 25906)
+   - citations: 35489 (expected 35489)
+   - relationships: 3920 (expected 3920)
+   - sources: 2720 (expected 2720)
+   - person_photos: 3165 (expected 3165)
+   - unified_photo_catalog: 2886 (expected 2886)
+   - fact_quality_flags: 79 (expected 79)
+   - upc_transcription_nonempty: 891 (expected 891)
+
+2. NULL COUNTS (KEYS & JOIN COLUMNS)
+   - person_photos.person_id: 0
+   - person_photos.photo_id: 0
+   - person_photos.is_primary: 0
+   - unified_photo_catalog.photo_id: 0
+   - unified_photo_catalog.primary_person_id: 1389
+   - facts.person_id: 0
+   - facts.place_id: 22208
+   - persons.person_id: 0
+   - places.place_id: 0
+   - citations.source_id: 22
+   - cemeteries.cemetery_id: 0
+   - cemeteries.place_id: 0
+   - cemeteries.name: 0
+   - cemeteries.state: 0
+   - tombstone_cemetery_links.photo_id: 0
+   - tombstone_cemetery_links.cemetery_id: 0
+
+3. FINGERPRINT SERIALIZATION (BYTE-FOR-BYTE SPEC)
+   - Formula: sha256(json.dumps({"person": <all persons columns dict>, "facts": [dict(fact_id, fact_type, date_string, place_string, value_string, place_id) ordered by fact_id ASC], "citations": [dict(citation_id, source_id, evidence_text) for citations on those facts ordered by citation_id ASC]}, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")).hexdigest()
+
+4. SECTION A: PHOTO-DETACH-1 POST-STATE VERIFICATION
+   - Ruled pairs (A1): ALL 4 CONFIRMED ABSENT from person_photos (0 rows remain, 0 upc.primary_person_id pointers): (8609, 688), (8609, 690), (132, 366), (132, 367).
+   - Catalog integrity (A2): ALL 4 photos intact in unified_photo_catalog:
+     * 688: doc_type=group_photo, subtype=group_portrait, category=people, title_or_caption='Davis_William_And_Orda_Wedding.jpg', subject_names='William & Orda Wedding Davis', primary_person_id=8152, normalized_filename='Davis_William_And_Orda_Wedding.jpg', local_image_path='assets/archive_media/people/Davis_William_And_Orda_Wedding.jpg'
+     * 690: doc_type=portrait, subtype=group_portrait, category=people, title_or_caption='Davis_William_H_And_Horse.jpg', subject_names='William H & Horse Davis', primary_person_id=8519, normalized_filename='Davis_William_H_And_Horse.jpg', local_image_path='assets/archive_media/people/Davis_William_H_And_Horse.jpg'
+     * 366: doc_type=portrait, subtype=historical_portrait, category=people, title_or_caption='Carter_Lethia_Harriett_Coker_4.jpg', subject_names='Lethia Harriett Coker 4 Carter', primary_person_id=3999, normalized_filename='Carter_Lethia_Harriett_Coker_4.jpg', local_image_path='assets/archive_media/people/Carter_Lethia_Harriett_Coker_4.jpg'
+     * 367: doc_type=group_photo, subtype=historical_portrait, category=people, title_or_caption='Carter_Lethia_Harriett_Coker_5.jpg', subject_names='Lethia Harriett Coker 5 Carter', primary_person_id=3999, normalized_filename='Carter_Lethia_Harriett_Coker_5.jpg', local_image_path='assets/archive_media/people/Carter_Lethia_Harriett_Coker_5.jpg'
+   - Surviving attachments (A3):
+     * photo 688 (5 profiles): 4867 (William Henry Davis Jr, row_id=207566, is_primary=0), 4954 (Orda Arbana Durham Davis, row_id=205777, is_primary=0), 8152 (William Davis Jr, row_id=204852, is_primary=1), 8533 (WILLIAM Davis, row_id=205386, is_primary=1), 10618 (William H Davis, row_id=204879, is_primary=1)
+       -> prior-note survival verified; unmentioned surviving ids=[4954, 8152, 8533]
+     * photo 690 (7 profiles): 4867 (William Henry Davis Jr, row_id=204987, is_primary=0), 6096 (Edward Davis, row_id=206988, is_primary=0), 8152 (William Davis Jr, row_id=205233, is_primary=0), 8519 (JAMES Davis, row_id=204974, is_primary=0), 8533 (WILLIAM Davis, row_id=205755, is_primary=0), 10618 (William H Davis, row_id=206203, is_primary=0), 10619 (James Edward Ned Davis, row_id=206521, is_primary=0)
+       -> prior-note survival verified; unmentioned surviving ids=[6096, 8152, 8519, 8533, 10619]
+     * photo 366 (3 profiles): 3999 (Lethia Harriet Coker Carter, row_id=205092, is_primary=1), 4000 (Harriett Coker Carter, row_id=204853, is_primary=1), 4218 (Harriett Morgan Coker, row_id=206968, is_primary=1)
+       -> prior-note survival verified; unmentioned surviving ids=[3999, 4000, 4218]
+     * photo 367 (3 profiles): 3999 (Lethia Harriet Coker Carter, row_id=205748, is_primary=0), 4000 (Harriett Coker Carter, row_id=207507, is_primary=0), 4218 (Harriett Morgan Coker, row_id=207669, is_primary=0)
+       -> prior-note survival verified; unmentioned surviving ids=[3999, 4000, 4218]
+   - Post-detach remainders & new headers (A4):
+     * person 8609 (William Wesley Davis Sr): person_photos=0, upc.primary_person_id=0, header_photo=NONE (confirmed at 0 photos)
+     * person 132 (Lethia Harriett Coker): person_photos=0, upc.primary_person_id=0, header_photo=NONE (confirmed at 0 photos)
+   - Is photo 688 primary (is_primary=1) anywhere now (A5)?
+     * YES on 3 person_photos rows: 8152 (William Davis Jr, row_id=204852), 8533 (WILLIAM Davis, row_id=205386), 10618 (William H Davis, row_id=204879); plus upc.primary_person_id=8152 (William Davis Jr).
+   - Post-state person fingerprints (A6):
+     * person 8609: c270c1684fc76fd3943910180b999eb40727b15a9cb9350d3db9e85a225b021c (facts=7, citations=10)
+     * person 132: 02e993f25c8f5349b0cb232a3efed614b2f71f5a976ae0b06b06c10cac742e8d (facts=12, citations=16)
+
+5. SECTION B: HARMONY CEMETERY ATLAS GAP
+   - cemeteries schema (B1): 10 columns (cemetery_id INTEGER PK AUTOINCREMENT, name TEXT NOT NULL, locality TEXT, county TEXT, state TEXT, latitude REAL, longitude REAL, affiliation TEXT, historical_notes TEXT, place_id INTEGER REFERENCES places(place_id)); constraints: UNIQUE(name, state) -> sqlite_autoindex_cemeteries_1, non-unique idx_cemeteries_place_id on (place_id).
+   - Existing 13 cemeteries (B2): 1:Fork Branch Cemetery (place_id=75, tombstones=95); 2:Immanuel Union United Methodist Cemetery (place_id=76, tombstones=0); 3:Forest Grove Seventh-day Adventist Cemetery (place_id=77, tombstones=0); 4:Millsboro Seventh-day Adventist Cemetery (place_id=78, tombstones=1); 5:Israel United Methodist Cemetery (place_id=79, tombstones=5); 6:John Wesley United Methodist Cemetery (place_id=80, tombstones=2); 7:Bethel AME Cemetery (place_id=81, tombstones=2); 8:Lawnside Cemetery (place_id=82, tombstones=2); 9:Gouldtown Memorial Park & Cemetery (place_id=83, tombstones=1); 10:Union Memorial Cemetery (place_id=84, tombstones=0); 11:Christ's Church Cemetery (place_id=85, tombstones=1); 12:Evergreen Cemetery (place_id=86, tombstones=1); 13:Cuff Family Cemetery (place_id=87, tombstones=1)
+   - place 89 (B3): place_id=89, name='Harmony United Methodist Cemetery', standardized_name='Harmony United Methodist Cemetery, Millsboro, Sussex County, Delaware', place_type='cemetery', parent_place_id=30, county='Sussex', state='DE', country='USA', lat=38.612, lon=-75.215, notes='Historic cemetery of Harmony United Methodist Church in Indian River Hundred.'. Other '%harmony%' places: 0 (total matching places=1).
+   - place_id=89 facts count (B4): 13 (confirmed 13; all Burial facts dated '28 Aug 1913').
+   - B5 burial/tombstone photos tied to place 89 persons: 0 (ids=[]; 4 portrait photos on those persons were checked and excluded as non-burial portraits; 0 tombstone/cemetery photos catalog-wide mention 'Harmony').
+   - Tombstone-linkage mechanism (B6): Existing cemeteries expose tombstones via a `tombstones` array inside each entry of `/api/cemeteries.json` (plus integer `tombstone_count`), populated solely by joining `cemeteries c` to `unified_photo_catalog p` through the bridge table `tombstone_cemetery_links(photo_id PK, cemetery_id NOT NULL)` (`pipeline/export/export_static_build_for_vercel.py` lines 799-818, mirroring `server.py` lines 1313-1322 and 1422-1440). Neither `unified_photo_catalog` nor `photo_catalog` stores `cemetery_id`, and neither the exporter nor `server.py` joins `cemeteries.place_id` to `facts.place_id` or `places.place_id` to collect tombstone photos. Because `cemeteries` has no row with `place_id=89` (existing rows cover `place_id` 75..87) and `tombstone_cemetery_links` has no Harmony links, Harmony is absent from `/api/cemeteries.json` despite having place 89 and 13 Burial facts.
+
+6. SECTION C: TREE-HIDE FOLLOW-UP (PR #90)
+   - Hide mechanism (C1): PR #90 (`a3a9c489`) implemented hiding strictly in the React frontend via `isHiddenTreePhoto(photo)` (`return !!photo && photo.subtype === 'pedigree_chart'`) and `visiblePhotos(photos)` in `frontend/src/utils/photoVisibility.js` lines 1-11, consumed by `PhotoGallery.jsx`, `SurnamePortalView.jsx`, `PersonProfileView.jsx`, `PersonProfileDrawer.jsx`, and `CommandPalette.jsx`. The static exporter (`pipeline/export/export_static_build_for_vercel.py`) filters nothing and exports all 2,886 rows to `/api/photos.json`; there is no DB visibility column and no hardcoded exception ID list. Consequently, a record is hidden today iff `subtype === 'pedigree_chart'`, and any `document_type='family_tree'` record with a different subtype (`historical_document`, `historical_portrait`, `group_portrait`) remained automatically visible.
+   - Live family_tree count (C2): 416 records (`unified_photo_catalog` and live `/api/photos.json` agree on all 416): 363 HIDDEN (`subtype='pedigree_chart'`, `category='family_trees'`) and 53 VISIBLE (`subtype != 'pedigree_chart'`). Zero records outside `document_type='family_tree'` have `subtype='pedigree_chart'`.
+   - Sweep match & non-sweep split (C3): 22 / 22 embedded sweep IDs match live `document_type='family_tree'` (0 missing); all 22 are currently VISIBLE. Live subtypes among the 22 are 19 `historical_document` + 3 `historical_portrait` (19 `category='family_trees'`, 3 `category='documents'`). Of the remaining 394 live `family_tree` rows not in the sweep's 22: 363 are already hidden (`pedigree_chart`), and 31 are visible `category='people'` family/individual portraits (`16 historical_portrait`, `15 group_portrait`) mis-tagged `document_type='family_tree'` (IDs: [78, 94, 112, 117, 131, 133, 155, 158, 251, 282, 333, 482, 575, 694, 860, 954, 955, 1021, 1651, 2163, 2183, 2289, 2353, 2368, 2676, 2713, 2990, 3005, 3006, 3066, 3103]).
+   - Photo 3148 (C4): `category='family_trees'`, `document_type='family_tree'`, `subtype='historical_document'`, `normalized_filename='Street_Willis_And_Anna_Ancestry_Probate_Will.jpg'`, `primary_person_id=None`, `person_photos` attachments=0 (`[]`), current visibility=VISIBLE (because `subtype='historical_document' != 'pedigree_chart'`).
+   - Computed follow-up hide set (C5): size=22, ids=[615, 912, 1266, 1376, 1626, 1835, 1919, 2046, 2218, 2222, 2308, 2322, 2362, 2364, 2392, 2472, 2479, 2491, 2495, 3051, 3052, 3148]
+
+7. SCHEMA NOTES & CONTRADICTIONS
+   - SCHEMA NOTE: None (all inspected tables and columns exist; note minor exporter nuance in A4: `export_static_build_for_vercel.py` lines 325-332 orders `person/*.json` photos by portrait priority then `photo_id ASC` without an explicit `pp.is_primary DESC` clause).
+   - DRIFT / NOTE (Section C, BATCH4i:394 subtype split): Prompt note says 18 `historical_document` + 4 `historical_portrait` among the 22 sweep IDs; live DB (`unified_photo_catalog` and `photo_catalog`) currently has 19 `historical_document` (19 `category='family_trees'`) and 3 `historical_portrait` (912, 3051, 3052 with `category='documents'`), a 1-row count drift (3148 is `historical_document`, leaving 19/3 instead of 18/4).
+   - CONTRADICTIONS: 0 contradictions on Section A post-state, Section B facts/place-89, or Section C sweep ID membership.
+
+8. FILES WRITTEN
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/combined-audit-detach-harmony-treehide/AUDIT_OUTPUT_combined.txt
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/combined-audit-detach-harmony-treehide/register_detach.csv
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/combined-audit-detach-harmony-treehide/register_harmony.csv
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/combined-audit-detach-harmony-treehide/register_treehide.csv
