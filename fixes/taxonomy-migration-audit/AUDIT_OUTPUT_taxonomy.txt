@@ -1,0 +1,745 @@
+========================================================================
+TAXONOMY MIGRATION AUDIT (READ-ONLY)
+Database: /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/preservation_output/genealogy_preservation.db
+Sweep / Draft Source Status: SWEEP SOURCE MISSING
+========================================================================
+
+1. BASELINE COUNTS
+   - persons: 3846 (prompt baseline 3846)
+   - facts: 25906 (prompt baseline 25906)
+   - citations: 35489 (prompt baseline 35489)
+   - relationships: 3920 (prompt baseline 3920)
+   - sources: 2720 (prompt baseline 2720)
+   - person_photos: 3165 (prompt baseline 3209)
+   - unified_photo_catalog: 2886 (prompt baseline 2886)
+   - photo_catalog: 2886 (prompt baseline 2886)
+   - upc_transcription_nonempty: 891 (prompt baseline 891)
+   - NOTE on person_photos: actual 3165 vs 3209 reflects the 44 links already detached by photo-detach-1 (PR branch fix/photo-detach-1). All 5 abort-gate metrics (persons=3846, facts=25906, relationships=3920, unified_photo_catalog=2886, upc_transcription_nonempty=891) match 100%.
+
+2. SOURCE & SCHEMA NOTES
+   - SWEEP SOURCE MISSING: neither TAXONOMY_DRAFT_2026-12-03.md nor document-sweep/BATCH1..4j/*.md exists on this PC checkout, workspace, Downloads, or Antigravity Hard Memory. Per audit rules, zero sweep verdicts or unverified 71-category Section 2a names were invented; records covered by the 902 sweep universe (extracted from committed fixes/transcription-apply-b1..b8 and fix-1 *_spec.json: 902 ids) are marked UNMAPPED except where explicitly documented in rulings R1-R4 or committed SPEC.md files.
+   - unified_photo_catalog (31 cols): photo_id, category, normalized_filename, original_filename, local_image_path, sha256_hash, file_size_bytes, mime_type, subject_names, surname, given_names, approximate_year, document_type, dataset_source, source_url, duplicate_cluster_id, is_primary_copy, created_at, canonical_photo_id, dedup_type, asset_type, subtype, confidence_score, contains_face, face_context, routing_target, transcription, dates_mentioned, flag_for_human_review, primary_person_id, primary_person_name
+     * carries document_type, subtype, category (does NOT carry title_or_caption).
+   - photo_catalog (25 cols): photo_id, title_or_caption, subject_names, maiden_name, married_surname, location, approximate_year, local_image_path, source_url, dataset_source, media_type, transcript, document_type, extracted_entities, transcription_confidence, asset_type, subtype, confidence_score, contains_face, face_context, routing_target, dates_mentioned, flag_for_human_review, primary_person_id, primary_person_name
+     * carries document_type, subtype, title_or_caption (does NOT carry category).
+   - Catalog agreement: 783 / 2886 records differ between upc and pc on (document_type, subtype).
+
+3. NULL & EMPTY-STRING COUNTS
+   - citations.source_id: NULL=22, empty=n/a
+   - unified_photo_catalog.primary_person_id: NULL=1389, empty=n/a
+   - unified_photo_catalog.document_type: NULL=0, empty=0
+   - unified_photo_catalog.subtype: NULL=0, empty=0
+   - unified_photo_catalog.category: NULL=0, empty=0
+   - unified_photo_catalog.local_image_path: NULL=0, empty=0
+   - unified_photo_catalog.sha256_hash: NULL=0, empty=132
+   - unified_photo_catalog.transcription: NULL=1984, empty=11
+   - photo_catalog.photo_id: NULL=0, empty=n/a
+   - photo_catalog.document_type: NULL=1, empty=0
+   - photo_catalog.subtype: NULL=1, empty=0
+   - photo_catalog.category: NULL=COLUMN_ABSENT, empty=COLUMN_ABSENT
+   - photo_catalog.title_or_caption: NULL=0, empty=0
+   - person_photos.photo_id: NULL=0, empty=n/a
+   - person_photos.person_id: NULL=0, empty=n/a
+
+4. SECTION 1 SUMMARY (DISTRIBUTIONS & CODE PATHS)
+   - upc.document_type distinct values: 34
+   - upc.subtype distinct values: 16
+   - upc.category distinct values: 4
+   - pc.document_type distinct values: 27
+   - pc.subtype distinct values: 17
+   - Exporter title COALESCE chain: photos.json & surnames/*.json use COALESCE(pc.title_or_caption, upc.subject_names, upc.normalized_filename); transcriptions/<id>.json uses upc.subject_names || upc.normalized_filename overridden by pages.title (when transcription is empty, source_url matches pages, and pages.title does not start with 'Mitsawokett').
+   - Key frontend/exporter taxonomy touchpoints: PhotoVisibility (`frontend/src/utils/photoVisibility.js`) hides `subtype === 'pedigree_chart'`; `PhotoGallery.jsx` & `SurnamePortalView.jsx` branch on `PHOTOGRAPHIC_TYPES` vs `DOCUMENT_TYPES || category === 'documents'` for modal vs document viewer, badge labels, category tabs, and `Transcribed` badge (`hasTranscription`); `surnames.json` aggregates `category_counts` by `upc.category`; `person/*.json` orders `photos[]` by `upc.subtype` -> `asset_type` -> `contains_face` -> `photo_id`; `family-interconnections.json` does NOT use `document_type`/`subtype`/`category`.
+
+5. SECTION 2 SUMMARY (PER-RECORD MAPPING — mapping_register.csv)
+   - Total rows: 2886
+   - Basis [UNMAPPED:not_covered_by_sweep]: 1984
+   - Basis [UNMAPPED:sweep_source_missing_on_PC]: 751
+   - Basis [documented_spec_verdict]: 10
+   - Basis [ruled_R1_remove]: 9
+   - Basis [ruled_R2_stub]: 132
+   - Proposed category counts:
+     * UNMAPPED: 2735
+     * no_image_index_stub: 132
+     * REMOVE_R1_SCREEN_CAPTURE: 9
+     * probate_administration_paper: 9
+     * pedigree_chart: 1
+     * last_will_testament: 0
+
+6. SECTION 3 SUMMARY (SCREEN CAPTURES — screen_captures.csv)
+   - RULED9 (R1 removal): 9 rows ([295, 296, 1000, 1001, 1002, 2014, 2609, 2610, 3069])
+   - ADDITIONAL (image-backed capture signals): 5 rows
+   - BORDERLINE (pedigree/family_tree=416, maps=4): 426 rows
+   - EXCLUDED_R2 (no-image JSON/tree stubs kept under R2): 132 rows
+
+7. SECTION 4 SUMMARY (DUPLICATES — duplicates.csv)
+   - Known pairs checked: 9 pairs
+   - Additional pairs proved by DB sha256_hash or disk byte-identical file SHA-256: 0 pairs
+   - UNPROVEN same-subject candidates listed: 2 pairs (Gould Bible 2615/2864, 2617/2865)
+   - MANDATORY FLAG (2903/2905): both records were corrected by transcription-fix-1 (PR #106) with DIFFERENT texts, because 2903's image is the annotated copy and 2905's image is the clean copy of the same article; the R3 merge premise (the same image filed twice) is in tension with that record. Flagged for Jequan's ruling; no survivor recommendation given.
+
+8. SECTION 5 SUMMARY (WILLS — wills.csv)
+   - unified_photo_catalog.document_type='last_will_testament': 9 rows ([2714, 2715, 2716, 2717, 2718, 2719, 2720, 2721, 2722])
+   - Other Probate_Will / \bWill\b matches: 10 rows ([1967, 2854, 3025, 3148, 3150, 3152, 3153, 3164, 3165, 3485])
+   - Count mapping INTO last_will_testament under Section 2: 0 (R4 standing empty category)
+
+9. SECTION 6 SUMMARY (TITLE FIXES RIDING ALONG — title_fixes.csv)
+   - Total title_fixes rows: 250
+   - arming_basis [COMPOSED]: 178
+   - arming_basis [RECORD]: 72
+
+10. FILES WRITTEN
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/taxonomy-migration-audit/AUDIT_OUTPUT_taxonomy.txt
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/taxonomy-migration-audit/mapping_register.csv
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/taxonomy-migration-audit/screen_captures.csv
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/taxonomy-migration-audit/duplicates.csv
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/taxonomy-migration-audit/wills.csv
+   - /home/jequan/Desktop/Antigravity Projects/tidewater-archiver/fixes/taxonomy-migration-audit/title_fixes.csv
+
+========================================================================
+DETAIL SECTION 1a: DISTRIBUTIONS & CROSS-TABS
+========================================================================
+-- upc.document_type --
+  portrait: 797
+  group_photo: 662
+  family_tree: 416
+  historical_document: 240
+  census_record: 203
+  tombstone: 113
+  photograph_other: 75
+  funeral_program: 65
+  death_certificate: 52
+  document_page: 50
+  marriage_certificate: 45
+  bible_record: 37
+  newspaper_item: 33
+  marriage_record: 24
+  draft_registration_card: 12
+  military_pension: 12
+  last_will_testament: 9
+  map: 9
+  birth_certificate: 6
+  composite: 4
+  birth_record: 3
+  marriage_license: 3
+  ssdi_record: 3
+  funeral_record: 2
+  land_deed: 2
+  Cartographic Map: 1
+  Scholarly Book Excerpt: 1
+  Tax List: 1
+  birth_index: 1
+  death_record: 1
+  diploma: 1
+  discharge_certificate: 1
+  marriage_bond: 1
+  will_index: 1
+-- upc.subtype --
+  historical_portrait: 1332
+  group_portrait: 547
+  historical_document: 511
+  pedigree_chart: 363
+  cemetery_memorial: 43
+  obituary: 25
+  federal_census: 21
+  military_record: 11
+  survey_monograph: 7
+  vital_register: 7
+  graduation_portrait: 6
+  family_bible: 4
+  death_certificate: 3
+  historical_artifact: 3
+  land_deed: 2
+  marriage_bond: 1
+-- upc.category --
+  people: 1893
+  documents: 549
+  family_trees: 382
+  tombstones: 62
+-- pc.document_type --
+  portrait: 1326
+  group_photo: 547
+  family_tree: 382
+  census_record: 304
+  historical_document: 75
+  tombstone: 62
+  bible_record: 37
+  death_certificate: 33
+  obituary_program: 26
+  funeral_program: 24
+  marriage_certificate: 18
+  last_will_testament: 16
+  military_pension: 11
+  vital_certificate: 7
+  funeral_record: 3
+  Anthropological Photographic Plate: 2
+  land_deed: 2
+  memorial_program: 2
+  <NULL>: 1
+  Cartographic Map: 1
+  Composite Research Montage: 1
+  Newspaper Advertisement: 1
+  Newspaper Article: 1
+  Scholarly Book Excerpt: 1
+  Tax List: 1
+  birth_certificate: 1
+  diploma: 1
+-- pc.subtype --
+  historical_portrait: 1331
+  group_portrait: 547
+  historical_document: 511
+  pedigree_chart: 363
+  cemetery_memorial: 43
+  obituary: 25
+  federal_census: 21
+  military_record: 11
+  survey_monograph: 7
+  vital_register: 7
+  graduation_portrait: 6
+  family_bible: 4
+  death_certificate: 3
+  historical_artifact: 3
+  land_deed: 2
+  <NULL>: 1
+  marriage_bond: 1
+-- upc.document_type x upc.category --
+  (portrait, people): 795
+  (group_photo, people): 660
+  (family_tree, family_trees): 382
+  (census_record, documents): 197
+  (historical_document, people): 157
+  (historical_document, documents): 83
+  (tombstone, people): 65
+  (photograph_other, people): 61
+  (death_certificate, documents): 47
+  (tombstone, tombstones): 46
+  (document_page, people): 44
+  (marriage_certificate, documents): 44
+  (bible_record, documents): 37
+  (funeral_program, people): 37
+  (family_tree, people): 31
+  (funeral_program, documents): 28
+  (marriage_record, documents): 21
+  (newspaper_item, people): 17
+  (newspaper_item, documents): 16
+  (military_pension, documents): 12
+  (photograph_other, tombstones): 10
+  (draft_registration_card, documents): 9
+  (last_will_testament, documents): 9
+  (census_record, people): 6
+  (document_page, documents): 6
+  (birth_certificate, documents): 5
+  (death_certificate, people): 5
+  (map, tombstones): 5
+  (photograph_other, documents): 4
+  (birth_record, documents): 3
+  (draft_registration_card, people): 3
+  (family_tree, documents): 3
+  (marriage_record, people): 3
+  (ssdi_record, documents): 3
+  (composite, people): 2
+  (funeral_record, documents): 2
+  (group_photo, documents): 2
+  (land_deed, documents): 2
+  (map, documents): 2
+  (map, people): 2
+  (marriage_license, documents): 2
+  (portrait, documents): 2
+  (tombstone, documents): 2
+  (Cartographic Map, documents): 1
+  (Scholarly Book Excerpt, documents): 1
+  (Tax List, documents): 1
+  (birth_certificate, people): 1
+  (birth_index, documents): 1
+  (composite, documents): 1
+  (composite, tombstones): 1
+  (death_record, people): 1
+  (diploma, documents): 1
+  (discharge_certificate, people): 1
+  (marriage_bond, documents): 1
+  (marriage_certificate, people): 1
+  (marriage_license, people): 1
+  (will_index, documents): 1
+-- upc.document_type x upc.subtype --
+  (portrait, historical_portrait): 782
+  (group_photo, group_portrait): 502
+  (family_tree, pedigree_chart): 363
+  (census_record, historical_document): 176
+  (group_photo, historical_portrait): 156
+  (historical_document, historical_portrait): 151
+  (historical_document, historical_document): 77
+  (tombstone, historical_portrait): 64
+  (photograph_other, historical_portrait): 60
+  (death_certificate, historical_document): 44
+  (marriage_certificate, historical_document): 44
+  (document_page, historical_portrait): 39
+  (tombstone, cemetery_memorial): 32
+  (bible_record, historical_document): 28
+  (funeral_program, historical_portrait): 26
+  (census_record, federal_census): 21
+  (marriage_record, historical_document): 21
+  (funeral_program, obituary): 20
+  (family_tree, historical_document): 19
+  (family_tree, historical_portrait): 19
+  (funeral_program, historical_document): 19
+  (tombstone, historical_document): 16
+  (family_tree, group_portrait): 15
+  (newspaper_item, historical_portrait): 14
+  (military_pension, military_record): 11
+  (newspaper_item, historical_document): 11
+  (draft_registration_card, historical_document): 9
+  (last_will_testament, historical_document): 9
+  (portrait, group_portrait): 9
+  (bible_record, vital_register): 7
+  (photograph_other, cemetery_memorial): 7
+  (historical_document, group_portrait): 6
+  (photograph_other, historical_document): 6
+  (birth_certificate, historical_document): 5
+  (death_certificate, historical_portrait): 5
+  (document_page, group_portrait): 5
+  (newspaper_item, obituary): 5
+  (census_record, historical_portrait): 4
+  (historical_document, survey_monograph): 4
+  (portrait, graduation_portrait): 4
+  (birth_record, historical_document): 3
+  (death_certificate, death_certificate): 3
+  (document_page, historical_document): 3
+  (document_page, survey_monograph): 3
+  (draft_registration_card, historical_portrait): 3
+  (map, cemetery_memorial): 3
+  (marriage_record, historical_portrait): 3
+  (newspaper_item, group_portrait): 3
+  (ssdi_record, historical_document): 3
+  (bible_record, family_bible): 2
+  (census_record, group_portrait): 2
+  (funeral_record, historical_document): 2
+  (group_photo, graduation_portrait): 2
+  (group_photo, historical_document): 2
+  (land_deed, land_deed): 2
+  (map, historical_artifact): 2
+  (map, historical_document): 2
+  (map, historical_portrait): 2
+  (marriage_license, historical_document): 2
+  (portrait, historical_document): 2
+  (Cartographic Map, historical_document): 1
+  (Scholarly Book Excerpt, historical_document): 1
+  (Tax List, historical_document): 1
+  (birth_certificate, historical_portrait): 1
+  (birth_index, historical_document): 1
+  (composite, cemetery_memorial): 1
+  (composite, group_portrait): 1
+  (composite, historical_document): 1
+  (composite, historical_portrait): 1
+  (death_record, historical_portrait): 1
+  (diploma, historical_document): 1
+  (discharge_certificate, historical_portrait): 1
+  (historical_document, family_bible): 1
+  (historical_document, historical_artifact): 1
+  (marriage_bond, marriage_bond): 1
+  (marriage_certificate, group_portrait): 1
+  (marriage_license, group_portrait): 1
+  (military_pension, historical_document): 1
+  (photograph_other, family_bible): 1
+  (photograph_other, group_portrait): 1
+  (tombstone, group_portrait): 1
+  (will_index, historical_document): 1
+
+========================================================================
+DETAIL SECTION 1b: CODE PATHS USING document_type / subtype / category
+========================================================================
+  pipeline/audit/audit_and_fix_person_photos.py:8: - Only category 'people' can link to individual person portraits.
+  pipeline/audit/audit_and_fix_person_photos.py:61: cur.execute("UPDATE unified_photo_catalog SET category = 'documents', document_type = 'historical_document' WHERE photo_id = ?", (ph_id,))
+  pipeline/audit/audit_and_fix_person_photos.py:62: cur.execute("UPDATE photo_catalog SET media_type = 'documents', document_type = 'historical_document' WHERE photo_id = ?", (ph_id,))
+  pipeline/audit/audit_and_fix_person_photos.py:63: print(f"  ✓ Moved {len(doc_ids)} maps/articles/diplomas to category 'documents'")
+  pipeline/audit/audit_and_fix_person_photos.py:68: SET category = 'tombstones', document_type = 'tombstone'
+  pipeline/audit/audit_and_fix_person_photos.py:69: WHERE category = 'people'
+  pipeline/audit/audit_and_fix_person_photos.py:79: print(f"  ✓ Moved {tomb_updated} cemetery photos to category 'tombstones'")
+  pipeline/audit/audit_and_fix_person_photos.py:132: # Load cataloged photos of category 'people' ONLY
+  pipeline/audit/audit_and_fix_person_photos.py:136: WHERE category = 'people'
+  pipeline/audit/audit_and_fix_person_photos.py:219: SELECT photo_id, category, normalized_filename, original_filename, surname, subject_names
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:319: SET category = 'people',
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:321: subtype = 'historical_community_survey',
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:336: subtype = 'historical_community_survey',
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:443: surname, given_names, category, primary_person_id
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:453: photo_id, nfn, ofn, sn, sname, gname, category, current_pid = photo
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:455: is_person_photo = (category == 'people' or 'portrait' in str(nfn).lower() or 'people' in str(ofn).lower())
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:543: cur.execute("SELECT count(*) FROM unified_photo_catalog WHERE category = 'people' AND primary_person_id IS NOT NULL")
+  pipeline/audit/audit_and_normalize_photos_and_persons.py:545: cur.execute("SELECT count(*) FROM unified_photo_catalog WHERE category = 'people'")
+  pipeline/audit/audit_and_reconcile.py:66: category TEXT NOT NULL,
+  pipeline/audit/audit_and_reconcile.py:81: CREATE INDEX IF NOT EXISTS idx_audit_category ON audit_flags(category)
+  pipeline/audit/audit_and_reconcile.py:165: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:175: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:187: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:245: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:288: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:326: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:354: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:378: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:399: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:438: (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:483: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:492: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:501: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:533: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:542: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:571: INSERT INTO audit_flags (category, severity, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:587: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:604: INSERT INTO audit_flags (category, severity, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:620: INSERT INTO audit_flags (category, severity, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:651: (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/audit_and_reconcile.py:677: WHERE category = 'non_person'
+  pipeline/audit/audit_and_reconcile.py:714: # Summary by category
+  pipeline/audit/audit_and_reconcile.py:716: SELECT category, severity, COUNT(*) as cnt
+  pipeline/audit/audit_and_reconcile.py:719: GROUP BY category, severity
+  pipeline/audit/audit_and_reconcile.py:722: category
+  pipeline/audit/audit_and_reconcile.py:730: for category, severity, count in rows:
+  pipeline/audit/audit_and_reconcile.py:732: print(f"  │ {icon} {category:<23} {severity:<12} {count:>5}  │")
+  pipeline/audit/audit_and_reconcile.py:746: SELECT category, person_id, description
+  pipeline/audit/audit_and_reconcile.py:763: WHERE category IN ('duplicate_exact', 'duplicate_fuzzy')
+  pipeline/audit/audit_and_transcribe_photos.py:47: if "document_type" not in cols:
+  pipeline/audit/audit_and_transcribe_photos.py:48: print("Adding 'document_type' column to photo_catalog...")
+  pipeline/audit/audit_and_transcribe_photos.py:49: c.execute("ALTER TABLE photo_catalog ADD COLUMN document_type TEXT")
+  pipeline/audit/audit_and_transcribe_photos.py:532: # 2. Determine media_type and document_type
+  pipeline/audit/audit_and_transcribe_photos.py:569: document_type = ?,
+  pipeline/audit/audit_and_transcribe_photos.py:598: c.execute("SELECT photo_id, subject_names, maiden_name, married_surname, document_type FROM photo_catalog")
+  pipeline/audit/audit_full_accidental_ingestion.py:85: SELECT photo_id, normalized_filename, original_filename, local_image_path, file_size_bytes, category, subject_names
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:88: 'category': 'tombstones',
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:89: 'document_type': 'tombstone',
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:90: 'subtype': 'cemetery_memorial',
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:121: 'category': 'family_trees',
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:122: 'document_type': 'family_tree',
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:123: 'subtype': 'ancestor_pedigree_chart',
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:311: # Determine final category and document type
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:312: category = 'documents' if is_doc else ('people' if not is_group else 'people')
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:313: document_type = doc_subtype if is_doc else ('group_photo' if is_group else 'portrait')
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:316: 'category': category,
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:317: 'document_type': document_type,
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:318: 'subtype': 'studio_portrait' if document_type == 'portrait' else ('group_portrait' if is_group else doc_subtype),
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:377: SELECT photo_id, normalized_filename, subject_names, category, document_type, primary_person_id, primary_person_name
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:396: new_cat = parsed['category']
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:397: new_dt = parsed['document_type']
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:398: new_subtype = parsed['subtype']
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:451: if matched_person_id is None and candidate_name and (parsed['is_single_person'] or parsed['category'] == 'documents'):
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:502: SET subject_names = ?, category = ?, document_type = ?, subtype = ?,
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:510: SET subject_names = ?, document_type = ?, subtype = ?,
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:529: tj['document_type'] = new_dt
+  pipeline/audit/comprehensive_photo_audit_and_fix.py:530: tj['category'] = new_cat
+  pipeline/audit/genealogy_audit.py:48: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/genealogy_audit.py:57: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/audit/genealogy_audit.py:72: INSERT INTO audit_flags (category, severity, person_id, person_id_secondary, description, evidence)
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:11: 2. Physically migrates and syncs files into preservation_output/assets/archive_media/{category}/.
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:106: """Determine true archival category, document type, asset type, and subtype."""
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:192: SELECT photo_id, category, normalized_filename, original_filename,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:193: document_type, asset_type, subtype, local_image_path,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:226: SET category = ?, document_type = ?, asset_type = ?, subtype = ?,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:233: SET media_type = ?, document_type = ?, asset_type = ?, subtype = ?,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:268: category, normalized_filename, original_filename, local_image_path,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:270: document_type, dataset_source, asset_type, subtype, routing_target,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:283: local_image_path, dataset_source, media_type, document_type,
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:284: asset_type, subtype, routing_target, contains_face
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:324: WHERE category = 'people'
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:362: SELECT photo_id, category, normalized_filename, local_image_path, document_type, subject_names
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:364: WHERE (category = 'documents' OR category = 'tombstones')
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:419: cur.execute("SELECT category, COUNT(*) FROM unified_photo_catalog GROUP BY category")
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:425: cur.execute("SELECT COUNT(*) FROM unified_photo_catalog WHERE category = 'people' AND transcription IS NOT NULL")
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:429: cur.execute("SELECT COUNT(*) FROM unified_photo_catalog WHERE category = 'documents' AND transcription IS NOT NULL")
+  pipeline/audit/sort_and_audit_all_documents_and_photos.py:433: cur.execute("SELECT COUNT(*) FROM unified_photo_catalog WHERE category = 'tombstones' AND transcription IS NOT NULL")
+  pipeline/clean/auto_merge_duplicates.py:92: WHERE category = 'duplicate_exact'
+  pipeline/clean/deduplicate_and_keep_highest_quality.py:88: SELECT photo_id, category, normalized_filename, original_filename,
+  pipeline/clean/deduplicate_and_keep_highest_quality.py:185: cur.execute("SELECT category, COUNT(*) FROM unified_photo_catalog GROUP BY category")
+  pipeline/clean/execute_archive_deduplication.py:118: document_type, sha256_hash
+  pipeline/clean/execute_archive_deduplication.py:188: SELECT photo_id, category, normalized_filename, original_filename,
+  pipeline/clean/execute_archive_deduplication.py:190: approximate_year, document_type
+  pipeline/clean/fix_mislabeled_photos_and_titles.py:107: document_type = 'portrait',
+  pipeline/clean/fix_mislabeled_photos_and_titles.py:108: category = 'people',
+  pipeline/clean/fix_mislabeled_photos_and_titles.py:109: subtype = 'studio_portrait',
+  pipeline/clean/fix_mislabeled_photos_and_titles.py:118: document_type = 'portrait',
+  pipeline/clean/fix_mislabeled_photos_and_titles.py:119: subtype = 'studio_portrait',
+  pipeline/clean/fix_mislabeled_photos_and_titles.py:165: t_657["document_type"] = "Portrait"
+  pipeline/clean/merge_and_normalize_archive.py:36: "category": "people",
+  pipeline/clean/merge_and_normalize_archive.py:41: "category": "documents",
+  pipeline/clean/merge_and_normalize_archive.py:46: "category": "people",
+  pipeline/clean/merge_and_normalize_archive.py:51: "category": "documents",
+  pipeline/clean/merge_and_normalize_archive.py:64: def normalize_filename(category, fname, page_titles, meta_subject=None):
+  pipeline/clean/merge_and_normalize_archive.py:111: if category == "documents":
+  pipeline/clean/merge_and_normalize_archive.py:178: category TEXT CHECK(category IN ('people', 'documents')),
+  pipeline/clean/merge_and_normalize_archive.py:189: document_type TEXT,
+  pipeline/clean/merge_and_normalize_archive.py:198: cur.execute("CREATE INDEX IF NOT EXISTS idx_unified_category ON unified_photo_catalog (category)")
+  pipeline/clean/merge_and_normalize_archive.py:219: cur.execute("SELECT local_image_path, subject_names, maiden_name, married_surname, approximate_year, document_type, source_url FROM photo_catalog")
+  pipeline/clean/merge_and_normalize_archive.py:228: cat = src["category"]
+  pipeline/clean/merge_and_normalize_archive.py:239: "category": cat,
+  pipeline/clean/merge_and_normalize_archive.py:280: cat = item["category"]
+  pipeline/clean/merge_and_normalize_archive.py:359: category, normalized_filename, original_filename, local_image_path,
+  pipeline/clean/merge_and_normalize_archive.py:361: given_names, approximate_year, document_type, dataset_source,
+  pipeline/clean/move_tombstones_to_folder.py:53: category TEXT CHECK(category IN ('people', 'documents', 'family_trees', 'tombstones')),
+  pipeline/clean/move_tombstones_to_folder.py:64: document_type TEXT,
+  pipeline/clean/move_tombstones_to_folder.py:78: cur.execute("CREATE INDEX IF NOT EXISTS idx_unified_category ON unified_photo_catalog (category)")
+  pipeline/clean/move_tombstones_to_folder.py:85: SELECT photo_id, category, normalized_filename, original_filename,
+  pipeline/clean/move_tombstones_to_folder.py:86: document_type, local_image_path
+  pipeline/clean/move_tombstones_to_folder.py:126: SET category = 'tombstones', document_type = 'tombstone', local_image_path = ?
+  pipeline/clean/move_tombstones_to_folder.py:142: cur.execute("SELECT category, COUNT(*) FROM unified_photo_catalog GROUP BY category")
+  pipeline/clean/move_tombstones_to_folder.py:157: cur.execute("SELECT photo_id, local_image_path FROM unified_photo_catalog WHERE category = 'tombstones'")
+  pipeline/clean/purge_modern_artifacts.py:36: SELECT photo_id, category, original_filename, normalized_filename, local_image_path
+  pipeline/clean/purge_modern_artifacts.py:50: SELECT photo_id, category, original_filename, normalized_filename, local_image_path
+  pipeline/clean/purge_non_related_artifacts.py:79: SELECT photo_id, category, normalized_filename, original_filename, local_image_path
+  pipeline/clean/remove_sports_logos.py:34: SELECT photo_id, category, normalized_filename, original_filename, local_image_path
+  pipeline/clean/remove_web_assets.py:34: SELECT photo_id, category, normalized_filename, original_filename, local_image_path
+  pipeline/clean/restore_and_normalize_missing.py:49: cur.execute("SELECT local_image_path, subject_names, maiden_name, married_surname, approximate_year, document_type, source_url FROM photo_catalog")
+  pipeline/clean/restore_and_normalize_missing.py:148: category, normalized_filename, original_filename, local_image_path,
+  pipeline/clean/restore_and_normalize_missing.py:150: given_names, approximate_year, document_type, dataset_source,
+  pipeline/clean/separate_family_trees.py:57: category TEXT CHECK(category IN ('people', 'documents', 'family_trees')),
+  pipeline/clean/separate_family_trees.py:68: document_type TEXT,
+  pipeline/clean/separate_family_trees.py:82: cur.execute("CREATE INDEX IF NOT EXISTS idx_unified_category ON unified_photo_catalog (category)")
+  pipeline/clean/separate_family_trees.py:88: cur.execute("SELECT photo_id, category, normalized_filename, original_filename, local_image_path FROM unified_photo_catalog")
+  pipeline/clean/separate_family_trees.py:153: SET category = 'family_trees', document_type = 'family_tree', local_image_path = ?
+  pipeline/clean/separate_family_trees.py:161: cur.execute("SELECT category, COUNT(*) FROM unified_photo_catalog GROUP BY category")
+  pipeline/clean/sort_mitsawokett_photos.py:122: cur.execute("SELECT local_image_path, media_type, document_type, title_or_caption, source_url FROM photo_catalog")
+  pipeline/enrich/attach_single_person_photos_and_documents.py:151: SELECT photo_id, category, normalized_filename, original_filename, subject_names, surname
+  pipeline/enrich/build_archive_knowledge_base.py:318: cur.execute("SELECT photo_id, normalized_filename, original_filename FROM unified_photo_catalog WHERE category = 'tombstones'")
+  pipeline/enrich/build_archive_knowledge_base.py:368: cur.execute("SELECT photo_id, normalized_filename, original_filename FROM unified_photo_catalog WHERE category = 'documents'")
+  pipeline/enrich/build_archive_knowledge_base.py:380: # Also update unified_photo_catalog document_type
+  pipeline/enrich/build_archive_knowledge_base.py:381: cur.execute("UPDATE unified_photo_catalog SET document_type = ? WHERE photo_id = ?", (typ, pid))
+  pipeline/enrich/connect_photos_surnames_and_profiles.py:144: SELECT photo_id, category, normalized_filename, original_filename,
+  pipeline/enrich/connect_photos_surnames_and_profiles.py:251: document_type TEXT,
+  pipeline/enrich/connect_photos_surnames_and_profiles.py:260: media_type, document_type
+  pipeline/enrich/connect_photos_surnames_and_profiles.py:273: category,
+  pipeline/enrich/connect_photos_surnames_and_profiles.py:274: document_type
+  pipeline/enrich/enrich_persons_from_documents.py:485: def log_audit_flag(cur: sqlite3.Cursor, person_id: int, category: str,
+  pipeline/enrich/enrich_persons_from_documents.py:489: print(f"  [AUDIT] [{severity.upper()}] {category}: {description[:120]}")
+  pipeline/enrich/enrich_persons_from_documents.py:492: """INSERT INTO audit_flags (category, severity, person_id, description, evidence, created_at)
+  pipeline/enrich/enrich_persons_from_documents.py:494: (category, severity, person_id, description, evidence, datetime.utcnow().isoformat())
+  pipeline/enrich/enroll_archive_faces_onnx.py:67: SELECT photo_id, primary_person_id, primary_person_name, local_image_path, document_type
+  pipeline/enrich/enroll_archive_faces_onnx.py:134: "document_type": doc_type or "portrait",
+  pipeline/enrich/integrate_census_documents.py:232: photo_id, category, normalized_filename, original_filename,
+  pipeline/enrich/integrate_census_documents.py:235: document_type, dataset_source, source_url, is_primary_copy,
+  pipeline/enrich/integrate_census_documents.py:236: asset_type, subtype, confidence_score, contains_face,
+  pipeline/enrich/integrate_census_documents.py:270: document_type, asset_type, subtype, confidence_score, dates_mentioned,
+  pipeline/enrich/migrate_archival_schema.py:7: - subtype: specific physical/documentary subtype
+  pipeline/enrich/migrate_archival_schema.py:28: "subtype": "TEXT",
+  pipeline/enrich/migrate_archival_schema.py:55: SELECT photo_id, category, document_type, normalized_filename, original_filename,
+  pipeline/enrich/migrate_archival_schema.py:73: subtype = "candid_snapshot"
+  pipeline/enrich/migrate_archival_schema.py:82: subtype = "headstone"
+  pipeline/enrich/migrate_archival_schema.py:94: subtype = "census_page"
+  pipeline/enrich/migrate_archival_schema.py:96: subtype = "death_certificate"
+  pipeline/enrich/migrate_archival_schema.py:98: subtype = "marriage_record"
+  pipeline/enrich/migrate_archival_schema.py:100: subtype = "birth_record"
+  pipeline/enrich/migrate_archival_schema.py:102: subtype = "ss_application"
+  pipeline/enrich/migrate_archival_schema.py:104: subtype = "land_deed"
+  pipeline/enrich/migrate_archival_schema.py:106: subtype = "probate_will"
+  pipeline/enrich/migrate_archival_schema.py:108: subtype = doc_type or "legal_record"
+  pipeline/enrich/migrate_archival_schema.py:112: subtype = "lineage_chart"
+  pipeline/enrich/migrate_archival_schema.py:119: subtype = "funeral_program" if "program" in combined else "obituary_clipping"
+  pipeline/enrich/migrate_archival_schema.py:131: subtype = "family_group"
+  pipeline/enrich/migrate_archival_schema.py:133: subtype = "school_class_photo"
+  pipeline/enrich/migrate_archival_schema.py:135: subtype = "field_study_photo"
+  pipeline/enrich/migrate_archival_schema.py:137: subtype = "studio_portrait"
+  pipeline/enrich/migrate_archival_schema.py:142: subtype = ?,
+  pipeline/enrich/migrate_archival_schema.py:150: """, (asset_type, subtype, contains_face, face_context, routing_target, dates_json, flag_review, pid))
+  pipeline/enrich/migrate_archival_schema.py:159: document_type = (SELECT u.subtype FROM unified_photo_catalog u WHERE u.photo_id = photo_catalog.photo_id)
+  pipeline/enrich/migrate_archival_schema.py:162: print("  ✓ Synchronized media_type and document_type in `photo_catalog`")
+  pipeline/enrich/migrate_archival_schema.py:177: "subtype": "TEXT",
+  pipeline/enrich/model_racial_classifications_and_conflicts.py:265: WHERE person_id = ? AND category = 'RACIAL_RECLASSIFICATION'
+  pipeline/enrich/model_racial_classifications_and_conflicts.py:271: INSERT INTO audit_flags (person_id, category, severity, description, evidence, created_at)
+  pipeline/enrich/model_racial_classifications_and_conflicts.py:284: cur.execute("SELECT count(*) FROM audit_flags WHERE category = 'RACIAL_RECLASSIFICATION'")
+  pipeline/enrich/onnx_archive_pipeline.py:431: INSERT INTO audit_flags (category, severity, person_id, description, evidence)
+  pipeline/enrich/reconcile_and_hydrate_genealogy.py:138: INSERT INTO audit_flags (category, severity, person_id, description, evidence, auto_resolved, created_at)
+  pipeline/enrich/reconcile_gps_citations.py:217: category, severity, person_id, description, evidence, resolution, auto_resolved, created_at
+  pipeline/enrich/reconcile_kinship_graph.py:475: category, severity, person_id, description, evidence, resolution, auto_resolved, created_at
+  pipeline/enrich/transcribe_puckham_documents_direct.py:528: c.execute("SELECT photo_id, category, local_image_path, source_url, primary_person_id, primary_person_name, surname FROM unified_photo_catalog WHERE normalized_
+  pipeline/enrich/transcribe_puckham_documents_direct.py:534: photo_id, category, local_img, source_url, person_id, person_name, surname = row
+  pipeline/enrich/transcribe_puckham_documents_direct.py:542: document_type = ?,
+  pipeline/enrich/transcribe_puckham_documents_direct.py:552: document_type = ?,
+  pipeline/enrich/transcribe_puckham_documents_direct.py:557: # 3. Update document_records if category is documents
+  pipeline/enrich/transcribe_puckham_documents_direct.py:558: if category == "documents":
+  pipeline/enrich/transcribe_puckham_documents_direct.py:574: "document_type": item["doc_type"],
+  pipeline/export/export_static_build_for_vercel.py:164: SELECT upc.category, COUNT(DISTINCT upc.photo_id)
+  pipeline/export/export_static_build_for_vercel.py:168: GROUP BY upc.category
+  pipeline/export/export_static_build_for_vercel.py:189: SELECT DISTINCT upc.photo_id, upc.category, upc.normalized_filename, upc.local_image_path,
+  pipeline/export/export_static_build_for_vercel.py:191: upc.subject_names, upc.approximate_year, upc.document_type,
+  pipeline/export/export_static_build_for_vercel.py:198: ORDER BY upc.category ASC, upc.approximate_year DESC
+  pipeline/export/export_static_build_for_vercel.py:264: SELECT upc.photo_id, upc.category,
+  pipeline/export/export_static_build_for_vercel.py:267: upc.local_image_path, upc.source_url, upc.dataset_source, upc.document_type,
+  pipeline/export/export_static_build_for_vercel.py:268: upc.asset_type, upc.subtype, upc.confidence_score, upc.contains_face,
+  pipeline/export/export_static_build_for_vercel.py:316: SELECT COALESCE(pp.person_id, upc.primary_person_id) as person_id, upc.photo_id, upc.category,
+  pipeline/export/export_static_build_for_vercel.py:319: upc.local_image_path, upc.source_url, upc.dataset_source, upc.document_type,
+  pipeline/export/export_static_build_for_vercel.py:320: upc.asset_type, upc.subtype, upc.contains_face, upc.face_context, upc.routing_target
+  pipeline/export/export_static_build_for_vercel.py:327: WHEN upc.subtype IN ('studio_portrait', 'individual_portrait') THEN 1
+  pipeline/export/export_static_build_for_vercel.py:366: c.execute("SELECT flag_id as id, category, severity, person_id, person_id_secondary, description, evidence, created_at FROM audit_flags")
+  pipeline/export/export_static_build_for_vercel.py:528: "category": cat,
+  pipeline/export/export_static_build_for_vercel.py:547: SELECT photo_id, category, normalized_filename, original_filename,
+  pipeline/export/export_static_build_for_vercel.py:549: approximate_year, document_type, dataset_source, source_url,
+  pipeline/export/export_static_build_for_vercel.py:558: doc_type = (doc.get("document_type") or doc.get("category") or "document").replace("_", " ").title()
+  pipeline/export/export_static_build_for_vercel.py:621: "document_type": doc_type,
+  pipeline/export/export_static_build_for_vercel.py:697: "document_type": doc_type,
+  pipeline/export/export_static_build_for_vercel.py:832: SELECT category AS doc_type, doc_id AS source_id, title,
+  pipeline/ingest/ingest_puckham_roots_data.py:408: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:417: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:425: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:434: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:442: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:451: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:459: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:468: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:476: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:485: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:493: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:502: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:510: "category": "people",
+  pipeline/ingest/ingest_puckham_roots_data.py:519: "subtype": "individual_portrait",
+  pipeline/ingest/ingest_puckham_roots_data.py:529: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:538: "subtype": "land_record",
+  pipeline/ingest/ingest_puckham_roots_data.py:553: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:562: "subtype": "land_record",
+  pipeline/ingest/ingest_puckham_roots_data.py:575: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:584: "subtype": "tax_record",
+  pipeline/ingest/ingest_puckham_roots_data.py:600: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:609: "subtype": "census_return",
+  pipeline/ingest/ingest_puckham_roots_data.py:628: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:637: "subtype": "marriage_certificate",
+  pipeline/ingest/ingest_puckham_roots_data.py:654: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:663: "subtype": "census_return",
+  pipeline/ingest/ingest_puckham_roots_data.py:678: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:687: "subtype": "census_return",
+  pipeline/ingest/ingest_puckham_roots_data.py:703: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:712: "subtype": "census_return",
+  pipeline/ingest/ingest_puckham_roots_data.py:736: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:745: "subtype": "newspaper_clipping",
+  pipeline/ingest/ingest_puckham_roots_data.py:759: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:768: "subtype": "newspaper_clipping",
+  pipeline/ingest/ingest_puckham_roots_data.py:782: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:791: "subtype": "historical_narrative",
+  pipeline/ingest/ingest_puckham_roots_data.py:803: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:812: "subtype": "ethnographic_plate",
+  pipeline/ingest/ingest_puckham_roots_data.py:823: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:832: "subtype": "ethnographic_plate",
+  pipeline/ingest/ingest_puckham_roots_data.py:843: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:852: "subtype": "historical_map",
+  pipeline/ingest/ingest_puckham_roots_data.py:863: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:872: "subtype": "historical_map",
+  pipeline/ingest/ingest_puckham_roots_data.py:882: "category": "documents",
+  pipeline/ingest/ingest_puckham_roots_data.py:891: "subtype": "exhibit_header",
+  pipeline/ingest/ingest_puckham_roots_data.py:926: contains_face = 1 if spec["category"] == "people" else 0
+  pipeline/ingest/ingest_puckham_roots_data.py:936: SET category = ?, original_filename = ?, local_image_path = ?, sha256_hash = ?,
+  pipeline/ingest/ingest_puckham_roots_data.py:938: approximate_year = ?, document_type = ?, dataset_source = 'nativeamericanroots',
+  pipeline/ingest/ingest_puckham_roots_data.py:939: source_url = ?, asset_type = ?, subtype = ?, contains_face = ?, face_context = ?,
+  pipeline/ingest/ingest_puckham_roots_data.py:943: spec["category"], spec["filename"], dst_rel_path, file_hash,
+  pipeline/ingest/ingest_puckham_roots_data.py:945: spec["year"], spec["doc_type"], source_url, spec["asset_type"], spec["subtype"],
+  pipeline/ingest/ingest_puckham_roots_data.py:952: category, normalized_filename, original_filename, local_image_path, sha256_hash,
+  pipeline/ingest/ingest_puckham_roots_data.py:954: approximate_year, document_type, dataset_source, source_url,
+  pipeline/ingest/ingest_puckham_roots_data.py:955: asset_type, subtype, contains_face, face_context, transcription,
+  pipeline/ingest/ingest_puckham_roots_data.py:959: spec["category"], spec["filename"], spec["filename"], dst_rel_path, file_hash,
+  pipeline/ingest/ingest_puckham_roots_data.py:961: spec["year"], spec["doc_type"], source_url, spec["asset_type"], spec["subtype"],
+  pipeline/ingest/ingest_puckham_roots_data.py:974: media_type = ?, transcript = ?, document_type = ?, asset_type = ?,
+  pipeline/ingest/ingest_puckham_roots_data.py:975: subtype = ?, contains_face = ?, face_context = ?, dates_mentioned = ?,
+  pipeline/ingest/ingest_puckham_roots_data.py:981: spec["doc_type"], spec["asset_type"], spec["subtype"], contains_face,
+  pipeline/ingest/ingest_puckham_roots_data.py:989: transcript, document_type, asset_type, subtype, contains_face,
+  pipeline/ingest/ingest_puckham_roots_data.py:995: spec["doc_type"], spec["asset_type"], spec["subtype"], contains_face,
+  pipeline/ingest/ingest_puckham_roots_data.py:1000: if spec["category"] == "documents":
+  pipeline/ingest/ingest_puckham_roots_data.py:1020: c.execute("SELECT doc_id FROM fts_genealogy_corpus WHERE doc_id = ? AND category = 'photo'", (photo_id,))
+  pipeline/ingest/ingest_puckham_roots_data.py:1023: INSERT INTO fts_genealogy_corpus (doc_id, category, title, content)
+  pipeline/ingest/ingest_puckham_roots_data.py:1086: INSERT INTO fts_genealogy_corpus (doc_id, category, title, content)
+  pipeline/privacy/enforce_archivist_privacy_and_cleanse.py:211: category UNINDEXED,
+  pipeline/privacy/enforce_archivist_privacy_and_cleanse.py:218: INSERT INTO fts_genealogy_corpus (doc_id, category, title, content)
+  pipeline/privacy/enforce_archivist_privacy_and_cleanse.py:226: INSERT INTO fts_genealogy_corpus (doc_id, category, title, content)
+  pipeline/privacy/enforce_archivist_privacy_and_cleanse.py:231: INSERT INTO fts_genealogy_corpus (doc_id, category, title, content)
+  pipeline/privacy/enforce_archivist_privacy_and_cleanse.py:236: INSERT INTO fts_genealogy_corpus (doc_id, category, title, content)
+  frontend/src/components/AncestorFaceMatcherModal.jsx:292: {match.document_type || "Portrait"}
+  frontend/src/components/HistoricalMigrationMap.jsx:258: category: 'maritime',
+  frontend/src/components/HistoricalMigrationMap.jsx:268: category: 'overland',
+  frontend/src/components/HistoricalMigrationMap.jsx:278: category: 'border',
+  frontend/src/components/HistoricalMigrationMap.jsx:288: category: 'inland',
+  frontend/src/components/HistoricalMigrationMap.jsx:577: if (activeCorridorFilter !== 'all' && corridor.category !== activeCorridorFilter) {
+  frontend/src/components/HistoricalMigrationMap.jsx:796: {selectedItem.cemetery_id ? 'Historical Cemetery Plot' : (selectedItem.category ? 'Migration Corridor' : 'Settlement Center')}
+  frontend/src/components/HistoricalMigrationMap.jsx:802: {selectedItem.locality ? `${selectedItem.locality}, ${selectedItem.county}, ${selectedItem.state}` : (selectedItem.county || selectedItem.category)}
+  frontend/src/components/PersonProfileDrawer.jsx:123: const isRaceReclass = flag.category === 'RACIAL_RECLASSIFICATION';
+  frontend/src/components/PersonProfileView.jsx:437: {flag.category || flag.flag || 'Notice'}:
+  frontend/src/components/PhotoGallery.jsx:42: if (p.category) return p.category === tab;
+  frontend/src/components/PhotoGallery.jsx:51: return path.includes('tombstone') || path.includes('cemetery') || p.document_type === 'tombstone';
+  frontend/src/components/PhotoGallery.jsx:103: // Surname payload photos carry no subtype field, so pedigree charts
+  frontend/src/components/PhotoGallery.jsx:364: const isPhoto = PHOTOGRAPHIC_TYPES.includes(photo.document_type);
+  frontend/src/components/PhotoGallery.jsx:365: const isDoc = !isPhoto && (DOCUMENT_TYPES.includes(photo.document_type) || photo.category === 'documents');
+  frontend/src/components/PhotoGallery.jsx:477: {lightboxPhoto.category && (
+  frontend/src/components/PhotoGallery.jsx:478: <span>Category: <strong className="text-[#C87D53] uppercase">{lightboxPhoto.category}</strong></span>
+  frontend/src/components/SourcesCatalog.jsx:82: category: 'censuses',
+  frontend/src/components/SourcesCatalog.jsx:88: category: 'censuses',
+  frontend/src/components/SourcesCatalog.jsx:94: category: 'bibles',
+  frontend/src/components/SourcesCatalog.jsx:100: category: 'bibles',
+  frontend/src/components/SourcesCatalog.jsx:106: category: 'bibles',
+  frontend/src/components/SourcesCatalog.jsx:112: category: 'bibles',
+  frontend/src/components/SourcesCatalog.jsx:118: category: 'probates',
+  frontend/src/components/SourcesCatalog.jsx:124: category: 'probates',
+  frontend/src/components/SourcesCatalog.jsx:130: category: 'probates',
+  frontend/src/components/SourcesCatalog.jsx:136: category: 'indentures',
+  frontend/src/components/SourcesCatalog.jsx:142: category: 'indentures',
+  frontend/src/components/SourcesCatalog.jsx:148: category: 'essays',
+  frontend/src/components/SourcesCatalog.jsx:154: category: 'essays',
+  frontend/src/components/SourcesCatalog.jsx:162: const matchesCat = selectedCategory === 'all' || doc.category === selectedCategory;
+  frontend/src/components/SourcesCatalog.jsx:295: {doc.category}
+  frontend/src/components/SurnamePortalView.jsx:35: // The surname payload carries no subtype field, so the pedigree-chart
+  frontend/src/components/SurnamePortalView.jsx:110: return p.category === photoFilter;
+  frontend/src/components/SurnamePortalView.jsx:114: const familyTrees = photos.filter(p => p.category === 'family_trees');
+  frontend/src/components/SurnamePortalView.jsx:351: <p className="text-sm">No media records matching this category filter.</p>
+  frontend/src/components/SurnamePortalView.jsx:356: const isPhoto = PHOTOGRAPHIC_TYPES.includes(photo.document_type);
+  frontend/src/components/SurnamePortalView.jsx:357: const isDoc = !isPhoto && (DOCUMENT_TYPES.includes(photo.document_type) || photo.category === 'documents');
+  frontend/src/components/SurnamePortalView.jsx:359: const badgeLabel = isDoc ? 'Document' : isPhoto ? (photo.category === 'people' ? 'People' : 'Photo') : photo.category;
+  frontend/src/components/SurnamePortalView.jsx:711: Category: <span className="text-[#D4A373] uppercase">{lightboxPhoto.category}</span>
+  frontend/src/components/TranscribedDocumentView.jsx:60: const metaText = `Classification: ${data.document_type || 'Primary Record'} | Year: ${data.approximate_year || 'Historical'} | Length: ${data.line_count || data
+  frontend/src/components/TranscribedDocumentView.jsx:166: const metaText = `Classification: ${data.document_type || 'Primary Record'} | Year: ${data.approximate_year || 'Historical'} | Length: ${data.line_count || 0} L
+  frontend/src/components/TranscribedDocumentView.jsx:282: if (!res.document_type) res.document_type = "Preserved Document";
+  frontend/src/components/TranscribedDocumentView.jsx:300: document_type: "Preserved Primary Document",
+  frontend/src/components/TranscribedDocumentView.jsx:439: {data?.document_type || 'Preserved Document'}
+  frontend/src/components/TranscribedDocumentView.jsx:674: <span>Classification: <strong className="text-[#D4A373]">{data?.document_type}</strong></span>
+  frontend/src/pages/RecordsPage.jsx:30: const cats = new Set(records.map(r => r.category).filter(Boolean));
+  frontend/src/pages/RecordsPage.jsx:36: if (selectedCategory !== 'ALL' && r.category !== selectedCategory) return false;
+  frontend/src/pages/RecordsPage.jsx:136: {doc.category}
+  frontend/src/utils/analytics.js:55: export const trackEvent = (action, category, label, value) => {
+  frontend/src/utils/analytics.js:58: event_category: category,
+  frontend/src/utils/photoVisibility.js:1: // Pedigree/family-tree chart images (subtype 'pedigree_chart') are kept in
+  frontend/src/utils/photoVisibility.js:6: return !!photo && photo.subtype === 'pedigree_chart';
+  server.py:227: SELECT upc.photo_id, upc.category, upc.normalized_filename, upc.local_image_path,
+  server.py:228: upc.subject_names, upc.approximate_year, upc.document_type,
+  server.py:233: ORDER BY upc.category ASC, upc.approximate_year DESC
+  server.py:239: SELECT upc.category, COUNT(DISTINCT upc.photo_id)
+  server.py:243: GROUP BY upc.category
+  server.py:462: SELECT photo_id, category, normalized_filename, original_filename,
+  server.py:464: approximate_year, document_type, dataset_source, source_url,
+  server.py:473: doc_type = (doc.get("document_type") or doc.get("category") or "document").replace("_", " ").title()
+  server.py:574: "document_type": doc_type,
+  server.py:634: f"Classification: {data.get('document_type', 'Primary Record')}",
+  server.py:884: category: str = Query(None),
+  server.py:893: SELECT af.flag_id, af.category, af.severity, af.person_id, af.person_id_secondary,
+  server.py:905: if category:
+  server.py:906: query += " AND af.category = ?"
+  server.py:907: params.append(category)
+  server.py:921: """Return audit flag counts by category and severity."""
+  server.py:925: SELECT category, severity, COUNT(*) AS count,
+  server.py:928: GROUP BY category, severity
+  server.py:929: ORDER BY CASE severity WHEN 'critical' THEN 1 WHEN 'warning' THEN 2 ELSE 3 END, category
+  server.py:1208: WHEN pc.subtype = 'studio_portrait' THEN 1
+  server.py:1252: SELECT flag_id, category, severity, description, evidence
+  server.py:1607: "document_type": item.get("document_type", "portrait"),
+
+========================================================================
+DETAIL SECTION 7: REMOVAL / RETIREMENT MECHANICS (PROPOSAL)
+========================================================================
+1. Schema touchpoints referencing photo / photo_id across all tables:
+   - document_records: ['photo_id']
+   - face_embeddings: ['photo_id']
+   - person_photos: ['photo_id']
+   - photo_catalog: ['photo_id']
+   - photo_surnames: ['photo_id']
+   - tombstone_cemetery_links: ['photo_id']
+   - unified_photo_catalog: ['photo_id', 'canonical_photo_id']
+   - media_assets (258 rows): no photo_id FK; matches via local_path/original_filename string overlap only.
+   - pages (334 rows): no photo_id FK; exporter links transcriptions/<id>.json via source_url / url slug match.
+2. Asset & Export Touchpoints for R1 removal or R3 duplicate retirement:
+   - Re-point (R3 merge) or delete (R1) person_photos rows; update unified_photo_catalog.primary_person_id if pointing to detached link.
+   - Clean photo_surnames, document_records, face_embeddings, tombstone_cemetery_links rows referencing the retired photo_id.
+   - Asset file on disk: frontend/public/<local_image_path> (for R1 delete or archive move; for R3 keep survivor asset, delete retired asset only if unused by any other row).
+   - Transcribed PDF asset: frontend/public/assets/archive_media/transcriptions/<photo_id>.pdf (remove if photo removed/retired).
+   - Static export outputs regenerated by export_static_build_for_vercel.py: photos.json, stats.json, person/*.json, surnames.json & surnames/*.json, transcriptions/<photo_id>.json, search_index.json.
+3. AMBIGUITY FLAGGED FOR JEQUAN (R1): 'removed from the catalog' could mean either:
+   (A) HARD DELETE: delete unified_photo_catalog + photo_catalog + FK child rows + person_photos + disk assets, lowering photo count 2886 -> 2877 (and changing stats.json & historical ID density), OR
+   (B) EXPORT SUPPRESSION / HOLDING FLAG: retain unified_photo_catalog / photo_catalog rows with e.g. subtype='screen_capture_hidden' or exclude in export_static_build_for_vercel.py (keeping provenance rows in DB while suppressing from all public API exports).
+   -> Migration package design must settle Option A vs Option B with Jequan before building.
+4. PROPOSAL: Retirement / Removal Register CSV Format:
+   Columns: photo_id, action (remove | retire_duplicate), survivor_photo_id, reason, ruling_reference (taxonomy rulings 2026-12-03), upc_row_json, pc_row_json, person_links_json, transcription_length, transcription_md5, local_image_path, asset_file_sha256.
