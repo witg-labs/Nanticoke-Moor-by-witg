@@ -3,7 +3,7 @@
   "person_id": null,
   "person_name": null,
   "title": "Hpim 0610 Copy",
-  "document_type": "Portrait",
+  "document_type": "Portrait Photo",
   "approximate_year": "1940",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -12,10 +12,10 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/people/HPIM_0610_Copy_2.jpg",
   "line_count": 13,
-  "word_count": 70,
+  "word_count": 71,
   "lines": [
     "DOCUMENT TITLE: Hpim 0610 Copy",
-    "RECORD CLASSIFICATION: Portrait",
+    "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1940",
     "--------------------------------------------------------------------------------",
@@ -28,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #1093"
   ],
-  "full_text": "DOCUMENT TITLE: Hpim 0610 Copy\nRECORD CLASSIFICATION: Portrait\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1940\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_HPIM0610copy2.jpg\nLineage / Surnames Documented: HPIM\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1093",
+  "full_text": "DOCUMENT TITLE: Hpim 0610 Copy\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1940\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_HPIM0610copy2.jpg\nLineage / Surnames Documented: HPIM\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1093",
   "clean_html": null
 }

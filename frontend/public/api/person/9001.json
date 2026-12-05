@@ -203,7 +203,7 @@
     {
       "person_id": 9001,
       "photo_id": 3686,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "George I. Harmon, Sr. funeral program cover (May 23, 1948 - Nov 18, 2014), with his portrait",
       "subject_names": "George Isaac Harmon",
       "married_surname": "Harmon",
@@ -213,7 +213,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -221,7 +221,7 @@
     {
       "person_id": 9001,
       "photo_id": 3687,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "George I. Harmon, Sr. funeral program obituary page",
       "subject_names": "George Isaac Harmon",
       "married_surname": "Harmon",
@@ -231,7 +231,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

@@ -3,13 +3,26 @@
   "individual_count": 14,
   "photo_count": 20,
   "category_counts": {
-    "documents": 12,
-    "family_trees": 1,
-    "people": 7
+    "documents": 14,
+    "family_trees": 2,
+    "people": 4
   },
   "obituary_count": 0,
   "variants": "Cork",
   "photos": [
+    {
+      "photo_id": 2908,
+      "category": "documents",
+      "normalized_filename": "Hughes_Deborah_Cork_Deathcert.jpg",
+      "local_image_path": "assets/archive_media/people/Hughes_Deborah_Cork_Deathcert.jpg",
+      "title_or_caption": "Hughes_Deborah_Cork_Deathcert.jpg",
+      "subject_names": "Deborah Cork Deathcert Hughes",
+      "approximate_year": "2001",
+      "document_type": "death_certificate",
+      "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 73.\n1. Place of death: County: Kent. Hundred: West Dover. Village: Cheswold.\n2. Full name: Deborah Hughes.\n3. Sex: Female. 4. Color or race: Colored. 5. Widow.\n6. Date of birth: Aug. 14, 1835. 7. Age: 86 yrs., 10 mos., 2 ds.\n8. Occupation: (b) house work.\n9. Birthplace: Delaware.\n10. Name of father: Perry Caulk. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Hannah Conselor. 13. Birthplace of mother: Delaware.\n14. Informant: Perry Hughes, Cheswold, Del.\n15. Filed June 18, 1921 (local sub-registrar); filed July 8, 1921 (local registrar).\n16. Date of death: June 16, 1921.\n17. I hereby certify that I attended deceased from June 16, 1920, to June 16, 1921, that I last saw her alive on June 16, 1921, and that death occurred on the date stated above, at 8 P.M. The cause of death was as follows: Chronic Valvular heart Disease (duration 10 yrs.). Signed: C. J. [illegible], M.D., June 18, 1921, Cheswold, Del.\n19. Place of burial or removal: Fork Branch Cem. Date of burial: June 19, 1921.\n20. Undertaker: Calvin Clark, Dover, Del.",
+      "person_id": null,
+      "person_name": null
+    },
     {
       "photo_id": 3017,
       "category": "documents",
@@ -24,6 +37,19 @@
       "person_name": null
     },
     {
+      "photo_id": 2712,
+      "category": "documents",
+      "normalized_filename": "Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
+      "local_image_path": "assets/archive_media/people/Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
+      "title_or_caption": "Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
+      "subject_names": "Perry 1866 Tax Assessment Death Cork",
+      "approximate_year": "1866",
+      "document_type": "tax_list",
+      "transcription": "Quillen, John W. \u2014 1350, 190, 1,540\nCollins, John \u2014 200, 200\nColts [?], Thomas C. \u2014 200, 244\nColts [?], James [?] \u2014 200, 240\nCowdright [?], Henry (wid) \u2014 187, 437\nCowdright [?], Andrew B \u2014 200, 200\n[name struck through] \u2014 780\nCoker, James (m) \u2014 244, 244\nClayton, Isaac (m) \u2014 110, 273, 483\nClark, George (m) \u2014 100, 109\nCarney, Sherry (m) \u2014 180, 180\nCarney, William (m) \u2014 280, 280\nCook [or Cork], Perry (m) \u2014 225, 225 [margin note: \"Dead. Twice\"]\nCoursey [?], William \u2014 [struck through] 297, 297\nClifton, George (m) \u2014 180, 180\nClayton, James (m) \u2014 180, 180\nCornish, John (m) \u2014 180, 180\nCooper [?], Thomas (m) \u2014 [struck through] 150, 150 [margin note: \"Dead\"]\nChase, Peter (m) \u2014 180, 180\nCraig, Simeon (m) \u2014 180, 180\nCooper, Jefferson (m) \u2014 180, 180\nCorkeral [?], Thomas \u2014 200, 200\n[page total at the foot:] $35,184 [?]",
+      "person_id": 186,
+      "person_name": "Perry Cork"
+    },
+    {
       "photo_id": 2714,
       "category": "documents",
       "normalized_filename": "Cork_Perry_Probate_1_Probate_Will.jpg",
@@ -31,7 +57,7 @@
       "title_or_caption": "Cork_Perry_Probate_1_Probate_Will.jpg",
       "subject_names": "Perry Probate 1. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "State of Delaware, Kent County, ss: William Corney makes solemn oath that he has made due inquiry concerning the goods chattels and moneys that were of Perry Caulk, dec'd, and that the within is a list of all the goods chattels and moneys that were of Perry Caulk which have come to the knowledge of this deponent.\n\nSworn & subscribed May 3rd 1865 Before [illegible], Register.\n\nWilliam Corney",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -44,7 +70,7 @@
       "title_or_caption": "Cork_Perry_Probate_2_Probate_Will.jpg",
       "subject_names": "Perry Probate 2. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "State of Delaware, KENT COUNTY, SS.\n\nTo Elihu Jefferson & Ephraim Garrison, Judicious and impartial citizens of Kent County, aforesaid, GREETING:\n\nYOU ARE HEREBY APPOINTED APPRAISERS of the goods and chattels of Perry Caulk, late of Little Creek Hundred, deceased, and you are by these presents, authorized and required to appraise all the goods and chattels of the said deceased, as the same shall be inventoried and exhibited, made known, or shown to you by William Corney, Administrator of the deceased, at the true value thereof, in money of the United States, according to the best of your skill and judgment \u2014 you having FIRST severally taken, subscribed, and certified the affidavits hereto annexed \u2014 each administering to the other the said oath or affirmation, and certifying the same, or having them administered and certified by a Judge or Justice of the Peace. And when you shall have so appraised the said goods and chattels, you are to prefix this warrant, together with your affidavits so as aforesaid regularly taken, subscribed and certified to the said inventory and appraisement, and to WRITE under the said inventory, and date and sign with your respective hands, a certificate of appraisement in the form hereunder given, and deliver the said inventory and appraisement, thus by you authenticated, to the said William Corney, to be by him delivered into the Register's office for Kent County aforesaid, on or before the 17th day of February next. If there be a crop growing or begun, inserted in the inventory, the Administrator may require your advice whether he may finish it or dispose of it, and you are to certify the same upon the inventory; but in this matter you are not to act, unless your advice be required as aforesaid; though you are to appraise the said crop if put in the inventory.\n\nWITNESS, James L. Heverin, Register of Kent County aforesaid, at Dover, this 17th day of August, one thousand eight hundred and Sixty five.\n\nJ. L. Heverin, Register.\n\n[See Revised Statutes of the State of Delaware, pages 300 and 301.]\n\nI, Ephraim Garrison, do solemnly swear that I will appraise the goods and chattels of Perry Caulk, deceased, at the true value thereof in money, according to the best of my skill and judgment; and that I will perform my duty as an appraiser of said goods and chattels faithfully in all things: So help me God. Subscribed and sworn this 21 day of August 1865 before me, the other appraiser. \u2014 Ephraim Garrison; Elihu Jefferson.\n\nI, Elihu Jefferson, do solemnly affirm that I will appraise the goods and chattels of Perry Caulk, deceased, at the true value thereof in money, according to the best of my skill and judgment; and that I will perform my duty as an appraiser of said goods and chattels faithfully in all things: So [illegible]. Subscribed and affirmed this 21 day of August 1865 before me, the other appraiser. \u2014 Elihu Jefferson; Ephraim Garrison.",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -57,7 +83,7 @@
       "title_or_caption": "Cork_Perry_Probate_3_Probate_Will.jpg",
       "subject_names": "Perry Probate 3. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "List of Appraisement of the goods and chattels of Perry Caulk Deceased.\n\n[Left column] Lot of old iron .26; [one line struck through] .05; 4 axes 1.75; 2 hoes .25; Shovel & Fork .25; Iron [?] .20; Frying Pan & Griddle .50; Tea kettle & Stew kettle .50; Fat Pot & Jug .25; 2 Baskets 1.00; Cider Barrel .50; 5 old Barrels .50; 1 Wagon Tire & Chain .50; Set Shools [?] .25; 4 old Chairs & Wheel .10; 2 rush Bottom Chairs .50; 2 Split Bottom Chairs .50; 1 old Desk .50; 1 bed 4.00; 1 bed Stead .50; 1 bureau 3.00; 1 Table .50. Subtotal 16.80.\n\n[Right column] Looking Glass .20; Hand irons & [?] .25; 1 Shot Gun 1.00; 2 hand Saws .40; 5 Chisels .50; 3 augurs & Draw knife .75; Plain & Square .25; Chest .50; Dearborn Wagon 3.00; Milk Cowboard [?] .25; 2 harrows 1.50; 1 old fan .50; Set harness 1.50; Bay Mare 20.00; Plow Gear .50; Corn in the crib 13.50; 1 Shote 8.00; Truck Patches .50; Old ware in the buck [?] .50; ware Bows & [?] .25; 1 Red Bull 12.00; Corn on the Ground 18.00. Subtotal 83.85; total $100.65.\n\nWe the Subscribers, appointed by the Register appraisers of the goods and chattels of Perry Caulk deceased, do on oath and affirmation respectively say, that the goods and chattels in this inventory have been appraised by us at the sums set down opposite to the same respectively, and that said sums are according to the best of our skill and judgment, the true value of said goods and chattels, in money. Dated the 20 day of December 1865. Elihu Jefferson; Ephraim S. Garrison.",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -70,7 +96,7 @@
       "title_or_caption": "Cork_Perry_Probate_4_Probate_Will.jpg",
       "subject_names": "Perry Probate 4. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "[Caption, partly on the preceding page:] To James L. Heverin, Register of Wills in and for Kent [County] \u2014 [the administrator] presents and files the following 1st and final a/c of his said [administration].\n\nThe Estate of the Deceased \u2014 Dr.\n\n1865 Aug 17: To Paid J. L. Heverin, Register, for Letters & stamps, per rect. 4.50\nAug 21: To Paid Jos. Moor, Auctioneer, per rect. 3.00\nAug 31: To Paid Jacob A. Reeves for funeral [expenses], per rect. 4.96\n[Aug 31]: To Paid R. M. Hopkins for Coffin &c, per rect. 35.00\n[Aug 31]: To Paid Jesse Dean for Digging Grave, per rect. 2.00\nSep 26: To Paid Jacob A. Reeves, proved a/c, per rect. 2.95\nSep 29: To Paid J. H. Hindrichson [?] for [?] Advertising for sale, per rect. .25\nDecem 27: To Paid Dr. J. Jump [?], proved a/c, per rect. 2.95\n1866 [Jan, day cut]: To Paid James L. Moor [?], Clerk at Sale, per rect. 2.00\nJan 1: To Paid E. B. Palmer, proved a/c, per rect. 33.27\nJan 21: To Paid Ephraim S. Garrison, Appr's fee, per rect. 1.00\nFebry 1: To Paid James H. Muncy [?], proved a/c, per rect. 20.20\nFebry [1]: To Paid Elihu Jefferson, Appr's fee, per rect. 1.00\nFebry 2: To Paid Robt M. Hopkins, proved a/c, per rect. 3.20\nFebry 9: To Paid J. W. [?] proved a/c, per rect. 2.40\nFebry 10: To Paid J. Henry Jefferson, proved a/c, per rect. 1.49\nFebry [10]: To Paid J. W. [?] proved a/c, per rect. 6.20\nTo Commissions on $130.34 at 10 per cent 13.03\nTo Stating, passing and filing this a/c, Inventory & Sales 5.36\nTotal 134.87\nTo an overpayment brought down 4.47 \u2014 Int. from Aug 17, 1866.",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -83,7 +109,7 @@
       "title_or_caption": "Cork_Perry_Probate_5_Probate_Will.jpg",
       "subject_names": "Perry Probate 5. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "[Caption, continued from preceding page:] [Kent] County: William Corney, Admr. of Perry Caulk, deceased, [account] drawn for examination, adjustment and settlement.\n\nContra \u2014 Cr.\n\n1866 May 3: By the Inventory and Appraisement on file of this date, the Admr. accounts for 100.65\n\" \": By this sum being excess of Sales as compared with Inventory on file of this date 28.19\n\" \": By this sum of [cash of] H. B. Day [?] in full of account 1.50\nBy an overpayment brought from Dr. side 4.47\nTotal 134.81\n\nExamined, adjusted, allowed, proved and settled May 3rd 1866 Before J. L. Heverin, Reg[ister].",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -96,7 +122,7 @@
       "title_or_caption": "Cork_Perry_Probate_6_Probate_Will.jpg",
       "subject_names": "Perry Probate 6. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "Perry Caulk\nList of Sales\nAmt of Sales $128.84\n[file mark:] PL 555",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -109,7 +135,7 @@
       "title_or_caption": "Cork_Perry_Probate_7_Probate_Will.jpg",
       "subject_names": "Perry Probate 7. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "A List of Sale of the goods and chattels of Perry Cork dec'd by William Carney Administrator, August 26 /65, Jos. Moor Auctr.\n\nNames \u2014 Articles \u2014 [price]:\nE. S. Garrison \u2014 Chairs & [?] \u2014 .15\nWm Williams \u2014 Cart Hook &c \u2014 .12\u00bd\nJohn Sanders \u2014 1 [?] Keg & contents \u2014 .12\u00bd\nWm Williams \u2014 Hatchet & Shovel \u2014 .30\nJas. S. Moor \u2014 Scythe & [?] \u2014 .10\nWm Williams \u2014 Plough [?] &c \u2014 .06\nWm Carney \u2014 Wooden tray & contents \u2014 1.50\ndo do \u2014 Quilting Frames \u2014 .10\nGeo. Boyer \u2014 4 Chairs \u2014 .35\nElijah Durham \u2014 2 Barrels \u2014 .03\ndo do \u2014 2 ditty [?] \u2014 .15\nWm Williams \u2014 2 ditto \u2014 .06\u00bc\nJno. Sanders \u2014 1 Tight Barrel \u2014 .25\nWm Carney \u2014 2 Hoes \u2014 .50\nJno. Sanders \u2014 2 Kettles \u2014 .12\u00bd\nWm Carney \u2014 Cutting Axe \u2014 1.80\nWm Williams \u2014 Shovel \u2014 .35\nJoel Durham \u2014 1 Doubletree \u2014 .12\u00bd\nWm Williams \u2014 Broad axe & Griddle \u2014 .12\u00bd\ndo do \u2014 2 Cutting axes \u2014 .06\nR. H. Bishop \u2014 1 Earthen pot \u2014 .12\u00bd\nJoel Durham \u2014 2 Jugs \u2014 .04\nDebby Hughes \u2014 1 Candle Basket [?] \u2014 .40\nWm Carney \u2014 1 Bushel [?] \u2014 1.00\nR. H. Bishop \u2014 1 Table \u2014 .30\nWm Carney \u2014 2 Saws \u2014 .22\u00bd\ndo do \u2014 2 Augers \u2014 .40\ndo do \u2014 1 [?] & Draw Knife \u2014 .55\nJas. Mounce [?] \u2014 1 plane \u2014 .20\nJno. Sanders \u2014 Powder Horn & [?] \u2014 .14\nWm Carney \u2014 1 Lot tools \u2014 .22\u00bd\ndo do \u2014 1 [?] do \u2014 .27\u00bd\n[Page total carried:] $10.26\u00be",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -122,7 +148,7 @@
       "title_or_caption": "Cork_Perry_Probate_8_Probate_Will.jpg",
       "subject_names": "Perry Probate 8. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "[Buyers \u2014 Articles \u2014 price:]\nWm Carney \u2014 1 Chest \u2014 1.35\nR. H. Bishop \u2014 2 Chains @ 55 \u2014 1.10\nHezekiah Miller [?] \u2014 2 do @ 35 \u2014 .70\nGeo. Boyer \u2014 Lot Spools [?] \u2014 .10\nWm Carney \u2014 Frying pan \u2014 .30\nAnn Farrow \u2014 1 Small S. Wheel \u2014 .25\nWm Williams \u2014 1 Single [?] \u2014 4.00\nJno. Sanders \u2014 1 Dearborn & Harness \u2014 4.00\nWm Williams \u2014 1 Rake \u2014 .06\u00bc\ndo do \u2014 Snath & Hangings \u2014 .22\u00bd\nE. S. Garrison \u2014 1 Mare out [?] \u2014 .25\nGeo. Boyer \u2014 1 Mare in brick [?] \u2014 1.00\nJno. Sanders \u2014 30\u00bd lbs Feather Bed @ 22\u00bd \u2014 6.86\u00bc\ndo do \u2014 1 Bed stead \u2014 .65\nJas. Mounce [?] \u2014 1 Box & Contents \u2014 .06\u00bc\nJno Sanders \u2014 1 Walnut Desk \u2014 .87\u00bd\nWidow \u2014 1 Bureau \u2014 3.00\nDebby Hughes \u2014 1 Looking Glass \u2014 .12\nWm Carney \u2014 Andirons & Tongs \u2014 .10\nJno. Sanders \u2014 Pot Trammels \u2014 .15\nElijah Durham \u2014 1 Curry Comb \u2014 .14\nJno Sanders \u2014 1 pr Reins \u2014 1.00\nWm Carney \u2014 1 Iron Singletree \u2014 .25\ndo do \u2014 1 Cultivator \u2014 .50\ndo do \u2014 1 Drag Harrow \u2014 .65\ndo do \u2014 One half of Grain Fan \u2014 .62\u00bd\nWidow \u2014 1 Hog \u2014 8.00\ndo \u2014 Truck patch \u2014 .50\nJno. Sanders \u2014 1 Fork \u2014 .06\u00bc\nR. H. Bishop \u2014 20 Bus. Corn in the ear @ 83c \u2014 16.60\nJohn Sanders \u2014 1 Bay Mare \u2014 27.50\nE. S. Garrison \u2014 Log Hook [?] \u2014 .01\nWm Carney \u2014 Milk House [?] \u2014 .90\n[Subtotal:] $82.09\u00be",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -135,7 +161,7 @@
       "title_or_caption": "Cork_Perry_Probate_9_Probate_Will.jpg",
       "subject_names": "Perry Probate 9. Cork (Historical Document)",
       "approximate_year": "1866",
-      "document_type": "last_will_testament",
+      "document_type": "probate_administration_paper",
       "transcription": "Widow \u2014 Crop of Corn on ground subject to \u2153 rent \u2014 18.00\nE. S. Garrison \u2014 1 Bull yearling \u2014 13.75\nJno Sanders \u2014 1 set plough Gears \u2014 .45\ndo do \u2014 1 Collar \u2014 .12\u00bd\ndo do \u2014 2\u00bd Bus Corn @ 83c \u2014 2.07\nDebby Hughes \u2014 2\u00bd do @ 83c \u2014 2.07\n[Totals:] $36.47; 82.09\u00be; 10.26\u00be; [$128.84]",
       "person_id": 186,
       "person_name": "Perry Cork"
@@ -148,7 +174,7 @@
       "title_or_caption": "Munce_Cork_1_MC_New_Jersey_MarriageCertificate_1862.jpg",
       "subject_names": "Cork 1 MC New Jersey MarriageCertificate Munce (1862)",
       "approximate_year": "1862",
-      "document_type": "marriage_certificate",
+      "document_type": "marriage_register_page",
       "transcription": "[Register of Marriages, p. 26] FULL NAME OF HUSBAND: James H. Munce / OCCUPATION: Farmer / RESIDENCE: Kent Co. / NATION: Amer. / AGE: 25 / BIRTH PLACE: Kent Co. / FULL NAME OF WIFE: Hester A. Cork / RESIDENCE: Kent Co. / BIRTHPLACE: Kent Co. / AGE: 22 / WHEN MARRIED: Oct 14, 1862 / PARENTS OF PARTIES: Robert & Jemina [Munce]; Perry & Hannah [Cork] / NATION: Amer. / RACE: white / BY WHOM MARRIED: Wm Bishop, Methodist Episcopal / WHERE CEREMONY: Smyrna / DATE OF CERT.: Oct 16, 1862 / DATE OF REGISTRATION: Mar 3, 1863",
       "person_id": null,
       "person_name": null
@@ -161,8 +187,21 @@
       "title_or_caption": "Munce_Cork_MC_MarriageCertificate_1862.jpg",
       "subject_names": "Cork MC MarriageCertificate Munce (1862)",
       "approximate_year": "1862",
-      "document_type": "marriage_certificate",
+      "document_type": "marriage_register_page",
       "transcription": "Same register row as photo 2995 (see that section for the full row). The annotation strip reads: \"Husband / Occ / Resident / Nation / Age / Birthplace / Wife / Resident / Birthplace / Age / When Married \u2014 James H. Munce, farmer, Kent Co., Amer., 25, Kent Co. \u2014 Hester A. Cork, Kent Co., Kent Co., 22 \u2014 Oct 14, 1862 \u2014 Parents: Robert & Jemina; Perry & Hannah \u2014 Nation Amer. \u2014 Race white \u2014 By Whom Married: Wm Bishop, Methodist Episcopal \u2014 Where: Smyrna \u2014 Date of Cert. Oct 16, 1862 \u2014 Date of Registration Mar 3, 1863.\"",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2713,
+      "category": "family_trees",
+      "normalized_filename": "Cork_Perry_Family.jpg",
+      "local_image_path": "assets/archive_media/people/Cork_Perry_Family.jpg",
+      "title_or_caption": "Cork_Perry_Family.jpg",
+      "subject_names": "Cork Perry Family",
+      "approximate_year": "1848",
+      "document_type": "pedigree_chart",
+      "transcription": null,
       "person_id": null,
       "person_name": null
     },
@@ -174,7 +213,7 @@
       "title_or_caption": "Greewich_Mary_Ancestry.jpg",
       "subject_names": "Greewich Mary Lineage Pedigree",
       "approximate_year": "1838",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -187,49 +226,10 @@
       "title_or_caption": "Cork_Harriet.jpg",
       "subject_names": "Harriet Cork",
       "approximate_year": "2005",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 9849,
       "person_name": "Harriet Cork"
-    },
-    {
-      "photo_id": 2908,
-      "category": "people",
-      "normalized_filename": "Hughes_Deborah_Cork_Deathcert.jpg",
-      "local_image_path": "assets/archive_media/people/Hughes_Deborah_Cork_Deathcert.jpg",
-      "title_or_caption": "Hughes_Deborah_Cork_Deathcert.jpg",
-      "subject_names": "Deborah Cork Deathcert Hughes",
-      "approximate_year": "2001",
-      "document_type": "death_certificate",
-      "transcription": "State of Delaware, Bureau of Vital Statistics. Certificate of Death. Registered No. 73.\n1. Place of death: County: Kent. Hundred: West Dover. Village: Cheswold.\n2. Full name: Deborah Hughes.\n3. Sex: Female. 4. Color or race: Colored. 5. Widow.\n6. Date of birth: Aug. 14, 1835. 7. Age: 86 yrs., 10 mos., 2 ds.\n8. Occupation: (b) house work.\n9. Birthplace: Delaware.\n10. Name of father: Perry Caulk. 11. Birthplace of father: Delaware.\n12. Maiden name of mother: Hannah Conselor. 13. Birthplace of mother: Delaware.\n14. Informant: Perry Hughes, Cheswold, Del.\n15. Filed June 18, 1921 (local sub-registrar); filed July 8, 1921 (local registrar).\n16. Date of death: June 16, 1921.\n17. I hereby certify that I attended deceased from June 16, 1920, to June 16, 1921, that I last saw her alive on June 16, 1921, and that death occurred on the date stated above, at 8 P.M. The cause of death was as follows: Chronic Valvular heart Disease (duration 10 yrs.). Signed: C. J. [illegible], M.D., June 18, 1921, Cheswold, Del.\n19. Place of burial or removal: Fork Branch Cem. Date of burial: June 19, 1921.\n20. Undertaker: Calvin Clark, Dover, Del.",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2712,
-      "category": "people",
-      "normalized_filename": "Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
-      "local_image_path": "assets/archive_media/people/Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
-      "title_or_caption": "Cork_Perry_1866_Tax_Assessment_Death_2.jpg",
-      "subject_names": "Perry 1866 Tax Assessment Death Cork",
-      "approximate_year": "1866",
-      "document_type": "historical_document",
-      "transcription": "Quillen, John W. \u2014 1350, 190, 1,540\nCollins, John \u2014 200, 200\nColts [?], Thomas C. \u2014 200, 244\nColts [?], James [?] \u2014 200, 240\nCowdright [?], Henry (wid) \u2014 187, 437\nCowdright [?], Andrew B \u2014 200, 200\n[name struck through] \u2014 780\nCoker, James (m) \u2014 244, 244\nClayton, Isaac (m) \u2014 110, 273, 483\nClark, George (m) \u2014 100, 109\nCarney, Sherry (m) \u2014 180, 180\nCarney, William (m) \u2014 280, 280\nCook [or Cork], Perry (m) \u2014 225, 225 [margin note: \"Dead. Twice\"]\nCoursey [?], William \u2014 [struck through] 297, 297\nClifton, George (m) \u2014 180, 180\nClayton, James (m) \u2014 180, 180\nCornish, John (m) \u2014 180, 180\nCooper [?], Thomas (m) \u2014 [struck through] 150, 150 [margin note: \"Dead\"]\nChase, Peter (m) \u2014 180, 180\nCraig, Simeon (m) \u2014 180, 180\nCooper, Jefferson (m) \u2014 180, 180\nCorkeral [?], Thomas \u2014 200, 200\n[page total at the foot:] $35,184 [?]",
-      "person_id": 186,
-      "person_name": "Perry Cork"
-    },
-    {
-      "photo_id": 2713,
-      "category": "people",
-      "normalized_filename": "Cork_Perry_Family.jpg",
-      "local_image_path": "assets/archive_media/people/Cork_Perry_Family.jpg",
-      "title_or_caption": "Cork_Perry_Family.jpg",
-      "subject_names": "Cork Perry Family",
-      "approximate_year": "1848",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 1074,
@@ -239,7 +239,7 @@
       "title_or_caption": "Grinage_Lizzie.jpg",
       "subject_names": "Lizzie Grinage",
       "approximate_year": "1838",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -265,7 +265,7 @@
       "title_or_caption": "James_H_Muncey.jpg",
       "subject_names": "H. Muncey James",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 551,
       "person_name": "James H. Muncey"

@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/documents/Morris_Leola_Memorial.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "document_page",
+      "document_type": "newspaper_article",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "newspaper_article",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "documents"

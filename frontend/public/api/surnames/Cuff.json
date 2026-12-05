@@ -3,9 +3,9 @@
   "individual_count": 33,
   "photo_count": 47,
   "category_counts": {
-    "documents": 3,
-    "family_trees": 4,
-    "people": 38,
+    "documents": 4,
+    "family_trees": 7,
+    "people": 34,
     "tombstones": 2
   },
   "obituary_count": 5,
@@ -25,6 +25,19 @@
       "person_name": "Cuff Durham"
     },
     {
+      "photo_id": 825,
+      "category": "documents",
+      "normalized_filename": "Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
+      "local_image_path": "assets/archive_media/people/Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
+      "title_or_caption": "Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
+      "subject_names": "Harry H & Geneva Cuff Bride Book Durham",
+      "approximate_year": "1914",
+      "document_type": "marriage_certificate",
+      "transcription": "This Certifies / That on the Fifteenth Day of September / in the year of our LORD 1907 / Harris H. Durham of Collingswood / and Geneva M. Coombs, Salem, N.J. / were by me united in / HOLY MATRIMONY / at Collingswood, N.J. / According to the ORDINANCE OF GOD / and the laws of New Jersey / Witnesses. [blank] / John R. Moore / Minister\n[Facing page:] The Bridal Party [lines blank]",
+      "person_id": 1066,
+      "person_name": "Harry Sherk Durham"
+    },
+    {
       "photo_id": 2749,
       "category": "documents",
       "normalized_filename": "Cuff_Sarah_J_Pierce_Obit_1912_Obituary.jpg",
@@ -32,7 +45,7 @@
       "title_or_caption": "Cuff_Sarah_J_Pierce_Obit_1912_Obituary.jpg",
       "subject_names": "Sarah J Pierce Obit 1912 Obituary Cuff",
       "approximate_year": "1912",
-      "document_type": "historical_document",
+      "document_type": "newspaper_obituary",
       "transcription": "DIED.\nCUFF \u2014 In Bridgeton, N. J., Aug. 20, 1912, Sarah J., wife of Reuben A. Cuff, aged 53 years.\nRelatives and friends are invited to attend the funeral services at the residence of her husband on Vine street Friday morning at 11 o'clock. Interment at Gouldtown Cemetery. Remains may be viewed this Thursday evening between 8 and 9 o'clock.",
       "person_id": null,
       "person_name": null
@@ -51,6 +64,32 @@
       "person_name": null
     },
     {
+      "photo_id": 155,
+      "category": "family_trees",
+      "normalized_filename": "Brandon_Homayouni.jpg",
+      "local_image_path": "assets/archive_media/people/Brandon_Homayouni.jpg",
+      "title_or_caption": "Brandon_Homayouni.jpg",
+      "subject_names": "Brandon Homayouni",
+      "approximate_year": "2015",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 575,
+      "category": "family_trees",
+      "normalized_filename": "Cuff_Margaret_Aka_Kuff.jpg",
+      "local_image_path": "assets/archive_media/people/Cuff_Margaret_Aka_Kuff.jpg",
+      "title_or_caption": "Cuff_Margaret_Aka_Kuff.jpg",
+      "subject_names": "Margaret Aka Kuff Cuff",
+      "approximate_year": "2015",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
       "photo_id": 898,
       "category": "family_trees",
       "normalized_filename": "Durham_Raymond_Hancestry.jpg",
@@ -58,7 +97,20 @@
       "title_or_caption": "Durham_Raymond_Hancestry.jpg",
       "subject_names": "Raymond Hancestry Durham",
       "approximate_year": "1914",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 954,
+      "category": "family_trees",
+      "normalized_filename": "Enoch_Mdurham_Family_2.jpg",
+      "local_image_path": "assets/archive_media/people/Enoch_Mdurham_Family_2.jpg",
+      "title_or_caption": "Enoch_Mdurham_Family_2.jpg",
+      "subject_names": "Enoch Mdurham Family 2",
+      "approximate_year": "1914",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -71,7 +123,7 @@
       "title_or_caption": "Houston_Carol_Cuff_Ancestry.jpg",
       "subject_names": "Carol Cuff Houston Lineage Pedigree",
       "approximate_year": "1886",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 4468,
       "person_name": "Carol Cuff Houston"
@@ -84,7 +136,7 @@
       "title_or_caption": "Durham_Gertrude_Ancestry.jpg",
       "subject_names": "Gertrude Ancestry Durham",
       "approximate_year": "1867",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -97,7 +149,7 @@
       "title_or_caption": "Cuff_Theodore_Gancestry.jpg",
       "subject_names": "Theodore Gancestry Cuff",
       "approximate_year": "1828",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 2737,
       "person_name": "Theodore G. Cuff"
@@ -136,7 +188,7 @@
       "title_or_caption": "Homayouni_Homayoun_Homi_Amir_01.jpg",
       "subject_names": "Homayoun Homi Amir Homayouni",
       "approximate_year": "2016",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4660,
       "person_name": "Homi Amir Homayouni"
@@ -149,23 +201,10 @@
       "title_or_caption": "Homayouni_Homayoun_Homi_Amir_02.jpg",
       "subject_names": "Homayoun Homi Amir Homayouni",
       "approximate_year": "2016",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4660,
       "person_name": "Homi Amir Homayouni"
-    },
-    {
-      "photo_id": 155,
-      "category": "people",
-      "normalized_filename": "Brandon_Homayouni.jpg",
-      "local_image_path": "assets/archive_media/people/Brandon_Homayouni.jpg",
-      "title_or_caption": "Brandon_Homayouni.jpg",
-      "subject_names": "Brandon Homayouni",
-      "approximate_year": "2015",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 573,
@@ -181,19 +220,6 @@
       "person_name": "Elmer Cuff"
     },
     {
-      "photo_id": 575,
-      "category": "people",
-      "normalized_filename": "Cuff_Margaret_Aka_Kuff.jpg",
-      "local_image_path": "assets/archive_media/people/Cuff_Margaret_Aka_Kuff.jpg",
-      "title_or_caption": "Cuff_Margaret_Aka_Kuff.jpg",
-      "subject_names": "Margaret Aka Kuff Cuff",
-      "approximate_year": "2015",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 561,
       "category": "people",
       "normalized_filename": "Cuff_Casey_Elizabeth.jpg",
@@ -201,7 +227,7 @@
       "title_or_caption": "Cuff_Casey_Elizabeth.jpg",
       "subject_names": "Casey Elizabeth Cuff",
       "approximate_year": "1961",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3903,
       "person_name": "Elizabeth A. Carter"
@@ -227,7 +253,7 @@
       "title_or_caption": "Bell_Regina_F_Durham.jpg",
       "subject_names": "Regina F. Durham Bell",
       "approximate_year": "1914",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3517,
       "person_name": "Regina F. Bell"
@@ -246,19 +272,6 @@
       "person_name": "Mae Durham"
     },
     {
-      "photo_id": 825,
-      "category": "people",
-      "normalized_filename": "Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
-      "local_image_path": "assets/archive_media/people/Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
-      "title_or_caption": "Durham_Harry_H_And_Geneva_Cuff_Bride_Book.jpg",
-      "subject_names": "Harry H & Geneva Cuff Bride Book Durham",
-      "approximate_year": "1914",
-      "document_type": "marriage_certificate",
-      "transcription": "This Certifies / That on the Fifteenth Day of September / in the year of our LORD 1907 / Harris H. Durham of Collingswood / and Geneva M. Coombs, Salem, N.J. / were by me united in / HOLY MATRIMONY / at Collingswood, N.J. / According to the ORDINANCE OF GOD / and the laws of New Jersey / Witnesses. [blank] / John R. Moore / Minister\n[Facing page:] The Bridal Party [lines blank]",
-      "person_id": 1066,
-      "person_name": "Harry Sherk Durham"
-    },
-    {
       "photo_id": 887,
       "category": "people",
       "normalized_filename": "Durham_Otisduke.jpg",
@@ -266,7 +279,7 @@
       "title_or_caption": "Durham_Otisduke.jpg",
       "subject_names": "Otisduke Durham",
       "approximate_year": "1914",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5001,
       "person_name": "Mae Durham"
@@ -292,7 +305,7 @@
       "title_or_caption": "Durham_Paul_E.jpg",
       "subject_names": "Paul E Durham",
       "approximate_year": "1914",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5001,
       "person_name": "Mae Durham"
@@ -350,19 +363,6 @@
       "person_name": null
     },
     {
-      "photo_id": 954,
-      "category": "people",
-      "normalized_filename": "Enoch_Mdurham_Family_2.jpg",
-      "local_image_path": "assets/archive_media/people/Enoch_Mdurham_Family_2.jpg",
-      "title_or_caption": "Enoch_Mdurham_Family_2.jpg",
-      "subject_names": "Enoch Mdurham Family 2",
-      "approximate_year": "1914",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 996,
       "category": "people",
       "normalized_filename": "Foster_Authur_And_Ada_Durham.jpg",
@@ -383,7 +383,7 @@
       "title_or_caption": "Cuff_Theodore_G_Cuff_1898.jpg",
       "subject_names": "Theodore G Cuff Cuff (1898)",
       "approximate_year": "1898",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2737,
       "person_name": "Theodore G. Cuff"
@@ -396,7 +396,7 @@
       "title_or_caption": "Durham_Clara_Cuff.jpg",
       "subject_names": "Clara Cuff Durham",
       "approximate_year": "1898",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2745,
       "person_name": "Clara Durham"
@@ -513,7 +513,7 @@
       "title_or_caption": "Cuff_Leonard.jpg",
       "subject_names": "Leonard Cuff",
       "approximate_year": "1828",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4406,
       "person_name": "Leonard Cuff"
@@ -526,7 +526,7 @@
       "title_or_caption": "Cuff_Margaret_Mcopy.jpg",
       "subject_names": "Margaret Mcopy Cuff",
       "approximate_year": "1828",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -539,7 +539,7 @@
       "title_or_caption": "Cuff_Theodore_Ship.jpg",
       "subject_names": "Theodore Ship Cuff",
       "approximate_year": "1828",
-      "document_type": "photograph_other",
+      "document_type": "scene_photograph",
       "transcription": null,
       "person_id": 2737,
       "person_name": "Theodore G. Cuff"
@@ -552,7 +552,7 @@
       "title_or_caption": "Cuff_Theodore_G_And_Wagon_2.jpg",
       "subject_names": "Theodore G & Wagon 2 Cuff",
       "approximate_year": "1828",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2737,
       "person_name": "Theodore G. Cuff"
@@ -578,7 +578,7 @@
       "title_or_caption": "Cuff_Sadie.jpg",
       "subject_names": "Sadie Cuff",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -591,7 +591,7 @@
       "title_or_caption": "Cuff_Tamson_Gould.jpg",
       "subject_names": "Tamson Gould Cuff",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -604,7 +604,7 @@
       "title_or_caption": "Cuff_Cemetery_Sign.jpg",
       "subject_names": "Cemetery Sign Cuff",
       "approximate_year": "2001",
-      "document_type": "photograph_other",
+      "document_type": "cemetery_sign_photo",
       "transcription": "CUFF\nEst. 1688\nCEMETERY",
       "person_id": null,
       "person_name": null
@@ -617,7 +617,7 @@
       "title_or_caption": "Cuff_Rueben_Grave.jpg",
       "subject_names": "Rueben Grave Cuff",
       "approximate_year": "1886",
-      "document_type": "composite",
+      "document_type": "tombstone_photo",
       "transcription": "[Handwritten card, transcribed in full:]\nSACRED\nTo the memory of\nREUBEN CUFF\nwho departed this life\nAPRIL 18 1845\nAged 51 years and 10 days\n\n[The stone itself, as far as legible in the photograph, agrees: \"SACRED / to the memory of / REUBEN CUFF / who departed this life / [illegible]\".]\n\n[Cemetery sign:] CUFF CEMETERY \u2014 Est. 1886",
       "person_id": null,
       "person_name": null

@@ -310,7 +310,7 @@
     {
       "person_id": 8169,
       "photo_id": 3692,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Samuel Thompson Jr. funeral program cover (Sep 27, 1930 - Apr 11, 2006), with his photograph",
       "subject_names": "Samuel Thompson",
       "married_surname": "Thompson",
@@ -320,7 +320,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -328,7 +328,7 @@
     {
       "person_id": 8169,
       "photo_id": 3693,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Samuel Thompson Jr. funeral program obituary page",
       "subject_names": "Samuel Thompson",
       "married_surname": "Thompson",
@@ -338,7 +338,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -346,7 +346,7 @@
     {
       "person_id": 8169,
       "photo_id": 3694,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Samuel Thompson Jr. funeral program order of service page",
       "subject_names": "Samuel Thompson",
       "married_surname": "Thompson",
@@ -356,7 +356,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

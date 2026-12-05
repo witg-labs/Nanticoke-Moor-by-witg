@@ -211,7 +211,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -219,7 +219,7 @@
     {
       "person_id": 774,
       "photo_id": 1966,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "William Arthur Johnson, Patience Wright, William Howard Johnson, Eliza Ann Harmon",
       "subject_names": "William Arthur Johnson, Patience Wright, William Howard Johnson, Eliza Ann Harmon",
       "married_surname": "Johnson",
@@ -227,9 +227,9 @@
       "local_image_path": "assets/archive_media/people/Survey_238_A.jpg",
       "source_url": "",
       "dataset_source": "Nanticoke Indian River Community Photographic Survey",
-      "document_type": "document_page",
+      "document_type": "published_plate_page",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "published_plate_page",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -245,9 +245,9 @@
       "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright.jpg",
       "source_url": null,
       "dataset_source": "images",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -263,9 +263,9 @@
       "local_image_path": "assets/archive_media/people/Elizabeth_Patience_Wright_var1.jpg",
       "source_url": null,
       "dataset_source": "images",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

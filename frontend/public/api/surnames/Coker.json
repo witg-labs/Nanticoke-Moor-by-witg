@@ -3,14 +3,40 @@
   "individual_count": 69,
   "photo_count": 73,
   "category_counts": {
-    "documents": 1,
-    "family_trees": 16,
-    "people": 55,
-    "tombstones": 1
+    "documents": 4,
+    "family_trees": 17,
+    "people": 48,
+    "tombstones": 4
   },
   "obituary_count": 9,
   "variants": "Coker",
   "photos": [
+    {
+      "photo_id": 2703,
+      "category": "documents",
+      "normalized_filename": "Coker_Frankford_Letter_To_Brother_James_WWII.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_Frankford_Letter_To_Brother_James_WWII.jpg",
+      "title_or_caption": "Coker_Frankford_Letter_To_Brother_James_WWII.jpg",
+      "subject_names": "Frankford Letter To Brother James WWII Coker",
+      "approximate_year": "1908",
+      "document_type": "letter",
+      "transcription": "[Printed form heading:] Print the complete address in plain letters in the panel below, and your return address in the space provided on the right. Use typewriter, dark ink, or dark pencil. Faint or small writing is not suitable for photographing.\nTo: Mr James Coker, Box 72, Cheswold, Delaware\n[Sender:] S/Sgt Frankford Coker [service number partly legible], Med. Det. 320th Inf. APO 92, c/o Postmaster, N.Y.C., N.Y. \u2014 17 May, 1945\nDear Brother:\nI hope you and all your family are well at this time. Well the war in this part of the world is over, and it seems strange not to see and hear shells falling.\nItaly is a very beautiful country this time of year. We are doing guard duty now. Watching over harbors, roads, and German & American equipment. I am located in the beautiful mountains of Northern Italy along the coast line overlooking the sea, not too far distance from the French border.\nHave you heard from John lately. I suppose he'll be getting out of the Army soon because he will be getting 12 points for each child up to three. How is the farming doing this year? I don't know when I'll get back. It is a long time yet. We may have to go to the Pacific.\nWrite when you can and give my regards to all.\nSincerely yours, Frank\n[Printed footer:] HAVE YOU FILLED IN COMPLETE ADDRESS AT TOP? \u2014 V-MAIL",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2704,
+      "category": "documents",
+      "normalized_filename": "Coker_John_Letter_To_Brother_James_WWII.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_John_Letter_To_Brother_James_WWII.jpg",
+      "title_or_caption": "Coker_John_Letter_To_Brother_James_WWII.jpg",
+      "subject_names": "John Letter To Brother James WWII Coker",
+      "approximate_year": "1908",
+      "document_type": "letter",
+      "transcription": "To: Mr James H. Coker, Cheswold, Delaware, Box 72\n[Sender:] Cpl. John Coker, [number illegible], Co. B, 1225th Engr. G.S. Regt., APO [illegible] c/o P.M. New York, N.Y.\nSomewhere in France, Feb 6, 1945.\nDear Brother.\nI am well and truly hope when these few lines reaches you they will find you and your family the same. I got a letter from you the other day and also a Christmas Card. I had a day off so I thought I would answer it. It has been very cold here but it has changed now and got warmer. I hear it has been very cold home this winter. I suppose you are thinking about farming pretty soon. Have you heard from Frank lately? I wrote to him in England but I have not heard from him yet. Have you heard from mother lately? I got a Christmas Card and a letter from her also and one from Lethia. I have changed address again. Well I must close for this time hoping to hear from you soon. Good by\nFrom John.\n[Printed footer:] HAVE YOU FILLED IN COMPLETE ADDRESS AT TOP? \u2014 V-MAIL",
+      "person_id": null,
+      "person_name": null
+    },
     {
       "photo_id": 2705,
       "category": "documents",
@@ -25,6 +51,19 @@
       "person_name": null
     },
     {
+      "photo_id": 480,
+      "category": "documents",
+      "normalized_filename": "Coker_Donald_And_Harriet_Morgan.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_Donald_And_Harriet_Morgan.jpg",
+      "title_or_caption": "Coker_Donald_And_Harriet_Morgan.jpg",
+      "subject_names": "Donald & Harriet Morgan Coker",
+      "approximate_year": "",
+      "document_type": "newspaper_article",
+      "transcription": "Caption: Mr. and Mrs. Donald C. Coker\nHeadline: HARRIET MORGAN, DONALD C. COKER WED IN AFTERNOON CEREMONY",
+      "person_id": 135,
+      "person_name": "Donald Coker"
+    },
+    {
       "photo_id": 475,
       "category": "family_trees",
       "normalized_filename": "Coker_Carlton_Jr_Ancestry.jpg",
@@ -32,7 +71,7 @@
       "title_or_caption": "Coker_Carlton_Jr_Ancestry.jpg",
       "subject_names": "Carlton Jr Ancestry Coker",
       "approximate_year": "2002",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -45,7 +84,7 @@
       "title_or_caption": "Coker_Myloni_Ancestry.jpg",
       "subject_names": "Myloni Ancestry Coker",
       "approximate_year": "1996",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -58,7 +97,7 @@
       "title_or_caption": "Jackson_Jenny_Pancestry.jpg",
       "subject_names": "Jenny Pancestry Jackson",
       "approximate_year": "1943",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -71,7 +110,7 @@
       "title_or_caption": "Coker_Arlena_Ancestry.jpg",
       "subject_names": "Arlena Ancestry Coker",
       "approximate_year": "1913",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -84,7 +123,7 @@
       "title_or_caption": "Morgan_Harry_Njr_Ancestry.jpg",
       "subject_names": "Harry Njr Ancestry Morgan",
       "approximate_year": "1912",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -97,7 +136,7 @@
       "title_or_caption": "Coker_Glendora_Ancestry.jpg",
       "subject_names": "Glendora Ancestry Coker",
       "approximate_year": "1908",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -110,7 +149,7 @@
       "title_or_caption": "Coker_Rosella_Ancestry.jpg",
       "subject_names": "Rosella Ancestry Coker",
       "approximate_year": "1894",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -123,7 +162,7 @@
       "title_or_caption": "Carter_Lethia_Coker_Ancestry.jpg",
       "subject_names": "Lethia Coker Ancestry Carter",
       "approximate_year": "1884",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 3999,
       "person_name": "Lethia Harriet Coker Carter"
@@ -136,10 +175,23 @@
       "title_or_caption": "Coker_Adam_Ancestry.jpg",
       "subject_names": "Adam Ancestry Coker",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 482,
+      "category": "family_trees",
+      "normalized_filename": "Coker_Donald_Gancstry.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_Donald_Gancstry.jpg",
+      "title_or_caption": "Coker_Donald_Gancstry.jpg",
+      "subject_names": "Donald Gancstry Coker",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 135,
+      "person_name": "Donald Coker"
     },
     {
       "photo_id": 500,
@@ -149,7 +201,7 @@
       "title_or_caption": "Coker_Nathan_Ancestry.jpg",
       "subject_names": "Nathan Ancestry Coker",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 4178,
       "person_name": "Nathan L. Coker"
@@ -162,7 +214,7 @@
       "title_or_caption": "Coker_Nellie_Ancestry.jpg",
       "subject_names": "Nellie Ancestry Coker",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -175,7 +227,7 @@
       "title_or_caption": "Coker_Randy_Dale_Ancestry.jpg",
       "subject_names": "Randy Dale Ancestry Coker",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -188,7 +240,7 @@
       "title_or_caption": "Jackson_Levin_Ancestry.jpg",
       "subject_names": "Levin Ancestry Jackson",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 118,
       "person_name": "Levin Jackson"
@@ -201,7 +253,7 @@
       "title_or_caption": "Morgan_Harriet_Ancestry.jpg",
       "subject_names": "Harriet Ancestry Morgan",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6515,
       "person_name": "Harriet Morgan"
@@ -214,7 +266,7 @@
       "title_or_caption": "Coker_Franklin_Eugene_Ancestry.jpg",
       "subject_names": "Franklin Eugene Ancestry Coker",
       "approximate_year": null,
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -227,7 +279,7 @@
       "title_or_caption": "Jackson_Caroline_Coker_Ancestry.jpg",
       "subject_names": "Caroline Coker Ancestry Jackson",
       "approximate_year": null,
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 419,
       "person_name": "Caroline Jackson"
@@ -305,7 +357,7 @@
       "title_or_caption": "Jackson_Jennie_P.jpg",
       "subject_names": "Jennie P Jackson",
       "approximate_year": "1943",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6772,
       "person_name": "Jennie P. Jackson"
@@ -318,7 +370,7 @@
       "title_or_caption": "Coker_Hazella_Sammons.jpg",
       "subject_names": "Hazella Sammons Coker",
       "approximate_year": "1920",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4439,
       "person_name": "Hazella Sammons Coker"
@@ -370,7 +422,7 @@
       "title_or_caption": "Coker_Roland_Rev.jpg",
       "subject_names": "Roland Rev Coker",
       "approximate_year": "1920",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 463,
       "person_name": "Roland Coker"
@@ -383,7 +435,7 @@
       "title_or_caption": "Carter_Lethia_Harriett_Coker_4.jpg",
       "subject_names": "Lethia Harriett Coker 4 Carter",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3999,
       "person_name": "Lethia Harriet Coker Carter"
@@ -422,7 +474,7 @@
       "title_or_caption": "Morgan_Frances_Durham.jpg",
       "subject_names": "Frances Durham Morgan",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -474,7 +526,7 @@
       "title_or_caption": "Morgan_Harry_Jr_Buddy.jpg",
       "subject_names": "Harry Jr Buddy Morgan",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6509,
       "person_name": "Harry Napoleon Morgan"
@@ -487,7 +539,7 @@
       "title_or_caption": "Morgan_Harry_N.jpg",
       "subject_names": "Harry N Morgan",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6509,
       "person_name": "Harry Napoleon Morgan"
@@ -513,36 +565,10 @@
       "title_or_caption": "Coker_Mary_Elizabeth_Durham.jpg",
       "subject_names": "Mary Elizabeth Durham Coker",
       "approximate_year": "1908",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4225,
       "person_name": "Mary Elizabeth Durham Coker"
-    },
-    {
-      "photo_id": 2703,
-      "category": "people",
-      "normalized_filename": "Coker_Frankford_Letter_To_Brother_James_WWII.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_Frankford_Letter_To_Brother_James_WWII.jpg",
-      "title_or_caption": "Coker_Frankford_Letter_To_Brother_James_WWII.jpg",
-      "subject_names": "Frankford Letter To Brother James WWII Coker",
-      "approximate_year": "1908",
-      "document_type": "historical_document",
-      "transcription": "[Printed form heading:] Print the complete address in plain letters in the panel below, and your return address in the space provided on the right. Use typewriter, dark ink, or dark pencil. Faint or small writing is not suitable for photographing.\nTo: Mr James Coker, Box 72, Cheswold, Delaware\n[Sender:] S/Sgt Frankford Coker [service number partly legible], Med. Det. 320th Inf. APO 92, c/o Postmaster, N.Y.C., N.Y. \u2014 17 May, 1945\nDear Brother:\nI hope you and all your family are well at this time. Well the war in this part of the world is over, and it seems strange not to see and hear shells falling.\nItaly is a very beautiful country this time of year. We are doing guard duty now. Watching over harbors, roads, and German & American equipment. I am located in the beautiful mountains of Northern Italy along the coast line overlooking the sea, not too far distance from the French border.\nHave you heard from John lately. I suppose he'll be getting out of the Army soon because he will be getting 12 points for each child up to three. How is the farming doing this year? I don't know when I'll get back. It is a long time yet. We may have to go to the Pacific.\nWrite when you can and give my regards to all.\nSincerely yours, Frank\n[Printed footer:] HAVE YOU FILLED IN COMPLETE ADDRESS AT TOP? \u2014 V-MAIL",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2704,
-      "category": "people",
-      "normalized_filename": "Coker_John_Letter_To_Brother_James_WWII.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_John_Letter_To_Brother_James_WWII.jpg",
-      "title_or_caption": "Coker_John_Letter_To_Brother_James_WWII.jpg",
-      "subject_names": "John Letter To Brother James WWII Coker",
-      "approximate_year": "1908",
-      "document_type": "historical_document",
-      "transcription": "To: Mr James H. Coker, Cheswold, Delaware, Box 72\n[Sender:] Cpl. John Coker, [number illegible], Co. B, 1225th Engr. G.S. Regt., APO [illegible] c/o P.M. New York, N.Y.\nSomewhere in France, Feb 6, 1945.\nDear Brother.\nI am well and truly hope when these few lines reaches you they will find you and your family the same. I got a letter from you the other day and also a Christmas Card. I had a day off so I thought I would answer it. It has been very cold here but it has changed now and got warmer. I hear it has been very cold home this winter. I suppose you are thinking about farming pretty soon. Have you heard from Frank lately? I wrote to him in England but I have not heard from him yet. Have you heard from mother lately? I got a Christmas Card and a letter from her also and one from Lethia. I have changed address again. Well I must close for this time hoping to hear from you soon. Good by\nFrom John.\n[Printed footer:] HAVE YOU FILLED IN COMPLETE ADDRESS AT TOP? \u2014 V-MAIL",
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 501,
@@ -565,7 +591,7 @@
       "title_or_caption": "Cooper_Anna_M_Mosley_Coker.jpg",
       "subject_names": "Anna M. Mosley Coker Cooper",
       "approximate_year": "1894",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3813,
       "person_name": "Anna Loatman Coker"
@@ -578,7 +604,7 @@
       "title_or_caption": "Coker_John_Clayton.jpg",
       "subject_names": "John Clayton Coker",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 62,
       "person_name": "John Clayton Coker"
@@ -591,7 +617,7 @@
       "title_or_caption": "Coker_John_Clayton_3.jpg",
       "subject_names": "John Clayton 3 Coker",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 62,
       "person_name": "John Clayton Coker"
@@ -604,7 +630,7 @@
       "title_or_caption": "Reed_Phebe_Carney_Coker.jpg",
       "subject_names": "Phebe Carney Coker Reed",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4080,
       "person_name": "Phebe Carney Coker Reed"
@@ -617,49 +643,10 @@
       "title_or_caption": "Reed_Phebe_Carney_Coker_2.jpg",
       "subject_names": "Phebe Carney Coker 2 Reed",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4080,
       "person_name": "Phebe Carney Coker Reed"
-    },
-    {
-      "photo_id": 2699,
-      "category": "people",
-      "normalized_filename": "Coker_Daniel_1.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_Daniel_1.jpg",
-      "title_or_caption": "Coker_Daniel_1.jpg",
-      "subject_names": "Daniel 1 Coker",
-      "approximate_year": "1865",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": 4176,
-      "person_name": "Daniel Coker"
-    },
-    {
-      "photo_id": 2700,
-      "category": "people",
-      "normalized_filename": "Coker_Daniel_2.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_Daniel_2.jpg",
-      "title_or_caption": "Coker_Daniel_2.jpg",
-      "subject_names": "Daniel 2 Coker",
-      "approximate_year": "1865",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": 4176,
-      "person_name": "Daniel Coker"
-    },
-    {
-      "photo_id": 2701,
-      "category": "people",
-      "normalized_filename": "Coker_Daniel_War_Panel.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_Daniel_War_Panel.jpg",
-      "title_or_caption": "Coker_Daniel_War_Panel.jpg",
-      "subject_names": "Daniel War Panel Coker",
-      "approximate_year": "1865",
-      "document_type": "photograph_other",
-      "transcription": null,
-      "person_id": 4176,
-      "person_name": "Daniel Coker"
     },
     {
       "photo_id": 497,
@@ -669,7 +656,7 @@
       "title_or_caption": "Coker_Mary_Ann_Dean_4.jpg",
       "subject_names": "Mary Ann Dean 4 Coker",
       "approximate_year": "1852",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4143,
       "person_name": "Mary Ann Dean Coker"
@@ -682,7 +669,7 @@
       "title_or_caption": "Coker_Mary_Ann_Dean.jpg",
       "subject_names": "Mary Ann Dean Coker",
       "approximate_year": "1830",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4143,
       "person_name": "Mary Ann Dean Coker"
@@ -747,7 +734,7 @@
       "title_or_caption": "Coker_Adam_6.jpg",
       "subject_names": "Adam 6 Coker",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -792,32 +779,6 @@
       "person_name": null
     },
     {
-      "photo_id": 480,
-      "category": "people",
-      "normalized_filename": "Coker_Donald_And_Harriet_Morgan.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_Donald_And_Harriet_Morgan.jpg",
-      "title_or_caption": "Coker_Donald_And_Harriet_Morgan.jpg",
-      "subject_names": "Donald & Harriet Morgan Coker",
-      "approximate_year": "",
-      "document_type": "newspaper_item",
-      "transcription": "Caption: Mr. and Mrs. Donald C. Coker\nHeadline: HARRIET MORGAN, DONALD C. COKER WED IN AFTERNOON CEREMONY",
-      "person_id": 135,
-      "person_name": "Donald Coker"
-    },
-    {
-      "photo_id": 482,
-      "category": "people",
-      "normalized_filename": "Coker_Donald_Gancstry.jpg",
-      "local_image_path": "assets/archive_media/people/Coker_Donald_Gancstry.jpg",
-      "title_or_caption": "Coker_Donald_Gancstry.jpg",
-      "subject_names": "Donald Gancstry Coker",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 135,
-      "person_name": "Donald Coker"
-    },
-    {
       "photo_id": 486,
       "category": "people",
       "normalized_filename": "Coker_Harriet_Morgan_2.jpg",
@@ -825,7 +786,7 @@
       "title_or_caption": "Coker_Harriet_Morgan_2.jpg",
       "subject_names": "Harriet Morgan 2 Coker",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4217,
       "person_name": "Harriet Morgan Coker"
@@ -838,7 +799,7 @@
       "title_or_caption": "Coker_Nellie.jpg",
       "subject_names": "Nellie Coker",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -890,7 +851,7 @@
       "title_or_caption": "Coker_Franklin_Eugene.jpg",
       "subject_names": "Franklin Eugene Coker",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4074,
       "person_name": "Eugene Coker"
@@ -916,7 +877,7 @@
       "title_or_caption": "Amanda_E_Coker.jpg",
       "subject_names": "Amanda E. Coker",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4175,
       "person_name": "Amanda E. Coker"
@@ -929,7 +890,7 @@
       "title_or_caption": "John_Clayon_Coker.jpg",
       "subject_names": "Clayon Coker John",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 62,
       "person_name": "John Clayton Coker"
@@ -942,10 +903,49 @@
       "title_or_caption": "Robert_James_Coker.jpg",
       "subject_names": "James Coker Robert",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2595,
       "person_name": "James Robert"
+    },
+    {
+      "photo_id": 2699,
+      "category": "tombstones",
+      "normalized_filename": "Coker_Daniel_1.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_Daniel_1.jpg",
+      "title_or_caption": "Coker_Daniel_1.jpg",
+      "subject_names": "Daniel 1 Coker",
+      "approximate_year": "1865",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": 4176,
+      "person_name": "Daniel Coker"
+    },
+    {
+      "photo_id": 2700,
+      "category": "tombstones",
+      "normalized_filename": "Coker_Daniel_2.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_Daniel_2.jpg",
+      "title_or_caption": "Coker_Daniel_2.jpg",
+      "subject_names": "Daniel 2 Coker",
+      "approximate_year": "1865",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": 4176,
+      "person_name": "Daniel Coker"
+    },
+    {
+      "photo_id": 2701,
+      "category": "tombstones",
+      "normalized_filename": "Coker_Daniel_War_Panel.jpg",
+      "local_image_path": "assets/archive_media/people/Coker_Daniel_War_Panel.jpg",
+      "title_or_caption": "Coker_Daniel_War_Panel.jpg",
+      "subject_names": "Daniel War Panel Coker",
+      "approximate_year": "1865",
+      "document_type": "memorial_wall_photo",
+      "transcription": null,
+      "person_id": 4176,
+      "person_name": "Daniel Coker"
     },
     {
       "photo_id": 2702,
@@ -955,7 +955,7 @@
       "title_or_caption": "Coker_Sarah_Tombstone.jpg",
       "subject_names": "Sarah Tombstone Coker",
       "approximate_year": "1865",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "MOTHER\nSARAH COKER\nThe broken stone fragments at left (a different stone, only partly in frame) read: ...DIED APRIL 22ND 1919 / AGE 72 YEARS and WAS BORN / APRIL [illegible] / 18[illegible].",
       "person_id": null,
       "person_name": null

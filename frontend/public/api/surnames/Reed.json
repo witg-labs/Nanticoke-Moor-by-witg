@@ -4,8 +4,8 @@
   "photo_count": 60,
   "category_counts": {
     "documents": 3,
-    "family_trees": 9,
-    "people": 47,
+    "family_trees": 10,
+    "people": 46,
     "tombstones": 1
   },
   "obituary_count": 4,
@@ -32,7 +32,7 @@
       "title_or_caption": "Coombs_Lottie_Charlotte_V_Reed_Obit_1937_Obituary.jpg",
       "subject_names": "Lottie Charlotte V. Reed Obit 1937 Coombs (Historical Document)",
       "approximate_year": "1924",
-      "document_type": "historical_document",
+      "document_type": "newspaper_obituary",
       "transcription": "COOMBS \u2014 In Bridgeton, N. J., April 14, 1937, Lottie V., wife of Alec E. Coombs, aged 61 years.\nRelatives and friends are respectfully invited to attend the funeral from John Wesley M. E. Church, South Ave., on Sunday, April 18, at 2.30. Services at church. Interment at Gouldtown Cemetery.",
       "person_id": null,
       "person_name": null
@@ -45,7 +45,7 @@
       "title_or_caption": "Reed_Walter_J_Obit_1994_Obituary.jpg",
       "subject_names": "Walter J Obit 1994 Obituary Reed",
       "approximate_year": "1920",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_obituary",
       "transcription": "Funeral services for Walter J. \"Peter Rabbit\" Reed, 69, of Cheswold, were held Friday, Feb. 18 in Forest Grove Seventh-day Adventist Church, Dover. Mr. Reed died of cancer Sunday, Feb. 13, 1994, in Kent General.\nMr. Reed worked at Sears in Dover for 42 years. He retired in 1990. He also worked part time for Brooks Armored Car Service, Dover.\nHe was a member of the Forest Grove Seventh-day Adventist Church and the Harrington Moose Lodge. He was a Navy veteran of World War II. He played baseball and basketball while he attended Delaware State College, and enjoyed bowling.\nHis wife, Freida Reed, died in 1984.\nHe is survived by two sisters, Lillian Turner and Virginia Carney, both of Dover.\nInterment was in Forest Grove Churchyard, Dover.",
       "person_id": 7012,
       "person_name": "Walter Allen Reed Jr"
@@ -58,7 +58,7 @@
       "title_or_caption": "Massari_Diane_Reed_Ancestry.jpg",
       "subject_names": "Diane Reed Massari Lineage Pedigree",
       "approximate_year": "1999",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6378,
       "person_name": "Diane Reed Massari"
@@ -71,7 +71,7 @@
       "title_or_caption": "Reed_Charles_Jr_Ancestry.jpg",
       "subject_names": "Charles Jr Ancestry Reed",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -84,7 +84,7 @@
       "title_or_caption": "Reed_Amy_Ancestry_2.jpg",
       "subject_names": "Amy Ancestry 2 Reed",
       "approximate_year": "1940",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Amy Corinne REED\n2nd: Allen Thomas REED; Mary Virginia SAMMONS\n3rd: William Thomas REED; Mary Emma MOSLEY; William Garfield SAMMONS; Ella DURHAM\n4th: William Henry REED; Beulah MORGAN; Charles Henry MOSLEY; Anna Elizabeth DEAN; Nehemiah Morris SAMMONS; Mary Elizabeth Munce (SPEL-VAR); Hewitt DURHAM; Angelica Songo DURHAM\n5th: Allen REED and GIMSON-JEMSON-JENSON-JAME [box text runs to the chart edge and appears truncated] (parents of William Henry REED); John H. MORGAN and Mary Ann COKER (parents of Beulah MORGAN); Wingate MOSLEY and Nancy (parents of Charles Henry MOSLEY); Robert DEAN and Catharine MORGAN (parents of Anna Elizabeth DEAN); Isaac SAMMONS Sr. and Esther Hansley (SP VAR) (parents of Nehemiah Morris SAMMONS); Robert Munce (SPEL-VAR) Jr. and Jemima Handsor (SP VAR) (parents of Mary Elizabeth Munce); Nehemiah DURHAM \"perhaps\" and blank (parents of Hewitt DURHAM); Rev. William DURHAM and Mahala SONGO (parents of Angelica Songo DURHAM).",
       "person_id": null,
       "person_name": null
@@ -97,7 +97,7 @@
       "title_or_caption": "Reed_Allen_Ancestry.jpg",
       "subject_names": "Allen Ancestry Reed",
       "approximate_year": "1921",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -110,7 +110,7 @@
       "title_or_caption": "Reed_Leola_Ancestry.jpg",
       "subject_names": "Leola Ancestry Reed",
       "approximate_year": "1908",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -123,7 +123,20 @@
       "title_or_caption": "Reed_Haancestry.jpg",
       "subject_names": "Haancestry Reed",
       "approximate_year": "1878",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 3103,
+      "category": "family_trees",
+      "normalized_filename": "Reed_John_Afamily.jpg",
+      "local_image_path": "assets/archive_media/people/Reed_John_Afamily.jpg",
+      "title_or_caption": "Reed_John_Afamily.jpg",
+      "subject_names": "John Afamily Reed",
+      "approximate_year": "1878",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -136,7 +149,7 @@
       "title_or_caption": "Dean_James_Ancestry.jpg",
       "subject_names": "James Ancestry Dean",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -149,7 +162,7 @@
       "title_or_caption": "Reed_Elizabeth_Ancestry.jpg",
       "subject_names": "Elizabeth Ancestry Reed",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -162,7 +175,7 @@
       "title_or_caption": "Reed_Walter_Allen_Jr_Ancestry.jpg",
       "subject_names": "Walter Allen Jr Ancestry Reed",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 7012,
       "person_name": "Walter Allen Reed Jr"
@@ -266,7 +279,7 @@
       "title_or_caption": "Reed_Allen_2.jpg",
       "subject_names": "Allen 2 Reed",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3373,
       "person_name": "Allen Reed"
@@ -292,7 +305,7 @@
       "title_or_caption": "Reed_Nina.jpg",
       "subject_names": "Nina Reed",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7379,
       "person_name": "Nina Reed"
@@ -305,7 +318,7 @@
       "title_or_caption": "Sammons_Ella_Durham.jpg",
       "subject_names": "Ella Durham Sammons",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2674,
       "person_name": "Ella Durham Sammons"
@@ -318,7 +331,7 @@
       "title_or_caption": "Reed_Charles_Buckbaby.jpg",
       "subject_names": "Charles Buckbaby Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4500,
       "person_name": "Charles Henry Mosley"
@@ -344,7 +357,7 @@
       "title_or_caption": "Reed_Harry.jpg",
       "subject_names": "Harry Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7352,
       "person_name": "Harry Reed"
@@ -357,7 +370,7 @@
       "title_or_caption": "Reed_John_Allen.jpg",
       "subject_names": "John Allen Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7073,
       "person_name": "Allen Thomas Reed"
@@ -383,7 +396,7 @@
       "title_or_caption": "Reed_Mary_Emosley_2.jpg",
       "subject_names": "Mary Emosley 2 Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 9497,
       "person_name": "Mary Mosley"
@@ -396,7 +409,7 @@
       "title_or_caption": "Reed_Mary_Mosley_2.jpg",
       "subject_names": "Mary Mosley 2 Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7372,
       "person_name": "Mary Virginia Sammons Reed"
@@ -409,7 +422,7 @@
       "title_or_caption": "Reed_Mosley_Mary_3.jpg",
       "subject_names": "Mary 3 Reed Mosley",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7372,
       "person_name": "Mary Virginia Sammons Reed"
@@ -461,7 +474,7 @@
       "title_or_caption": "Reed_William_H_2.jpg",
       "subject_names": "William H 2 Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11223,
       "person_name": "William H. Reed"
@@ -487,7 +500,7 @@
       "title_or_caption": "Reed_Joseph_L.jpg",
       "subject_names": "Joseph L Reed",
       "approximate_year": "1908",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7018,
       "person_name": "Joseph Luther Reed"
@@ -513,7 +526,7 @@
       "title_or_caption": "Reed_Phebe_Carney_Coker.jpg",
       "subject_names": "Phebe Carney Coker Reed",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4080,
       "person_name": "Phebe Carney Coker Reed"
@@ -526,7 +539,7 @@
       "title_or_caption": "Reed_Phebe_Carney_Coker_2.jpg",
       "subject_names": "Phebe Carney Coker 2 Reed",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4080,
       "person_name": "Phebe Carney Coker Reed"
@@ -539,7 +552,7 @@
       "title_or_caption": "Lupico_Thelma_Reed_Coward.jpg",
       "subject_names": "Lupico Thelma Reed Coward",
       "approximate_year": "1878",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -565,7 +578,7 @@
       "title_or_caption": "Reed_Charlotte_Pierce.jpg",
       "subject_names": "Charlotte Pierce Reed",
       "approximate_year": "1878",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -578,7 +591,7 @@
       "title_or_caption": "Reed_Donald_Winston.jpg",
       "subject_names": "Donald Winston Reed",
       "approximate_year": "1878",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -591,7 +604,7 @@
       "title_or_caption": "Reed_Floyd_Jerome.jpg",
       "subject_names": "Floyd Jerome Reed",
       "approximate_year": "1878",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4602,
       "person_name": "Floyd Reed"
@@ -610,19 +623,6 @@
       "person_name": null
     },
     {
-      "photo_id": 3103,
-      "category": "people",
-      "normalized_filename": "Reed_John_Afamily.jpg",
-      "local_image_path": "assets/archive_media/people/Reed_John_Afamily.jpg",
-      "title_or_caption": "Reed_John_Afamily.jpg",
-      "subject_names": "John Afamily Reed",
-      "approximate_year": "1878",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 3104,
       "category": "people",
       "normalized_filename": "Reed_John_Addison_Jr.jpg",
@@ -630,7 +630,7 @@
       "title_or_caption": "Reed_John_Addison_Jr.jpg",
       "subject_names": "John Addison Reed Jr.",
       "approximate_year": "1878",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -669,7 +669,7 @@
       "title_or_caption": "Dean_Helen_Reed.jpg",
       "subject_names": "Helen Reed Dean",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -773,7 +773,7 @@
       "title_or_caption": "Reed_Walter_Allen_Jr.jpg",
       "subject_names": "Walter Allen Reed Jr.",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7012,
       "person_name": "Walter Allen Reed Jr"
@@ -786,7 +786,7 @@
       "title_or_caption": "Reed_Allen_Tombstone.jpg",
       "subject_names": "Allen Tombstone Reed",
       "approximate_year": "1997",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "CORPL.\nALLEN REED\nCO. F\n19 U.S.C. INF.",
       "person_id": null,
       "person_name": null

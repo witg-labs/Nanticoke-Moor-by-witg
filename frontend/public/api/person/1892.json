@@ -137,7 +137,7 @@
     {
       "person_id": 1892,
       "photo_id": 2650,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Alfred_Ridgeway.jpg",
       "subject_names": "Alfred Ridgeway",
       "married_surname": "Ridgeway",
@@ -145,9 +145,9 @@
       "local_image_path": "assets/archive_media/people/Alfred_Ridgeway.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

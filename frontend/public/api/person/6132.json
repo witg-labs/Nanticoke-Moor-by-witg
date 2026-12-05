@@ -183,7 +183,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

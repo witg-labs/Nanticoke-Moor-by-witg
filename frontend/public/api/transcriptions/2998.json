@@ -3,7 +3,7 @@
   "person_id": null,
   "person_name": null,
   "title": "Hester Cork Munce",
-  "document_type": "Portrait",
+  "document_type": "Portrait Photo",
   "approximate_year": "1848",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -12,10 +12,10 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Munce_Hester_Cork.jpg",
   "line_count": 13,
-  "word_count": 70,
+  "word_count": 71,
   "lines": [
     "DOCUMENT TITLE: Hester Cork Munce",
-    "RECORD CLASSIFICATION: Portrait",
+    "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1848",
     "--------------------------------------------------------------------------------",
@@ -28,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #2998"
   ],
-  "full_text": "DOCUMENT TITLE: Hester Cork Munce\nRECORD CLASSIFICATION: Portrait\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1848\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_MunceHesterCork.jpg\nLineage / Surnames Documented: Munce\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2998",
+  "full_text": "DOCUMENT TITLE: Hester Cork Munce\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1848\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_MunceHesterCork.jpg\nLineage / Surnames Documented: Munce\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #2998",
   "clean_html": null
 }

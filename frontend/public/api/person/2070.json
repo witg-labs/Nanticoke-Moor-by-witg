@@ -154,7 +154,7 @@
     {
       "person_id": 2070,
       "photo_id": 2894,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Harmon_Emmanuel_Land_1.jpg",
       "subject_names": "Emmanuel Land 1 Harmon",
       "married_surname": "Harmon",
@@ -162,9 +162,9 @@
       "local_image_path": "assets/archive_media/people/Harmon_Emmanuel_Land_1.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "survey_plat",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "survey_plat",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -172,7 +172,7 @@
     {
       "person_id": 2070,
       "photo_id": 2895,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Harmon_Emmanuel_Land_2.jpg",
       "subject_names": "Emmanuel Land 2 Harmon",
       "married_surname": "Harmon",
@@ -180,9 +180,9 @@
       "local_image_path": "assets/archive_media/people/Harmon_Emmanuel_Land_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "survey_plat",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "survey_plat",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -190,7 +190,7 @@
     {
       "person_id": 2070,
       "photo_id": 2896,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Harmon_Emmanuel_Land_3.jpg",
       "subject_names": "Emmanuel Land 3 Harmon",
       "married_surname": "Harmon",
@@ -198,9 +198,9 @@
       "local_image_path": "assets/archive_media/people/Harmon_Emmanuel_Land_3.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "survey_plat",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "survey_plat",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -208,7 +208,7 @@
     {
       "person_id": 2070,
       "photo_id": 2897,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Harmon_Emmanuel_Land_4.jpg",
       "subject_names": "Emmanuel Land 4 Harmon",
       "married_surname": "Harmon",
@@ -216,9 +216,9 @@
       "local_image_path": "assets/archive_media/people/Harmon_Emmanuel_Land_4.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "survey_plat",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "survey_plat",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

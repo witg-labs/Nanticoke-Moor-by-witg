@@ -86,9 +86,9 @@
       "local_image_path": "assets/archive_media/documents/1900_John_H_Davis_33808677.json",
       "source_url": "https://www.ancestry.com/discoveryui-content/view/33808677:7602",
       "dataset_source": "Ancestry.com Delaware Census Records",
-      "document_type": "census_record",
+      "document_type": "no_image_index_stub",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "no_image_index_stub",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"
@@ -106,7 +106,7 @@
       "dataset_source": "Ancestry.com Delaware Census Records",
       "document_type": "draft_registration_card",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "draft_registration_card",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

@@ -161,9 +161,9 @@
       "local_image_path": "assets/archive_media/people/Webster_Elmer_And_Ida_50_Th.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "sign_photograph",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "sign_photograph",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -181,7 +181,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -197,9 +197,9 @@
       "local_image_path": "assets/archive_media/family_trees/Webster_Ida_Carter_Ancestry.gif",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

@@ -3,7 +3,7 @@
   "person_id": null,
   "person_name": null,
   "title": "William Uncle Billy Bard",
-  "document_type": "Portrait",
+  "document_type": "Portrait Photo",
   "approximate_year": "1931",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -12,10 +12,10 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Bard_William_Uncle_Billy.jpg",
   "line_count": 13,
-  "word_count": 73,
+  "word_count": 74,
   "lines": [
     "DOCUMENT TITLE: William Uncle Billy Bard",
-    "RECORD CLASSIFICATION: Portrait",
+    "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: 1931",
     "--------------------------------------------------------------------------------",
@@ -28,6 +28,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #91"
   ],
-  "full_text": "DOCUMENT TITLE: William Uncle Billy Bard\nRECORD CLASSIFICATION: Portrait\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1931\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_BardWilliam uncle billy.jpg\nLineage / Surnames Documented: Bard\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #91",
+  "full_text": "DOCUMENT TITLE: William Uncle Billy Bard\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: 1931\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_BardWilliam uncle billy.jpg\nLineage / Surnames Documented: Bard\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #91",
   "clean_html": null
 }

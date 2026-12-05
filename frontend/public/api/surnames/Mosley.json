@@ -3,9 +3,9 @@
   "individual_count": 196,
   "photo_count": 207,
   "category_counts": {
-    "documents": 7,
-    "family_trees": 36,
-    "people": 164
+    "documents": 9,
+    "family_trees": 40,
+    "people": 158
   },
   "obituary_count": 9,
   "variants": "Mosley",
@@ -18,7 +18,7 @@
       "title_or_caption": "Pierce_genealogy_sheet_01_courtesy_kimberly_mosley_moore.jpg",
       "subject_names": "genealogy sheet 01 courtesy kimberly mosley moore Pierce",
       "approximate_year": "2014",
-      "document_type": "family_tree",
+      "document_type": "baby_book_page",
       "transcription": "Baby's Name: Ralph Umphrey Carter Jr\nFather: Ralph Umphrey Carter; Birthplace: Lipsic - Del.\nGrandfather: (blank)\nGrandmother: Agnes Letitia Carter Dawlin [second line partly overwritten]\nGreat Grandfather (under Grandfather): (blank)\nGreat Grandmother (under Grandfather): (blank)\nGreat Grandfather (under Grandmother): Hopewell Carter\nGreat Grandmother (under Grandmother): Sara C. Carter",
       "person_id": null,
       "person_name": null
@@ -31,10 +31,23 @@
       "title_or_caption": "Pierce_genealogy_sheet_02_courtesy_kimberly_mosley_moore.jpg",
       "subject_names": "genealogy sheet 02 courtesy kimberly mosley moore Pierce",
       "approximate_year": "2014",
-      "document_type": "family_tree",
+      "document_type": "baby_book_page",
       "transcription": "Mother: Lyretha [first name overwritten, read as written] Pierce Carter; Birthplace: Gouldtown N.J.\nGrandfather: Anthony L. Pierce\nGrandmother: Louie H. Cuff Pierce\nGreat Grandfather (under Grandfather): Frances L. Pierce\nGreat Grandmother (under Grandfather): Pheby Jane Pierce\nGreat Grandfather (under Grandmother): Samuel Cuff\nGreat Grandmother (under Grandmother): Lucy Cuff",
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 1650,
+      "category": "documents",
+      "normalized_filename": "Mosley_Garfield.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_Garfield.jpg",
+      "title_or_caption": "Mosley_Garfield.jpg",
+      "subject_names": "Garfield Mosley",
+      "approximate_year": "1997",
+      "document_type": "ss5_application",
+      "transcription": "Form SS-5, Treasury Department, Internal Revenue Service. U.S. SOCIAL SECURITY ACT \u2014 APPLICATION FOR ACCOUNT NUMBER. [Account number printed at top right: present, not reproduced.]\n1. Name: Garfield Mosley.\n2. Address: 71 W. Street, Dover, Delaware [left edge partly cut off].\n3. [Post office:] Dover, (State) Delaware.\n4. Business name of present employer: Kent County Motor Co. [partly cut off at left].\n5. Business address of present employer: Dover, Delaware, Kent Co.\n6. Age at last birthday: 34.\n7. Date of birth: 1-8-1902.\n8. Place of birth: Cheswold, Del., Kent Co.\n9. Father's full name: George W. Mosley.\n10. Mother's full maiden name: Sinia Ridgeway.\n11. Sex: Male [checked].\n12. Color: Negro [checked].\n13-15. [Employment Service registration and prior-card questions: blank.]\n16. Date signed: 12/2/36. Employee's signature: Garfield Mosley.",
+      "person_id": 1675,
+      "person_name": "Garfield Mosley"
     },
     {
       "photo_id": 3164,
@@ -70,10 +83,23 @@
       "title_or_caption": "Mosley_Hansley_MC_MarriageCertificate_1864.jpg",
       "subject_names": "Hansley MC MarriageCertificate Mosley (1864)",
       "approximate_year": "1864",
-      "document_type": "marriage_certificate",
+      "document_type": "marriage_register_page",
       "transcription": "MARRIAGE RECORDS VOL. 36 P. 300 / Photostat of Private book of T. G. Lewis / Originals in possession of Mrs. Mary [illegible], Frederica, Del. / 1861 September 19th James A. Thomas to Eliza A. Fowler [witnesses partly illegible: \"Annie G. Lewis\"] / December 26 Charles Ed. Thomas to Mary Ann Gray / 1862 February 27 James Harris to Rachel Young / 1862 June 11th Thomas Black Jr. to Mary Driblett [surname uncertain] / March [?] Alexander Benson to Lavina Lewis / December 24 [entry partly illegible] / 1863 Jan. the 8th Benjamin McSmith [surname uncertain] to Nicey Emeline Murphy / March 16 Elijah Cook (Col.) to Annie Leff / June the 10th 1863 Washington Spayd[?] to Deborah Darling / Alexander Lewis to Matilda Gibbs / October the 19th Robert G. Weeks to Sallie Lank / 1864 March 1st James B. Ross to Lauretta Porter / **June 25 Morris Mosley to Caroline Hansley** [highlighted entry] / August the 25th George Bowman to Mary Jane Boyer / September the 27th Andrew Tilman to Ellen Gray / October 27 Sarah Beckam [?] to Leah Ann Thompson [entry partly illegible]",
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 1719,
+      "category": "documents",
+      "normalized_filename": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
+      "subject_names": "GA & Lulu Marriage Lic Mosley",
+      "approximate_year": "1861",
+      "document_type": "marriage_license",
+      "transcription": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) \u2014 Residence, Kent \u2014 / Issued to Lulu Durham \u2014 Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
+      "person_id": 6686,
+      "person_name": "Lulu Durham Mosley"
     },
     {
       "photo_id": 3339,
@@ -83,7 +109,7 @@
       "title_or_caption": "Mosley_Garfield_SocialSecurity_Application.jpg",
       "subject_names": "Garfield SocialSecurity Application Mosley",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Social Security number written at top of form \u2014 present, not reproduced]\n- Name: Garfield Mosley (no middle name entered)\n- Address: 71 W. Street, Dover (post office), Delaware\n- Present employer: Kent County Motor Co, Dover, Delaware\n- Age at last birthday: 34\n- Date of birth: 1-8-1902\n- Place of birth: Cheswold, Del. (annotated \"Kent Co\")\n- Father's full name: George W. Mosley\n- Mother's full maiden name: Sinia Ridgeway\n- Sex: Male (checked). Color: Negro (checked)\n- Date signed: 12/2/36\n- Signature: Garfield Mosley",
       "person_id": 1675,
       "person_name": "Garfield Mosley"
@@ -96,7 +122,7 @@
       "title_or_caption": "Mosley_Wilbert_Dean_SocialSecurity_Application.jpg",
       "subject_names": "Wilbert Dean SocialSecurity Application Mosley",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "[Social Security number typed at top of form \u2014 present, not reproduced]\n- Name: Wilbert Dean Mosley\n- Address: 823 N. Fremont Ave., Baltimore (post office), Maryland\n- Present employer: [illegible \u2014 faint typed entries in the employer fields]\n- Age at last birthday: 28\n- Date of birth: July 30, 1908\n- Place of birth: Cheswold, Del.\n- Father's full name: Garfield Gordon Mosley\n- Mother's full maiden name: Lula Durham\n- Sex: Male (X). Color: Negro (X)\n- Date signed: Nov. 28, 1936\n- Signature: [illegible \u2014 faint]",
       "person_id": 2624,
       "person_name": "Wilbert Dean Mosley"
@@ -109,7 +135,7 @@
       "title_or_caption": "Wingate_Mosley_Descent_LineageChart.jpg",
       "subject_names": "Wingate Mosley Descent Lineage Pedigree",
       "approximate_year": "2011",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -122,7 +148,7 @@
       "title_or_caption": "Hart_Linda_Ancestry.jpg",
       "subject_names": "Linda Hart Lineage Pedigree",
       "approximate_year": "1999",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -135,7 +161,7 @@
       "title_or_caption": "Mosley_Clara_Jean_Ancestry.jpg",
       "subject_names": "Clara Jean Ancestry Mosley",
       "approximate_year": "1997",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 359,
       "person_name": "Clara F. Mosley"
@@ -148,7 +174,7 @@
       "title_or_caption": "Mosley_Hazel_Ancestry.jpg",
       "subject_names": "Hazel Ancestry Mosley",
       "approximate_year": "1997",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -161,7 +187,7 @@
       "title_or_caption": "Mosley_James_And_Sherren_Ancestry.jpg",
       "subject_names": "James & Sherren Ancestry Mosley",
       "approximate_year": "1978",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -174,7 +200,7 @@
       "title_or_caption": "Durham_Preston_And_Mildredschild_Ancestry.jpg",
       "subject_names": "Preston & Mildredschild Ancestry Durham",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -187,7 +213,7 @@
       "title_or_caption": "Mosley_James_Paris_Ancestry.jpg",
       "subject_names": "James Paris Ancestry Mosley",
       "approximate_year": "1949",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -200,10 +226,23 @@
       "title_or_caption": "Mosley_Sharon_Ancestry.jpg",
       "subject_names": "Sharon Ancestry Mosley",
       "approximate_year": "1940",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 117,
+      "category": "family_trees",
+      "normalized_filename": "Bessellieu_Constance_Mosley.jpg",
+      "local_image_path": "assets/archive_media/people/Bessellieu_Constance_Mosley.jpg",
+      "title_or_caption": "Bessellieu_Constance_Mosley.jpg",
+      "subject_names": "Constance Mosley Bessellieu",
+      "approximate_year": "1927",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 3347,
+      "person_name": "Constance Mosley Bessellieu"
     },
     {
       "photo_id": 2045,
@@ -213,7 +252,7 @@
       "title_or_caption": "Reed_Allen_Ancestry.jpg",
       "subject_names": "Allen Ancestry Reed",
       "approximate_year": "1921",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -226,7 +265,7 @@
       "title_or_caption": "Mosley_Kermit_Ancestry.jpg",
       "subject_names": "Kermit Ancestry Mosley",
       "approximate_year": "1916",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6607,
       "person_name": "Kermit Mosley"
@@ -239,7 +278,7 @@
       "title_or_caption": "Mosley_Edith_Pearl_Ancestry.jpg",
       "subject_names": "Edith Pearl Ancestry Mosley",
       "approximate_year": "1911",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6741,
       "person_name": "Edith Pearl Mosley"
@@ -252,7 +291,7 @@
       "title_or_caption": "Mosley_Albert_And_Harriett_Ancestry.jpg",
       "subject_names": "Albert & Harriett Ancestry Mosley",
       "approximate_year": "1910",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -265,7 +304,7 @@
       "title_or_caption": "Mosley_Elisha_And_Emma_Durham_Ancestry.jpg",
       "subject_names": "Elisha & Emma Durham Ancestry Mosley",
       "approximate_year": "1893",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -278,7 +317,20 @@
       "title_or_caption": "Mosley_Charles_Milton_And_Mae_Sammons_Ancestry.jpg",
       "subject_names": "Charles Milton & Mae Sammons Ancestry Mosley",
       "approximate_year": "1861",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 133,
+      "category": "family_trees",
+      "normalized_filename": "Blakey_Thelma_Mosley.jpg",
+      "local_image_path": "assets/archive_media/people/Blakey_Thelma_Mosley.jpg",
+      "title_or_caption": "Blakey_Thelma_Mosley.jpg",
+      "subject_names": "Thelma Mosley Blakey",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -291,7 +343,7 @@
       "title_or_caption": "Burton_Ella_Mosley_Ancestry.jpg",
       "subject_names": "Ella Mosley Ancestry Burton",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -304,10 +356,23 @@
       "title_or_caption": "Gould_Sherwood_And_Sophiechildrens_Ancestry.jpg",
       "subject_names": "Sherwood & Sophie's children Gould Lineage Pedigree",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 1651,
+      "category": "family_trees",
+      "normalized_filename": "Mosley_William_Du_Pont.jpg",
+      "local_image_path": "assets/archive_media/people/Mosley_William_Du_Pont.jpg",
+      "title_or_caption": "Mosley_William_Du_Pont.jpg",
+      "subject_names": "William Du Pont Mosley",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 10391,
+      "person_name": "William Dupont Mosley"
     },
     {
       "photo_id": 1659,
@@ -317,7 +382,7 @@
       "title_or_caption": "Mosley_Albert_Pancestry.jpg",
       "subject_names": "Albert Pancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 1076,
       "person_name": "Albert Mosley"
@@ -330,7 +395,7 @@
       "title_or_caption": "Mosley_Andrew_Ancestry.jpg",
       "subject_names": "Andrew Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6615,
       "person_name": "Andrew Donald Mosley"
@@ -343,7 +408,7 @@
       "title_or_caption": "Mosley_Anna_Mae_Ancestry.jpg",
       "subject_names": "Anna Mae Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -356,7 +421,7 @@
       "title_or_caption": "Mosley_Benjamin_Ancestry.jpg",
       "subject_names": "Benjamin Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -369,7 +434,7 @@
       "title_or_caption": "Mosley_Calvin_Lancestry.jpg",
       "subject_names": "Calvin Lancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -382,7 +447,7 @@
       "title_or_caption": "Mosley_Carlton_Ancestry.jpg",
       "subject_names": "Carlton Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -395,7 +460,7 @@
       "title_or_caption": "Mosley_Elmer_Jr_Ancestry.jpg",
       "subject_names": "Elmer Jr Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -408,7 +473,7 @@
       "title_or_caption": "Mosley_Ephraim_Ancestry.jpg",
       "subject_names": "Ephraim Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -421,7 +486,7 @@
       "title_or_caption": "Mosley_Floyd_Ancestry.jpg",
       "subject_names": "Floyd Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -434,7 +499,7 @@
       "title_or_caption": "Mosley_James_Edward_And_Dorothy_Ancestry.jpg",
       "subject_names": "James Edward & Dorothy Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -447,7 +512,7 @@
       "title_or_caption": "Mosley_Karen_Hughes_Ancestry.jpg",
       "subject_names": "Karen Hughes Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -460,7 +525,7 @@
       "title_or_caption": "Mosley_Maurice_Ancestry.jpg",
       "subject_names": "Maurice Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 8589,
       "person_name": "Maurice Allen Mosley"
@@ -473,7 +538,7 @@
       "title_or_caption": "Mosley_Myrtle_Ancestry.jpg",
       "subject_names": "Myrtle Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 8223,
       "person_name": "Myrtle Mosley"
@@ -486,7 +551,7 @@
       "title_or_caption": "Mosley_Norah_Ancestry.jpg",
       "subject_names": "Norah Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -499,7 +564,7 @@
       "title_or_caption": "Mosley_Roland_And_Marie_Ancestry.jpg",
       "subject_names": "Roland & Marie Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -512,7 +577,7 @@
       "title_or_caption": "Mosley_Wilbert_Dancestry.jpg",
       "subject_names": "Wilbert Dancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 2624,
       "person_name": "Wilbert Dean Mosley"
@@ -525,7 +590,7 @@
       "title_or_caption": "Mosley_Willard_Ancestry_2.jpg",
       "subject_names": "Willard Ancestry 2 Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": "1st: Willard MOSLEY\n2nd: Levi H. MOSLEY; Elizabeth B. PRITCHETT\n3rd: Alexander MOSLEY; Rebecca Ann MILLER; Alexander PRITCHETT; Annie Mariah CLARK\n4th: Purnell MOSLEY; Rebecca MILLER; Isachar MILLER; Eliza (no surname shown); Samuel PRITCHETT; Jemima (no surname shown); CLARK (surname only, father of Annie Mariah); (mother of Annie Mariah blank)\n5th: John (hypothetical) MOSLEY and Betsey (hypothetical) MOSLEY (parents of Purnell MOSLEY); all other 5th-generation boxes blank.",
       "person_id": 6794,
       "person_name": "Willard Mosley"
@@ -538,10 +603,23 @@
       "title_or_caption": "Ridgeway_Dorothy_Ancestry.jpg",
       "subject_names": "Dorothy Ancestry Ridgeway",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 2163,
+      "category": "family_trees",
+      "normalized_filename": "Ridgeway_Teen_Family.jpg",
+      "local_image_path": "assets/archive_media/people/Ridgeway_Teen_Family.jpg",
+      "title_or_caption": "Ridgeway_Teen_Family.jpg",
+      "subject_names": "Teen Family Ridgeway",
+      "approximate_year": "",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 6621,
+      "person_name": "Teen Mosley"
     },
     {
       "photo_id": 2292,
@@ -551,7 +629,7 @@
       "title_or_caption": "Sterrett_Paris_Ancestry.jpg",
       "subject_names": "Paris Ancestry Sterrett",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -564,7 +642,7 @@
       "title_or_caption": "Mosley_Charles_And_Adeline_Ancestry.jpg",
       "subject_names": "Charles & Adeline Ancestry Mosley",
       "approximate_year": null,
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -603,7 +681,7 @@
       "title_or_caption": "Mosley_Mark_1.jpg",
       "subject_names": "Mark 1 Mosley",
       "approximate_year": "2007",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -655,7 +733,7 @@
       "title_or_caption": "Hall_Howard.jpg",
       "subject_names": "Howard Hall",
       "approximate_year": "1997",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5885,
       "person_name": "Howard Hall"
@@ -668,7 +746,7 @@
       "title_or_caption": "Hall_Ilea.jpg",
       "subject_names": "Ilea Hall",
       "approximate_year": "1997",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5699,
       "person_name": "Jean Mosley Hall"
@@ -681,7 +759,7 @@
       "title_or_caption": "Hall_Jeanie_Mosley.jpg",
       "subject_names": "Jeanie Mosley Hall",
       "approximate_year": "1997",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 359,
       "person_name": "Clara F. Mosley"
@@ -694,23 +772,10 @@
       "title_or_caption": "Hall_Karelle.jpg",
       "subject_names": "Karelle Hall",
       "approximate_year": "1997",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5699,
       "person_name": "Jean Mosley Hall"
-    },
-    {
-      "photo_id": 1650,
-      "category": "people",
-      "normalized_filename": "Mosley_Garfield.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_Garfield.jpg",
-      "title_or_caption": "Mosley_Garfield.jpg",
-      "subject_names": "Garfield Mosley",
-      "approximate_year": "1997",
-      "document_type": "historical_document",
-      "transcription": "Form SS-5, Treasury Department, Internal Revenue Service. U.S. SOCIAL SECURITY ACT \u2014 APPLICATION FOR ACCOUNT NUMBER. [Account number printed at top right: present, not reproduced.]\n1. Name: Garfield Mosley.\n2. Address: 71 W. Street, Dover, Delaware [left edge partly cut off].\n3. [Post office:] Dover, (State) Delaware.\n4. Business name of present employer: Kent County Motor Co. [partly cut off at left].\n5. Business address of present employer: Dover, Delaware, Kent Co.\n6. Age at last birthday: 34.\n7. Date of birth: 1-8-1902.\n8. Place of birth: Cheswold, Del., Kent Co.\n9. Father's full name: George W. Mosley.\n10. Mother's full maiden name: Sinia Ridgeway.\n11. Sex: Male [checked].\n12. Color: Negro [checked].\n13-15. [Employment Service registration and prior-card questions: blank.]\n16. Date signed: 12/2/36. Employee's signature: Garfield Mosley.",
-      "person_id": 1675,
-      "person_name": "Garfield Mosley"
     },
     {
       "photo_id": 1776,
@@ -759,7 +824,7 @@
       "title_or_caption": "Johnson_James_Franklin.jpg",
       "subject_names": "James Franklin Johnson",
       "approximate_year": "1978",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6911,
       "person_name": "James Franklin Johnson"
@@ -876,7 +941,7 @@
       "title_or_caption": "Mosley_Rheba.jpg",
       "subject_names": "Rheba Mosley",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4207,
       "person_name": "Rheba Mosley"
@@ -889,7 +954,7 @@
       "title_or_caption": "Mosley_Rheba_2.jpg",
       "subject_names": "Rheba 2 Mosley",
       "approximate_year": "1961",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4207,
       "person_name": "Rheba Mosley"
@@ -954,7 +1019,7 @@
       "title_or_caption": "Mosley_Rheba_Dean.jpg",
       "subject_names": "Rheba Dean Mosley",
       "approximate_year": "1960",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6756,
       "person_name": "Rheba Dean Mosley"
@@ -1019,7 +1084,7 @@
       "title_or_caption": "Mosley_Paris_Shoeshop.jpg",
       "subject_names": "Paris Shoeshop Mosley",
       "approximate_year": "1949",
-      "document_type": "photograph_other",
+      "document_type": "scene_photograph",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1032,7 +1097,7 @@
       "title_or_caption": "Mosley_Paris_Shoeshop_2.jpg",
       "subject_names": "Paris Shoeshop 2 Mosley",
       "approximate_year": "1949",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6563,
       "person_name": "Paris Mosley"
@@ -1045,7 +1110,7 @@
       "title_or_caption": "Simmons_Grace.jpg",
       "subject_names": "Grace Simmons",
       "approximate_year": "1949",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1097,7 +1162,7 @@
       "title_or_caption": "HPIM_0258_2.jpg",
       "subject_names": "Hpim 0258",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1136,7 +1201,7 @@
       "title_or_caption": "HPIM_0297.jpg",
       "subject_names": "Hpim",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1175,7 +1240,7 @@
       "title_or_caption": "HPIM_0589_Copy.jpg",
       "subject_names": "Hpim 0589",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1188,7 +1253,7 @@
       "title_or_caption": "HPIM_0610_Copy_2.jpg",
       "subject_names": "Hpim 0610 Copy",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1227,7 +1292,7 @@
       "title_or_caption": "Mosley_Beulah_2.jpg",
       "subject_names": "Beulah 2 Mosley",
       "approximate_year": "1940",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6746,
       "person_name": "Beulah Mosley"
@@ -1244,19 +1309,6 @@
       "transcription": null,
       "person_id": 10388,
       "person_name": "Raymond Burton Mosley"
-    },
-    {
-      "photo_id": 117,
-      "category": "people",
-      "normalized_filename": "Bessellieu_Constance_Mosley.jpg",
-      "local_image_path": "assets/archive_media/people/Bessellieu_Constance_Mosley.jpg",
-      "title_or_caption": "Bessellieu_Constance_Mosley.jpg",
-      "subject_names": "Constance Mosley Bessellieu",
-      "approximate_year": "1927",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 3347,
-      "person_name": "Constance Mosley Bessellieu"
     },
     {
       "photo_id": 1817,
@@ -1305,7 +1357,7 @@
       "title_or_caption": "Reed_Charles_Buckbaby.jpg",
       "subject_names": "Charles Buckbaby Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4500,
       "person_name": "Charles Henry Mosley"
@@ -1331,7 +1383,7 @@
       "title_or_caption": "Reed_Harry.jpg",
       "subject_names": "Harry Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7352,
       "person_name": "Harry Reed"
@@ -1344,7 +1396,7 @@
       "title_or_caption": "Reed_John_Allen.jpg",
       "subject_names": "John Allen Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7073,
       "person_name": "Allen Thomas Reed"
@@ -1370,7 +1422,7 @@
       "title_or_caption": "Reed_Mary_Emosley_2.jpg",
       "subject_names": "Mary Emosley 2 Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 9497,
       "person_name": "Mary Mosley"
@@ -1383,7 +1435,7 @@
       "title_or_caption": "Reed_Mary_Mosley_2.jpg",
       "subject_names": "Mary Mosley 2 Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7372,
       "person_name": "Mary Virginia Sammons Reed"
@@ -1396,7 +1448,7 @@
       "title_or_caption": "Reed_Mosley_Mary_3.jpg",
       "subject_names": "Mary 3 Reed Mosley",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7372,
       "person_name": "Mary Virginia Sammons Reed"
@@ -1448,7 +1500,7 @@
       "title_or_caption": "Reed_William_H_2.jpg",
       "subject_names": "William H 2 Reed",
       "approximate_year": "1921",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 11223,
       "person_name": "William H. Reed"
@@ -1500,7 +1552,7 @@
       "title_or_caption": "Mosley_Andrew_D.jpg",
       "subject_names": "Andrew D Mosley",
       "approximate_year": "1916",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6615,
       "person_name": "Andrew Donald Mosley"
@@ -1539,7 +1591,7 @@
       "title_or_caption": "Mosley_Lucille_Johnson.jpg",
       "subject_names": "Lucille Johnson Mosley",
       "approximate_year": "1916",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6616,
       "person_name": "Lucille Johnson Mosley"
@@ -1565,7 +1617,7 @@
       "title_or_caption": "Mosley_Charles_Henry.jpg",
       "subject_names": "Charles Henry Mosley",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4500,
       "person_name": "Charles Henry Mosley"
@@ -1578,7 +1630,7 @@
       "title_or_caption": "Mosley_Edith_Pearl_1.jpg",
       "subject_names": "Edith Pearl 1 Mosley",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6741,
       "person_name": "Edith Pearl Mosley"
@@ -1591,7 +1643,7 @@
       "title_or_caption": "Mosley_Pearl_2.jpg",
       "subject_names": "Pearl 2 Mosley",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 114,
       "person_name": "Pearl Mosley"
@@ -1604,7 +1656,7 @@
       "title_or_caption": "Mosley_Pearl_20.jpg",
       "subject_names": "Pearl 20 Mosley",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 114,
       "person_name": "Pearl Mosley"
@@ -1617,7 +1669,7 @@
       "title_or_caption": "Mosley_Pearl_4.jpg",
       "subject_names": "Pearl 4 Mosley",
       "approximate_year": "1911",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 114,
       "person_name": "Pearl Mosley"
@@ -1643,7 +1695,7 @@
       "title_or_caption": "Cooper_Anna_M_Mosley_Coker.jpg",
       "subject_names": "Anna M. Mosley Coker Cooper",
       "approximate_year": "1894",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3813,
       "person_name": "Anna Loatman Coker"
@@ -1656,7 +1708,7 @@
       "title_or_caption": "Morgan_Lavenia_Mosley_2.jpg",
       "subject_names": "Lavenia Mosley 2 Morgan",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6697,
       "person_name": "Morgan Mosley"
@@ -1669,7 +1721,7 @@
       "title_or_caption": "Mosley_Mabel_And_Horse.jpg",
       "subject_names": "Mabel & Horse Mosley",
       "approximate_year": "1883",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4768,
       "person_name": "Elizabeth Mosley"
@@ -1682,7 +1734,7 @@
       "title_or_caption": "Mosley_Unknown.jpg",
       "subject_names": "Unknown Mosley",
       "approximate_year": "1868",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1708,7 +1760,7 @@
       "title_or_caption": "Mosley_Anna_Jeanette.jpg",
       "subject_names": "Anna Jeanette Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6754,
       "person_name": "Anna Jeanette Mosley"
@@ -1747,7 +1799,7 @@
       "title_or_caption": "Mosley_Annie_1963.jpg",
       "subject_names": "Annie Mosley (1963)",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -1812,7 +1864,7 @@
       "title_or_caption": "Mosley_Annie_Dean_3.jpg",
       "subject_names": "Annie Dean 3 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -1825,7 +1877,7 @@
       "title_or_caption": "Mosley_Annie_Dean_5.jpg",
       "subject_names": "Annie Dean 5 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
@@ -1851,7 +1903,7 @@
       "title_or_caption": "Mosley_Bessie_1.jpg",
       "subject_names": "Bessie 1 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6729,
       "person_name": "Bessie Alice Mosley"
@@ -1864,7 +1916,7 @@
       "title_or_caption": "Mosley_Beulah_3.jpg",
       "subject_names": "Beulah 3 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6746,
       "person_name": "Beulah Mosley"
@@ -1877,7 +1929,7 @@
       "title_or_caption": "Mosley_Charles_Milton_2.jpg",
       "subject_names": "Charles Milton 2 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6736,
       "person_name": "Charles Milton Mosley"
@@ -1916,7 +1968,7 @@
       "title_or_caption": "Mosley_Felix.jpg",
       "subject_names": "Felix Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6733,
       "person_name": "Felix Mosley"
@@ -1929,23 +1981,10 @@
       "title_or_caption": "Mosley_Felix_3.jpg",
       "subject_names": "Felix 3 Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6733,
       "person_name": "Felix Mosley"
-    },
-    {
-      "photo_id": 1719,
-      "category": "people",
-      "normalized_filename": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
-      "subject_names": "GA & Lulu Marriage Lic Mosley",
-      "approximate_year": "1861",
-      "document_type": "marriage_license",
-      "transcription": "MARRIAGE LICENSE. / Issued to Geoffrey Mosley (col) \u2014 Residence, Kent \u2014 / Issued to Lulu Durham \u2014 Residence, Kent / Date of Issue April 19-1907 / Amount Paid $1.00",
-      "person_id": 6686,
-      "person_name": "Lulu Durham Mosley"
     },
     {
       "photo_id": 1721,
@@ -1968,7 +2007,7 @@
       "title_or_caption": "Mosley_Katie.jpg",
       "subject_names": "Katie Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4501,
       "person_name": "Anna Elizabeth Dean Mosley"
@@ -1994,7 +2033,7 @@
       "title_or_caption": "Mosley_Mae_Sammons.jpg",
       "subject_names": "Mae Sammons Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6624,
       "person_name": "Mae Sammons Mosley"
@@ -2059,7 +2098,7 @@
       "title_or_caption": "Mosley_Ree.jpg",
       "subject_names": "Ree Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6946,
       "person_name": "Ree Mosley"
@@ -2085,7 +2124,7 @@
       "title_or_caption": "Mosley_Wilbert_Navy.jpg",
       "subject_names": "Wilbert Navy Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2624,
       "person_name": "Wilbert Dean Mosley"
@@ -2098,7 +2137,7 @@
       "title_or_caption": "Mosley_Willard.jpg",
       "subject_names": "Willard Mosley",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6794,
       "person_name": "Willard Mosley"
@@ -2111,23 +2150,10 @@
       "title_or_caption": "Mosley_Annie_Dean_2.jpg",
       "subject_names": "Annie Dean 2 Mosley",
       "approximate_year": "1830",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6698,
       "person_name": "Annie Mosley"
-    },
-    {
-      "photo_id": 133,
-      "category": "people",
-      "normalized_filename": "Blakey_Thelma_Mosley.jpg",
-      "local_image_path": "assets/archive_media/people/Blakey_Thelma_Mosley.jpg",
-      "title_or_caption": "Blakey_Thelma_Mosley.jpg",
-      "subject_names": "Thelma Mosley Blakey",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 265,
@@ -2150,7 +2176,7 @@
       "title_or_caption": "Clark_Laura_Mosley.jpg",
       "subject_names": "Laura Mosley Clark",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2163,23 +2189,10 @@
       "title_or_caption": "Gould_Sophie_Mosley_1.jpg",
       "subject_names": "Sophie Mosley Gould",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5633,
       "person_name": "Gould Mosley"
-    },
-    {
-      "photo_id": 1651,
-      "category": "people",
-      "normalized_filename": "Mosley_William_Du_Pont.jpg",
-      "local_image_path": "assets/archive_media/people/Mosley_William_Du_Pont.jpg",
-      "title_or_caption": "Mosley_William_Du_Pont.jpg",
-      "subject_names": "William Du Pont Mosley",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 10391,
-      "person_name": "William Dupont Mosley"
     },
     {
       "photo_id": 1653,
@@ -2189,7 +2202,7 @@
       "title_or_caption": "Mosley_Addie.jpg",
       "subject_names": "Addie Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6488,
       "person_name": "Addie Mosley"
@@ -2215,7 +2228,7 @@
       "title_or_caption": "Mosley_Aunt_Babe.jpg",
       "subject_names": "Aunt Babe Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2850,
       "person_name": "Babe Mosley"
@@ -2228,7 +2241,7 @@
       "title_or_caption": "Mosley_Calvin_L.jpg",
       "subject_names": "Calvin L Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2241,7 +2254,7 @@
       "title_or_caption": "Mosley_Carlton.jpg",
       "subject_names": "Carlton Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2254,7 +2267,7 @@
       "title_or_caption": "Mosley_Charles.jpg",
       "subject_names": "Charles Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4500,
       "person_name": "Charles Henry Mosley"
@@ -2267,7 +2280,7 @@
       "title_or_caption": "Mosley_Du_Pont_2.jpg",
       "subject_names": "Du Pont 2 Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2280,7 +2293,7 @@
       "title_or_caption": "Mosley_Ephraim_2.jpg",
       "subject_names": "Ephraim 2 Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2293,7 +2306,7 @@
       "title_or_caption": "Mosley_Floyd_Proud_Pony.jpg",
       "subject_names": "Floyd Proud Pony Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6531,
       "person_name": "Proud Pony Mosley"
@@ -2319,7 +2332,7 @@
       "title_or_caption": "Mosley_Kyongsuk_Han_1.jpg",
       "subject_names": "Kyongsuk Han 1 Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6762,
       "person_name": "Kyongsuk Han Mosley"
@@ -2332,7 +2345,7 @@
       "title_or_caption": "Mosley_Kyongsuk_Han_2.jpg",
       "subject_names": "Kyongsuk Han 2 Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6762,
       "person_name": "Kyongsuk Han Mosley"
@@ -2345,7 +2358,7 @@
       "title_or_caption": "Mosley_Laura_G.jpg",
       "subject_names": "Laura G Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2358,7 +2371,7 @@
       "title_or_caption": "Mosley_Levi.jpg",
       "subject_names": "Levi Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 10625,
       "person_name": "Levi Mosley"
@@ -2371,7 +2384,7 @@
       "title_or_caption": "Mosley_Lillie.jpg",
       "subject_names": "Lillie Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2397,7 +2410,7 @@
       "title_or_caption": "Mosley_Margaret_Carney_1.jpg",
       "subject_names": "Margaret Carney 1 Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6681,
       "person_name": "Margaret A. Carney Mosley"
@@ -2410,7 +2423,7 @@
       "title_or_caption": "Mosley_Maurice.jpg",
       "subject_names": "Maurice Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8589,
       "person_name": "Maurice Allen Mosley"
@@ -2423,7 +2436,7 @@
       "title_or_caption": "Mosley_Millard_Sr.jpg",
       "subject_names": "Millard Mosley Sr.",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2436,7 +2449,7 @@
       "title_or_caption": "Mosley_Myrtle.jpg",
       "subject_names": "Myrtle Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 8223,
       "person_name": "Myrtle Mosley"
@@ -2462,7 +2475,7 @@
       "title_or_caption": "Mosley_Raymond.jpg",
       "subject_names": "Raymond Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6647,
       "person_name": "Raymond Mosley"
@@ -2488,7 +2501,7 @@
       "title_or_caption": "Mosley_Roland.jpg",
       "subject_names": "Roland Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2514,7 +2527,7 @@
       "title_or_caption": "Mosley_Sarah_Epritchett.jpg",
       "subject_names": "Sarah Epritchett Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6735,
       "person_name": "Sarah Catherine Katie Mosley"
@@ -2527,7 +2540,7 @@
       "title_or_caption": "Mosley_Sarah_Johnson.jpg",
       "subject_names": "Sarah Johnson Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6735,
       "person_name": "Sarah Catherine Katie Mosley"
@@ -2540,7 +2553,7 @@
       "title_or_caption": "Mosley_Teen.jpg",
       "subject_names": "Teen Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6621,
       "person_name": "Teen Mosley"
@@ -2553,7 +2566,7 @@
       "title_or_caption": "Mosley_Theresa.jpg",
       "subject_names": "Theresa Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -2566,7 +2579,7 @@
       "title_or_caption": "Mosley_Thomas_Alvin.jpg",
       "subject_names": "Thomas Alvin Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6680,
       "person_name": "Alvin Mosley Thomas"
@@ -2592,7 +2605,7 @@
       "title_or_caption": "Mosley_Wilbertswife_Betty.jpg",
       "subject_names": "Wilbertswife Betty Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6433,
       "person_name": "Elizabeth Johnson Mosley"
@@ -2644,23 +2657,10 @@
       "title_or_caption": "Ridgeway_Mary_Eliz_Mosley.jpg",
       "subject_names": "Mary Eliz Mosley Ridgeway",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 10445,
       "person_name": "Mary E Ridgeway"
-    },
-    {
-      "photo_id": 2163,
-      "category": "people",
-      "normalized_filename": "Ridgeway_Teen_Family.jpg",
-      "local_image_path": "assets/archive_media/people/Ridgeway_Teen_Family.jpg",
-      "title_or_caption": "Ridgeway_Teen_Family.jpg",
-      "subject_names": "Teen Family Ridgeway",
-      "approximate_year": "",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 6621,
-      "person_name": "Teen Mosley"
     },
     {
       "photo_id": 2290,
@@ -2683,7 +2683,7 @@
       "title_or_caption": "Mosley_Adline_S.jpg",
       "subject_names": "Adline S Mosley",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null

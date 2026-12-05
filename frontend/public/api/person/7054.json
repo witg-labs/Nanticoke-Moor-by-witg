@@ -128,7 +128,7 @@
     {
       "person_id": 7054,
       "photo_id": 3075,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Pierce_Dorothy_Gould_1926.jpg",
       "subject_names": "Dorothy Gould Pierce (1926)",
       "married_surname": "Pierce",
@@ -136,9 +136,9 @@
       "local_image_path": "assets/archive_media/people/Pierce_Dorothy_Gould_1926.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_obituary",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "newspaper_obituary",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

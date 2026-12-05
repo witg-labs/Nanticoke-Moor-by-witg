@@ -232,7 +232,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -248,9 +248,9 @@
       "local_image_path": "assets/archive_media/people/Mosley_Paris_Shoeshop.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "photograph_other",
+      "document_type": "scene_photograph",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "scene_photograph",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -266,9 +266,9 @@
       "local_image_path": "assets/archive_media/people/Mosley_Paris_Shoeshop_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

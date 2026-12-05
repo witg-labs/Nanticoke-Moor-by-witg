@@ -195,7 +195,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -203,7 +203,7 @@
     {
       "person_id": 5040,
       "photo_id": 1719,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Mosley_GA_And_Lulu_Marriage_Lic.jpg",
       "subject_names": "GA & Lulu Marriage Lic Mosley",
       "married_surname": "Mosley",
@@ -213,7 +213,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "marriage_license",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "marriage_license",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -231,7 +231,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -249,7 +249,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

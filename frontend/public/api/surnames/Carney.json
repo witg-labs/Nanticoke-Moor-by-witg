@@ -3,10 +3,10 @@
   "individual_count": 111,
   "photo_count": 154,
   "category_counts": {
-    "documents": 7,
-    "family_trees": 33,
-    "people": 113,
-    "tombstones": 1
+    "documents": 11,
+    "family_trees": 38,
+    "people": 102,
+    "tombstones": 3
   },
   "obituary_count": 15,
   "variants": "Carney, Carny",
@@ -32,7 +32,7 @@
       "title_or_caption": "Carney_John_A_Obit_1939_Obituary.jpg",
       "subject_names": "John A Obit 1939 Obituary Carney",
       "approximate_year": "1930",
-      "document_type": "historical_document",
+      "document_type": "newspaper_obituary",
       "transcription": "CARNEY \u2014 In Salem, N. J., on Thursday, March 16, 1939, John A., aged 90 years.\nRelatives and friends are invited to attend the funeral from the Hitchner's funeral parlors, 20 Oak St., Salem, N. J., on Sunday afternoon, March 19, at 2 o'clock. Interment in Gouldtown Cemetery. Friends may call from 7 to 9 o'clock Saturday evening.",
       "person_id": 1018,
       "person_name": "John Carney"
@@ -45,7 +45,7 @@
       "title_or_caption": "Carney_Leroy_Glendon_Obit_Obituary.jpg",
       "subject_names": "Leroy Glendon Obit Obituary Carney",
       "approximate_year": "1930",
-      "document_type": "historical_document",
+      "document_type": "newspaper_obituary",
       "transcription": "L. Glendon Carney, 62\nDOVER \u2014 L. Glendon \"Jake\" Carney died Friday, Sept. 1, 1989, in his home. He was 62.\nMr. Carney was a self-employed carpenter and painter in the Dover and Clayton area. He was a member of Emmanuel Union United Methodist Church, Cheswold, where he was a member of the choir.\nHe is survived by his wife, Marian Carney, of Dover; one son, Alvine G. Carney of Dover; one sister, D. Eleanor Carney of Dover; and one brother, Leonard A. Grigsby of Dover.\nServices will be 1 p.m. Wednesday, Sept. 6, 1989, at Emmanuel Union United Methodist Church, Cheswold.\nViewing will be from 7 to 9 Tuesday evening at the church.\nBurial will be in the adjoining cemetery.\nArrangements by Torbert Funeral Home.",
       "person_id": null,
       "person_name": null
@@ -64,6 +64,32 @@
       "person_name": null
     },
     {
+      "photo_id": 262,
+      "category": "documents",
+      "normalized_filename": "Carney_Margaret_2.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_Margaret_2.jpg",
+      "title_or_caption": "Carney_Margaret_2.jpg",
+      "subject_names": "Margaret 2 Carney",
+      "approximate_year": "1913",
+      "document_type": "newspaper_obituary",
+      "transcription": "A TRIBUTE published in the pages of Wilmington Morning News, WILMINGTON, DELAWARE, AUG 4 1973\nMemorial Obituary\nEntered Into Eternal Rest Friday, Aug. 3, 1973\nMrs. George Carney\nCHESWOLD \u2014 Mrs. Margaret A. Carney, 78, of Cheswold, died Thursday at the home of her son after a brief illness.\nMrs. Carney was a lifelong resident of the Cheswold area. She was a member of the Central Baptist Church near Dover.\nHer second husband, George Carney, died in 1942.\nIn addition to the son with whom she lived, the Rev. Roland Coker of Cheswold, she is survived by another son, James B. Coker of Wilmington; two stepdaughters, Isabelle Carney and Mrs. Gertrude Collins, both of New York City; six grandchildren and four great-grandchildren.\nServices will be at 1 tomorrow afternoon at the Central Baptist Church, Dover-Kenton Road, with interment in Fork Branch Cemetery. Friends may call at the church tonight.",
+      "person_id": 4446,
+      "person_name": "Margaret Carney Coker Carney"
+    },
+    {
+      "photo_id": 2930,
+      "category": "documents",
+      "normalized_filename": "Kalb_Charles_W_WWI_Registration.jpg",
+      "local_image_path": "assets/archive_media/people/Kalb_Charles_W_WWI_Registration.jpg",
+      "title_or_caption": "Kalb_Charles_W_WWI_Registration.jpg",
+      "subject_names": "Charles W. Wwi Registration Kalb",
+      "approximate_year": "1873",
+      "document_type": "draft_registration_card",
+      "transcription": "FRONT: Serial Number U 876 (penciled \"67\" above). 1. Name: CHARLES WALTER KALB. 2. Place of residence: 3252 N. Marshall St., Phila., Pa. 3. Mailing address: (Same). 4. Telephone: None. 5. Age in years: 52; Date of birth: 12-31-1889. 6. Place of birth: Phila., Penna. 7. Person who will always know your address: Mrs. Dora Kalb (same address). 8. Employer's name and address: Allegheny Iron Metal Co. [as written]. 9. Place of employment: [illegible] & Lewis Sts., Phila., Pa. Signature: Charles W. Kalb.\nBACK (Registrar's Report): Race: White (checked); Height: 5 ft. 10; Weight: 140; Eyes: Brown (checked); Hair: Black (checked); Complexion: Ruddy (checked). Other physical characteristics: \"Scar on left leg.\" Registrar: Nellie Brierton; Local Board 21, Pgh., Pa; Date of registration: April 27, 1942. Board stamp: Local Board No. 21, City of Pittsburgh, Conroy School, N. S. Pittsburgh, Pa.",
+      "person_id": 4828,
+      "person_name": "Charles Joseph Kalb"
+    },
+    {
       "photo_id": 2932,
       "category": "documents",
       "normalized_filename": "Kearney_Carney_Miller_1906_Michigan_DeathCertificate.jpg",
@@ -73,6 +99,32 @@
       "approximate_year": "1864",
       "document_type": "death_certificate",
       "transcription": "Certified Record of Death. State of Michigan, County of Wayne.\n1. Date of Death: Nov. 8th, 1906.\n2. Full Name of Deceased: Miller Kearney.\n3. Male or Female: Male.\n4. Color: White.\n5. Married, Single, Widow or Widower: Widower.\n6. Age: 64 years, [illegible] months and 20 days.\n7. Place of Death: Township of Plymouth.\n8. Disease or Cause of Death: Paralysis of Bowels.\n9. Birthplace: Pennsylvania.\n10. Occupation: Laborer.\n11. Name of Father: Unknown. 12. Residence: Unknown.\n13. Name of Mother: Unknown. 14. Residence: Pennsylvania.\nState of Michigan, County of Wayne. I, Louis W. Haines, Clerk of the County of Wayne and of the Circuit Court thereof, do hereby certify that I have compared the foregoing copy of Record of Death of Miller Kearney with the original Record of said Death now remaining in my office, and have found the said copy a correct transcript therefrom. In Testimony Whereof, I have hereunto set my hand and affixed the seal of said Circuit Court, this 9th day of July, A.D. 1907.",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2933,
+      "category": "documents",
+      "normalized_filename": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
+      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
+      "title_or_caption": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
+      "subject_names": "Miller Death Aff 1906 Michigan Kearney Carney",
+      "approximate_year": "1864",
+      "document_type": "pension_file_paper",
+      "transcription": "No. 77.\nGENERAL AFFIDAVIT\n\nState of Michigan, County of Wayne, ss.\n\nIn the matter of the claim for pension of the minor child of Miller Kearney, Co. A, 30th Mich. Inf. Vols., No. 859,567.\n\nPersonally came before me, a Notary Public in and for the County and State aforesaid, Miss Rose Kearney, 69 Grand River Ave., Detroit, Mich., person of lawful age, who, being sworn, declares in relation to the aforesaid claim, as follows:\n\nThat I make this affidavit to state that my father, Miller Kearney, the soldier named above, died Friday morning, at four o'clock A. M. November 9, 1906. It was before daylight that he died, but it was daylight when the undertaker came to the house, and if the undertaker who made the burial permit, or if any other person gave the date of death as November 8, 1906, the error in giving the date as 8 instead of 9, was due either to his clerical error, or may have been due to the fact that he may have supposed that he died in the night prior to twelve o'clock and hence gave the 8th. I was with my father Friday morning when he died, and hence am certain that the date of his death, Friday November 9, 1906 is correct.\n\n(Signed) Rose Kearney.\n\nSworn to and subscribed before me, this 2d day of January 1909 at Detroit in the County of Wayne, State of Michigan, and I hereby certify that the contents of the foregoing affidavit were fully made known and explained to the affiant before swearing thereto, including the words [none] erased and the words \"credible\" added, that the affiant is not to me well known but I believe respectable and credible; and I fully certify that I have no interest, direct or indirect, in the prosecution of this claim.\n\n401 Whitney Bldg., Detroit, Mich. My commission expires Oct. 20, 1911. [L. S.]\n[Signed] Henry A. [illegible \u2014 signature], Notary Public\n\n[Stamp:] BOMMHARDT & CO., Pension Claim Attorneys, Detroit, Michigan \u2014 JAN 2 1909",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 276,
+      "category": "documents",
+      "normalized_filename": "Carney_Phebe_And_Bloomer_Twp_Map.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_Phebe_And_Bloomer_Twp_Map.jpg",
+      "title_or_caption": "Carney_Phebe_And_Bloomer_Twp_Map.jpg",
+      "subject_names": "Phebe & Bloomer Twp Map Carney",
+      "approximate_year": "1850",
+      "document_type": "published_plate_page",
+      "transcription": "Legible text: \"47 / BLOOMER / Scale 2 Inches to the Mile\" and the inset caption \"Phoebe Carney Miller w/Enoch\". The dozens of small parcel-owner names printed on the plat are below reliable reading size in this scan and are not transcribed; the highlighted parcel's hand label reads \"Phoebe [surname illegible]\".",
       "person_id": null,
       "person_name": null
     },
@@ -97,7 +149,7 @@
       "title_or_caption": "Carney_Joseph_Perry_SocialSecurity_Application.jpg",
       "subject_names": "Joseph Perry SocialSecurity Application Carney",
       "approximate_year": null,
-      "document_type": "historical_document",
+      "document_type": "ss5_application",
       "transcription": "U.S. SOCIAL SECURITY ACT \u2014 APPLICATION FOR ACCOUNT NUMBER. 1. Joseph Perry Carney. 2. 2210 N. 11th St. 3. Phila, Pennsylvania. 4. Business name of present employer: Freihofer's Bkng Co. 5. Business address of present employer: 20th & Indiana Ave. 6. Age at last birthday: 32. 7. Date of birth: Jan. 31st 1904. 8. Place of birth: Media, Pa. 9. Father's full name: Joseph Carney. 10. Mother's full maiden name: Elsie M. Green. 11. Sex: Male. 12. Color: Negro. 15. Date signed: 11/30/36. 16. Signature: Joseph P. Carney.",
       "person_id": 1651,
       "person_name": "Joseph Perry Carney"
@@ -110,7 +162,7 @@
       "title_or_caption": "Carney_Lincoln_Ancestry.jpg",
       "subject_names": "Lincoln Ancestry Carney",
       "approximate_year": "2011",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -123,10 +175,23 @@
       "title_or_caption": "Carney_Wanda_Ancestry.jpg",
       "subject_names": "Wanda Ancestry Carney",
       "approximate_year": "2011",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
+    },
+    {
+      "photo_id": 251,
+      "category": "family_trees",
+      "normalized_filename": "Carney_Larry_S.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_Larry_S.jpg",
+      "title_or_caption": "Carney_Larry_S.jpg",
+      "subject_names": "Larry S Carney",
+      "approximate_year": "2007",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 3580,
+      "person_name": "Larry S. Carney"
     },
     {
       "photo_id": 252,
@@ -136,7 +201,7 @@
       "title_or_caption": "Carney_Larry_Sancestry.jpg",
       "subject_names": "Larry Sancestry Carney",
       "approximate_year": "2007",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 3580,
       "person_name": "Larry S. Carney"
@@ -149,10 +214,23 @@
       "title_or_caption": "Carney_Ernest_Clarence_Ancestry.jpg",
       "subject_names": "Ernest Clarence Ancestry Carney",
       "approximate_year": "1999",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 969,
       "person_name": "Ernest Carney"
+    },
+    {
+      "photo_id": 78,
+      "category": "family_trees",
+      "normalized_filename": "Attix_Gloria_Carney.jpg",
+      "local_image_path": "assets/archive_media/people/Attix_Gloria_Carney.jpg",
+      "title_or_caption": "Attix_Gloria_Carney.jpg",
+      "subject_names": "Gloria Carney Attix",
+      "approximate_year": "1970",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 3982,
+      "person_name": "Attix. Carney"
     },
     {
       "photo_id": 204,
@@ -162,7 +240,7 @@
       "title_or_caption": "Carney_Diane_Ancestry.jpg",
       "subject_names": "Diane Ancestry Carney",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -175,7 +253,7 @@
       "title_or_caption": "Carney_Leroy_Ancestry.jpg",
       "subject_names": "Leroy Ancestry Carney",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -188,7 +266,7 @@
       "title_or_caption": "Carney_Norman_Frazier_Ancestry.jpg",
       "subject_names": "Norman Frazier Ancestry Carney",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -201,7 +279,7 @@
       "title_or_caption": "Carney_Thelma_Ancestry.jpg",
       "subject_names": "Thelma Ancestry Carney",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 319,
       "person_name": "Thelma Carney"
@@ -214,7 +292,7 @@
       "title_or_caption": "Durham_Iona_Ancestry.jpg",
       "subject_names": "Iona Ancestry Durham",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 4902,
       "person_name": "Iona Phillena Ikey Durham"
@@ -227,7 +305,7 @@
       "title_or_caption": "Durham_Marian_Ramona_Ancestry.jpg",
       "subject_names": "Marian Ramona Ancestry Durham",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -240,7 +318,7 @@
       "title_or_caption": "Greenage_Paulchild_Ancestry.jpg",
       "subject_names": "Paul (child) Ancestry Greenage",
       "approximate_year": "1970",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -253,7 +331,7 @@
       "title_or_caption": "Carney_Leroy_And_Millie_Ancestry.jpg",
       "subject_names": "Leroy & Millie Ancestry Carney",
       "approximate_year": "1918",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -266,7 +344,7 @@
       "title_or_caption": "Coker_Arlena_Ancestry.jpg",
       "subject_names": "Arlena Ancestry Coker",
       "approximate_year": "1913",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -279,7 +357,7 @@
       "title_or_caption": "Carney_Lawrence_Ancestry.jpg",
       "subject_names": "Lawrence Ancestry Carney",
       "approximate_year": "1912",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 3604,
       "person_name": "Lawrence Carney"
@@ -292,7 +370,7 @@
       "title_or_caption": "Carney_Ted_Ancestry.jpg",
       "subject_names": "Ted Ancestry Carney",
       "approximate_year": "1910",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -305,7 +383,7 @@
       "title_or_caption": "Loatman_Orietta_Ancestry.jpg",
       "subject_names": "Orietta Ancestry Loatman",
       "approximate_year": "1910",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -318,7 +396,7 @@
       "title_or_caption": "Harmon_Philena_Ancestry.jpg",
       "subject_names": "Philena Ancestry Harmon",
       "approximate_year": "1893",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -331,7 +409,7 @@
       "title_or_caption": "Carney_Isaiah_Zed_Ancestry.jpg",
       "subject_names": "Isaiah Zed Ancestry Carney",
       "approximate_year": "1889",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -344,7 +422,33 @@
       "title_or_caption": "Green_Rosa_Ancestry.jpg",
       "subject_names": "Rosa Ancestry Green",
       "approximate_year": "1885",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 282,
+      "category": "family_trees",
+      "normalized_filename": "Carney_Robert_Jancestery.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_Robert_Jancestery.jpg",
+      "title_or_caption": "Carney_Robert_Jancestery.jpg",
+      "subject_names": "Robert Jancestery Carney",
+      "approximate_year": "1875",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": 3905,
+      "person_name": "Robert James Carney Jr"
+    },
+    {
+      "photo_id": 333,
+      "category": "family_trees",
+      "normalized_filename": "Carter_Geo_Wash_Family.jpg",
+      "local_image_path": "assets/archive_media/people/Carter_Geo_Wash_Family.jpg",
+      "title_or_caption": "Carter_Geo_Wash_Family.jpg",
+      "subject_names": "Geo Wash Family Carter",
+      "approximate_year": "1873",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -357,10 +461,23 @@
       "title_or_caption": "Carney_Goldie_Ancestry.jpg",
       "subject_names": "Goldie Ancestry Carney",
       "approximate_year": "1870",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 345,
       "person_name": "Goldie Carney"
+    },
+    {
+      "photo_id": 2676,
+      "category": "family_trees",
+      "normalized_filename": "Carney_Miller_Family.jpg",
+      "local_image_path": "assets/archive_media/people/Carney_Miller_Family.jpg",
+      "title_or_caption": "Carney_Miller_Family.jpg",
+      "subject_names": "Miller Family Carney",
+      "approximate_year": "1864",
+      "document_type": "pedigree_chart",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
     },
     {
       "photo_id": 214,
@@ -370,7 +487,7 @@
       "title_or_caption": "Carney_Etta_Bancestry.jpg",
       "subject_names": "Etta Bancestry Carney",
       "approximate_year": "1861",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -383,7 +500,7 @@
       "title_or_caption": "Carney_Robert_James_Ancestry.jpg",
       "subject_names": "Robert James Ancestry Carney",
       "approximate_year": "1851",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -396,7 +513,7 @@
       "title_or_caption": "Miller_Debrix_Ancestry.jpg",
       "subject_names": "Debrix Ancestry Miller",
       "approximate_year": "1850",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 175,
       "person_name": "Debrix Miller"
@@ -409,7 +526,7 @@
       "title_or_caption": "Carney_Agnes_Ancestry.jpg",
       "subject_names": "Agnes Ancestry Carney",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 346,
       "person_name": "Agnes Carney"
@@ -422,7 +539,7 @@
       "title_or_caption": "Carney_Nolan_And_Patricia_Ancestry.jpg",
       "subject_names": "Nolan & Patricia Ancestry Carney",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -435,7 +552,7 @@
       "title_or_caption": "Carney_Rebecca_Ancestry.jpg",
       "subject_names": "Rebecca Ancestry Carney",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -448,7 +565,7 @@
       "title_or_caption": "Carney_William_Aancestry.jpg",
       "subject_names": "William Aancestry Carney",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -461,7 +578,7 @@
       "title_or_caption": "Durham_Dorothy_Wancestry.jpg",
       "subject_names": "Dorothy Wancestry Durham",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -474,7 +591,7 @@
       "title_or_caption": "Durham_Shallie_Marie_Ancestry.jpg",
       "subject_names": "Shallie Marie Ancestry Durham",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -487,7 +604,7 @@
       "title_or_caption": "Mosley_Andrew_Ancestry.jpg",
       "subject_names": "Andrew Ancestry Mosley",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 6615,
       "person_name": "Andrew Donald Mosley"
@@ -500,7 +617,7 @@
       "title_or_caption": "Olin_Eleanor_Carney_Ancestry.jpg",
       "subject_names": "Olin Eleanor Carney Lineage Pedigree",
       "approximate_year": null,
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -513,7 +630,7 @@
       "title_or_caption": "Sammons_Caroline_Carney_Ancestry.jpg",
       "subject_names": "Caroline Carney Ancestry Sammons",
       "approximate_year": null,
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -526,7 +643,7 @@
       "title_or_caption": "Carney_Carney_Wanda_Lineage_LineageChart.jpg",
       "subject_names": "Carney Wanda Lineage LineageChart Carney",
       "approximate_year": null,
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -643,7 +760,7 @@
       "title_or_caption": "Carney_Wanda_Lorraine.jpg",
       "subject_names": "Wanda Lorraine Carney",
       "approximate_year": "2011",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2647,
       "person_name": "Lorraine Carney"
@@ -660,19 +777,6 @@
       "transcription": null,
       "person_id": 3788,
       "person_name": "Ethel Sammons Carney"
-    },
-    {
-      "photo_id": 251,
-      "category": "people",
-      "normalized_filename": "Carney_Larry_S.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Larry_S.jpg",
-      "title_or_caption": "Carney_Larry_S.jpg",
-      "subject_names": "Larry S Carney",
-      "approximate_year": "2007",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 3580,
-      "person_name": "Larry S. Carney"
     },
     {
       "photo_id": 295,
@@ -708,7 +812,7 @@
       "title_or_caption": "Carney_Seth_Abdul_Hakim_3.jpg",
       "subject_names": "Seth Abdul Hakim 3 Carney",
       "approximate_year": "2007",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -725,19 +829,6 @@
       "transcription": null,
       "person_id": 7274,
       "person_name": "Eunice Ridgeway Sammons"
-    },
-    {
-      "photo_id": 78,
-      "category": "people",
-      "normalized_filename": "Attix_Gloria_Carney.jpg",
-      "local_image_path": "assets/archive_media/people/Attix_Gloria_Carney.jpg",
-      "title_or_caption": "Attix_Gloria_Carney.jpg",
-      "subject_names": "Gloria Carney Attix",
-      "approximate_year": "1970",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 3982,
-      "person_name": "Attix. Carney"
     },
     {
       "photo_id": 80,
@@ -773,7 +864,7 @@
       "title_or_caption": "Carney_Dorothy_Eleanor_2002.jpg",
       "subject_names": "Dorothy Eleanor Carney (2002)",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 341,
       "person_name": "Dorothy Durham Carney"
@@ -799,7 +890,7 @@
       "title_or_caption": "Carney_Garland_2002.jpg",
       "subject_names": "Garland Carney (2002)",
       "approximate_year": "1970",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -903,7 +994,7 @@
       "title_or_caption": "Carney_Joseph_1904_1966.jpg",
       "subject_names": "Joseph 1904 Carney (1966)",
       "approximate_year": "1966",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 1651,
       "person_name": "Joseph Perry Carney"
@@ -916,7 +1007,7 @@
       "title_or_caption": "Carney_Regina.jpg",
       "subject_names": "Regina Carney",
       "approximate_year": "1950",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 7959,
       "person_name": "Regina Carney"
@@ -955,23 +1046,10 @@
       "title_or_caption": "Durham_Millie.jpg",
       "subject_names": "Millie Durham",
       "approximate_year": "1918",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3913,
       "person_name": "Millie Durham Carney"
-    },
-    {
-      "photo_id": 262,
-      "category": "people",
-      "normalized_filename": "Carney_Margaret_2.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Margaret_2.jpg",
-      "title_or_caption": "Carney_Margaret_2.jpg",
-      "subject_names": "Margaret 2 Carney",
-      "approximate_year": "1913",
-      "document_type": "newspaper_item",
-      "transcription": "A TRIBUTE published in the pages of Wilmington Morning News, WILMINGTON, DELAWARE, AUG 4 1973\nMemorial Obituary\nEntered Into Eternal Rest Friday, Aug. 3, 1973\nMrs. George Carney\nCHESWOLD \u2014 Mrs. Margaret A. Carney, 78, of Cheswold, died Thursday at the home of her son after a brief illness.\nMrs. Carney was a lifelong resident of the Cheswold area. She was a member of the Central Baptist Church near Dover.\nHer second husband, George Carney, died in 1942.\nIn addition to the son with whom she lived, the Rev. Roland Coker of Cheswold, she is survived by another son, James B. Coker of Wilmington; two stepdaughters, Isabelle Carney and Mrs. Gertrude Collins, both of New York City; six grandchildren and four great-grandchildren.\nServices will be at 1 tomorrow afternoon at the Central Baptist Church, Dover-Kenton Road, with interment in Fork Branch Cemetery. Friends may call at the church tonight.",
-      "person_id": 4446,
-      "person_name": "Margaret Carney Coker Carney"
     },
     {
       "photo_id": 196,
@@ -981,7 +1059,7 @@
       "title_or_caption": "Carney_Barbara_Lee.jpg",
       "subject_names": "Barbara Lee Carney",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3605,
       "person_name": "Barbara Lee"
@@ -994,7 +1072,7 @@
       "title_or_caption": "Carney_Doris_Mosley.jpg",
       "subject_names": "Doris Mosley Carney",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 10129,
       "person_name": "Doris Ann Mosley"
@@ -1007,7 +1085,7 @@
       "title_or_caption": "Carney_Doris_Vmosley.jpg",
       "subject_names": "Doris Vmosley Carney",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1020,7 +1098,7 @@
       "title_or_caption": "Carney_Lawrence_Sr.jpg",
       "subject_names": "Lawrence Carney Sr.",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3604,
       "person_name": "Lawrence Carney"
@@ -1033,7 +1111,7 @@
       "title_or_caption": "Carney_Lawrence_Wjr.jpg",
       "subject_names": "Lawrence Wjr Carney",
       "approximate_year": "1912",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3604,
       "person_name": "Lawrence Carney"
@@ -1046,7 +1124,7 @@
       "title_or_caption": "Carney_Clem.jpg",
       "subject_names": "Clem Carney",
       "approximate_year": "1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 571,
       "person_name": "Clem Carney Sr"
@@ -1059,7 +1137,7 @@
       "title_or_caption": "Carney_Elmirah_Cott.jpg",
       "subject_names": "Elmirah Cott Carney",
       "approximate_year": "1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1072,7 +1150,7 @@
       "title_or_caption": "Hobson_Agnas_Loatman.jpg",
       "subject_names": "Agnas Loatman Hobson",
       "approximate_year": "1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6374,
       "person_name": "Agnas Loatman Hobson"
@@ -1098,7 +1176,7 @@
       "title_or_caption": "Loatman_James_Heverin.jpg",
       "subject_names": "James Heverin Loatman",
       "approximate_year": "1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6372,
       "person_name": "James Heveren Loatman"
@@ -1111,7 +1189,7 @@
       "title_or_caption": "Meyers_Dorothy.jpg",
       "subject_names": "Dorothy Meyers",
       "approximate_year": "1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6373,
       "person_name": "Dorothy Meyers"
@@ -1150,7 +1228,7 @@
       "title_or_caption": "Carney_Sara_JMH.jpg",
       "subject_names": "Sara JMH Carney",
       "approximate_year": "1893",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1163,7 +1241,7 @@
       "title_or_caption": "Carney_Isaiah_Zed.jpg",
       "subject_names": "Isaiah Zed Carney",
       "approximate_year": "1889",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3527,
       "person_name": "Zed Carney"
@@ -1189,7 +1267,7 @@
       "title_or_caption": "Green_Margaret_Annie_Durham.jpg",
       "subject_names": "Margaret Annie Durham Green",
       "approximate_year": "1885",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5482,
       "person_name": "Annie Durham Green"
@@ -1202,7 +1280,7 @@
       "title_or_caption": "Stewart_Elsie_Green_Carney.jpg",
       "subject_names": "Elsie Green Carney Stewart",
       "approximate_year": "1885",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5488,
       "person_name": "Elsie Green Carney Stewart"
@@ -1215,7 +1293,7 @@
       "title_or_caption": "Reed_Phebe_Carney_Coker.jpg",
       "subject_names": "Phebe Carney Coker Reed",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4080,
       "person_name": "Phebe Carney Coker Reed"
@@ -1228,7 +1306,7 @@
       "title_or_caption": "Reed_Phebe_Carney_Coker_2.jpg",
       "subject_names": "Phebe Carney Coker 2 Reed",
       "approximate_year": "1884",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4080,
       "person_name": "Phebe Carney Coker Reed"
@@ -1254,7 +1332,7 @@
       "title_or_caption": "Carney_Mary_Awhittinghamabt_1895.jpg",
       "subject_names": "Mary Awhittinghamabt Carney (1895)",
       "approximate_year": "1879",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3775,
       "person_name": "Mary E. Carney"
@@ -1267,7 +1345,7 @@
       "title_or_caption": "Whittingham_Joseph.jpg",
       "subject_names": "Joseph Whittingham",
       "approximate_year": "1879",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3469,
       "person_name": "Joseph Whittingham"
@@ -1280,7 +1358,7 @@
       "title_or_caption": "Whittingham_Jospeph_Called_Whittington_By_Family_Friends_B_1879.jpg",
       "subject_names": "Whittingham Jospeph Called Whittington By Family Friends B 1879",
       "approximate_year": "1879",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1306,7 +1384,7 @@
       "title_or_caption": "Whittingham_Joseph_Wedding_1905.jpg",
       "subject_names": "Joseph Whittingham (Wedding)",
       "approximate_year": "1879",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3469,
       "person_name": "Joseph Whittingham"
@@ -1325,19 +1403,6 @@
       "person_name": "Millie Durham Carney"
     },
     {
-      "photo_id": 282,
-      "category": "people",
-      "normalized_filename": "Carney_Robert_Jancestery.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Robert_Jancestery.jpg",
-      "title_or_caption": "Carney_Robert_Jancestery.jpg",
-      "subject_names": "Robert Jancestery Carney",
-      "approximate_year": "1875",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": 3905,
-      "person_name": "Robert James Carney Jr"
-    },
-    {
       "photo_id": 288,
       "category": "people",
       "normalized_filename": "Carney_Robert_James_Jr.jpg",
@@ -1345,7 +1410,7 @@
       "title_or_caption": "Carney_Robert_James_Jr.jpg",
       "subject_names": "Robert James Carney Jr.",
       "approximate_year": "1875",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3905,
       "person_name": "Robert James Carney Jr"
@@ -1377,19 +1442,6 @@
       "person_name": "Sallie Sammons Carney"
     },
     {
-      "photo_id": 333,
-      "category": "people",
-      "normalized_filename": "Carter_Geo_Wash_Family.jpg",
-      "local_image_path": "assets/archive_media/people/Carter_Geo_Wash_Family.jpg",
-      "title_or_caption": "Carter_Geo_Wash_Family.jpg",
-      "subject_names": "Geo Wash Family Carter",
-      "approximate_year": "1873",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 338,
       "category": "people",
       "normalized_filename": "Carter_George_E_1960.jpg",
@@ -1397,7 +1449,7 @@
       "title_or_caption": "Carter_George_E_1960.jpg",
       "subject_names": "George E Carter (1960)",
       "approximate_year": "1873",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2900,
       "person_name": "George R. Carter"
@@ -1410,7 +1462,7 @@
       "title_or_caption": "Carter_George_Washington_1.jpg",
       "subject_names": "George Washington 1 Carter",
       "approximate_year": "1873",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2900,
       "person_name": "George R. Carter"
@@ -1423,7 +1475,7 @@
       "title_or_caption": "Carter_George_Washington_2.jpg",
       "subject_names": "George Washington 2 Carter",
       "approximate_year": "1873",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3462,
       "person_name": "George Lucy Carney"
@@ -1436,7 +1488,7 @@
       "title_or_caption": "Kalb_Charles_Joseph_Usmarines_Son_Of_Dora_Carter.jpg",
       "subject_names": "Charles Joseph Usmarines Son Of Dora Carter Kalb",
       "approximate_year": "1873",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4828,
       "person_name": "Charles Joseph Kalb"
@@ -1468,19 +1520,6 @@
       "person_name": "Charles Joseph Kalb"
     },
     {
-      "photo_id": 2930,
-      "category": "people",
-      "normalized_filename": "Kalb_Charles_W_WWI_Registration.jpg",
-      "local_image_path": "assets/archive_media/people/Kalb_Charles_W_WWI_Registration.jpg",
-      "title_or_caption": "Kalb_Charles_W_WWI_Registration.jpg",
-      "subject_names": "Charles W. Wwi Registration Kalb",
-      "approximate_year": "1873",
-      "document_type": "draft_registration_card",
-      "transcription": "FRONT: Serial Number U 876 (penciled \"67\" above). 1. Name: CHARLES WALTER KALB. 2. Place of residence: 3252 N. Marshall St., Phila., Pa. 3. Mailing address: (Same). 4. Telephone: None. 5. Age in years: 52; Date of birth: 12-31-1889. 6. Place of birth: Phila., Penna. 7. Person who will always know your address: Mrs. Dora Kalb (same address). 8. Employer's name and address: Allegheny Iron Metal Co. [as written]. 9. Place of employment: [illegible] & Lewis Sts., Phila., Pa. Signature: Charles W. Kalb.\nBACK (Registrar's Report): Race: White (checked); Height: 5 ft. 10; Weight: 140; Eyes: Brown (checked); Hair: Black (checked); Complexion: Ruddy (checked). Other physical characteristics: \"Scar on left leg.\" Registrar: Nellie Brierton; Local Board 21, Pgh., Pa; Date of registration: April 27, 1942. Board stamp: Local Board No. 21, City of Pittsburgh, Conroy School, N. S. Pittsburgh, Pa.",
-      "person_id": 4828,
-      "person_name": "Charles Joseph Kalb"
-    },
-    {
       "photo_id": 300,
       "category": "people",
       "normalized_filename": "Carney_Shadrack_Shade.jpg",
@@ -1488,23 +1527,10 @@
       "title_or_caption": "Carney_Shadrack_Shade.jpg",
       "subject_names": "Shadrack Shade Carney",
       "approximate_year": "1870",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3855,
       "person_name": "Shadrack Shade Carney"
-    },
-    {
-      "photo_id": 2676,
-      "category": "people",
-      "normalized_filename": "Carney_Miller_Family.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Miller_Family.jpg",
-      "title_or_caption": "Carney_Miller_Family.jpg",
-      "subject_names": "Miller Family Carney",
-      "approximate_year": "1864",
-      "document_type": "family_tree",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 2682,
@@ -1514,33 +1540,7 @@
       "title_or_caption": "Carney_Miller.jpg",
       "subject_names": "Miller Carney",
       "approximate_year": "1864",
-      "document_type": "portrait",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2933,
-      "category": "people",
-      "normalized_filename": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
-      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
-      "title_or_caption": "Kearney_Carney_Miller_Death_Aff_1906_Michigan.jpg",
-      "subject_names": "Miller Death Aff 1906 Michigan Kearney Carney",
-      "approximate_year": "1864",
-      "document_type": "historical_document",
-      "transcription": "No. 77.\nGENERAL AFFIDAVIT\n\nState of Michigan, County of Wayne, ss.\n\nIn the matter of the claim for pension of the minor child of Miller Kearney, Co. A, 30th Mich. Inf. Vols., No. 859,567.\n\nPersonally came before me, a Notary Public in and for the County and State aforesaid, Miss Rose Kearney, 69 Grand River Ave., Detroit, Mich., person of lawful age, who, being sworn, declares in relation to the aforesaid claim, as follows:\n\nThat I make this affidavit to state that my father, Miller Kearney, the soldier named above, died Friday morning, at four o'clock A. M. November 9, 1906. It was before daylight that he died, but it was daylight when the undertaker came to the house, and if the undertaker who made the burial permit, or if any other person gave the date of death as November 8, 1906, the error in giving the date as 8 instead of 9, was due either to his clerical error, or may have been due to the fact that he may have supposed that he died in the night prior to twelve o'clock and hence gave the 8th. I was with my father Friday morning when he died, and hence am certain that the date of his death, Friday November 9, 1906 is correct.\n\n(Signed) Rose Kearney.\n\nSworn to and subscribed before me, this 2d day of January 1909 at Detroit in the County of Wayne, State of Michigan, and I hereby certify that the contents of the foregoing affidavit were fully made known and explained to the affiant before swearing thereto, including the words [none] erased and the words \"credible\" added, that the affiant is not to me well known but I believe respectable and credible; and I fully certify that I have no interest, direct or indirect, in the prosecution of this claim.\n\n401 Whitney Bldg., Detroit, Mich. My commission expires Oct. 20, 1911. [L. S.]\n[Signed] Henry A. [illegible \u2014 signature], Notary Public\n\n[Stamp:] BOMMHARDT & CO., Pension Claim Attorneys, Detroit, Michigan \u2014 JAN 2 1909",
-      "person_id": null,
-      "person_name": null
-    },
-    {
-      "photo_id": 2934,
-      "category": "people",
-      "normalized_filename": "Kearney_Carney_Miller.jpg",
-      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller.jpg",
-      "title_or_caption": "Kearney_Carney_Miller.jpg",
-      "subject_names": "Miller Kearney Carney",
-      "approximate_year": "1864",
-      "document_type": "tombstone",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1553,7 +1553,7 @@
       "title_or_caption": "Carney_John_And_House_July_1933.jpg",
       "subject_names": "John & House July Carney (1933)",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 1018,
       "person_name": "John Carney"
@@ -1592,7 +1592,7 @@
       "title_or_caption": "Carney_John.jpg",
       "subject_names": "John Carney",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 1018,
       "person_name": "John Carney"
@@ -1605,7 +1605,7 @@
       "title_or_caption": "Carney_Sallie.jpg",
       "subject_names": "Sallie Carney",
       "approximate_year": "1861",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3815,
       "person_name": "Sallie Sammons Carney"
@@ -1618,7 +1618,7 @@
       "title_or_caption": "Carney_John_House.jpg",
       "subject_names": "John House Carney",
       "approximate_year": "1861",
-      "document_type": "photograph_other",
+      "document_type": "building_photograph",
       "transcription": null,
       "person_id": 1018,
       "person_name": "John Carney"
@@ -1631,7 +1631,7 @@
       "title_or_caption": "Carney_Harriett_Durham_3.jpg",
       "subject_names": "Harriett Durham 3 Carney",
       "approximate_year": "1851",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 9843,
       "person_name": "Harriett Leatha Durham"
@@ -1644,23 +1644,10 @@
       "title_or_caption": "Carney_Harriett_Durham_5.jpg",
       "subject_names": "Harriett Durham 5 Carney",
       "approximate_year": "1851",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 9843,
       "person_name": "Harriett Leatha Durham"
-    },
-    {
-      "photo_id": 276,
-      "category": "people",
-      "normalized_filename": "Carney_Phebe_And_Bloomer_Twp_Map.jpg",
-      "local_image_path": "assets/archive_media/people/Carney_Phebe_And_Bloomer_Twp_Map.jpg",
-      "title_or_caption": "Carney_Phebe_And_Bloomer_Twp_Map.jpg",
-      "subject_names": "Phebe & Bloomer Twp Map Carney",
-      "approximate_year": "1850",
-      "document_type": "document_page",
-      "transcription": "Legible text: \"47 / BLOOMER / Scale 2 Inches to the Mile\" and the inset caption \"Phoebe Carney Miller w/Enoch\". The dozens of small parcel-owner names printed on the plat are below reliable reading size in this scan and are not transcribed; the highlighted parcel's hand label reads \"Phoebe [surname illegible]\".",
-      "person_id": null,
-      "person_name": null
     },
     {
       "photo_id": 1527,
@@ -1676,19 +1663,6 @@
       "person_name": "Phoebe A. Carney Miller"
     },
     {
-      "photo_id": 1531,
-      "category": "people",
-      "normalized_filename": "Miller_Debricks.jpg",
-      "local_image_path": "assets/archive_media/people/Miller_Debricks.jpg",
-      "title_or_caption": "Miller_Debricks.jpg",
-      "subject_names": "Debricks Miller",
-      "approximate_year": "1850",
-      "document_type": "tombstone",
-      "transcription": null,
-      "person_id": null,
-      "person_name": null
-    },
-    {
       "photo_id": 1910,
       "category": "people",
       "normalized_filename": "Parrish_Elizabeth_Miller_2.jpg",
@@ -1696,7 +1670,7 @@
       "title_or_caption": "Parrish_Elizabeth_Miller_2.jpg",
       "subject_names": "Elizabeth Miller Parrish",
       "approximate_year": "1850",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6459,
       "person_name": "Elizabeth Miller Parrish"
@@ -1709,7 +1683,7 @@
       "title_or_caption": "Carney_Catharine_Morgan_Dean.jpg",
       "subject_names": "Catharine Morgan Dean Carney",
       "approximate_year": "1830",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4676,
       "person_name": "Catharine Morgan Dean"
@@ -1735,7 +1709,7 @@
       "title_or_caption": "Carney_Benjamin_Harrison_Sr.jpg",
       "subject_names": "Benjamin Harrison Carney Sr.",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3783,
       "person_name": "Benjamin Harrison Carney Sr"
@@ -1748,7 +1722,7 @@
       "title_or_caption": "Carney_Edward.jpg",
       "subject_names": "Edward Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1774,7 +1748,7 @@
       "title_or_caption": "Carney_Herbert_Louis_Sr_2.jpg",
       "subject_names": "Herbert Louis Sr 2 Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1787,7 +1761,7 @@
       "title_or_caption": "Carney_Jack.jpg",
       "subject_names": "Jack Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 1018,
       "person_name": "John Carney"
@@ -1813,7 +1787,7 @@
       "title_or_caption": "Carney_James_R.jpg",
       "subject_names": "James R Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 3719,
       "person_name": "James R. Carney"
@@ -1826,7 +1800,7 @@
       "title_or_caption": "Carney_Janet_Delores.jpg",
       "subject_names": "Janet Delores Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 4136,
       "person_name": "Janet Carney"
@@ -1865,7 +1839,7 @@
       "title_or_caption": "Carney_Norace.jpg",
       "subject_names": "Norace Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1878,7 +1852,7 @@
       "title_or_caption": "Carney_Norace_var2.jpg",
       "subject_names": "Norace var2 Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1904,7 +1878,7 @@
       "title_or_caption": "Carney_Wanda.jpg",
       "subject_names": "Wanda Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1930,7 +1904,7 @@
       "title_or_caption": "Carney_Wilhelmina_Durham_2.jpg",
       "subject_names": "Wilhelmina Durham 2 Carney",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1956,7 +1930,7 @@
       "title_or_caption": "Mosley_Margaret_Carney_1.jpg",
       "subject_names": "Margaret Carney 1 Mosley",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6681,
       "person_name": "Margaret A. Carney Mosley"
@@ -1969,7 +1943,7 @@
       "title_or_caption": "Wright_Laura_Carney.jpg",
       "subject_names": "Laura Carney Wright",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -1995,7 +1969,7 @@
       "title_or_caption": "Olin_Eleanor_Carney.jpg",
       "subject_names": "Olin Eleanor Carney",
       "approximate_year": null,
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6897,
       "person_name": "Olin Carney"
@@ -2008,8 +1982,34 @@
       "title_or_caption": "Carney_William_Tombstone.jpg",
       "subject_names": "William Tombstone Carney",
       "approximate_year": "2003",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "transcription": "WM. [illegible]ARNEY\nCO. F.\n32 U.S.C.T.\n(The surname's first letter is worn smooth; it is consistent with the catalogued CARNEY but cannot be confirmed from this image alone.)",
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 2934,
+      "category": "tombstones",
+      "normalized_filename": "Kearney_Carney_Miller.jpg",
+      "local_image_path": "assets/archive_media/people/Kearney_Carney_Miller.jpg",
+      "title_or_caption": "Kearney_Carney_Miller.jpg",
+      "subject_names": "Miller Kearney Carney",
+      "approximate_year": "1864",
+      "document_type": "tombstone_photo",
+      "transcription": null,
+      "person_id": null,
+      "person_name": null
+    },
+    {
+      "photo_id": 1531,
+      "category": "tombstones",
+      "normalized_filename": "Miller_Debricks.jpg",
+      "local_image_path": "assets/archive_media/people/Miller_Debricks.jpg",
+      "title_or_caption": "Miller_Debricks.jpg",
+      "subject_names": "Debricks Miller",
+      "approximate_year": "1850",
+      "document_type": "tombstone_photo",
+      "transcription": null,
       "person_id": null,
       "person_name": null
     }

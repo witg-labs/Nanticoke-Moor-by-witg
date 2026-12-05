@@ -210,9 +210,9 @@
       "local_image_path": "assets/archive_media/documents/Sammons_Alfred_Perkins_Obit_Obituary_1977.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "newspaper_item",
+      "document_type": "newspaper_obituary",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "newspaper_obituary",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

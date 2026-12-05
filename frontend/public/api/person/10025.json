@@ -137,7 +137,7 @@
     {
       "person_id": 10025,
       "photo_id": 3696,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Nelson Freeman Jackson funeral program obituary page, 2002",
       "subject_names": "Nelson Freeman Jackson",
       "married_surname": "",
@@ -147,7 +147,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_document",
+      "subtype": "funeral_program",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -155,7 +155,7 @@
     {
       "person_id": 10025,
       "photo_id": 3697,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Nelson Freeman Jackson funeral program cover, 2002",
       "subject_names": "Nelson Freeman Jackson",
       "married_surname": "",
@@ -165,7 +165,7 @@
       "dataset_source": "images",
       "document_type": "funeral_program",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "funeral_program",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"

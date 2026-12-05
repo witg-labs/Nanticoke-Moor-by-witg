@@ -194,7 +194,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -202,7 +202,7 @@
     {
       "person_id": 2884,
       "photo_id": 1028,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Gould_WB.jpg",
       "subject_names": "Wb Gould",
       "married_surname": "Gould",
@@ -210,9 +210,9 @@
       "local_image_path": "assets/archive_media/people/Gould_WB.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "document_page",
+      "document_type": "book_cover",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "book_cover",
       "contains_face": 1,
       "face_context": "embedded_photo",
       "routing_target": "photos"
@@ -230,7 +230,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"

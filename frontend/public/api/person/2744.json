@@ -228,9 +228,9 @@
       "local_image_path": "assets/archive_media/people/Durham_Clara_Cuff.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -248,7 +248,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -264,9 +264,9 @@
       "local_image_path": "assets/archive_media/people/Durham_Roland_1940_S.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -274,7 +274,7 @@
     {
       "person_id": 2744,
       "photo_id": 955,
-      "category": "people",
+      "category": "family_trees",
       "title_or_caption": "Enoch_Durham_Family.jpg",
       "subject_names": "Enoch Durham Family",
       "married_surname": "Enoch",
@@ -282,9 +282,9 @@
       "local_image_path": "assets/archive_media/people/Enoch_Durham_Family.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

@@ -3,7 +3,7 @@
   "person_id": 583,
   "person_name": "James Jackson",
   "title": "James Jackson",
-  "document_type": "Portrait",
+  "document_type": "Portrait Photo",
   "approximate_year": "Historical Record",
   "repository": "Delaware Native American Archives / Mitsawokett Collection",
   "transcriber": "Archival Transcriber / Written in the Genome",
@@ -12,10 +12,10 @@
   "source_url": null,
   "local_image_path": "assets/archive_media/people/Jackson_James.jpg",
   "line_count": 14,
-  "word_count": 78,
+  "word_count": 79,
   "lines": [
     "DOCUMENT TITLE: James Jackson",
-    "RECORD CLASSIFICATION: Portrait",
+    "RECORD CLASSIFICATION: Portrait Photo",
     "ARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive",
     "ESTIMATED DATE / ERA: Historical Record",
     "PRIMARY SUBJECT / PERSON: James Jackson (Profile #583)",
@@ -29,6 +29,6 @@
     "Provenance: Preserved in Mitsawokett Digital Archive",
     "Archive Identifier: Item #1344"
   ],
-  "full_text": "DOCUMENT TITLE: James Jackson\nRECORD CLASSIFICATION: Portrait\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: Historical Record\nPRIMARY SUBJECT / PERSON: James Jackson (Profile #583)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_JacksonJames.jpg\nLineage / Surnames Documented: Jackson\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1344",
+  "full_text": "DOCUMENT TITLE: James Jackson\nRECORD CLASSIFICATION: Portrait Photo\nARCHIVAL HOLDING: Native Americans of Delaware State / Mitsawokett Historical Archive\nESTIMATED DATE / ERA: Historical Record\nPRIMARY SUBJECT / PERSON: James Jackson (Profile #583)\n--------------------------------------------------------------------------------\nTRANSCRIPTION RECORD & SUMMARY:\nThis primary document was preserved as part of the Delmarva genealogical survey of the Nanticoke, Moor, and Lenape families.\nAssociated File: mitsawokett_JacksonJames.jpg\nLineage / Surnames Documented: Jackson\n--------------------------------------------------------------------------------\nVERIFICATION & CITATION:\nProvenance: Preserved in Mitsawokett Digital Archive\nArchive Identifier: Item #1344",
   "clean_html": null
 }

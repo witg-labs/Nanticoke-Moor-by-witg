@@ -3,12 +3,39 @@
   "individual_count": 23,
   "photo_count": 26,
   "category_counts": {
+    "documents": 2,
     "family_trees": 4,
-    "people": 22
+    "people": 20
   },
   "obituary_count": 6,
   "variants": "Loatman",
   "photos": [
+    {
+      "photo_id": 2940,
+      "category": "documents",
+      "normalized_filename": "Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
+      "local_image_path": "assets/archive_media/people/Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
+      "title_or_caption": "Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
+      "subject_names": "Samuel Indenture Page 1 Indenture Loatman",
+      "approximate_year": "1839",
+      "document_type": "indenture",
+      "transcription": "1839\nIndenture\nSamuel Loatman\nto\nWilliam Windle\n1839\n\nRecorded in Ind[enture] Book I, folio 33 \u2014 W. H. Carp[enter]\n\nI Received this Indenture to record this 30th day of April A. D. 1840 \u2014 [signed] W. H. Carpenter [signature partly illegible]\n\n[Sideways endorsements, partly illegible:] [illegible] 29, 1839 [illegible]; Received [illegible] dollars in full [illegible]",
+      "person_id": 2072,
+      "person_name": "Samuel Loatman"
+    },
+    {
+      "photo_id": 2941,
+      "category": "documents",
+      "normalized_filename": "Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
+      "local_image_path": "assets/archive_media/people/Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
+      "title_or_caption": "Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
+      "subject_names": "Samuel Indenture Page 2 Indenture Loatman",
+      "approximate_year": "1839",
+      "document_type": "indenture",
+      "transcription": "(No. 1. Form of Indenture by the father, mother or guardian.)\n\nTHIS INDENTURE made this Twenty Eighth day of December A. D. 1839\n\nWITNESSETH: That Betsey Loatman mother of Samuel Loatman a minor, hath, in the presence and with the approbation of Nehemiah Stockley [name as written in the body; the signatures read \"A Stockley\"] a justice of the peace for Kent county, in the State of Delaware, and in consideration of the sum of Forty dollars, lawful money of the said State, advanced and paid to the said Betsey Loatman by William Windle of said county, put and bound and by these presents doth put and bind the said Samuel Loatman \u2014 a colored boy [the printed word \"white\" is struck out and \"colored boy\" written in] \u2014 who is now of the age of Thirteen years Four months and Twenty two days, as nearly as can be ascertained, as a servant [interlineated in place of the printed \"apprentice\"] to the said William Windle his executors, administrators and assigns, for and during the term of Seven years Seven months and Eight days, from the day of the date hereof; the said Samuel Loatman to serve the said William Windle his executors, administrators and assigns, as a servant, for the term aforesaid, or until he shall arrive at the age of twenty-one years, if that shall happen sooner than the expiration of the term aforesaid, and no longer. And the said William Windle for himself, his executors and administrators, doth hereby covenant and contract to teach, or cause the said Samuel Loatman to be taught the art, trade and business of Farming to the best of his skill, knowledge and ability; to give to the said Samuel Loatman [the printed clause \"reasonable education in reading and writing\" is struck out, with \"Ten Dollars in lieu of\" written in] schooling during [his] apprenticeship [partly struck]; to well support and clothe the said Samuel Loatman during the said term, and at the regular expiration of his servitude [interlineated over the printed \"apprenticeship\"], to furnish him with two suits of clothes suitable to his condition.\n\nIN WITNESS WHEREOF, the said Betsey Loatman and William Windle have hereunto set their hands and seals respectively, the day and year aforesaid.\n\nSigned, sealed and delivered in the presence of A Stockley\nBetsey [her X mark] Loatman [seal]\nWilliam Windle [seal]\n\n[Kent] County, ss. This indenture was executed in the presence, and with the approbation of the subscriber, a justice of the peace for Kent county aforesaid, this Twenty eighth day of December 1839. \u2014 A Stockley, Jus. P.",
+      "person_id": 2072,
+      "person_name": "Samuel Loatman"
+    },
     {
       "photo_id": 1489,
       "category": "family_trees",
@@ -17,7 +44,7 @@
       "title_or_caption": "Loatman_Orietta_Ancestry.jpg",
       "subject_names": "Orietta Ancestry Loatman",
       "approximate_year": "1910",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -30,7 +57,7 @@
       "title_or_caption": "Loatman_Edith_Durham_Ancestry.jpg",
       "subject_names": "Edith Durham Ancestry Loatman",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": 2753,
       "person_name": "Edith Durham Loatman"
@@ -43,7 +70,7 @@
       "title_or_caption": "Loatman_Leon_Ancestry.jpg",
       "subject_names": "Leon Ancestry Loatman",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -56,7 +83,7 @@
       "title_or_caption": "Loatman_Oscar_And_Helen_Ancestry.jpg",
       "subject_names": "Oscar & Helen Ancestry Loatman",
       "approximate_year": "",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -108,7 +135,7 @@
       "title_or_caption": "Loatman_Samuel_Asr.jpg",
       "subject_names": "Samuel Asr Loatman",
       "approximate_year": "1949",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 2072,
       "person_name": "Samuel Loatman"
@@ -160,7 +187,7 @@
       "title_or_caption": "Loatman_James_Heverin.jpg",
       "subject_names": "James Heverin Loatman",
       "approximate_year": "1910",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6372,
       "person_name": "James Heveren Loatman"
@@ -205,32 +232,6 @@
       "person_name": null
     },
     {
-      "photo_id": 2940,
-      "category": "people",
-      "normalized_filename": "Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
-      "local_image_path": "assets/archive_media/people/Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
-      "title_or_caption": "Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
-      "subject_names": "Samuel Indenture Page 1 Indenture Loatman",
-      "approximate_year": "1839",
-      "document_type": "historical_document",
-      "transcription": "1839\nIndenture\nSamuel Loatman\nto\nWilliam Windle\n1839\n\nRecorded in Ind[enture] Book I, folio 33 \u2014 W. H. Carp[enter]\n\nI Received this Indenture to record this 30th day of April A. D. 1840 \u2014 [signed] W. H. Carpenter [signature partly illegible]\n\n[Sideways endorsements, partly illegible:] [illegible] 29, 1839 [illegible]; Received [illegible] dollars in full [illegible]",
-      "person_id": 2072,
-      "person_name": "Samuel Loatman"
-    },
-    {
-      "photo_id": 2941,
-      "category": "people",
-      "normalized_filename": "Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
-      "local_image_path": "assets/archive_media/people/Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
-      "title_or_caption": "Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
-      "subject_names": "Samuel Indenture Page 2 Indenture Loatman",
-      "approximate_year": "1839",
-      "document_type": "historical_document",
-      "transcription": "(No. 1. Form of Indenture by the father, mother or guardian.)\n\nTHIS INDENTURE made this Twenty Eighth day of December A. D. 1839\n\nWITNESSETH: That Betsey Loatman mother of Samuel Loatman a minor, hath, in the presence and with the approbation of Nehemiah Stockley [name as written in the body; the signatures read \"A Stockley\"] a justice of the peace for Kent county, in the State of Delaware, and in consideration of the sum of Forty dollars, lawful money of the said State, advanced and paid to the said Betsey Loatman by William Windle of said county, put and bound and by these presents doth put and bind the said Samuel Loatman \u2014 a colored boy [the printed word \"white\" is struck out and \"colored boy\" written in] \u2014 who is now of the age of Thirteen years Four months and Twenty two days, as nearly as can be ascertained, as a servant [interlineated in place of the printed \"apprentice\"] to the said William Windle his executors, administrators and assigns, for and during the term of Seven years Seven months and Eight days, from the day of the date hereof; the said Samuel Loatman to serve the said William Windle his executors, administrators and assigns, as a servant, for the term aforesaid, or until he shall arrive at the age of twenty-one years, if that shall happen sooner than the expiration of the term aforesaid, and no longer. And the said William Windle for himself, his executors and administrators, doth hereby covenant and contract to teach, or cause the said Samuel Loatman to be taught the art, trade and business of Farming to the best of his skill, knowledge and ability; to give to the said Samuel Loatman [the printed clause \"reasonable education in reading and writing\" is struck out, with \"Ten Dollars in lieu of\" written in] schooling during [his] apprenticeship [partly struck]; to well support and clothe the said Samuel Loatman during the said term, and at the regular expiration of his servitude [interlineated over the printed \"apprenticeship\"], to furnish him with two suits of clothes suitable to his condition.\n\nIN WITNESS WHEREOF, the said Betsey Loatman and William Windle have hereunto set their hands and seals respectively, the day and year aforesaid.\n\nSigned, sealed and delivered in the presence of A Stockley\nBetsey [her X mark] Loatman [seal]\nWilliam Windle [seal]\n\n[Kent] County, ss. This indenture was executed in the presence, and with the approbation of the subscriber, a justice of the peace for Kent county aforesaid, this Twenty eighth day of December 1839. \u2014 A Stockley, Jus. P.",
-      "person_id": 2072,
-      "person_name": "Samuel Loatman"
-    },
-    {
       "photo_id": 148,
       "category": "people",
       "normalized_filename": "Bordley_Maybelle_And_Loatman_Maude.jpg",
@@ -251,7 +252,7 @@
       "title_or_caption": "Durham_Edithyoungteenager.jpg",
       "subject_names": "Edithyoungteenager Durham",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 5455,
       "person_name": "Maude Loatman Durham"
@@ -290,7 +291,7 @@
       "title_or_caption": "Loatman_Perry.jpg",
       "subject_names": "Perry Loatman",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": null,
       "person_name": null
@@ -303,7 +304,7 @@
       "title_or_caption": "Loatman_Robert.jpg",
       "subject_names": "Robert Loatman",
       "approximate_year": "",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "transcription": null,
       "person_id": 6320,
       "person_name": "Robert Loatman"

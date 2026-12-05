@@ -184,7 +184,7 @@
     {
       "person_id": 1872,
       "photo_id": 2856,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Goldsborough_Robert.jpg",
       "subject_names": "Robert Goldsborough",
       "married_surname": "",
@@ -192,9 +192,9 @@
       "local_image_path": "assets/archive_media/people/Goldsborough_Robert.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

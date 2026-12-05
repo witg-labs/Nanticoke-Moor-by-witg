@@ -173,9 +173,9 @@
       "local_image_path": "assets/archive_media/people/Loatman_Samuel_Asr.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "portrait",
+      "document_type": "portrait_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "portrait_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -183,7 +183,7 @@
     {
       "person_id": 2072,
       "photo_id": 2940,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
       "subject_names": "Samuel Indenture Page 1 Indenture Loatman",
       "married_surname": "Loatman",
@@ -191,9 +191,9 @@
       "local_image_path": "assets/archive_media/people/Loatman_Samuel_Indenture_Page_1_Indenture.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "indenture",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "indenture",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -201,7 +201,7 @@
     {
       "person_id": 2072,
       "photo_id": 2941,
-      "category": "people",
+      "category": "documents",
       "title_or_caption": "Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
       "subject_names": "Samuel Indenture Page 2 Indenture Loatman",
       "married_surname": "Loatman",
@@ -209,9 +209,9 @@
       "local_image_path": "assets/archive_media/people/Loatman_Samuel_Indenture_Page_2_Indenture.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "historical_document",
+      "document_type": "indenture",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "indenture",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"

@@ -154,9 +154,9 @@
       "local_image_path": "assets/archive_media/family_trees/Street_Gertrude_Ancestry.gif",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "family_tree",
+      "document_type": "pedigree_chart",
       "asset_type": "document",
-      "subtype": "historical_document",
+      "subtype": "pedigree_chart",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "documents"

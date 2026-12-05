@@ -289,7 +289,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -307,7 +307,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -325,7 +325,7 @@
       "dataset_source": "mitsawokett",
       "document_type": "group_photo",
       "asset_type": "photograph",
-      "subtype": "group_portrait",
+      "subtype": "group_photo",
       "contains_face": 1,
       "face_context": "primary_subject",
       "routing_target": "photos"
@@ -333,7 +333,7 @@
     {
       "person_id": 1867,
       "photo_id": 2815,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Durham_David_Stone_1.jpg",
       "subject_names": "David Stone 1 Durham",
       "married_surname": "Durham",
@@ -341,9 +341,9 @@
       "local_image_path": "assets/archive_media/people/Durham_David_Stone_1.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
@@ -351,7 +351,7 @@
     {
       "person_id": 1867,
       "photo_id": 2816,
-      "category": "people",
+      "category": "tombstones",
       "title_or_caption": "Durham_David_Stone_2.jpg",
       "subject_names": "David Stone 2 Durham",
       "married_surname": "Durham",
@@ -359,9 +359,9 @@
       "local_image_path": "assets/archive_media/people/Durham_David_Stone_2.jpg",
       "source_url": "",
       "dataset_source": "mitsawokett",
-      "document_type": "tombstone",
+      "document_type": "tombstone_photo",
       "asset_type": "photograph",
-      "subtype": "historical_portrait",
+      "subtype": "tombstone_photo",
       "contains_face": 0,
       "face_context": "none",
       "routing_target": "photos"
