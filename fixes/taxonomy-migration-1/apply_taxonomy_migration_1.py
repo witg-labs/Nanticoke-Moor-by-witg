@@ -3,11 +3,27 @@
 Implements the canonical taxonomy of TAXONOMY_DRAFT_2026-12-03.md as
 completed by the 2026-12-04 mapping (mapping_completed.csv +
 FINAL_POOL_READS.md) and rulings M1-M5. For each of 2,877 records it sets,
-in unified_photo_catalog: document_type = subtype = category = the
-record's canonical category; in photo_catalog: document_type = subtype =
-the same category. The subtype and old 4-value category fields are retired
-as independent classifications; they survive only as mirrors of
-document_type so legacy consumers keep working until they migrate.
+in unified_photo_catalog: document_type = subtype = the record's
+canonical category, and category = the canonical category's BROAD BUCKET
+('people' | 'documents' | 'family_trees' | 'tombstones', per the spec's
+bucket_table); in photo_catalog: document_type = subtype = the canonical
+category. The subtype field is retired as an independent classification
+and survives only as a mirror of document_type so legacy consumers keep
+working until they migrate.
+
+FIX ROUND (2026-12-04): the first live apply aborted because live
+unified_photo_catalog.category carries CHECK(category IN ('people',
+'documents', 'family_trees', 'tombstones')) — the first build's mirror
+semantics for category were illegal under that constraint, and its
+harness mock omitted the CHECK. Category therefore carries the broad
+bucket (the constraint's own vocabulary), and this apply runs a
+CONSTRAINT PRE-FLIGHT before any write: it reads sqlite_master for both
+catalog tables, extracts every CHECK constraint of the form
+column IN (...) on the columns it writes, validates EVERY armed post
+value against them, and aborts NAMING the column, the constraint, and
+the first offending photo_id on a violation. A CHECK constraint in any
+other form that touches a written column aborts the run as
+unrecognized rather than proceeding blind.
 
 EXCLUDED: the 9 RULED9 screen captures (295, 296, 1000, 1001, 1002, 2014,
 2609, 2610, 3069) are verified at their armed pre values and left
@@ -37,7 +53,7 @@ writing, so a tampered spec aborts NAMING the tampered photo_id.
 Usage:
   python3 apply_taxonomy_migration_1.py [--db PATH] [--spec PATH]
 """
-import argparse, hashlib, json, os, shutil, sqlite3, sys, time
+import argparse, hashlib, json, os, re, shutil, sqlite3, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -102,6 +118,139 @@ def check_schema(cur):
         raise SystemExit("ABORT: photo_catalog unexpectedly HAS a category "
                          "column; spec arms it as absent")
 
+def _check_bodies(sql):
+    """Yield the parenthesized body of every CHECK(...) in a CREATE TABLE
+    statement (string-literal aware)."""
+    bodies, low, i, n = [], sql.lower(), 0, len(sql)
+    while True:
+        j = low.find("check", i)
+        if j < 0:
+            return bodies
+        if j > 0 and (low[j - 1].isalnum() or low[j - 1] == "_"):
+            i = j + 5
+            continue
+        k = j + 5
+        while k < n and sql[k] in " \t\r\n":
+            k += 1
+        if k >= n or sql[k] != "(":
+            i = j + 5
+            continue
+        depth, in_str, m = 0, False, k
+        while m < n:
+            ch = sql[m]
+            if in_str:
+                if ch == "'":
+                    if m + 1 < n and sql[m + 1] == "'":
+                        m += 2
+                        continue
+                    in_str = False
+            elif ch == "'":
+                in_str = True
+            elif ch == "(":
+                depth += 1
+            elif ch == ")":
+                depth -= 1
+                if depth == 0:
+                    break
+            m += 1
+        bodies.append(sql[k + 1:m])
+        i = m + 1
+
+def _parse_in_list(text):
+    """Parse the inside of an IN (...) list into string values, or return
+    None if any element is not a single-quoted string literal."""
+    tokens, cur, in_str, i, n = [], "", False, 0, len(text)
+    while i < n:
+        ch = text[i]
+        if in_str:
+            cur += ch
+            if ch == "'":
+                if i + 1 < n and text[i + 1] == "'":
+                    cur += "'"
+                    i += 2
+                    continue
+                in_str = False
+            i += 1
+            continue
+        if ch == "'":
+            in_str = True
+            cur += ch
+        elif ch == ",":
+            tokens.append(cur)
+            cur = ""
+        else:
+            cur += ch
+        i += 1
+    if in_str:
+        return None
+    tokens.append(cur)
+    vals = []
+    for tok in tokens:
+        tok = tok.strip()
+        if len(tok) >= 2 and tok[0] == "'" and tok[-1] == "'":
+            vals.append(tok[1:-1].replace("''", "'"))
+        else:
+            return None
+    return vals
+
+def constraint_preflight(cur, entries):
+    """Validate EVERY armed post value against the live CHECK constraints
+    of the form column IN (...) on the columns this apply writes, read
+    from sqlite_master. Aborts naming the column, the constraint, and the
+    first offending photo_id on a violation; aborts naming any CHECK in
+    another form that touches a written column (never proceed blind)."""
+    plan = (("unified_photo_catalog", UPC_FIELDS, "upc_post"),
+            ("photo_catalog", PC_FIELDS, "pc_post"))
+    ordered = sorted(entries, key=lambda e: e["photo_id"])
+    for table, fields, post_key in plan:
+        row = cur.execute("SELECT sql FROM sqlite_master WHERE type='table' "
+                          "AND name=?", (table,)).fetchone()
+        if row is None or not row[0]:
+            raise SystemExit("ABORT: pre-flight: no CREATE TABLE sql found "
+                             "for %s in sqlite_master" % table)
+        allowed = {}
+        for body in _check_bodies(row[0]):
+            norm = re.sub(r'["`\[]([A-Za-z_][A-Za-z0-9_]*)["`\]]', r"\1", body)
+            idents = set(re.findall(r"[A-Za-z_][A-Za-z0-9_]*", norm))
+            touched = [c for c in fields if c in idents]
+            m = re.fullmatch(r"\s*([A-Za-z_][A-Za-z0-9_]*)\s+IN\s*\((.*)\)\s*",
+                             norm, re.S | re.I)
+            if m and m.group(1) in fields:
+                vals = _parse_in_list(m.group(2))
+                if vals is None:
+                    raise SystemExit(
+                        "ABORT: pre-flight: unrecognized CHECK constraint on "
+                        "%s.%s: CHECK(%s) — its IN list is not plain string "
+                        "literals; refusing to proceed blind"
+                        % (table, m.group(1), body.strip()))
+                col = m.group(1)
+                allowed[col] = set(vals) if col not in allowed \
+                    else allowed[col] & set(vals)
+            elif touched:
+                raise SystemExit(
+                    "ABORT: pre-flight: unrecognized CHECK constraint on %s "
+                    "(touches written column %s): CHECK(%s) — not of the form "
+                    "column IN (...); refusing to proceed blind"
+                    % (table, ", ".join(touched), body.strip()))
+        for col in fields:
+            if col not in allowed:
+                continue
+            vals = allowed[col]
+            for e in ordered:
+                v = e[post_key][col]
+                if v is not None and v not in vals:
+                    raise SystemExit(
+                        "ABORT: pre-flight CHECK constraint violation: "
+                        "%s.%s is constrained by CHECK(%s IN (%s)) but the "
+                        "armed post value for photo %d is %r"
+                        % (table, col, col,
+                           ", ".join("'%s'" % v for v in sorted(vals)),
+                           e["photo_id"], v))
+        if allowed:
+            print("Pre-flight: %s armed post values validated against the "
+                  "live CHECK constraint(s) on %s."
+                  % (table, ", ".join(sorted(allowed))))
+
 def fetch_state(cur, pid):
     u = cur.execute(
         "SELECT document_type, subtype, category FROM unified_photo_catalog "
@@ -153,6 +302,7 @@ def main():
                 raise SystemExit("ABORT: baseline count %s = %d, spec arms %d"
                                  % (k, pre_counts[k], v))
         print("Baseline counts match spec.")
+        constraint_preflight(cur, all_entries)
         fp_pre = transcription_fingerprint(cur)
 
         # Classify every armed record: 'pre' (to write), 'post' (already
@@ -220,13 +370,16 @@ def main():
             return 0
 
         for e in todo:
-            cat = e["category"]
+            up, pp = e["upc_post"], e["pc_post"]
             n1 = cur.execute(
                 "UPDATE unified_photo_catalog SET document_type=?, subtype=?, "
-                "category=? WHERE photo_id=?", (cat, cat, cat, e["photo_id"])).rowcount
+                "category=? WHERE photo_id=?",
+                (up["document_type"], up["subtype"], up["category"],
+                 e["photo_id"])).rowcount
             n2 = cur.execute(
                 "UPDATE photo_catalog SET document_type=?, subtype=? "
-                "WHERE photo_id=?", (cat, cat, e["photo_id"])).rowcount
+                "WHERE photo_id=?",
+                (pp["document_type"], pp["subtype"], e["photo_id"])).rowcount
             if n1 != 1 or n2 != 1:
                 raise SystemExit("ABORT: update rowcount for photo %d: upc=%d pc=%d"
                                  % (e["photo_id"], n1, n2))

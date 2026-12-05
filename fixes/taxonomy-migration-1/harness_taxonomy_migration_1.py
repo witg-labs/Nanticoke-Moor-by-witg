@@ -2,16 +2,21 @@
 """Harness for taxonomy-migration-1.
 
 Builds a mock DB mirroring the live schema (column sets from the
-chore/transcription-apply-audit schema dump; EVERY live unique constraint
+chore/transcription-apply-audit schema dump; EVERY live constraint
 mirrored: persons.name UNIQUE, relationships UNIQUE(person_a_id,
 person_b_id, relationship_type), person_persona_links UNIQUE(persona_id,
 person_id), document_records UNIQUE(photo_id), pages UNIQUE(filename),
 photo_surnames PRIMARY KEY (photo_id, surname), person_photos.is_primary
-NOT NULL). The two catalogs are built at full size (2,886 rows each) from
-the SHIPPED spec's armed pre values, so the mock carries the live NULL
-shapes exactly as they occur in the register (photo 3708's NULL
-photo_catalog document_type/subtype; upc transcription NULL/empty split;
-132 empty sha256_hash values). A TEMP COPY of the spec is then re-armed
+NOT NULL, and — the constraint the first build's mock missed, whose
+absence let a green harness ship an apply that aborted live —
+unified_photo_catalog.category CHECK(category IN ('people', 'documents',
+'family_trees', 'tombstones'))). The two catalogs are built at full size
+(2,886 rows each) from the SHIPPED spec's armed pre values, so the mock
+carries the live NULL shapes exactly as they occur in the register (photo
+3708's NULL photo_catalog document_type/subtype; upc transcription
+NULL/empty split; 132 empty sha256_hash values). A second mock variant
+carries an ADDITIONAL unexpected CHECK on unified_photo_catalog.subtype
+to prove the apply's constraint pre-flight aborts naming it. A TEMP COPY of the spec is then re-armed
 from the mock's own rows and its entry digests recomputed; the re-armed
 values must equal the shipped ones (the shipped JSON is never modified
 and stays byte-identical with the live-armed values).
@@ -26,6 +31,7 @@ apply_taxonomy_migration_1.py) to leave one required package file out of
 the pristine tree; the harness must then FAIL.
 """
 import hashlib, json, os, shutil, sqlite3, subprocess, sys, tempfile
+from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SPEC_PATH = os.path.join(HERE, "taxonomy_migration_1_spec.json")
@@ -70,7 +76,8 @@ CREATE TABLE personas (persona_id INTEGER PRIMARY KEY, source_id INTEGER, citati
 CREATE TABLE person_persona_links (link_id INTEGER PRIMARY KEY, persona_id INTEGER NOT NULL,
   person_id INTEGER NOT NULL, status TEXT NOT NULL, rationale TEXT, decided_in TEXT,
   decided_at TEXT, UNIQUE(persona_id, person_id));
-CREATE TABLE unified_photo_catalog (photo_id INTEGER PRIMARY KEY, category TEXT,
+CREATE TABLE unified_photo_catalog (photo_id INTEGER PRIMARY KEY,
+  category TEXT CHECK(category IN ('people', 'documents', 'family_trees', 'tombstones')),
   normalized_filename TEXT NOT NULL, original_filename TEXT NOT NULL,
   local_image_path TEXT NOT NULL, sha256_hash TEXT NOT NULL, file_size_bytes INTEGER,
   mime_type TEXT, subject_names TEXT, surname TEXT, given_names TEXT, approximate_year TEXT,
@@ -101,12 +108,27 @@ CREATE TABLE photo_surnames (photo_id INTEGER NOT NULL, surname TEXT NOT NULL,
 CREATE TABLE tombstone_cemetery_links (photo_id INTEGER PRIMARY KEY, cemetery_id INTEGER NOT NULL);
 """
 
-def build_mock(db_path, spec):
+# Variant schema for the pre-flight proof: the SAME mock, plus an
+# additional unexpected CHECK on unified_photo_catalog.subtype that no
+# armed post value satisfies. The apply must abort in pre-flight naming
+# that constraint. (The anchor string is unique to the upc definition:
+# photo_catalog breaks the line after "subtype TEXT," instead.)
+SCHEMA_VARIANT_SUBTYPE_CHECK = SCHEMA.replace(
+    "asset_type TEXT,\n  subtype TEXT, confidence_score REAL DEFAULT 1.0, "
+    "contains_face INTEGER DEFAULT 0,\n  face_context TEXT DEFAULT 'none', "
+    "routing_target TEXT, transcription TEXT,",
+    "asset_type TEXT,\n  subtype TEXT CHECK(subtype IN ('a','b')), "
+    "confidence_score REAL DEFAULT 1.0, contains_face INTEGER DEFAULT 0,\n"
+    "  face_context TEXT DEFAULT 'none', routing_target TEXT, "
+    "transcription TEXT,")
+assert SCHEMA_VARIANT_SUBTYPE_CHECK != SCHEMA
+
+def build_mock(db_path, spec, schema=SCHEMA, upc_subtype_fill=None):
     if os.path.exists(db_path):
         os.remove(db_path)
     con = sqlite3.connect(db_path)
     cur = con.cursor()
-    cur.executescript(SCHEMA)
+    cur.executescript(schema)
     base = spec["baseline_counts"]
     cur.executemany("INSERT INTO persons (person_id, name) VALUES (?, ?)",
                     [(i, "Mock Person %d" % i) for i in range(1, base["persons"] + 1)])
@@ -151,7 +173,9 @@ def build_mock(db_path, spec):
         title = titles.get(pid, "Mock title %d" % pid)
         upc_rows.append((pid, e["upc_pre"]["category"], "mock_%d.jpg" % pid,
                          "mock_%d.jpg" % pid, "assets/mock/%d.jpg" % pid, sha,
-                         e["upc_pre"]["document_type"], e["upc_pre"]["subtype"],
+                         e["upc_pre"]["document_type"],
+                         e["upc_pre"]["subtype"] if upc_subtype_fill is None
+                         else upc_subtype_fill,
                          title, tr))
         pc_rows.append((pid, title, e["pc_pre"]["document_type"],
                         e["pc_pre"]["subtype"], tr))
@@ -234,8 +258,8 @@ def run_apply(apply_path, db, spec_path=None):
 def main():
     spec = json.load(open(SPEC_PATH, encoding="utf-8"))
     shipped_md5 = hashlib.md5(open(SPEC_PATH, "rb").read()).hexdigest()
-    check("spec shape: 2877 records / 0 already / 9 excluded / 72 armed titles / 0 deferred",
-          len(spec["records"]) == 2877 and len(spec["already_at_post_state"]) == 0
+    check("spec shape: 2877 migrated (records + already) / 9 excluded / 72 armed titles / 0 deferred",
+          len(spec["records"]) + len(spec["already_at_post_state"]) == 2877
           and len(spec["excluded_ruled9"]) == 9 and len(spec["title_fixes"]) == 72
           and len(spec["title_fixes_deferred"]) == 0
           and all(tf.get("post_title") and tf.get("arming_status") == "ARMED"
@@ -245,6 +269,24 @@ def main():
                               len(spec["excluded_ruled9"]),
                               len(spec["title_fixes"]),
                               len(spec["title_fixes_deferred"])))
+    all_migrated = spec["records"] + spec["already_at_post_state"]
+    check("every armed upc post category equals bucket_table[canonical category]",
+          len(spec["bucket_table"]) == 77
+          and all(e["upc_post"]["category"] == spec["bucket_table"][e["category"]]
+                  and e["upc_post"]["document_type"] == e["category"]
+                  and e["upc_post"]["subtype"] == e["category"]
+                  and e["pc_post"] == {"document_type": e["category"],
+                                       "subtype": e["category"]}
+                  for e in all_migrated),
+          "bucket_table=%d entries" % len(spec["bucket_table"]))
+    moves = Counter((e["upc_pre"]["category"], e["upc_post"]["category"])
+                    for e in all_migrated
+                    if e["upc_pre"]["category"] != e["upc_post"]["category"])
+    stored_moves = {"%s->%s" % k: v for k, v in moves.items()}
+    check("bucket-move counts computed from the armed entries match the SPEC table",
+          stored_moves == spec["bucket_moves"]["by_pair"]
+          and sum(moves.values()) == spec["bucket_moves"]["total"],
+          "total=%d" % sum(moves.values()))
     n_differ = sum(1 for e in spec["records"] + spec["already_at_post_state"]
                    + spec["excluded_ruled9"]
                    if (e["upc_pre"]["document_type"], e["upc_pre"]["subtype"])
@@ -300,19 +342,33 @@ def main():
     check("APPLIED line matches the SPEC prediction exactly",
           expected_line in res.stdout, res.stdout.strip().splitlines()[-1]
           if res.stdout else "")
+    check("apply pre-flight engaged the mock's live category CHECK",
+          "Pre-flight: unified_photo_catalog armed post values validated "
+          "against the live CHECK constraint(s) on category." in res.stdout,
+          next((ln for ln in res.stdout.splitlines()
+                if ln.startswith("Pre-flight")), "no pre-flight line"))
 
     con = sqlite3.connect(db)
-    bad = [e["photo_id"] for e in spec["records"]
+    bad = [e["photo_id"] for e in all_migrated
            if tuple(con.execute("SELECT document_type, subtype, category "
                                 "FROM unified_photo_catalog WHERE photo_id=?",
                                 (e["photo_id"],)).fetchone())
-           != (e["category"], e["category"], e["category"])]
-    check("all 2877 records at post values in unified_photo_catalog", not bad, str(bad[:5]))
-    bad = [e["photo_id"] for e in spec["records"]
+           != (e["upc_post"]["document_type"], e["upc_post"]["subtype"],
+               e["upc_post"]["category"])]
+    check("all 2877 records at post values in unified_photo_catalog "
+          "(incl. bucket categories)", not bad, str(bad[:5]))
+    bad = [e["photo_id"] for e in all_migrated
            if tuple(con.execute("SELECT document_type, subtype FROM photo_catalog "
                                 "WHERE photo_id=?", (e["photo_id"],)).fetchone())
-           != (e["category"], e["category"])]
+           != (e["pc_post"]["document_type"], e["pc_post"]["subtype"])]
     check("all 2877 records at post values in photo_catalog", not bad, str(bad[:5]))
+    dist_live = dict(con.execute("SELECT category, COUNT(*) FROM "
+                                 "unified_photo_catalog GROUP BY category").fetchall())
+    dist_want = Counter([e["upc_post"]["category"] for e in all_migrated]
+                        + [x["upc_pre"]["category"]
+                           for x in spec["excluded_ruled9"]])
+    check("post-apply bucket distribution matches the SPEC (bucket moves landed)",
+          dist_live == dict(dist_want), str(dist_live))
     bad = [x["photo_id"] for x in spec["excluded_ruled9"]
            if tuple(con.execute("SELECT document_type, subtype, category "
                                 "FROM unified_photo_catalog WHERE photo_id=?",
@@ -334,10 +390,10 @@ def main():
           not bad, str(bad[:5]))
     v3708 = con.execute("SELECT document_type, subtype FROM photo_catalog "
                         "WHERE photo_id=3708").fetchone()
-    want3708 = next(e["category"] for e in spec["records"]
-                    if e["photo_id"] == 3708)
+    e3708 = next(e for e in all_migrated if e["photo_id"] == 3708)
+    want3708 = (e3708["pc_post"]["document_type"], e3708["pc_post"]["subtype"])
     check("photo 3708 NULL pc values migrated to its category",
-          v3708 == (want3708, want3708), repr(v3708))
+          v3708 == want3708, repr(v3708))
     post_ne = con.execute("SELECT COUNT(*) FROM unified_photo_catalog WHERE "
                           "transcription IS NOT NULL AND transcription <> ''").fetchone()[0]
     con.close()
@@ -458,6 +514,27 @@ def main():
     check("all title tamper aborts wrote nothing (victims still at pre titles)",
           not title_bad and classification_fingerprint(db2) == fp2,
           str(title_bad))
+
+    # Pre-flight proof: a mock variant carrying an ADDITIONAL unexpected
+    # CHECK on unified_photo_catalog.subtype (subtype IN ('a','b')) must
+    # make the apply abort in pre-flight NAMING that constraint, before
+    # any write. The variant's rows are inserted with subtype 'a' so the
+    # mock itself satisfies its own CHECK; the armed post subtypes
+    # (canonical categories) do not, which is what pre-flight must catch.
+    # This is the regression test for the first build's live failure,
+    # whose mock omitted the real category CHECK entirely.
+    db3 = os.path.join(tmp, "mock3.db")
+    build_mock(db3, spec, schema=SCHEMA_VARIANT_SUBTYPE_CHECK,
+               upc_subtype_fill="a")
+    fp3 = classification_fingerprint(db3)
+    r = run_apply(pristine_apply, db3, SPEC_PATH)
+    check("unexpected CHECK on subtype aborts in pre-flight (exit 2) naming "
+          "the constraint",
+          r.returncode == 2 and "pre-flight" in r.stdout
+          and "subtype" in r.stdout and "CHECK(subtype IN" in r.stdout,
+          r.stdout.strip()[-200:])
+    check("pre-flight abort wrote nothing",
+          classification_fingerprint(db3) == fp3)
 
     shutil.rmtree(tmp, ignore_errors=True)
     passed = sum(1 for _, ok, _ in CHECKS if ok)
